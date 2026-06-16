@@ -1,0 +1,5 @@
+# Research Agent dependencies
+# Install into PydanticAI venv:
+#   .venv/Scripts/pip install -r ../../Agents/Research-Agent/requirements.txt
+pydantic-ai>=1.107.0
+python-dotenv>=1.0.0

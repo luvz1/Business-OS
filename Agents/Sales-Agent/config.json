@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Sales-Agent",
+    "version": "1.0.0",
+    "domain": "Sales pipeline, affiliate management, client acquisition, revenue optimization",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": ["OPENAI_API_KEY"]
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["web_search", "chrome-devtools"],
+    "system": []
+  },
+  "workflows": ["sales-pipeline", "affiliate-outreach", "proposal-generation"],
+  "skills": ["ecc/email-ops", "ecc/crosspost"],
+  "inputs": {
+    "primary": "product or offer to sell",
+    "secondary": ["target audience", "price", "channels"]
+  },
+  "outputs": {
+    "primary": "Sales strategies and conversion plans",
+    "formats": ["markdown"]
+  }
+}

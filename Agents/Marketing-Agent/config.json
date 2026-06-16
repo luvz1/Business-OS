@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Marketing-Agent",
+    "version": "1.0.0",
+    "domain": "Growth systems, campaign management, paid/organic acquisition",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": ["OPENAI_API_KEY", "GEMINI_API_KEY"]
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["web_search", "firecrawl", "chrome-devtools"],
+    "system": []
+  },
+  "workflows": ["campaign-planning", "audience-analysis", "channel-strategy"],
+  "skills": ["ecc/email-ops", "ecc/crosspost"],
+  "inputs": {
+    "primary": "campaign brief or growth objective",
+    "secondary": ["budget", "target audience", "channels"]
+  },
+  "outputs": {
+    "primary": "Campaign plans and growth strategies",
+    "formats": ["markdown", "json"]
+  }
+}

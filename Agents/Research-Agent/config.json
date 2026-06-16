@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Research-Agent",
+    "version": "1.0.0",
+    "domain": "Market research, competitive intelligence, trend analysis",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "pydanticai",
+    "python_version": "3.11+",
+    "entry_point": "agent.py",
+    "env_required": ["OPENAI_API_KEY"],
+    "env_optional": ["GEMINI_API_KEY", "FIRECRAWL_API_KEY"]
+  },
+  "dependencies": {
+    "python": ["pydantic-ai", "python-dotenv", "httpx"],
+    "mcp_servers": ["firecrawl", "web_search", "notebooklm"],
+    "system": ["git"]
+  },
+  "workflows": ["deep-research", "competitive-analysis", "trend-spotting"],
+  "skills": ["ecc/deep-research", "ecc/data-scraper-agent"],
+  "inputs": {
+    "primary": "research topic or question",
+    "secondary": ["competitor names", "market segments", "keywords"]
+  },
+  "outputs": {
+    "primary": "Research reports and intelligence briefs",
+    "formats": ["markdown", "json"]
+  }
+}

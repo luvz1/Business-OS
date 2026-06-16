@@ -1,0 +1,14 @@
+{
+  "worktree": {
+    "baseRef": "fresh"
+  },
+  "permissions": {
+    "allow": [
+      "Bash: npm install",
+      "Bash: npx *",
+      "Bash: pip install",
+      "Bash: python *",
+      "Bash: git *"
+    ]
+  }
+}

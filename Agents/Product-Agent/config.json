@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Product-Agent",
+    "version": "1.0.0",
+    "domain": "Product strategy, roadmap, feature prioritization, digital product creation",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "crewai",
+    "python_version": "3.11+",
+    "entry_point": "agent.py",
+    "env_required": ["OPENAI_API_KEY"],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": ["crewai", "python-dotenv", "httpx"],
+    "mcp_servers": ["web_search", "firecrawl"],
+    "system": []
+  },
+  "workflows": ["product-research", "feature-prioritization", "product-roadmap"],
+  "skills": ["ecc/blueprint", "ecc/architecture-decision-records"],
+  "inputs": {
+    "primary": "product idea or market opportunity",
+    "secondary": ["target market", "competitors", "constraints"]
+  },
+  "outputs": {
+    "primary": "Product strategies and roadmaps",
+    "formats": ["markdown", "json"]
+  }
+}

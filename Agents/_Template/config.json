@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "%%AGENT_NAME%%",
+    "version": "1.0.0",
+    "domain": "%%DOMAIN%%",
+    "owner": "%%OWNER%%"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [],
+  "skills": [],
+  "inputs": {
+    "primary": "",
+    "secondary": []
+  },
+  "outputs": {
+    "primary": "",
+    "formats": ["markdown"]
+  }
+}

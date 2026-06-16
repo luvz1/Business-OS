@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Ecommerce-Agent",
+    "version": "1.0.0",
+    "domain": "Ecommerce operations, product listings, promotions, conversions",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["web_search", "firecrawl"],
+    "system": []
+  },
+  "workflows": ["product-listing", "promotion-planning", "store-optimization"],
+  "skills": ["ecc/email-ops", "ecc/crosspost"],
+  "inputs": {
+    "primary": "product brief or store data",
+    "secondary": ["promotion parameters", "optimization request"]
+  },
+  "outputs": {
+    "primary": "Product listings, promotion plans, optimization reports",
+    "formats": ["markdown"]
+  }
+}

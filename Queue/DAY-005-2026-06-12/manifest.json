@@ -1,0 +1,232 @@
+{
+  "day": 5,
+  "date": "2026-06-12",
+  "total_items": 45,
+  "steps_covered": [
+    "Sleep Hygiene - 7-Part Night Protocol",
+    "The RAIN Technique",
+    "Exposure (Systematic)"
+  ],
+  "quality_summary": {
+    "passed": 36,
+    "failed": 0,
+    "total": 36,
+    "avg_score": 71.1
+  },
+  "category_split": {
+    "education": {
+      "count": 19,
+      "target_pct": 40
+    },
+    "discovery": {
+      "count": 14,
+      "target_pct": 30
+    },
+    "trust": {
+      "count": 7,
+      "target_pct": 20
+    },
+    "product": {
+      "count": 2,
+      "target_pct": 10
+    }
+  },
+  "platforms": {
+    "tiktok": [
+      {
+        "file": "tiktok/tiktok-sleep-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-sleep-2.md",
+        "category": "discovery"
+      },
+      {
+        "file": "tiktok/tiktok-sleep-3.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-emotions-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-emotions-2.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-emotions-3.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-fear-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-fear-2.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-fear-3.md",
+        "category": "trust"
+      }
+    ],
+    "instagram": [
+      {
+        "file": "instagram/reel-sleep.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-sleep.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-sleep.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-emotions.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-emotions.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-emotions.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-fear.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-fear.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-fear.md",
+        "category": "trust"
+      }
+    ],
+    "pinterest": [
+      {
+        "file": "pinterest/pins-sleep.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-emotions.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-fear.json",
+        "category": "discovery"
+      }
+    ],
+    "reddit": [
+      {
+        "file": "reddit/post-sleep-1.md",
+        "category": "education"
+      },
+      {
+        "file": "reddit/post-sleep-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-emotions-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-emotions-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-fear-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-fear-2.md",
+        "category": "discovery"
+      }
+    ],
+    "quora": [
+      {
+        "file": "quora/answer-sleep-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-sleep-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-sleep-3.md",
+        "category": "discovery"
+      },
+      {
+        "file": "quora/answer-emotions-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-emotions-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-emotions-3.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-fear-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-fear-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-fear-3.md",
+        "category": "education"
+      }
+    ],
+    "medium": [
+      {
+        "file": "medium/article-sleep.md",
+        "category": "education"
+      },
+      {
+        "file": "medium/article-emotions.md",
+        "category": "trust"
+      },
+      {
+        "file": "medium/article-fear.md",
+        "category": "education"
+      }
+    ],
+    "bluesky": [
+      {
+        "file": "bluesky/posts-sleep.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-emotions.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-fear.json",
+        "category": "discovery"
+      }
+    ],
+    "assets": [
+      {
+        "file": "assets/assets-sleep.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-emotions.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-fear.json",
+        "category": "education"
+      }
+    ]
+  }
+}

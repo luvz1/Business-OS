@@ -1,0 +1,177 @@
+[
+  {
+    "hook": "Your brain at 3am has a name.",
+    "category": "sleep_anxiety",
+    "pain": "Brain won't shut up at night",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Can't sleep because your mind won't stop?",
+    "category": "sleep_anxiety",
+    "pain": "Brain won't shut up at night",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "The 30-second technique that helps your brain shut up at night.",
+    "category": "sleep_anxiety",
+    "pain": "Brain won't shut up at night",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Lying awake replaying conversations? Try this.",
+    "category": "sleep_anxiety",
+    "pain": "Brain won't shut up at night",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Overthinking isn't a personality trait.",
+    "category": "overthinking",
+    "pain": "Chronic rumination, replaying conversations",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Your thoughts are not facts \u2014 here's why.",
+    "category": "overthinking",
+    "pain": "Chronic rumination, replaying conversations",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Replaying that conversation from 3 years ago?",
+    "category": "overthinking",
+    "pain": "Chronic rumination, replaying conversations",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "The difference between thinking and overthinking.",
+    "category": "overthinking",
+    "pain": "Chronic rumination, replaying conversations",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Your brain is trying to protect you. It's just overdoing it.",
+    "category": "overthinking",
+    "pain": "Chronic rumination, replaying conversations",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "That knot in your stomach has a purpose.",
+    "category": "physical_anxiety",
+    "pain": "Knot in stomach, racing heart, tense body",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Anxiety lives in your body, not your head.",
+    "category": "physical_anxiety",
+    "pain": "Knot in stomach, racing heart, tense body",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Why your hands go cold when you're anxious.",
+    "category": "physical_anxiety",
+    "pain": "Knot in stomach, racing heart, tense body",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Your jaw shouldn't be this tight right now.",
+    "category": "physical_anxiety",
+    "pain": "Knot in stomach, racing heart, tense body",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Therapy costs $150/session. This is $19.",
+    "category": "treatment_gap",
+    "pain": "Can't afford or access therapy",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "I couldn't afford therapy either. So I built my own toolkit.",
+    "category": "treatment_gap",
+    "pain": "Can't afford or access therapy",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "63% of people with anxiety never see a therapist.",
+    "category": "treatment_gap",
+    "pain": "Can't afford or access therapy",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "The same CBT tools therapists use \u2014 as a $19 PDF.",
+    "category": "treatment_gap",
+    "pain": "Can't afford or access therapy",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Evidence-based. Not spiritual. Not pseudoscience.",
+    "category": "science_based",
+    "pain": "Skepticism about spiritual/alternative approaches",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Your nervous system isn't broken. It's responding as designed.",
+    "category": "science_based",
+    "pain": "Skepticism about spiritual/alternative approaches",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "The science behind why breathing exercises actually work.",
+    "category": "science_based",
+    "pain": "Skepticism about spiritual/alternative approaches",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "This technique works because of how your brain is wired.",
+    "category": "science_based",
+    "pain": "Skepticism about spiritual/alternative approaches",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Meditation apps didn't work for me either.",
+    "category": "frustration",
+    "pain": "Tried meditation, apps, positive thinking \u2014 nothing worked",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "If 'just relax' worked, you would have done it by now.",
+    "category": "frustration",
+    "pain": "Tried meditation, apps, positive thinking \u2014 nothing worked",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "You've tried everything. Maybe try something different.",
+    "category": "frustration",
+    "pain": "Tried meditation, apps, positive thinking \u2014 nothing worked",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  },
+  {
+    "hook": "Not another app. Not another subscription.",
+    "category": "frustration",
+    "pain": "Tried meditation, apps, positive thinking \u2014 nothing worked",
+    "source": "buyer language research \u2014 real conversation patterns",
+    "validated": true
+  }
+]

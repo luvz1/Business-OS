@@ -1,0 +1,411 @@
+{
+  "day": 6,
+  "date": "2026-06-12",
+  "items": {
+    "tiktok/tiktok-purpose-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Values Clarification"
+    },
+    "tiktok/tiktok-purpose-2.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Values Clarification"
+    },
+    "tiktok/tiktok-purpose-3.md": {
+      "goal": "build_trust",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Values Clarification"
+    },
+    "instagram/reel-purpose.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Values Clarification"
+    },
+    "instagram/carousel-purpose.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Values Clarification"
+    },
+    "instagram/stories-purpose.md": {
+      "goal": "build_trust",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Values Clarification"
+    },
+    "pinterest/pins-purpose.json": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Values Clarification"
+    },
+    "reddit/post-purpose-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Values Clarification"
+    },
+    "reddit/post-purpose-2.md": {
+      "goal": "convert",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "Values Clarification"
+    },
+    "reddit/comments-purpose.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Values Clarification"
+    },
+    "quora/answer-purpose-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Values Clarification"
+    },
+    "quora/answer-purpose-2.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Values Clarification"
+    },
+    "quora/answer-purpose-3.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Values Clarification"
+    },
+    "medium/article-purpose.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Values Clarification"
+    },
+    "bluesky/posts-purpose.json": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Values Clarification"
+    },
+    "tiktok/tiktok-body-1.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Mindful Movement"
+    },
+    "tiktok/tiktok-body-2.md": {
+      "goal": "build_trust",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Mindful Movement"
+    },
+    "tiktok/tiktok-body-3.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Mindful Movement"
+    },
+    "instagram/reel-body.md": {
+      "goal": "reach",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Mindful Movement"
+    },
+    "instagram/carousel-body.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Mindful Movement"
+    },
+    "instagram/stories-body.md": {
+      "goal": "build_trust",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Mindful Movement"
+    },
+    "pinterest/pins-body.json": {
+      "goal": "reach",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Mindful Movement"
+    },
+    "reddit/post-body-1.md": {
+      "goal": "reach",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Mindful Movement"
+    },
+    "reddit/post-body-2.md": {
+      "goal": "convert",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "Mindful Movement"
+    },
+    "reddit/comments-body.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Mindful Movement"
+    },
+    "quora/answer-body-1.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Mindful Movement"
+    },
+    "quora/answer-body-2.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Mindful Movement"
+    },
+    "quora/answer-body-3.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Mindful Movement"
+    },
+    "medium/article-body.md": {
+      "goal": "build_trust",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Mindful Movement"
+    },
+    "bluesky/posts-body.json": {
+      "goal": "reach",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Mindful Movement"
+    },
+    "tiktok/tiktok-nutrition-1.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "tiktok/tiktok-nutrition-2.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "tiktok/tiktok-nutrition-3.md": {
+      "goal": "build_trust",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "instagram/reel-nutrition.md": {
+      "goal": "reach",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "instagram/carousel-nutrition.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "instagram/stories-nutrition.md": {
+      "goal": "build_trust",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "pinterest/pins-nutrition.json": {
+      "goal": "reach",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "reddit/post-nutrition-1.md": {
+      "goal": "reach",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "reddit/post-nutrition-2.md": {
+      "goal": "reach",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "reddit/comments-nutrition.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "quora/answer-nutrition-1.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "quora/answer-nutrition-2.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "quora/answer-nutrition-3.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "medium/article-nutrition.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    },
+    "bluesky/posts-nutrition.json": {
+      "goal": "reach",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Nutrition and the Gut-Brain Connection"
+    }
+  }
+}

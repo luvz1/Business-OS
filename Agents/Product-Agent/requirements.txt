@@ -1,0 +1,6 @@
+# Product Agent dependencies
+# Install:
+#   cd Agent-Frameworks/PydanticAI
+#   .venv/Scripts/pip install -r ../../Agents/Product-Agent/requirements.txt
+crewai>=0.100.0
+python-dotenv>=1.0.0

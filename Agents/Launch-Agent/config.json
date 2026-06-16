@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Launch-Agent",
+    "version": "1.0.0",
+    "domain": "Product launch orchestration, go-to-market planning, distribution strategy",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "openai-agents-sdk",
+    "python_version": "3.11+",
+    "entry_point": "agent.py",
+    "env_required": ["OPENAI_API_KEY"],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": ["openai-agents", "python-dotenv"],
+    "mcp_servers": ["web_search", "firecrawl"],
+    "system": []
+  },
+  "workflows": ["launch-planning", "go-to-market", "distribution-checklist"],
+  "skills": ["ecc/crosspost", "ecc/content-engine"],
+  "inputs": {
+    "primary": "product name and price",
+    "secondary": ["product type", "niche", "audience", "platforms", "revenue target"]
+  },
+  "outputs": {
+    "primary": "Launch plans and go-to-market strategies",
+    "formats": ["markdown"]
+  }
+}

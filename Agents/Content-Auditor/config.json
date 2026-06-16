@@ -1,0 +1,54 @@
+{
+  "agent": {
+    "name": "Content-Auditor",
+    "version": "1.0.0",
+    "domain": "Content quality assurance, SEO audit, brand compliance",
+    "owner": "Content Operations"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": ["FIRECRAWL_API_KEY", "GSC_SITE_URL"]
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["gsc", "firecrawl", "github"],
+    "system": []
+  },
+  "workflows": [
+    {
+      "name": "content-audit-workflow",
+      "file": "workflows/content-audit-workflow.md",
+      "trigger": "manual",
+      "schedule": null
+    },
+    {
+      "name": "seo-content-audit",
+      "file": "workflows/seo-audit-workflow.md",
+      "trigger": "manual",
+      "schedule": null
+    }
+  ],
+  "skills": [
+    {
+      "name": "content-quality-scanner",
+      "source": "ecc",
+      "description": "ECC skills for quality scanning"
+    },
+    {
+      "name": "seo-optimizer",
+      "source": "ecc",
+      "description": "ECC skills for SEO optimization"
+    }
+  ],
+  "inputs": {
+    "primary": "User-provided content path or content directory scan",
+    "secondary": ["Analytics/performance data", "Knowledge-Base/brand guidelines"]
+  },
+  "outputs": {
+    "primary": "Audit report delivered to Content-Agent or Dashboard",
+    "formats": ["markdown", "json"]
+  }
+}

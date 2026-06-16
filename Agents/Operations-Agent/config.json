@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Operations-Agent",
+    "version": "1.0.0",
+    "domain": "Business operations, workflow management, process optimization",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["github", "web_search"],
+    "system": ["git"]
+  },
+  "workflows": ["process-audit", "workflow-optimization", "resource-tracking"],
+  "skills": ["ecc/automation-audit-ops", "ecc/benchmark"],
+  "inputs": {
+    "primary": "process or workflow to analyze",
+    "secondary": ["metrics", "timeframes", "resources"]
+  },
+  "outputs": {
+    "primary": "Process audits and optimization plans",
+    "formats": ["markdown"]
+  }
+}

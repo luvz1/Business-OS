@@ -1,0 +1,79 @@
+{
+  "day": 2,
+  "date": "2026-06-13",
+  "total_items": 45,
+  "steps_covered": [
+    "The Worry Window",
+    "The Thought Record",
+    "Behavioural Activation"
+  ],
+  "quality_summary": {
+    "passed": 36,
+    "failed": 0,
+    "total": 36,
+    "avg_score": 69.7
+  },
+  "platforms": {
+    "tiktok": [
+      "tiktok/tiktok-scheduling-1.md",
+      "tiktok/tiktok-scheduling-2.md",
+      "tiktok/tiktok-scheduling-3.md",
+      "tiktok/tiktok-CBT-1.md",
+      "tiktok/tiktok-CBT-2.md",
+      "tiktok/tiktok-CBT-3.md",
+      "tiktok/tiktok-action-1.md",
+      "tiktok/tiktok-action-2.md",
+      "tiktok/tiktok-action-3.md"
+    ],
+    "instagram": [
+      "instagram/reel-scheduling.md",
+      "instagram/carousel-scheduling.md",
+      "instagram/stories-scheduling.md",
+      "instagram/reel-CBT.md",
+      "instagram/carousel-CBT.md",
+      "instagram/stories-CBT.md",
+      "instagram/reel-action.md",
+      "instagram/carousel-action.md",
+      "instagram/stories-action.md"
+    ],
+    "pinterest": [
+      "pinterest/pins-scheduling.json",
+      "pinterest/pins-CBT.json",
+      "pinterest/pins-action.json"
+    ],
+    "reddit": [
+      "reddit/post-scheduling-1.md",
+      "reddit/post-scheduling-2.md",
+      "reddit/post-CBT-1.md",
+      "reddit/post-CBT-2.md",
+      "reddit/post-action-1.md",
+      "reddit/post-action-2.md"
+    ],
+    "quora": [
+      "quora/answer-scheduling-1.md",
+      "quora/answer-scheduling-2.md",
+      "quora/answer-scheduling-3.md",
+      "quora/answer-CBT-1.md",
+      "quora/answer-CBT-2.md",
+      "quora/answer-CBT-3.md",
+      "quora/answer-action-1.md",
+      "quora/answer-action-2.md",
+      "quora/answer-action-3.md"
+    ],
+    "medium": [
+      "medium/article-scheduling.md",
+      "medium/article-CBT.md",
+      "medium/article-action.md"
+    ],
+    "bluesky": [
+      "bluesky/posts-scheduling.json",
+      "bluesky/posts-CBT.json",
+      "bluesky/posts-action.json"
+    ],
+    "assets": [
+      "assets/assets-scheduling.json",
+      "assets/assets-CBT.json",
+      "assets/assets-action.json"
+    ]
+  }
+}

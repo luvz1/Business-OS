@@ -1,0 +1,31 @@
+{
+  "agent": {
+    "name": "Video-Agent",
+    "version": "1.0.0",
+    "domain": "Video production, UGC content, editing direction, screen recording",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": ["GEMINI_API_KEY", "OPENAI_API_KEY"]
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["playwright", "chrome-devtools"],
+    "plugin_servers": ["claude-video-vision"],
+    "system": ["ffmpeg", "yt-dlp"]
+  },
+  "workflows": ["video-scripting", "frame-analysis", "ugc-production"],
+  "skills": ["claude-video-vision/video-perception", "claude-video-vision/frame-describer", "ecc/content-engine"],
+  "inputs": {
+    "primary": "video brief or source video",
+    "secondary": ["platform", "audience", "script outline"]
+  },
+  "outputs": {
+    "primary": "Video scripts, frame analysis, production plans",
+    "formats": ["markdown"]
+  }
+}

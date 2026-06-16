@@ -1,0 +1,54 @@
+# 🤖 Installed Agents
+
+> **Owned By:** Infrastructure-Agent · **Last Updated:** 2026-06-14
+
+---
+
+## Systems-Based Agents (Legacy)
+
+| Agent | Role | Status | Home Directory |
+|---|---|---|---|
+| Content-Agent | Content creation & management | 🟢 Active | `Systems/Content-System/` |
+| Distribution-Agent | Multi-platform distribution | 🟢 Active | `Systems/Distribution-System/` |
+| Monetization-Agent | Revenue & pricing | 🟢 Active | `Systems/Monetization-System/` |
+| Fulfillment-Agent | Order delivery & provisioning | 🟢 Active | `Systems/Fulfillment-System/` |
+| Automation-Agent | Workflow automation | 🟢 Active | `Systems/Automation-System/` |
+| Analytics-Agent | Metrics & reporting | 🟢 Active | `Systems/Analytics-System/` |
+| Sales-Agent | Pipeline & conversion | 🟢 Active | `Systems/Sales-System/` |
+| Lead-Gen-Agent | Lead generation | 🟢 Active | `Systems/Lead-Gen-System/` |
+| Offer-Agent | Product & offer management | 🟢 Active | `Systems/Offer-System/` |
+| Scaling-Agent | Growth & capacity | 🟢 Active | `Systems/Scaling-System/` |
+| Research-Agent | Market & competitor research | 🟢 Active | `Knowledge-Base/` |
+| Marketing-Agent | Campaign & platform strategy | 🟢 Active | `Knowledge-Base/` |
+| Product-Agent | Product definition & pricing | 🟢 Active | `Knowledge-Base/` |
+| Infrastructure-Agent | System architecture & ops | 🟢 Active | `Systems/` |
+
+## Phase 9 Domain Agents (Standardized Template)
+
+| Agent | Role | Status | Home Directory |
+|---|---|---|---|
+| Research-Agent | Market research, trend analysis, competitor intelligence | 🟢 Active | `Agents/Research-Agent/` |
+| Content-Agent | Content creation, SEO optimization, editorial planning | 🟢 Active | `Agents/Content-Agent/` |
+| Content-Auditor | Content quality and brand voice compliance review | 🟢 Active | `Agents/Content-Auditor/` |
+| Product-Agent | Product strategy, validation, feature prioritization | 🟢 Active | `Agents/Product-Agent/` |
+| Marketing-Agent | Campaign execution, channel management, email | 🟢 Active | `Agents/Marketing-Agent/` |
+| Operations-Agent | Process audits, compliance, resource management | 🟢 Active | `Agents/Operations-Agent/` |
+| Automation-Agent | Workflow automation, integrations, system health | 🟢 Active | `Agents/Automation-Agent/` |
+| Launch-Agent | Product and campaign launch coordination | 🟢 Active | `Agents/Launch-Agent/` |
+| Sales-Agent | Sales pipeline, affiliate management, client acquisition | 🟢 Active | `Agents/Sales-Agent/` |
+| Video-Agent | Video production, scripting, frame analysis | 🟢 Active | `Agents/Video-Agent/` |
+| Finance-Agent | Cost analysis, revenue tracking, budget planning | 🟢 Active | `Agents/Finance-Agent/` |
+| Analytics-Agent | Performance tracking, dashboards, data intelligence | 🟢 Active | `Agents/Analytics-Agent/` |
+| Education-Agent | Course creation, curriculum design, lesson content | 🟢 Active | `Agents/Education-Agent/` |
+| Ecommerce-Agent | Product listings, promotions, store optimization | 🟢 Active | `Agents/Ecommerce-Agent/` |
+
+---
+
+## Agent Status Definitions
+
+| Status | Meaning |
+|---|---|
+| 🟢 Active | Fully operational, documented systems in place |
+| 🟡 Idle | Documented but not actively processing |
+| 🔴 Error | Requires attention or reconfiguration |
+| ⚫ Offline | Not currently deployed |

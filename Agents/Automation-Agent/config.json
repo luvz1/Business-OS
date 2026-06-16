@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Automation-Agent",
+    "version": "1.0.0",
+    "domain": "Workflow automation, integration maintenance, system health",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["github", "playwright", "firecrawl"],
+    "system": ["git"]
+  },
+  "workflows": ["automation-design", "integration-setup", "system-health-check"],
+  "skills": ["ecc/agent-harness-construction", "ecc/continuous-agent-loop", "ecc/dynamic-workflow-mode", "ecc/canary-watch"],
+  "inputs": {
+    "primary": "automation requirement or system description",
+    "secondary": ["tools", "triggers", "constraints"]
+  },
+  "outputs": {
+    "primary": "Automation designs and implementation plans",
+    "formats": ["markdown", "json"]
+  }
+}

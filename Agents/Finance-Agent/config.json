@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Finance-Agent",
+    "version": "1.0.0",
+    "domain": "Financial operations, cost analysis, billing, revenue tracking",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["web_search"],
+    "system": []
+  },
+  "workflows": ["cost-analysis", "revenue-reporting", "budget-planning"],
+  "skills": ["ecc/benchmark", "ecc/cost-aware-llm-pipeline", "ecc/finance-billing-ops"],
+  "inputs": {
+    "primary": "transaction data or cost query",
+    "secondary": ["budget parameters", "time period"]
+  },
+  "outputs": {
+    "primary": "Financial reports, budget plans, pricing analysis",
+    "formats": ["markdown"]
+  }
+}

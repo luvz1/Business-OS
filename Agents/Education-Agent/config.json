@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Education-Agent",
+    "version": "1.0.0",
+    "domain": "Course creation, curriculum design, tutorial production, learning assessment",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["web_search", "firecrawl"],
+    "system": []
+  },
+  "workflows": ["curriculum-design", "lesson-creation", "course-launch"],
+  "skills": ["ecc/content-engine", "ecc/article-writing", "ecc/brand-voice"],
+  "inputs": {
+    "primary": "course brief or curriculum outline",
+    "secondary": ["audience", "format", "duration"]
+  },
+  "outputs": {
+    "primary": "Course curricula, lesson content, assessments",
+    "formats": ["markdown"]
+  }
+}

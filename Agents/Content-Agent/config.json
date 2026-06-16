@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Content-Agent",
+    "version": "1.0.0",
+    "domain": "Content creation, strategy, and distribution across all channels",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "pydanticai",
+    "python_version": "3.11+",
+    "entry_point": "agent.py",
+    "env_required": ["OPENAI_API_KEY"],
+    "env_optional": ["ANTHROPIC_API_KEY"]
+  },
+  "dependencies": {
+    "python": ["pydantic-ai", "python-dotenv", "httpx"],
+    "mcp_servers": ["web_search", "firecrawl", "gsc"],
+    "system": []
+  },
+  "workflows": ["content-creation", "editorial-planning", "content-repurposing"],
+  "skills": ["ecc/content-engine", "ecc/article-writing", "ecc/brand-voice", "ecc/crosspost"],
+  "inputs": {
+    "primary": "content brief or topic",
+    "secondary": ["target audience", "channel", "voice profile"]
+  },
+  "outputs": {
+    "primary": "Published content across channels",
+    "formats": ["markdown", "html", "social posts"]
+  }
+}

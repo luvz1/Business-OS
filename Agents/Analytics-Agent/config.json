@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "name": "Analytics-Agent",
+    "version": "1.0.0",
+    "domain": "Business analytics, performance tracking, dashboards, data intelligence",
+    "owner": "Architecture"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["web_search"],
+    "system": []
+  },
+  "workflows": ["performance-dashboard", "trend-analysis", "kpi-reporting"],
+  "skills": ["ecc/benchmark", "ecc/context-budget", "ecc/cost-tracking"],
+  "inputs": {
+    "primary": "performance data or analysis request",
+    "secondary": ["time period", "dimensions", "metrics"]
+  },
+  "outputs": {
+    "primary": "Performance dashboards, analytical reports",
+    "formats": ["markdown", "json"]
+  }
+}
