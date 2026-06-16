@@ -1,0 +1,17 @@
+# Root requirements - install framework-specific deps in their own venvs
+# This file documents the full stack. Install each agent's requirements separately.
+
+# === Agent Frameworks ===
+# PydanticAI (Research, Content agents)
+# CrewAI (Product agent)
+# OpenAI Agents SDK (Launch agent)
+
+# === Shared ===
+python-dotenv>=1.0.0
+httpx>=0.28.0
+
+# === MCP Support ===
+# All MCP servers are npm packages managed outside Python:
+#   @playwright/mcp, firecrawl-mcp, chrome-devtools-mcp
+#   notebooklm-mcp, @modelcontextprotocol/server-github
+#   suganthan-gsc-mcp, muapi-cli, claude-peers
