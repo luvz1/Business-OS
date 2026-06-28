@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.035921",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.036945",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.037700",
+        "brief_id": "bf6c0154-f780-43f1-a9a2-6c9ea9957758"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.166641",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-bf6c0154"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.297931",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:06.035902"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.299973",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.300877",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.301123",
+        "brief_id": "3ccf13a8-973a-4c09-896c-ec85377abbca"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.419971",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-3ccf13a8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.542738",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:06.299966"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.547172",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.548140",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.548377",
+        "brief_id": "2a5896a0-8890-4ec1-a214-6d47282ace6f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.670047",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-2a5896a0"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.795227",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:06.547165"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.797612",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.798306",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.798536",
+        "brief_id": "a6c6d3ad-6d95-45a6-b075-ecc183dbfc07"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:06.917798",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-a6c6d3ad"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.041562",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:06.797604"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.043839",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.044734",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.044981",
+        "brief_id": "493bc3c2-ffb6-4154-95ce-43503003b220"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.167660",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-493bc3c2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.292561",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:07.043833"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.294620",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.295400",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.295646",
+        "brief_id": "982290cc-8cf4-414c-8096-ba7e3b082cb5"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.415532",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-982290cc"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.541581",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:07.294613"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.545888",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.546670",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.546923",
+        "brief_id": "5e335432-3c50-4ceb-8cb1-13167317d953"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.665754",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-5e335432"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.792094",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:07.545880"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.794097",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.794762",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.795008",
+        "brief_id": "dd42d1c5-fa70-476a-9000-97045ea4b2be"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:07.916150",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-dd42d1c5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.042648",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:07.794091"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.046901",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.047748",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.047993",
+        "brief_id": "ecd20a38-0995-4aee-96d0-3ec8b2f619a3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.167783",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-ecd20a38"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.297581",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:08.046895"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.299673",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.300472",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.301145",
+        "brief_id": "c625ca3b-f2e7-4dfc-8bf8-a61a39ab9e6b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.421387",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-c625ca3b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.544764",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:08.299667"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.546749",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.547534",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.547779",
+        "brief_id": "5f389ef4-fb2f-49a2-bef5-3476993829c8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.666921",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-5f389ef4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.792265",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:08.546742"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.796766",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.797626",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.797866",
+        "brief_id": "9371958f-7eb4-4570-9366-20e4a5b540df"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:08.915851",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-9371958f"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.039267",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:08.796759"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.042105",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.042814",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.043060",
+        "brief_id": "a92d48ab-e96a-4141-934b-41ec3c519097"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.164508",
+        "writer": "Article-Writer",
+        "script_id": "art-a92d48ab"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.296341",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:09.042094"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.298699",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.299475",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.299760",
+        "brief_id": "b46266a5-bb0c-4ee2-bd77-d478539aeef2"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.418818",
+        "writer": "Article-Writer",
+        "script_id": "art-b46266a5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.542605",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:09.298693"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.547828",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.548523",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.548744",
+        "brief_id": "6a7ad621-3687-445d-aa78-bd7d9d4a67ee"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.667464",
+        "writer": "Article-Writer",
+        "script_id": "art-6a7ad621"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.792855",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:09.547821"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.795532",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.796315",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.796557",
+        "brief_id": "cb44324d-0b77-499b-b93f-285fdff60dc1"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:09.916244",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-cb44324d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.038600",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:09.795523"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.041009",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.043297",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.043535",
+        "brief_id": "f850994f-0668-49c0-89cc-9eecac6207b8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.164627",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f850994f"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.292427",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:10.041003"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.296827",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.297516",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.297743",
+        "brief_id": "7d6af740-496c-4523-84ba-99699bdac184"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.417293",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-7d6af740"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.541160",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:10.296820"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.543585",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.544416",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.544724",
+        "brief_id": "37d65963-e953-4cd1-bfeb-135097872a93"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.670113",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-37d65963"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.792496",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:10.543579"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.794990",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.795787",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.796022",
+        "brief_id": "9fb7870f-395d-4318-bf00-0eba6ae50436"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:10.914990",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-9fb7870f"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.037122",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:10.794984"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.039593",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.040334",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.040603",
+        "brief_id": "1322d436-4743-4db7-a068-646157a642e8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.159130",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-1322d436"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.282368",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:11.039587"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.287738",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.288578",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.288815",
+        "brief_id": "403e4f7e-6602-42a8-b937-2c9e08a7ab2c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.408724",
+        "writer": "Article-Writer",
+        "script_id": "art-403e4f7e"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.532263",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:11.287727"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.535721",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.536911",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.537225",
+        "brief_id": "04743be5-7b80-4918-b53d-cf51e3feeac8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.657781",
+        "writer": "Article-Writer",
+        "script_id": "art-04743be5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.784505",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:11.535712"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.789954",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.790879",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.791156",
+        "brief_id": "38c43ec2-b247-4887-8cd2-a3fae7572963"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:11.912008",
+        "writer": "Article-Writer",
+        "script_id": "art-38c43ec2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.037175",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:11.789946"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.039858",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.040567",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.040893",
+        "brief_id": "3214e310-9b99-46e8-9ad2-7011ccc99366"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.161976",
+        "writer": "Article-Writer",
+        "script_id": "art-3214e310"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.286606",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:12.039852"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.289213",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.291421",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.291679",
+        "brief_id": "33f33a1b-002b-4a7d-9813-1bba2f3ac728"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.413067",
+        "writer": "Article-Writer",
+        "script_id": "art-33f33a1b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.540267",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:12.289206"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.543229",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.544031",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.544305",
+        "brief_id": "d9b3fd57-244c-4768-81de-a05f62da7697"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.663273",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-d9b3fd57"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.788833",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:12.543222"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.791255",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.792031",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.792274",
+        "brief_id": "17d928b6-8660-413f-bd64-26a72a632856"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:12.911821",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-17d928b6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.037328",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:12.791248"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.042094",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.042820",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.043041",
+        "brief_id": "ff248901-a85e-4d9a-837e-2666645c9ccd"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.162785",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-ff248901"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.287745",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:13.042088"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.290677",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.291400",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.291647",
+        "brief_id": "bfc08bc8-6c3e-4838-9831-f6970fea11ed"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.412405",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-bfc08bc8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.535726",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:13.290670"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.538366",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.539112",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.539357",
+        "brief_id": "beeaea8c-4cac-49dc-8ead-15baa3f1fc0f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.662037",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-beeaea8c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.785831",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:13.538359"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.788886",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.789572",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.789898",
+        "brief_id": "1e96c6b8-8dd5-4091-8ea7-8f0377e65783"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:13.908593",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-1e96c6b8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.033073",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:13.788879"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.036496",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.037262",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.037508",
+        "brief_id": "09c25eb8-29bc-4e13-a43f-f0419c51b84f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.156698",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-09c25eb8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.279302",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:14.036486"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.284269",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.286915",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.287168",
+        "brief_id": "aaa9255c-2108-417d-ad3e-c0da5e622e4c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.406957",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-aaa9255c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.530199",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:14.284237"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.535625",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.536394",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.536637",
+        "brief_id": "f441c911-8716-41d4-bc83-bf78a7cb0ff0"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.657718",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-f441c911"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.784433",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:14.535619"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.787178",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.788040",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.788316",
+        "brief_id": "5a5fc472-b61d-4de6-b7eb-249ee7ea79d1"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:14.908977",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-5a5fc472"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:15.034898",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:14.787172"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:15.037804",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:15.038539",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:15.038809",
+        "brief_id": "7eefaf1c-4cef-472f-adfc-f4263a75b94d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:15.159039",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-7eefaf1c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:15.284240",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:15.037797"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Lifestyle & Nutrition",
+    "day": 36,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:15.293045",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:15.295283",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-036-2026-06-28\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:15.296124",
+        "brief_id": "afb33a66-de24-4b97-9cc5-7cd5ae6796d6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:15.508097",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-afb33a66"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-28T05:00:15.637395",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-28T05:00:15.293030"
+  }
+]

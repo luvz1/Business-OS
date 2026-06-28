@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-36",
+  "decision_id": "ddc-036-quora-295cefd3",
+  "platform": "quora",
+  "topic": "Lifestyle & Nutrition",
+  "format": "quora_answer",
+  "content_type": "discovery",
+  "cta": "Share this with someone who needs to hear it",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "educational, inspirational",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Introduce people managing anxiety to Lifestyle & Nutrition through a fresh, curiosity-driven lens that makes them want to learn more.",
+  "key_points": [
+    "The surprising truth about Lifestyle & Nutrition most people don't know",
+    "Why Lifestyle & Nutrition matters for anxiety right now",
+    "The core insight that changes how you see Lifestyle & Nutrition",
+    "A practical first step for exploring Lifestyle & Nutrition",
+    "How Lifestyle & Nutrition connects to bigger anxiety relief trends"
+  ],
+  "hook_direction": "curiosity",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 15000,
+    "media_type": "text"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "script_id": "sfv-afb33a66",
+  "brief_id": "afb33a66-de24-4b97-9cc5-7cd5ae6796d6",
+  "platform": "tiktok",
+  "content_type": "product",
+  "script_body": "Stop doing [mistake]. Here's why it's killing your results.\n\nLifestyle & Nutrition is one of the most effective tools for calming an overactive nervous system\n\nMost people overcomplicate Lifestyle & Nutrition \u2014 the real power is in consistency, not intensity\n\nResearch shows Lifestyle & Nutrition activates the parasympathetic nervous system within 2-5 minutes\n\nLifestyle & Nutrition works best when integrated into a complete anxiety management system\n\nGet The Calm Mind Blueprint \u2014 329 pages, 4.8/5 \u2605, 10K+ downloads \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=tiktok&utm_medium=social&utm_campaign=day-36&utm_content=product-1",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "Stop doing [mistake]. Here's why it's killing your results.",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "Opening visual hook",
+        "Text overlay: Stop doing [mistake]. Here's why it's killing your results."
+      ],
+      "audio_cues": [
+        "Hook music/beat drop",
+        "Voiceover: Stop doing [mistake]. Here's why it's killing your results."
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Lifestyle & Nutrition is one of the most effective tools for calming an overactive nervous system",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Lifestyle & Nutrition is one of the most effective tools for calming an overactive nervous system",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Lifestyle & Nutrition is one of the most effective tools for calming an overactive nervous system"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Most people overcomplicate Lifestyle & Nutrition \u2014 the real power is in consistency, not intensity",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Most people overcomplicate Lifestyle & Nutrition \u2014 the real power is in consistency, not intensity",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Most people overcomplicate Lifestyle & Nutrition \u2014 the real power is in consistency, not intensity"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Research shows Lifestyle & Nutrition activates the parasympathetic nervous system within 2-5 minutes",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Research shows Lifestyle & Nutrition activates the parasympathetic nervous system within 2-5 minutes",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Research shows Lifestyle & Nutrition activates the parasympathetic nervous system within 2-5 minutes"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Lifestyle & Nutrition works best when integrated into a complete anxiety management system",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Lifestyle & Nutrition works best when integrated into a complete anxiety management system",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Lifestyle & Nutrition works best when integrated into a complete anxiety management system"
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Get The Calm Mind Blueprint \u2014 329 pages, 4.8/5 \u2605, 10K+ downloads \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=tiktok&utm_medium=social&utm_campaign=day-36&utm_content=product-1",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "CTA overlay",
+        "Follow/comment animation"
+      ],
+      "audio_cues": [
+        "CTA voiceover",
+        "End screen music"
+      ]
+    }
+  ],
+  "visual_cues": [
+    "Visual: Lifestyle & Nutrition is one of the most effective tools for calming an overactive nervous system",
+    "Visual: Most people overcomplicate Lifestyle & Nutrition \u2014 the real power is in consistency, not intensity",
+    "Visual: Research shows Lifestyle & Nutrition activates the parasympathetic nervous system within 2-5 minutes",
+    "Visual: Lifestyle & Nutrition works best when integrated into a complete anxiety management system"
+  ],
+  "estimated_duration_seconds": 54,
+  "character_count": 661,
+  "status": "completed",
+  "created_at": "2026-06-28T12:00:15.620400+00:00"
+}
