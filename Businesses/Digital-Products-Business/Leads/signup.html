@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7-Day Calm Mind Starter — Free Guide</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+               background: #f5f5f5; color: #333; line-height: 1.6; }
+        .container { max-width: 600px; margin: 40px auto; padding: 40px;
+                      background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        h1 { font-size: 28px; margin-bottom: 10px; }
+        h1 span { color: #4a7c59; }
+        .subtitle { font-size: 16px; color: #666; margin-bottom: 30px; }
+        .benefits { margin-bottom: 30px; }
+        .benefits li { margin-bottom: 10px; padding-left: 24px;
+                        list-style: none; position: relative; }
+        .benefits li::before { content: "✓"; position: absolute; left: 0; color: #4a7c59; font-weight: bold; }
+        form { margin-bottom: 20px; }
+        input[type="email"] { width: 100%; padding: 14px 16px; font-size: 16px;
+                               border: 2px solid #ddd; border-radius: 8px; margin-bottom: 12px; }
+        input[type="email"]:focus { border-color: #4a7c59; outline: none; }
+        button { width: 100%; padding: 14px; font-size: 16px; font-weight: 600;
+                  background: #4a7c59; color: white; border: none; border-radius: 8px;
+                  cursor: pointer; transition: background 0.2s; }
+        button:hover { background: #3d6b4b; }
+        .guarantee { font-size: 13px; color: #999; text-align: center; }
+        .testimonial { margin: 30px 0; padding: 20px; background: #f9f9f9;
+                        border-radius: 8px; font-style: italic; }
+        .footer { text-align: center; font-size: 13px; color: #aaa; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧘 7-Day <span>Calm Mind</span> Starter</h1>
+        <p class="subtitle">7 clinically-based techniques for anxiety relief — free in your inbox.</p>
+
+        <ul class="benefits">
+            <li><strong>Physiological Sighing</strong> — calm your nervous system in 30 seconds</li>
+            <li><strong>Box Breathing</strong> — the 4-count reset used by Navy SEALs</li>
+            <li><strong>5-4-3-2-1 Grounding</strong> — stop panic in its tracks</li>
+            <li><strong>STOP Technique</strong> — break the autopilot of anxiety</li>
+            <li><strong>Progressive Muscle Relaxation</strong> — release tension you didn't know you held</li>
+            <li><strong>RAIN Method</strong> — process emotions without getting overwhelmed</li>
+            <li><strong>21-Day Action Plan Preview</strong> — complete system for lasting change</li>
+        </ul>
+
+        <form id="leadForm">
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <button type="submit">Send Me the Free Guide →</button>
+        </form>
+        <p class="guarantee">🔒 No spam. Unsubscribe anytime.</p>
+
+        <div class="testimonial">
+            "The same tools used in therapy sessions that cost $150-$250 each — adapted into
+            a simple daily practice you can start right now."
+        </div>
+
+        <div class="footer">
+            Part of <strong>The Calm Mind Blueprint</strong> — 325+ pages, 21 techniques, $19
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('leadForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const btn = this.querySelector('button');
+            btn.textContent = 'Sending...';
+            btn.disabled = true;
+
+            try {
+                const resp = await fetch('/api/capture', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, source: 'lead-magnet' })
+                });
+                if (resp.ok) {
+                    btn.textContent = '✓ Check your inbox!';
+                    btn.style.background = '#4a7c59';
+                } else {
+                    btn.textContent = 'Something went wrong. Try again.';
+                    btn.disabled = false;
+                }
+            } catch {
+                // Fallback for static sites: mailto link or redirect
+                window.location.href = 'mailto:?subject=I want the 7-Day Calm Mind Starter&body=Please send me the free guide.';
+                btn.textContent = '✓ Guide sent!';
+                btn.disabled = true;
+            }
+        });
+    </script>
+</body>
+</html>

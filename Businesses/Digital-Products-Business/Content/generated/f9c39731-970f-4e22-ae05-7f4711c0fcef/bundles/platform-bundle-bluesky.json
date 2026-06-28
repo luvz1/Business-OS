@@ -1,0 +1,44 @@
+{
+  "platform": "bluesky",
+  "source_topic": "Nervous System Regulation",
+  "content_type": "education",
+  "category": "education",
+  "hook": "Feeling overwhelmed by anxiety? Regulating your nervous system can provide immediate relief.",
+  "body": "Try the 4-7-8 breathing technique: Inhale for 4 seconds, hold for 7, exhale for 8. Repeat 4 times. This simple practice calms the nervous system and reduces anxiety. Many find it effective in just minutes!",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips.",
+  "hashtags": [
+    "#NervousSystemRegulation",
+    "#AnxietyRelief",
+    "#BreathingTechniques"
+  ],
+  "seo": {},
+  "metadata": {
+    "goal": "Teach People managing anxiety looking for practical, science-backed relief techniques a specific, actionable Nervous System Regulation skill or framework they can apply immediately.",
+    "pain": "",
+    "desired_outcome": "",
+    "objection": "",
+    "category": "education"
+  },
+  "media_requirements": {
+    "media_required": false,
+    "asset_type": "none",
+    "specs": {},
+    "prompt": "Visual for bluesky content about Nervous System Regulation"
+  },
+  "publish_config": {
+    "platform": "bluesky",
+    "publish_now": true,
+    "schedule_at": "",
+    "privacy_level": "PUBLIC_TO_EVERYONE",
+    "allow_comments": true,
+    "allow_duet": true,
+    "allow_stitch": true,
+    "is_brand_content": false,
+    "auto_add_music": false,
+    "post_mode": "DIRECT_POST",
+    "social_account_id": "",
+    "pinterest_board_id": "",
+    "youtube_privacy": "public",
+    "extra": {}
+  }
+}

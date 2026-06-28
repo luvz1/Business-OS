@@ -1,0 +1,7 @@
+{"timestamp": "2026-06-21T01:31:41Z", "message": "Signup page generated: C:\\Users\\tnduk\\Business-OS\\Leads\\signup.html", "level": "INFO"}
+{"timestamp": "2026-06-21T01:31:52Z", "message": "Imported 0 leads from Gumroad", "level": "INFO"}
+{"timestamp": "2026-06-21T05:49:30Z", "message": "Lead saved: test@example.com", "level": "INFO"}
+{"timestamp": "2026-06-21T05:49:31Z", "message": "Welcome sequence triggered for new leads", "level": "INFO"}
+{"timestamp": "2026-06-21T05:58:02Z", "message": "Lead saved: test2@example.com", "level": "INFO"}
+{"timestamp": "2026-06-21T05:58:04Z", "message": "Welcome sequence triggered for new leads", "level": "INFO"}
+{"timestamp": "2026-06-21T06:07:06Z", "message": "Lead already exists: test@example.com", "level": "WARN"}
