@@ -23,7 +23,7 @@ from pathlib import Path
 from typing import Optional
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 DASHBOARD_DIR = ROOT / "Dashboard"
 ANALYTICS_DIR = ROOT / "Analytics"
 TRACKING_DIR = ROOT / "Tracking"

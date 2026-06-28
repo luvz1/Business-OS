@@ -38,7 +38,7 @@ if env_file.exists():
 ENGINE = ROOT / "Scripts" / "engine.py"
 SCHEDULE_SCRIPT = ROOT / "Systems" / "Execution-Engine" / "schedule.py"
 TRACKER_SCRIPT = ROOT / "Systems" / "Execution-Engine" / "tracker.py"
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 REPORTS_DIR = QUEUE_DIR
 DASHBOARD_DIR = ROOT / "Dashboard"
 ANALYTICS_DIR = ROOT / "Analytics"

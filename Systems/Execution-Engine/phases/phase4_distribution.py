@@ -20,7 +20,7 @@ from pathlib import Path
 from typing import Optional
 
 ROOT = Path(__file__).resolve().parent.parent.parent.parent
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 TRACKER_SCRIPT = ROOT / "Systems" / "Execution-Engine" / "tracker.py"
 POST_LOG = ROOT / "Tracking" / "post-log.csv"
 

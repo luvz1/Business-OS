@@ -27,7 +27,7 @@ STATE_FILE = Path(__file__).resolve().parent / ".orchestrator-state.json"
 METRICS_FILE = ROOT / "Analytics" / "live-metrics.json"
 HEARTBEAT_FILE = Path(__file__).resolve().parent / ".daemon-heartbeat.json"
 TRIGGER_LOG = Path(__file__).resolve().parent / ".trigger-log.json"
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 POST_LOG = ROOT / "Tracking" / "post-log.csv"
 
 

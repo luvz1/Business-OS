@@ -153,7 +153,7 @@ def show_status():
 
     # Scan queue for latest day
     day_dirs = sorted(
-        [d for d in (ROOT / "Queue").glob("DAY-???" + "*") if d.is_dir() and d.name.startswith("DAY-") and len(d.name.split("-")) >= 2 and d.name.split("-")[1].isdigit() and 0 < int(d.name.split("-")[1]) < 1000],
+        [d for d in (ROOT / "Businesses" / "Digital-Products-Business" / "Queue").glob("DAY-???" + "*") if d.is_dir() and d.name.startswith("DAY-") and len(d.name.split("-")) >= 2 and d.name.split("-")[1].isdigit() and 0 < int(d.name.split("-")[1]) < 1000],
         key=lambda d: d.name,
         reverse=True,
     )

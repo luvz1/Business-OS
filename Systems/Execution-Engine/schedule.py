@@ -4,7 +4,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 BUSINESS_OS = Path(r"C:\Users\tnduk\Business-OS")
-QUEUE_DIR = BUSINESS_OS / "Queue"
+QUEUE_DIR = BUSINESS_OS / "Businesses" / "Digital-Products-Business" / "Queue"
 SCHEDULE_FILE = QUEUE_DIR / "posting-times-every-platform-every-day.md"
 
 WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]

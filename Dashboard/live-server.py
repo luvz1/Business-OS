@@ -25,7 +25,7 @@ except ImportError:
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DASHBOARD_DIR = os.path.dirname(os.path.abspath(__file__))
 AGENTS_DIR = os.path.join(BASE_DIR, "Agents")
-QUEUE_DIR = os.path.join(BASE_DIR, "Queue")
+QUEUE_DIR = os.path.join(BASE_DIR, "Businesses", "Digital-Products-Business", "Queue")
 SCRIPTS_DIR = os.path.join(BASE_DIR, "Scripts")
 ANALYTICS_DIR = os.path.join(BASE_DIR, "Analytics")
 MCP_DIR = os.path.join(BASE_DIR, "MCP")

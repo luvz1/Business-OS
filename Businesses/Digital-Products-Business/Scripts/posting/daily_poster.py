@@ -30,7 +30,7 @@ except ImportError:
     pass
 
 ROOT = Path(__file__).resolve().parent.parent.parent.parent
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 LOG_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Analytics" / "posting-logs"
 PUBLISH_LOG = ROOT / "Businesses" / "Digital-Products-Business" / "Analytics" / "posting-logs" / "publish-log.jsonl"
 SCRIPTS_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Scripts"

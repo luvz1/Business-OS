@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 POSTING_DIR = ROOT / "Scripts" / "posting"
 LOG_DIR = ROOT / "Analytics" / "posting-logs"
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 
 WOOP_POSTER = POSTING_DIR / "woopsocial_post.py"
 

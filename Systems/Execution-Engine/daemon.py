@@ -33,7 +33,7 @@ DISTRIBUTION = Path(__file__).resolve().parent / "phases" / "phase4_distribution
 STATE_FILE = Path(__file__).resolve().parent / ".orchestrator-state.json"
 HEARTBEAT_FILE = Path(__file__).resolve().parent / ".daemon-heartbeat.json"
 POST_LOG = ROOT / "Tracking" / "post-log.csv"
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 
 # Phase schedule in order: (hour, minute, phase_number, phase_name)
 PHASE_SCHEDULE = [

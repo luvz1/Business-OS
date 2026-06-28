@@ -279,7 +279,7 @@ Output ONLY valid JSON matching the Platform Package schema."""
 
 # Generate output
 date_str = datetime.now().strftime("%Y-%m-%d")
-day_dir = ROOT / "Queue" / f"DAY-CONTENT-{date_str}"
+day_dir = ROOT / "Businesses" / "Digital-Products-Business" / "Queue" / f"DAY-CONTENT-{date_str}"
 for p in PLATFORMS:
     (day_dir / p).mkdir(parents=True, exist_ok=True)
 

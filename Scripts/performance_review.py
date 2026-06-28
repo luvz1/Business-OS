@@ -14,7 +14,7 @@ load_dotenv()
 ROOT = Path(r"C:\Users\tnduk\Business-OS")
 BUSINESS_DIR = ROOT / "Businesses" / "Digital-Products-Business"
 REPORTS_DIR = BUSINESS_DIR / "reports"
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 REVIEW_FILE = BUSINESS_DIR / "performance-review.json"
 
 def load_review_state():

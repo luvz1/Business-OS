@@ -961,7 +961,7 @@ def generate_day_package(day_num, date_str=None, memory=None, tracker=None):
     print(f"  Techniques: {', '.join(s['name'] for s in steps)}")
 
     # Create queue directory
-    queue_dir = ROOT / "Queue" / f"DAY-{day_num:03d}-{date_str}"
+    queue_dir = ROOT / "Businesses" / "Digital-Products-Business" / "Queue" / f"DAY-{day_num:03d}-{date_str}"
     queue_dir.mkdir(parents=True, exist_ok=True)
 
     for sub in ["tiktok", "instagram", "pinterest", "reddit", "quora", "medium", "bluesky", "assets"]:
@@ -1215,7 +1215,7 @@ def generate_dashboard(memory=None, tracker=None):
     tracker = tracker or PerformanceTracker()
 
     # Count queue items
-    queue_dirs = sorted(ROOT.glob("Queue/DAY-*"))
+    queue_dirs = sorted(ROOT.glob("Businesses/Digital-Products-Business/Queue/DAY-*"))
     total_queue_items = 0
     queue_rows = ""
     for qd in queue_dirs:

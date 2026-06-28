@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 ANALYTICS_DIR = ROOT / "Analytics"
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 AGENTS_DIR = ROOT / "Agents"
 MCP_DIR = ROOT / "MCP"
 LOG_DIR = ANALYTICS_DIR / "master-intel"

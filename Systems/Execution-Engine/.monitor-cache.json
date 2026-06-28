@@ -1,21 +1,12 @@
 {
-  "last_update": "2026-06-27T23:59:19.232326",
+  "last_update": "2026-06-28T00:14:19.755722",
   "mcp_status": {},
   "post_counts": {},
   "last_metrics": {
     "queue": {
-      "total": 270,
-      "by_platform": {
-        "tiktok": 54,
-        "instagram": 54,
-        "pinterest": 18,
-        "reddit": 36,
-        "quora": 54,
-        "medium": 18,
-        "bluesky": 18,
-        "assets": 18
-      },
-      "days": 14
+      "total": 0,
+      "by_platform": {},
+      "days": 0
     },
     "posts": {
       "today": 0,
@@ -37,7 +28,7 @@
       }
     },
     "disk": {
-      "queue": "2648 KB",
+      "queue": "0 KB",
       "agents": "2681 KB",
       "content": "0 KB",
       "engine": "213 KB"

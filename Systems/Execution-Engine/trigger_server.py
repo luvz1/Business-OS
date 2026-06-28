@@ -30,7 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 ORCHESTRATOR = Path(__file__).resolve().parent / "orchestrator.py"
 MONITOR = Path(__file__).resolve().parent / "monitor.py"
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 TRIGGER_LOG = Path(__file__).resolve().parent / ".trigger-log.json"
 
 # Load trigger log

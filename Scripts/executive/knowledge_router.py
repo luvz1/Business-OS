@@ -26,7 +26,7 @@ INTELLIGENCE_DIR = ROOT / "Research" / "intelligence"
 ROUTED_DIR = INTELLIGENCE_DIR / "routed"
 AGENTS_DIR = ROOT / "Agents"
 ANALYTICS_DIR = ROOT / "Analytics"
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 
 
 def log(message: str, level: str = "INFO"):

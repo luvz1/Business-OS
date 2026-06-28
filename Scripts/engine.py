@@ -40,7 +40,7 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-QUEUE_DIR = ROOT / 'Queue'
+QUEUE_DIR = ROOT / 'Businesses' / 'Digital-Products-Business' / 'Queue'
 
 TOPIC_SEQUENCE = [
     'Nervous System Regulation', 'Breathing Techniques', 'Grounding & Presence',

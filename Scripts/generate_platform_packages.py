@@ -327,8 +327,8 @@ async def main():
     # ── Paths ──
     project_root = Path(keys.get("project_root", "."))
     brand_path = Path(args.brand) if args.brand else project_root / "Businesses" / "Digital-Products-Business" / "brand_style.json"
-    output_base = Path(args.output) if args.output else project_root / "Queue"
-    schema_dir = project_root / "Queue" / "schemas"
+    output_base = Path(args.output) if args.output else project_root / "Businesses" / "Digital-Products-Business" / "Queue"
+    schema_dir = project_root / "Businesses" / "Digital-Products-Business" / "Queue" / "schemas"
 
     brand = load_brand_style(brand_path)
     date_str = datetime.now().strftime("%Y-%m-%d")

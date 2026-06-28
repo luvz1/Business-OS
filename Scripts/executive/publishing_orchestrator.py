@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 POSTING_DIR = ROOT / "Scripts" / "posting"
-QUEUE_DIR = ROOT / "Queue"
+QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 LOG_DIR = ROOT / "Analytics" / "publishing-logs"
 
 CYCLES = {

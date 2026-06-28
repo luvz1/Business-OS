@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Optional
 
 BUSINESS_OS = Path(r"C:\Users\tnduk\Business-OS")
-QUEUE_DIR = BUSINESS_OS / "Queue"
+QUEUE_DIR = BUSINESS_OS / "Businesses" / "Digital-Products-Business" / "Queue"
 TRACKING_DIR = BUSINESS_OS / "Tracking"
 TRACKING_DIR.mkdir(parents=True, exist_ok=True)
 

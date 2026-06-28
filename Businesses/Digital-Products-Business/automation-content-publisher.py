@@ -134,7 +134,7 @@ class ContentPublisher:
         Returns:
             {platform: Path} dict of discovered package files.
         """
-        queue_dir = self.project_root / "Queue"
+        queue_dir = self.project_root / "Businesses" / "Digital-Products-Business" / "Queue"
         if not queue_dir.exists():
             return {}
 
@@ -494,7 +494,7 @@ def main():
         if not packages:
             print("No packages found.")
             return
-        schema_dir = publisher.project_root / "Queue" / "schemas"
+        schema_dir = publisher.project_root / "Businesses" / "Digital-Products-Business" / "Queue" / "schemas"
         package_schema_path = schema_dir / "platform-package.json"
         if not package_schema_path.exists():
             print("Schema file not found. Run with --no-validate during generation.")
