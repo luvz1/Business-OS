@@ -1,0 +1,36 @@
+{"timestamp": "2026-06-20T18:00:15.293772Z", "platform": "TikTok", "status": "success", "detail": "tiktok-breathing-1.md"}
+{"timestamp": "2026-06-20T18:00:17.051636Z", "platform": "TikTok", "status": "success", "detail": "tiktok-breathing-2.md"}
+{"timestamp": "2026-06-20T18:00:18.775829Z", "platform": "TikTok", "status": "success", "detail": "tiktok-breathing-3.md"}
+{"timestamp": "2026-06-20T18:00:20.554796Z", "platform": "TikTok", "status": "success", "detail": "tiktok-grounding-1.md"}
+{"timestamp": "2026-06-20T18:00:22.204747Z", "platform": "TikTok", "status": "success", "detail": "tiktok-grounding-2.md"}
+{"timestamp": "2026-06-20T18:00:23.906070Z", "platform": "TikTok", "status": "success", "detail": "tiktok-grounding-3.md"}
+{"timestamp": "2026-06-20T18:00:25.558515Z", "platform": "TikTok", "status": "success", "detail": "tiktok-thoughts-1.md"}
+{"timestamp": "2026-06-20T18:00:27.197527Z", "platform": "TikTok", "status": "success", "detail": "tiktok-thoughts-2.md"}
+{"timestamp": "2026-06-20T18:00:28.975498Z", "platform": "TikTok", "status": "success", "detail": "tiktok-thoughts-3.md"}
+{"timestamp": "2026-06-20T18:00:36.346533Z", "platform": "Pinterest", "status": "success", "detail": "How to Do the Physiological Sighing for Anxiety Re"}
+{"timestamp": "2026-06-20T18:00:38.011343Z", "platform": "Pinterest", "status": "success", "detail": "Why the Physiological Sighing Works \u2014 Clinical Evi"}
+{"timestamp": "2026-06-20T18:00:39.759147Z", "platform": "Pinterest", "status": "success", "detail": "When to Use Physiological Sighing for Best Results"}
+{"timestamp": "2026-06-20T18:00:41.409596Z", "platform": "Pinterest", "status": "success", "detail": "Physiological Sighing: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:00:43.092815Z", "platform": "Pinterest", "status": "success", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:00:44.790009Z", "platform": "Pinterest", "status": "success", "detail": "How to Do the 5-4-3-2-1 Grounding Technique for An"}
+{"timestamp": "2026-06-20T18:00:46.459841Z", "platform": "Pinterest", "status": "success", "detail": "Why the 5-4-3-2-1 Grounding Technique Works \u2014 Clin"}
+{"timestamp": "2026-06-20T18:00:48.135606Z", "platform": "Pinterest", "status": "success", "detail": "When to Use 5-4-3-2-1 Grounding Technique for Best"}
+{"timestamp": "2026-06-20T18:00:49.911600Z", "platform": "Pinterest", "status": "success", "detail": "5-4-3-2-1 Grounding Technique: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:00:51.629303Z", "platform": "Pinterest", "status": "success", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:00:53.281813Z", "platform": "Pinterest", "status": "success", "detail": "How to Do the Cognitive Defusion for Anxiety Relie"}
+{"timestamp": "2026-06-20T18:00:55.006536Z", "platform": "Pinterest", "status": "success", "detail": "Why the Cognitive Defusion Works \u2014 Clinical Eviden"}
+{"timestamp": "2026-06-20T18:00:56.662829Z", "platform": "Pinterest", "status": "success", "detail": "When to Use Cognitive Defusion for Best Results"}
+{"timestamp": "2026-06-20T18:00:58.305123Z", "platform": "Pinterest", "status": "success", "detail": "Cognitive Defusion: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:01:00.022489Z", "platform": "Pinterest", "status": "success", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:03:33.122276Z", "platform": "Reddit", "status": "skipped", "detail": "No title in post-breathing-1.md"}
+{"timestamp": "2026-06-20T18:03:33.124545Z", "platform": "Reddit", "status": "skipped", "detail": "No title in post-breathing-2.md"}
+{"timestamp": "2026-06-20T18:03:33.125608Z", "platform": "Reddit", "status": "skipped", "detail": "No title in post-grounding-1.md"}
+{"timestamp": "2026-06-20T18:03:33.126304Z", "platform": "Reddit", "status": "skipped", "detail": "No title in post-grounding-2.md"}
+{"timestamp": "2026-06-20T18:03:33.126982Z", "platform": "Reddit", "status": "skipped", "detail": "No title in post-thoughts-1.md"}
+{"timestamp": "2026-06-20T18:03:33.127680Z", "platform": "Reddit", "status": "skipped", "detail": "No title in post-thoughts-2.md"}
+{"timestamp": "2026-06-21T04:00:01.421817Z", "platform": "Reddit", "status": "failed", "detail": "I started practicing integration & identity and th:   File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\posting\\_temp_reddit_post.py\", line 2\n    \"\"\"Auto-generated Reddit post \\ufffd I started practicing integration & identity and the results surprised me\"\"\"\n                                  ^\nSyntaxError: Non-UTF-8 code starting with '\\x97' in file C:\\Users\\"}
+{"timestamp": "2026-06-21T04:00:01.532170Z", "platform": "Reddit", "status": "failed", "detail": "I started practicing integration & identity and th:   File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\posting\\_temp_reddit_post.py\", line 2\n    \"\"\"Auto-generated Reddit post \\ufffd I started practicing integration & identity and the results surprised me (Part 2)\"\"\"\n                                  ^\nSyntaxError: Non-UTF-8 code starting with '\\x97' in file "}
+{"timestamp": "2026-06-21T04:00:01.623876Z", "platform": "Reddit", "status": "failed", "detail": "Integration & Identity \u2014 what actually works accor:   File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\posting\\_temp_reddit_post.py\", line 2\n    \"\"\"Auto-generated Reddit post \\ufffd Integration & Identity \\ufffd what actually works according to research\"\"\"\n                                  ^\nSyntaxError: Non-UTF-8 code starting with '\\x97' in file C:\\Users\\t"}
+{"timestamp": "2026-06-21T04:00:01.731044Z", "platform": "Reddit", "status": "failed", "detail": "Integration & Identity \u2014 what actually works accor:   File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\posting\\_temp_reddit_post.py\", line 2\n    \"\"\"Auto-generated Reddit post \\ufffd Integration & Identity \\ufffd what actually works according to research (Part 2)\"\"\"\n                                  ^\nSyntaxError: Non-UTF-8 code starting with '\\x97' in file C"}
+{"timestamp": "2026-06-21T04:00:01.830127Z", "platform": "Reddit", "status": "failed", "detail": "I found a resource that finally made integration &:   File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\posting\\_temp_reddit_post.py\", line 2\n    \"\"\"Auto-generated Reddit post \\ufffd I found a resource that finally made integration & identity click for me\"\"\"\n                                  ^\nSyntaxError: Non-UTF-8 code starting with '\\x97' in file C:\\Users\\"}
+{"timestamp": "2026-06-21T04:00:01.918068Z", "platform": "Reddit", "status": "failed", "detail": "Can we talk about integration & identity and how u:   File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\posting\\_temp_reddit_post.py\", line 2\n    \"\"\"Auto-generated Reddit post \\ufffd Can we talk about integration & identity and how underrated it is?\"\"\"\n                                  ^\nSyntaxError: Non-UTF-8 code starting with '\\x97' in file C:\\Users\\tnduk\\"}

@@ -1,0 +1,47 @@
+{
+  "date": "2026-06-25",
+  "generated_at": "2026-06-26T01:57:35.356625+00:00",
+  "day": 1,
+  "cycle": "daily",
+  "target_agent": "Content-Agent",
+  "recommendations": [
+    {
+      "id": "rec-001-20260626",
+      "priority": "critical",
+      "target_agent": "Content-Agent",
+      "action": "Review and improve 'aggregate' content strategy \u2014 consider format or angle changes",
+      "rationale": "Detected underperformance: Underperforming content type: 'aggregate' (avg score: 0.0)",
+      "expected_impact": "Improved success rate and content quality"
+    },
+    {
+      "id": "rec-002-20260626",
+      "priority": "critical",
+      "target_agent": "Content-Agent",
+      "action": "Review and improve 'education' content strategy \u2014 consider format or angle changes",
+      "rationale": "Detected underperformance: Underperforming content type: 'education' (avg score: 0.0)",
+      "expected_impact": "Improved success rate and content quality"
+    },
+    {
+      "id": "rec-003-20260626",
+      "priority": "critical",
+      "target_agent": "Content-Agent",
+      "action": "Review and improve 'product' content strategy \u2014 consider format or angle changes",
+      "rationale": "Detected underperformance: Underperforming content type: 'product' (avg score: 0.0)",
+      "expected_impact": "Improved success rate and content quality"
+    },
+    {
+      "id": "rec-004-20260626",
+      "priority": "critical",
+      "target_agent": "Content-Agent",
+      "action": "Review and improve 'trust' content strategy \u2014 consider format or angle changes",
+      "rationale": "Detected underperformance: Underperforming content type: 'trust' (avg score: 0.0)",
+      "expected_impact": "Improved success rate and content quality"
+    }
+  ],
+  "insights_summary": "Total published: 26 (16 ok, 6 failed); Insights: 5 winners, 5 failures, 15 recommendations",
+  "metadata": {
+    "sources_consulted": 3,
+    "recommendations_count": 4,
+    "data_recency": "Last updated: 2026-06-26T01:57:35.356641+00:00"
+  }
+}

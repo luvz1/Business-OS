@@ -1,0 +1,13 @@
+{"timestamp": "2026-06-24T07:05:20.292519Z", "platform": "Pinterest", "postId": "143250248540618752", "status": "success", "error": ""}
+{"timestamp": "2026-06-24T07:07:31.432382Z", "platform": "Instagram", "postId": "143250798875246592", "status": "success", "error": ""}
+{"timestamp": "2026-06-24T07:07:44.430931Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-06-24T08:42:37.743011Z", "platform": "Pinterest", "postId": "143274732286902272", "status": "success", "error": ""}
+{"timestamp": "2026-06-24T08:42:47.233615Z", "platform": "Pinterest", "postId": "143274771965018112", "status": "success", "error": ""}
+{"timestamp": "2026-06-24T08:42:58.333018Z", "platform": "Pinterest", "postId": "143274818605678592", "status": "success", "error": ""}
+{"timestamp": "2026-06-24T08:43:04.504802Z", "platform": "Pinterest", "postId": "143274844601974784", "status": "success", "error": ""}
+{"timestamp": "2026-06-24T08:43:40.069830Z", "platform": "Instagram Story", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"Instagram posts require at least one media item\"}]}"}
+{"timestamp": "2026-06-24T08:46:23.078009Z", "platform": "Pinterest", "postId": "143275677355868160", "status": "success", "error": ""}
+{"timestamp": "2026-06-24T08:46:24.766489Z", "platform": "Pinterest", "postId": "143275684502962176", "status": "success", "error": ""}
+{"timestamp": "2026-06-24T08:46:26.496181Z", "platform": "Pinterest", "postId": "143275691729747968", "status": "success", "error": ""}
+{"timestamp": "2026-06-24T08:46:28.226191Z", "platform": "Pinterest", "postId": "143275698990088192", "status": "success", "error": ""}
+{"timestamp": "2026-06-24T17:11:42.285619Z", "platform": "Pinterest", "postId": "143402845415145472", "status": "success", "error": ""}

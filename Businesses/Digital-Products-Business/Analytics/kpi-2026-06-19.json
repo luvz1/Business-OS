@@ -1,0 +1,31 @@
+{
+  "date": "2026-06-19",
+  "generated_at": "2026-06-19T04:00:00.493275",
+  "queue": {
+    "total": 270,
+    "by_platform": {
+      "tiktok": 54,
+      "instagram": 54,
+      "pinterest": 18,
+      "reddit": 36,
+      "quora": 54,
+      "medium": 18,
+      "bluesky": 18,
+      "assets": 18
+    },
+    "days": 6
+  },
+  "posts": {
+    "today": 0,
+    "all_time": 0,
+    "by_platform": {}
+  },
+  "orchestrator": {
+    "days_run": 0,
+    "last_run": null,
+    "today_status": "3/9 phases completed",
+    "today_completed": 3
+  },
+  "notes": "Auto-collected by monitor.py",
+  "last_update": "2026-06-19 23:46:48"
+}

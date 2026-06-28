@@ -599,7 +599,7 @@ class Publisher:
         self,
         brand_style_path: Path | str | None = None,
         adapters: list[PlatformAdapter] | None = None,
-        log_dir: Path | str = "Analytics/posting-logs",
+        log_dir: Path | str = "Businesses/Digital-Products-Business/Analytics/posting-logs",
         output_dir: Path | str = "Assets/Creatives",
     ):
         self.log_dir = Path(log_dir)

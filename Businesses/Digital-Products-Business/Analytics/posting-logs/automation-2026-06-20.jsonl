@@ -1,0 +1,79 @@
+{"timestamp": "2026-06-20T18:04:02Z", "platform": "System", "status": "info", "detail": "Starting cycle: DAY-008-2026-06-20 (45 items)"}
+{"timestamp": "2026-06-20T18:04:04Z", "platform": "TikTok", "status": "failed", "detail": "tiktok-breathing-1.md"}
+{"timestamp": "2026-06-20T18:04:05Z", "platform": "TikTok", "status": "failed", "detail": "tiktok-breathing-2.md"}
+{"timestamp": "2026-06-20T18:04:07Z", "platform": "TikTok", "status": "failed", "detail": "tiktok-breathing-3.md"}
+{"timestamp": "2026-06-20T18:04:09Z", "platform": "TikTok", "status": "failed", "detail": "tiktok-grounding-1.md"}
+{"timestamp": "2026-06-20T18:04:10Z", "platform": "TikTok", "status": "failed", "detail": "tiktok-grounding-2.md"}
+{"timestamp": "2026-06-20T18:04:12Z", "platform": "TikTok", "status": "failed", "detail": "tiktok-grounding-3.md"}
+{"timestamp": "2026-06-20T18:04:14Z", "platform": "TikTok", "status": "failed", "detail": "tiktok-thoughts-1.md"}
+{"timestamp": "2026-06-20T18:04:15Z", "platform": "TikTok", "status": "failed", "detail": "tiktok-thoughts-2.md"}
+{"timestamp": "2026-06-20T18:04:17Z", "platform": "TikTok", "status": "failed", "detail": "tiktok-thoughts-3.md"}
+{"timestamp": "2026-06-20T18:04:19Z", "platform": "Pinterest", "status": "failed", "detail": "How to Do the Physiological Sighing for Anxiety Re"}
+{"timestamp": "2026-06-20T18:04:21Z", "platform": "Pinterest", "status": "failed", "detail": "Why the Physiological Sighing Works \u2014 Clinical Evi"}
+{"timestamp": "2026-06-20T18:04:22Z", "platform": "Pinterest", "status": "failed", "detail": "When to Use Physiological Sighing for Best Results"}
+{"timestamp": "2026-06-20T18:04:24Z", "platform": "Pinterest", "status": "failed", "detail": "Physiological Sighing: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:04:26Z", "platform": "Pinterest", "status": "failed", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:04:27Z", "platform": "Pinterest", "status": "failed", "detail": "How to Do the 5-4-3-2-1 Grounding Technique for An"}
+{"timestamp": "2026-06-20T18:04:29Z", "platform": "Pinterest", "status": "failed", "detail": "Why the 5-4-3-2-1 Grounding Technique Works \u2014 Clin"}
+{"timestamp": "2026-06-20T18:04:31Z", "platform": "Pinterest", "status": "failed", "detail": "When to Use 5-4-3-2-1 Grounding Technique for Best"}
+{"timestamp": "2026-06-20T18:04:32Z", "platform": "Pinterest", "status": "failed", "detail": "5-4-3-2-1 Grounding Technique: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:04:35Z", "platform": "Pinterest", "status": "failed", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:04:38Z", "platform": "Pinterest", "status": "failed", "detail": "How to Do the Cognitive Defusion for Anxiety Relie"}
+{"timestamp": "2026-06-20T18:04:40Z", "platform": "Pinterest", "status": "failed", "detail": "Why the Cognitive Defusion Works \u2014 Clinical Eviden"}
+{"timestamp": "2026-06-20T18:04:43Z", "platform": "Pinterest", "status": "failed", "detail": "When to Use Cognitive Defusion for Best Results"}
+{"timestamp": "2026-06-20T18:04:46Z", "platform": "Pinterest", "status": "failed", "detail": "Cognitive Defusion: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:04:48Z", "platform": "Pinterest", "status": "failed", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:04:48Z", "platform": "System", "status": "warning", "detail": "Cycle complete: 0 posted, 24 failed"}
+{"timestamp": "2026-06-20T18:06:36Z", "platform": "System", "status": "info", "detail": "Starting cycle: DAY-008-2026-06-20 (45 items)"}
+{"timestamp": "2026-06-20T18:06:39Z", "platform": "TikTok", "status": "success", "detail": "tiktok-breathing-1.md"}
+{"timestamp": "2026-06-20T18:06:41Z", "platform": "TikTok", "status": "success", "detail": "tiktok-breathing-2.md"}
+{"timestamp": "2026-06-20T18:06:43Z", "platform": "TikTok", "status": "success", "detail": "tiktok-breathing-3.md"}
+{"timestamp": "2026-06-20T18:06:46Z", "platform": "TikTok", "status": "success", "detail": "tiktok-grounding-1.md"}
+{"timestamp": "2026-06-20T18:06:48Z", "platform": "TikTok", "status": "success", "detail": "tiktok-grounding-2.md"}
+{"timestamp": "2026-06-20T18:06:50Z", "platform": "TikTok", "status": "success", "detail": "tiktok-grounding-3.md"}
+{"timestamp": "2026-06-20T18:06:53Z", "platform": "TikTok", "status": "success", "detail": "tiktok-thoughts-1.md"}
+{"timestamp": "2026-06-20T18:06:56Z", "platform": "TikTok", "status": "success", "detail": "tiktok-thoughts-2.md"}
+{"timestamp": "2026-06-20T18:06:59Z", "platform": "TikTok", "status": "success", "detail": "tiktok-thoughts-3.md"}
+{"timestamp": "2026-06-20T18:07:02Z", "platform": "Pinterest", "status": "success", "detail": "How to Do the Physiological Sighing for Anxiety Re"}
+{"timestamp": "2026-06-20T18:07:05Z", "platform": "Pinterest", "status": "success", "detail": "Why the Physiological Sighing Works \u2014 Clinical Evi"}
+{"timestamp": "2026-06-20T18:07:07Z", "platform": "Pinterest", "status": "success", "detail": "When to Use Physiological Sighing for Best Results"}
+{"timestamp": "2026-06-20T18:07:10Z", "platform": "Pinterest", "status": "success", "detail": "Physiological Sighing: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:07:12Z", "platform": "Pinterest", "status": "success", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:07:15Z", "platform": "Pinterest", "status": "success", "detail": "How to Do the 5-4-3-2-1 Grounding Technique for An"}
+{"timestamp": "2026-06-20T18:07:17Z", "platform": "Pinterest", "status": "success", "detail": "Why the 5-4-3-2-1 Grounding Technique Works \u2014 Clin"}
+{"timestamp": "2026-06-20T18:07:22Z", "platform": "Pinterest", "status": "success", "detail": "When to Use 5-4-3-2-1 Grounding Technique for Best"}
+{"timestamp": "2026-06-20T18:07:26Z", "platform": "Pinterest", "status": "success", "detail": "5-4-3-2-1 Grounding Technique: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:07:29Z", "platform": "Pinterest", "status": "success", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:07:32Z", "platform": "Pinterest", "status": "success", "detail": "How to Do the Cognitive Defusion for Anxiety Relie"}
+{"timestamp": "2026-06-20T18:07:35Z", "platform": "Pinterest", "status": "success", "detail": "Why the Cognitive Defusion Works \u2014 Clinical Eviden"}
+{"timestamp": "2026-06-20T18:07:37Z", "platform": "Pinterest", "status": "success", "detail": "When to Use Cognitive Defusion for Best Results"}
+{"timestamp": "2026-06-20T18:07:40Z", "platform": "Pinterest", "status": "success", "detail": "Cognitive Defusion: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:07:43Z", "platform": "Pinterest", "status": "success", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:07:43Z", "platform": "System", "status": "info", "detail": "Cycle complete: 24 posted, 0 failed"}
+{"timestamp": "2026-06-20T18:07:48Z", "platform": "System", "status": "info", "detail": "Automation daemon started \u2014 continuous posting active"}
+{"timestamp": "2026-06-20T18:07:48Z", "platform": "System", "status": "info", "detail": "Starting cycle: DAY-008-2026-06-20 (45 items)"}
+{"timestamp": "2026-06-20T18:07:52Z", "platform": "TikTok", "status": "success", "detail": "tiktok-breathing-1.md"}
+{"timestamp": "2026-06-20T18:07:55Z", "platform": "TikTok", "status": "success", "detail": "tiktok-breathing-2.md"}
+{"timestamp": "2026-06-20T18:07:58Z", "platform": "TikTok", "status": "success", "detail": "tiktok-breathing-3.md"}
+{"timestamp": "2026-06-20T18:08:01Z", "platform": "TikTok", "status": "success", "detail": "tiktok-grounding-1.md"}
+{"timestamp": "2026-06-20T18:08:03Z", "platform": "TikTok", "status": "success", "detail": "tiktok-grounding-2.md"}
+{"timestamp": "2026-06-20T18:08:06Z", "platform": "TikTok", "status": "success", "detail": "tiktok-grounding-3.md"}
+{"timestamp": "2026-06-20T18:08:08Z", "platform": "TikTok", "status": "success", "detail": "tiktok-thoughts-1.md"}
+{"timestamp": "2026-06-20T18:08:11Z", "platform": "TikTok", "status": "success", "detail": "tiktok-thoughts-2.md"}
+{"timestamp": "2026-06-20T18:08:13Z", "platform": "TikTok", "status": "success", "detail": "tiktok-thoughts-3.md"}
+{"timestamp": "2026-06-20T18:08:16Z", "platform": "Pinterest", "status": "success", "detail": "How to Do the Physiological Sighing for Anxiety Re"}
+{"timestamp": "2026-06-20T18:08:18Z", "platform": "Pinterest", "status": "success", "detail": "Why the Physiological Sighing Works \u2014 Clinical Evi"}
+{"timestamp": "2026-06-20T18:08:22Z", "platform": "Pinterest", "status": "success", "detail": "When to Use Physiological Sighing for Best Results"}
+{"timestamp": "2026-06-20T18:08:24Z", "platform": "Pinterest", "status": "success", "detail": "Physiological Sighing: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:08:27Z", "platform": "Pinterest", "status": "success", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:08:29Z", "platform": "Pinterest", "status": "success", "detail": "How to Do the 5-4-3-2-1 Grounding Technique for An"}
+{"timestamp": "2026-06-20T18:08:32Z", "platform": "Pinterest", "status": "success", "detail": "Why the 5-4-3-2-1 Grounding Technique Works \u2014 Clin"}
+{"timestamp": "2026-06-20T18:08:35Z", "platform": "Pinterest", "status": "success", "detail": "When to Use 5-4-3-2-1 Grounding Technique for Best"}
+{"timestamp": "2026-06-20T18:08:38Z", "platform": "Pinterest", "status": "success", "detail": "5-4-3-2-1 Grounding Technique: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:08:41Z", "platform": "Pinterest", "status": "success", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:08:43Z", "platform": "Pinterest", "status": "success", "detail": "How to Do the Cognitive Defusion for Anxiety Relie"}
+{"timestamp": "2026-06-20T18:08:46Z", "platform": "Pinterest", "status": "success", "detail": "Why the Cognitive Defusion Works \u2014 Clinical Eviden"}
+{"timestamp": "2026-06-20T18:08:48Z", "platform": "Pinterest", "status": "success", "detail": "When to Use Cognitive Defusion for Best Results"}
+{"timestamp": "2026-06-20T18:08:51Z", "platform": "Pinterest", "status": "success", "detail": "Cognitive Defusion: Quick Anxiety Reset"}
+{"timestamp": "2026-06-20T18:08:53Z", "platform": "Pinterest", "status": "success", "detail": "5 Anxiety Techniques Backed by Research"}
+{"timestamp": "2026-06-20T18:08:53Z", "platform": "System", "status": "info", "detail": "Cycle complete: 24 posted, 0 failed"}
