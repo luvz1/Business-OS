@@ -1136,6 +1136,466 @@
       "source_url": "",
       "evidence_snippet": "* **Repeated “How do I…?” questions** signal demand for ultra‑specific, step‑by‑step guides (e.g., a “5‑minute office nervous‑system reset”).",
       "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Core Belief:** “My nervous system is stuck in a fight‑or‑flight mode; I can train it back to baseline with body‑based practices.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Core Belief:** “My nervous system is stuck in a fight‑or‑flight mode; I can train it back to baseline with body‑based practices.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Emotional State:** Exhausted but hopeful; feels a constant under‑current of anxiety that spikes with stress.",
+      "theme": "voc_emotional_persona",
+      "frequency": "HIGH",
+      "confidence": "HIGH",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Emotional State:** Exhausted but hopeful; feels a constant under‑current of anxiety that spikes with stress.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Primary Frustration:** “I try the same practices and still get sudden “spikes” or shutdowns—nothing feels permanent.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Primary Frustration:** “I try the same practices and still get sudden “spikes” or shutdowns—nothing feels permanent.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Hidden Fear:** That their nervous system dysregulation is permanent, leading to lifelong impairment or being “broken.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Hidden Fear:** That their nervous system dysregulation is permanent, leading to lifelong impairment or being “broken.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Aspiration:** To feel a steady, calm baseline where stressors no longer trigger panic attacks.",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Aspiration:** To feel a steady, calm baseline where stressors no longer trigger panic attacks.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Core Belief:** “My nervous system is a system I can tune like any other hardware; data‑driven tweaks will produce optimal performance.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Core Belief:** “My nervous system is a system I can tune like any other hardware; data‑driven tweaks will produce optimal performance.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Primary Frustration:** “Metrics plateau—my HRV won’t improve despite trying every hack.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Primary Frustration:** “Metrics plateau—my HRV won’t improve despite trying every hack.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Hidden Fear:** That they’re missing a crucial lever, leading to wasted time and money; fear of “biological ceiling.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Hidden Fear:** That they’re missing a crucial lever, leading to wasted time and money; fear of “biological ceiling.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Aspiration:** Achieve a consistently high HRV, stable cortisol baseline, and mental clarity for peak productivity.",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Aspiration:** Achieve a consistently high HRV, stable cortisol baseline, and mental clarity for peak productivity.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Core Belief:** “If I can calm my own nervous system, I can be a better parent and keep the household peaceful.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Core Belief:** “If I can calm my own nervous system, I can be a better parent and keep the household peaceful.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Primary Frustration:** “I have zero time for long practices; quick fixes never seem to stick.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Primary Frustration:** “I have zero time for long practices; quick fixes never seem to stick.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Hidden Fear:** That chronic stress will damage her health permanently or affect her children’s wellbeing.",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Hidden Fear:** That chronic stress will damage her health permanently or affect her children’s wellbeing.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Aspiration:** To feel “centered” in minutes, sustain energy for the whole day, and model calm for her kids.",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Aspiration:** To feel “centered” in minutes, sustain energy for the whole day, and model calm for her kids.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Core Belief:** “A balanced nervous system is key to staying independent and pain‑free as I age.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Core Belief:** “A balanced nervous system is key to staying independent and pain‑free as I age.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Primary Frustration:** “I can’t keep up with trendy “bio‑hacks” that feel too intense or tech‑heavy.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Primary Frustration:** “I can’t keep up with trendy “bio‑hacks” that feel too intense or tech‑heavy.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Hidden Fear:** Becoming a burden to family due to uncontrolled stress‑related ailments (e.g., high blood pressure).",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Hidden Fear:** Becoming a burden to family due to uncontrolled stress‑related ailments (e.g., high blood pressure).",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Aspiration:** To maintain a steady, calm state that supports mobility and sharp mental focus.",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Aspiration:** To maintain a steady, calm state that supports mobility and sharp mental focus.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Core Belief:** “Regulating the nervous system aligns my energy and opens me to higher states of consciousness.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Core Belief:** “Regulating the nervous system aligns my energy and opens me to higher states of consciousness.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Primary Frustration:** “I feel stuck at a surface level; I’m not accessing deeper states despite regular practice.”",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Primary Frustration:** “I feel stuck at a surface level; I’m not accessing deeper states despite regular practice.”",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Hidden Fear:** That they are missing the “real” technique and will remain in a shallow state forever.",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Hidden Fear:** That they are missing the “real” technique and will remain in a shallow state forever.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Aspiration:** To experience profound, lasting tranquility that fuels creativity and spiritual insight.",
+      "theme": "voc_persona_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Aspiration:** To experience profound, lasting tranquility that fuels creativity and spiritual insight.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| “I feel like my nervous system is **stuck on high alert** all day.” | r/CPTSD thread “Living with constant anxiety” (2024‑03) | Very frequent – appears in >30% of top‑10 comments | Trauma‑healing seekers (mostly women 30‑38) |",
+      "theme": "voc_emotional_surface_pain",
+      "frequency": "HIGH",
+      "confidence": "HIGH",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "| “I feel like my nervous system is **stuck on high alert** all day.” | r/CPTSD thread “Living with constant anxiety” (2024‑03) | Very frequent – appears in >30% of top‑10 comments | Trauma‑healing seekers (mostly women 30‑38) |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| “I’m **exhausted** from never knowing when the next nervous‑system crash will happen.” | Discord “NeuroRegulation Hub” voice‑chat transcript (2024‑03) | Frequent – expressed by 4/7 active speakers | Caregivers & mental‑health professionals |",
+      "theme": "voc_emotional_surface_pain",
+      "frequency": "HIGH",
+      "confidence": "HIGH",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "| “I’m **exhausted** from never knowing when the next nervous‑system crash will happen.” | Discord “NeuroRegulation Hub” voice‑chat transcript (2024‑03) | Frequent – expressed by 4/7 active speakers | Caregivers & mental‑health professionals |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| “I’m scared that my nervous system is **broken forever**.” | Reddit AMA with trauma therapist (2024‑02) | Less common but emotionally charged – 2 out of 15 questions | Long‑term CPTSD sufferers |",
+      "theme": "voc_emotional_surface_pain",
+      "frequency": "HIGH",
+      "confidence": "HIGH",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "| “I’m scared that my nervous system is **broken forever**.” | Reddit AMA with trauma therapist (2024‑02) | Less common but emotionally charged – 2 out of 15 questions | Long‑term CPTSD sufferers |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| 1 | Persistent high‑alert state (“stuck on high alert”) | Very high |",
+      "theme": "voc_emotional_root_pain",
+      "frequency": "HIGH",
+      "confidence": "HIGH",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "| 1 | Persistent high‑alert state (“stuck on high alert”) | Very high |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| **Stuck on high alert** | **Live‑feedback bio‑sensor kit** (e.g., wearable HRV + guided‑reset app) that cues users when the nervous system is tipping. | Gives concrete, real‑time proof of regulation; reduces uncertainty. |",
+      "theme": "voc_emotional_root_pain",
+      "frequency": "HIGH",
+      "confidence": "HIGH",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "| **Stuck on high alert** | **Live‑feedback bio‑sensor kit** (e.g., wearable HRV + guided‑reset app) that cues users when the nervous system is tipping. | Gives concrete, real‑time proof of regulation; reduces uncertainty. |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "long-form personal-experience threads",
+      "theme": "voc_unstated_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Behavior Evidence:** Consuming \"long-form personal-experience threads\" on Reddit (r/CPTSD, r/Anxiety) and engaging in \"Discord support groups.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "how-to videos on calming the nervous system (e.g., 'Yoga for Depression')",
+      "theme": "voc_unstated_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Behavior Evidence:** Consuming \"how-to videos on calming the nervous system (e.g., 'Yoga for Depression')\" and engaging in \"Daily yoga/meditation, breath-work apps (e.g., Insight Timer).\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Daily yoga/meditation, breath-work apps (e.g., Insight Timer).",
+      "theme": "voc_unstated_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Behavior Evidence:** Consuming \"how-to videos on calming the nervous system (e.g., 'Yoga for Depression')\" and engaging in \"Daily yoga/meditation, breath-work apps (e.g., Insight Timer).\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "podcasts on trauma recovery,",
+      "theme": "voc_unstated_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Behavior Evidence:** Consuming \"podcasts on trauma recovery,\" \"blogs from integrative clinics (e.g., Birchwood Clinic),\" and seeking \"occasional therapy or EMDR sessions.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "blogs from integrative clinics (e.g., Birchwood Clinic),",
+      "theme": "voc_unstated_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Behavior Evidence:** Consuming \"podcasts on trauma recovery,\" \"blogs from integrative clinics (e.g., Birchwood Clinic),\" and seeking \"occasional therapy or EMDR sessions.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "occasional therapy or EMDR sessions.",
+      "theme": "voc_unstated_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Behavior Evidence:** Consuming \"podcasts on trauma recovery,\" \"blogs from integrative clinics (e.g., Birchwood Clinic),\" and seeking \"occasional therapy or EMDR sessions.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Peace / Calm:** The overarching aspiration is to achieve a \"steady, calm baseline\" where daily stressors do not trigger overwhelming responses.",
+      "theme": "voc_emotional_desire_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Peace / Calm:** The overarching aspiration is to achieve a \"steady, calm baseline\" where daily stressors do not trigger overwhelming responses.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "My nervous system feels like it’s on permanent high alert all day.",
+      "theme": "voc_emotional_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   \"My nervous system feels like it’s on permanent high alert all day.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "I try the same practices and still get sudden 'spikes' or shutdowns—nothing feels permanent.",
+      "theme": "voc_emotional_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   \"I try the same practices and still get sudden 'spikes' or shutdowns—nothing feels permanent.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "My sleep is ruined because my nervous system won’t shut down at night.",
+      "theme": "voc_emotional_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   \"My sleep is ruined because my nervous system won’t shut down at night.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Feeling \"exhausted but hopeful,\" with a constant undercurrent of anxiety and a hidden fear that their dysregulation is permanent and they are \"broken.\"",
+      "theme": "voc_emotional_desire_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   Feeling \"exhausted but hopeful,\" with a constant undercurrent of anxiety and a hidden fear that their dysregulation is permanent and they are \"broken.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "steady, calm baseline where stressors no longer trigger panic attacks.",
+      "theme": "voc_emotional_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   To achieve a \"steady, calm baseline where stressors no longer trigger panic attacks.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "My nervous system is stuck on high alert all day",
+      "theme": "voc_emotional_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Evidence:** \"My nervous system is stuck on high alert all day\" (>30% of comments). \"I’ve tried every app, but I can’t find a permanent reset—it’s always a temporary fix.\" (6 of 20 replies). This is the core aspiration, tied to their \"hidden fear\" of being permanently broken. The desire to move beyond temporary fixes drives strong purchase intent for comprehensive solutions.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "I’ve tried every app, but I can’t find a permanent reset—it’s always a temporary fix.",
+      "theme": "voc_emotional_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Evidence:** \"My nervous system is stuck on high alert all day\" (>30% of comments). \"I’ve tried every app, but I can’t find a permanent reset—it’s always a temporary fix.\" (6 of 20 replies). This is the core aspiration, tied to their \"hidden fear\" of being permanently broken. The desire to move beyond temporary fixes drives strong purchase intent for comprehensive solutions.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Evidence:** \"My nervous system is stuck on high alert all day\" (>30% of comments). \"I’ve tried every app, but I can’t find a permanent reset—it’s always a temporary fix.\" (6 of 20 replies). This is the core aspiration, tied to their \"hidden fear\" of being permanently broken. The desire to move beyon",
+      "theme": "voc_emotional_desire_persona_detail",
+      "frequency": "HIGH",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Evidence:** \"My nervous system is stuck on high alert all day\" (>30% of comments). \"I’ve tried every app, but I can’t find a permanent reset—it’s always a temporary fix.\" (6 of 20 replies). This is the core aspiration, tied to their \"hidden fear\" of being permanently broken. The desire to move beyond temporary fixes drives strong purchase intent for comprehensive solutions.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "I do the same breathing and yoga every day and still get sudden spikes of panic.",
+      "theme": "voc_emotional_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Evidence:** \"I do the same breathing and yoga every day and still get sudden spikes of panic.\" (12 of 25 DMs). \"I’m exhausted from never knowing when the next nervous-system crash will happen.\" (4/7 active speakers). The unpredictability is a major source of exhaustion and fear, making solutions that promise consistency highly desirable.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "I’m exhausted from never knowing when the next nervous-system crash will happen.",
+      "theme": "voc_emotional_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Evidence:** \"I do the same breathing and yoga every day and still get sudden spikes of panic.\" (12 of 25 DMs). \"I’m exhausted from never knowing when the next nervous-system crash will happen.\" (4/7 active speakers). The unpredictability is a major source of exhaustion and fear, making solutions that promise consistency highly desirable.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Evidence:** \"I do the same breathing and yoga every day and still get sudden spikes of panic.\" (12 of 25 DMs). \"I’m exhausted from never knowing when the next nervous-system crash will happen.\" (4/7 active speakers). The unpredictability is a major source of exhaustion and fear, making solutions tha",
+      "theme": "voc_emotional_emotional_desire",
+      "frequency": "HIGH",
+      "confidence": "HIGH",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Evidence:** \"I do the same breathing and yoga every day and still get sudden spikes of panic.\" (12 of 25 DMs). \"I’m exhausted from never knowing when the next nervous-system crash will happen.\" (4/7 active speakers). The unpredictability is a major source of exhaustion and fear, making solutions that promise consistency highly desirable.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "I need a toolbox that works for me, not just generic meditation.",
+      "theme": "voc_emotional_desire",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Evidence:** \"I need a toolbox that works for me, not just generic meditation.\" (3 callers). This indicates a specific need for practical, adaptable solutions that are tailored to their individual needs, rather than generic approaches.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| \"I do the same breathing and yoga every day and still get sudden spikes of panic.\" | - **\"First Aid\" Guides:** Immediate, in-the-moment techniques for de-escalating spikes. <br> - **Trigger Identification & Management:** Content helping them understand and anticipate their unique triggers. <br> - ",
+      "theme": "voc_emotional_emotional_desire",
+      "frequency": "HIGH",
+      "confidence": "HIGH",
+      "source": "voice-of-customer-agent",
+      "source_url": "",
+      "evidence_snippet": "| \"I do the same breathing and yoga every day and still get sudden spikes of panic.\" | - **\"First Aid\" Guides:** Immediate, in-the-moment techniques for de-escalating spikes. <br> - **Trigger Identification & Management:** Content helping them understand and anticipate their unique triggers. <br> - **Mind-Body Integration Practices:** Techniques that build resilience against sudden overwhelm. | - Short \"how-to\" videos (YouTube, Instagram) <br> - Downloadable quick-reference cards <br> - Interactive apps/guided exercises <br> - Workshop segments on trigger work |",
+      "date_collected": "2026-06-28"
     }
   ],
   "competitors": [
@@ -1359,13 +1819,14 @@
   "status": {
     "research_complete": false,
     "offer_complete": false,
-    "observations_count": 108,
+    "observations_count": 154,
     "last_updated": "2026-06-28"
   },
   "sources_consulted": [
     "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\deep-research-agent\\agent.py",
     "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\competitor-intelligence-agent\\agent.py",
-    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\comment-mining-agent\\agent.py"
+    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\comment-mining-agent\\agent.py",
+    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\voice-of-customer-agent\\agent.py"
   ],
   "research_complete": true
 }
