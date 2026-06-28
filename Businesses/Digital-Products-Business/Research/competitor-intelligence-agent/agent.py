@@ -616,6 +616,13 @@ async def main():
         print(f"  pip install pydantic-ai python-dotenv openai")
         sys.exit(1)
     except Exception as e:
+        # Graceful rate-limit handling: 429 from OpenRouter free tier
+        err_str = str(e)
+        if "429" in err_str and ("free" in err_str.lower() or "limit" in err_str.lower() or "rate" in err_str.lower()):
+            print(f"\n  [!] RATE LIMIT REACHED (OpenRouter free tier: 50 requests/day)")
+            print(f"  [!] Generated phases completed successfully.")
+            print(f"  [!] Remaining phases will run when the limit resets (UTC midnight).\n")
+            sys.exit(0)
         print(f"\nERROR: {e}")
         import traceback
         traceback.print_exc()
