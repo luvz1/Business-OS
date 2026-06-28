@@ -1,0 +1,62 @@
+{
+  "date": "2026-06-21",
+  "generatedAt": "2026-06-21T09:59:20.203093+00:00",
+  "totals": {
+    "totalSubscribers": 5,
+    "activeSubscribers": 3,
+    "unsubscribed": 2,
+    "totalEmailsSent": 0,
+    "totalCaptured": 5
+  },
+  "today": {
+    "newLeads": 5,
+    "emailsSent": 0,
+    "emailsDelivered": 0,
+    "emailsOpened": 0,
+    "linksClicked": 0,
+    "unsubscribes": 2,
+    "failed": 8
+  },
+  "yesterday": {
+    "newLeads": 0,
+    "emailsSent": 0,
+    "emailsDelivered": 0,
+    "emailsOpened": 0,
+    "linksClicked": 0,
+    "unsubscribes": 0,
+    "failed": 0
+  },
+  "sequences": {
+    "leadMagnetSent": 1,
+    "welcomeSent": 1,
+    "nurtureSent": 0,
+    "salesSent": 0,
+    "failedEmails": 2
+  },
+  "rates": {
+    "openRate": 0.0,
+    "clickRate": 0.0,
+    "conversionRate": 0.0,
+    "dailyOpenRate": "0.0%",
+    "dailyClickRate": "0.0%",
+    "allTimeOpenRate": "0.0%",
+    "allTimeClickRate": "0.0%"
+  },
+  "daily": {
+    "newLeads": 5,
+    "emailsSent": 0,
+    "emailsDelivered": 0,
+    "emailsOpened": 0,
+    "linksClicked": 0,
+    "unsubscribes": 2,
+    "failed": 8
+  },
+  "sequenceProgress": {
+    "leadMagnetSent": 1,
+    "welcomeSent": 1,
+    "nurtureSent": 0,
+    "salesSent": 0,
+    "failedSequences": 2
+  },
+  "failedEmails": []
+}

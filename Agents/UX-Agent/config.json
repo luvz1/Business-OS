@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "name": "UX-Agent",
+    "version": "1.0.0",
+    "domain": "User experience design — ebook layout, readability, accessibility, template creation, mobile optimization",
+    "owner": "User",
+    "department": "Product & Research"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Readability audit",
+    "Toolkit template design",
+    "Accessibility compliance",
+    "Mobile optimization"
+  ],
+  "skills": [
+    "Digital UX and readability",
+    "PDF layout and typography",
+    "WCAG accessibility compliance",
+    "Template and worksheet design",
+    "Mobile-first formatting"
+  ],
+  "inputs": {
+    "primary": "Content briefs from Product-Agent, content from Content-Agent",
+    "secondary": ["Brand assets", "Design references"]
+  },
+  "outputs": {
+    "primary": "Layout specs, template designs, readability reports, accessibility audits",
+    "formats": ["spec", "template", "report", "guideline"]
+  }
+}

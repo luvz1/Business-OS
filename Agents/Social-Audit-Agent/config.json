@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "name": "Social-Audit-Agent",
+    "version": "1.0.0",
+    "domain": "Social media performance auditing — engagement tracking, platform scoring, posting optimization, algorithm health monitoring",
+    "owner": "User",
+    "department": "Product & Research"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily account performance audit",
+    "Posting time optimization",
+    "Algorithm health check",
+    "Content format performance analysis"
+  ],
+  "skills": [
+    "Own account performance analysis",
+    "Platform scoring and benchmarking",
+    "Engagement rate tracking",
+    "Posting time optimization",
+    "Algorithm health monitoring",
+    "Content format analysis"
+  ],
+  "inputs": {
+    "primary": "Social account performance data, engagement metrics, posting history",
+    "secondary": ["Platform benchmarks", "Industry averages"]
+  },
+  "outputs": {
+    "primary": "Daily audit report, platform scorecards, optimization recommendations, algorithm alerts",
+    "formats": ["audit", "scorecard", "report", "alert"]
+  }
+}

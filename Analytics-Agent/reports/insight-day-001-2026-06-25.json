@@ -1,0 +1,357 @@
+{
+  "date": "2026-06-25",
+  "generated_at": "2026-06-26T01:57:35.354992+00:00",
+  "day": 1,
+  "patterns": [
+    {
+      "id": "pat-platform-tiktok-20260626",
+      "description": "Platform 'tiktok' has high success rate (100%)",
+      "confidence": "high",
+      "evidence": [
+        "7/7 publishes succeeded"
+      ],
+      "category": "platform"
+    },
+    {
+      "id": "pat-platform-pinterest-20260626",
+      "description": "Platform 'pinterest' has high success rate (100%)",
+      "confidence": "high",
+      "evidence": [
+        "7/7 publishes succeeded"
+      ],
+      "category": "platform"
+    },
+    {
+      "id": "pat-platform-instagram_stories-fail-20260626",
+      "description": "Platform 'instagram_stories' has high failure rate (100%)",
+      "confidence": "high",
+      "evidence": [
+        "6/6 publishes failed"
+      ],
+      "category": "platform"
+    },
+    {
+      "id": "pat-platform-instagram-20260626",
+      "description": "Platform 'instagram' has high success rate (100%)",
+      "confidence": "high",
+      "evidence": [
+        "1/1 publishes succeeded"
+      ],
+      "category": "platform"
+    },
+    {
+      "id": "pat-platform-reddit-20260626",
+      "description": "Platform 'reddit' has high success rate (100%)",
+      "confidence": "high",
+      "evidence": [
+        "0/1 publishes succeeded"
+      ],
+      "category": "platform"
+    },
+    {
+      "id": "pat-platform-quora-20260626",
+      "description": "Platform 'quora' has high success rate (100%)",
+      "confidence": "high",
+      "evidence": [
+        "0/1 publishes succeeded"
+      ],
+      "category": "platform"
+    },
+    {
+      "id": "pat-platform-medium-20260626",
+      "description": "Platform 'medium' has high success rate (100%)",
+      "confidence": "high",
+      "evidence": [
+        "0/1 publishes succeeded"
+      ],
+      "category": "platform"
+    },
+    {
+      "id": "pat-platform-bluesky-20260626",
+      "description": "Platform 'bluesky' has high success rate (100%)",
+      "confidence": "high",
+      "evidence": [
+        "0/1 publishes succeeded"
+      ],
+      "category": "platform"
+    },
+    {
+      "id": "pat-platform-system-20260626",
+      "description": "Platform 'system' has high success rate (100%)",
+      "confidence": "high",
+      "evidence": [
+        "1/1 publishes succeeded"
+      ],
+      "category": "platform"
+    },
+    {
+      "id": "pat-top-techniques-20260626",
+      "description": "Most used techniques: 5-4-3-2-1 grounding technique, physiological sighing, cognitive defusion",
+      "confidence": "high",
+      "evidence": [
+        "5-4-3-2-1 grounding technique: used 4 times",
+        "physiological sighing: used 4 times",
+        "cognitive defusion: used 4 times"
+      ],
+      "category": "topic"
+    },
+    {
+      "id": "pat-hooks-20260626",
+      "description": "Content has 294 hooks in rotation",
+      "confidence": "medium",
+      "evidence": [
+        "294 hooks registered in content-memory"
+      ],
+      "category": "format"
+    }
+  ],
+  "winners": [
+    {
+      "category": "content_type:unknown",
+      "description": "Top-performing content type: 'unknown' (avg score: 80.0)",
+      "example_files": [
+        "pinterest/pinterest-trust-1.md",
+        "pinterest/pinterest-product-1.md",
+        "pinterest/pinterest-education-2.md",
+        "pinterest/pinterest-education-1.md",
+        "pinterest/pinterest-discovery-2.md"
+      ],
+      "score_range": {
+        "min": 80.0,
+        "max": 80.0
+      }
+    },
+    {
+      "category": "platform:tiktok",
+      "description": "Platform 'tiktok' has 7/7 successful publishes",
+      "example_files": [
+        "platform:tiktok"
+      ],
+      "score_range": {
+        "min": 80.0,
+        "max": 100.0
+      }
+    },
+    {
+      "category": "platform:pinterest",
+      "description": "Platform 'pinterest' has 7/7 successful publishes",
+      "example_files": [
+        "platform:pinterest"
+      ],
+      "score_range": {
+        "min": 80.0,
+        "max": 100.0
+      }
+    },
+    {
+      "category": "platform:instagram",
+      "description": "Platform 'instagram' has 1/1 successful publishes",
+      "example_files": [
+        "platform:instagram"
+      ],
+      "score_range": {
+        "min": 80.0,
+        "max": 100.0
+      }
+    },
+    {
+      "category": "platform:system",
+      "description": "Platform 'system' has 1/1 successful publishes",
+      "example_files": [
+        "platform:system"
+      ],
+      "score_range": {
+        "min": 80.0,
+        "max": 100.0
+      }
+    }
+  ],
+  "failures": [
+    {
+      "category": "content_type:aggregate",
+      "description": "Underperforming content type: 'aggregate' (avg score: 0.0)",
+      "example_files": [
+        "platform:instagram_stories",
+        "platform:reddit",
+        "platform:quora",
+        "platform:medium",
+        "platform:bluesky"
+      ],
+      "score_range": {
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "category": "content_type:education",
+      "description": "Underperforming content type: 'education' (avg score: 0.0)",
+      "example_files": [
+        "content_type:education"
+      ],
+      "score_range": {
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "category": "content_type:product",
+      "description": "Underperforming content type: 'product' (avg score: 0.0)",
+      "example_files": [
+        "content_type:product"
+      ],
+      "score_range": {
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "category": "content_type:trust",
+      "description": "Underperforming content type: 'trust' (avg score: 0.0)",
+      "example_files": [
+        "content_type:trust"
+      ],
+      "score_range": {
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "category": "platform:instagram_stories",
+      "description": "Platform 'instagram_stories' has 6/6 failed publishes",
+      "example_files": [
+        "platform:instagram_stories"
+      ],
+      "score_range": {
+        "min": 0.0,
+        "max": 40.0
+      }
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-001-20260626",
+      "priority": "critical",
+      "target_agent": "Content-Agent",
+      "action": "Review and improve 'aggregate' content strategy \u2014 consider format or angle changes",
+      "rationale": "Detected underperformance: Underperforming content type: 'aggregate' (avg score: 0.0)",
+      "expected_impact": "Improved success rate and content quality"
+    },
+    {
+      "id": "rec-002-20260626",
+      "priority": "critical",
+      "target_agent": "Content-Agent",
+      "action": "Review and improve 'education' content strategy \u2014 consider format or angle changes",
+      "rationale": "Detected underperformance: Underperforming content type: 'education' (avg score: 0.0)",
+      "expected_impact": "Improved success rate and content quality"
+    },
+    {
+      "id": "rec-003-20260626",
+      "priority": "critical",
+      "target_agent": "Content-Agent",
+      "action": "Review and improve 'product' content strategy \u2014 consider format or angle changes",
+      "rationale": "Detected underperformance: Underperforming content type: 'product' (avg score: 0.0)",
+      "expected_impact": "Improved success rate and content quality"
+    },
+    {
+      "id": "rec-004-20260626",
+      "priority": "critical",
+      "target_agent": "Content-Agent",
+      "action": "Review and improve 'trust' content strategy \u2014 consider format or angle changes",
+      "rationale": "Detected underperformance: Underperforming content type: 'trust' (avg score: 0.0)",
+      "expected_impact": "Improved success rate and content quality"
+    },
+    {
+      "id": "rec-005-20260626",
+      "priority": "critical",
+      "target_agent": "Publishing-Agent",
+      "action": "Investigate and resolve publishing failures on 'instagram_stories'",
+      "rationale": "Detected underperformance: Platform 'instagram_stories' has 6/6 failed publishes",
+      "expected_impact": "Improved success rate and content quality"
+    },
+    {
+      "id": "rec-006-20260626",
+      "priority": "medium",
+      "target_agent": "Publishing-Agent",
+      "action": "Leverage detected pattern: Platform 'tiktok' has high success rate (100%)",
+      "rationale": "Pattern confidence: high",
+      "expected_impact": "Reinforce successful patterns for consistent performance"
+    },
+    {
+      "id": "rec-007-20260626",
+      "priority": "medium",
+      "target_agent": "Publishing-Agent",
+      "action": "Leverage detected pattern: Platform 'pinterest' has high success rate (100%)",
+      "rationale": "Pattern confidence: high",
+      "expected_impact": "Reinforce successful patterns for consistent performance"
+    },
+    {
+      "id": "rec-008-20260626",
+      "priority": "medium",
+      "target_agent": "Publishing-Agent",
+      "action": "Leverage detected pattern: Platform 'instagram_stories' has high failure rate (100%)",
+      "rationale": "Pattern confidence: high",
+      "expected_impact": "Reinforce successful patterns for consistent performance"
+    },
+    {
+      "id": "rec-009-20260626",
+      "priority": "medium",
+      "target_agent": "Publishing-Agent",
+      "action": "Leverage detected pattern: Platform 'instagram' has high success rate (100%)",
+      "rationale": "Pattern confidence: high",
+      "expected_impact": "Reinforce successful patterns for consistent performance"
+    },
+    {
+      "id": "rec-010-20260626",
+      "priority": "medium",
+      "target_agent": "Publishing-Agent",
+      "action": "Leverage detected pattern: Platform 'reddit' has high success rate (100%)",
+      "rationale": "Pattern confidence: high",
+      "expected_impact": "Reinforce successful patterns for consistent performance"
+    },
+    {
+      "id": "rec-011-20260626",
+      "priority": "medium",
+      "target_agent": "Publishing-Agent",
+      "action": "Leverage detected pattern: Platform 'quora' has high success rate (100%)",
+      "rationale": "Pattern confidence: high",
+      "expected_impact": "Reinforce successful patterns for consistent performance"
+    },
+    {
+      "id": "rec-012-20260626",
+      "priority": "medium",
+      "target_agent": "Publishing-Agent",
+      "action": "Leverage detected pattern: Platform 'medium' has high success rate (100%)",
+      "rationale": "Pattern confidence: high",
+      "expected_impact": "Reinforce successful patterns for consistent performance"
+    },
+    {
+      "id": "rec-013-20260626",
+      "priority": "medium",
+      "target_agent": "Publishing-Agent",
+      "action": "Leverage detected pattern: Platform 'bluesky' has high success rate (100%)",
+      "rationale": "Pattern confidence: high",
+      "expected_impact": "Reinforce successful patterns for consistent performance"
+    },
+    {
+      "id": "rec-014-20260626",
+      "priority": "medium",
+      "target_agent": "Publishing-Agent",
+      "action": "Leverage detected pattern: Platform 'system' has high success rate (100%)",
+      "rationale": "Pattern confidence: high",
+      "expected_impact": "Reinforce successful patterns for consistent performance"
+    },
+    {
+      "id": "rec-015-20260626",
+      "priority": "low",
+      "target_agent": "Research-Agent",
+      "action": "Refresh research on high-performing topics to feed into Content-Agent",
+      "rationale": "Continuous research refresh keeps content relevant and competitive",
+      "expected_impact": "Improved content relevance and engagement potential"
+    }
+  ],
+  "metadata": {
+    "sources_consulted": 23,
+    "patterns_found": 11,
+    "recommendations_generated": 15
+  }
+}

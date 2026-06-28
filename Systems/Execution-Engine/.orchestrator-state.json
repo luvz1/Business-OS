@@ -1,0 +1,173 @@
+{
+  "last_full_run": "2026-06-27",
+  "today": {
+    "started_at": "2026-06-27T05:00:01.719524",
+    "1": {
+      "status": "completed",
+      "completed_at": "2026-06-27T05:00:04.064152"
+    },
+    "4": {
+      "status": "completed",
+      "completed_at": "2026-06-27T05:00:31.766666"
+    },
+    "6": {
+      "status": "completed",
+      "completed_at": "2026-06-27T17:00:01.725002"
+    },
+    "2": {
+      "status": "completed",
+      "completed_at": "2026-06-27T06:00:01.694657"
+    },
+    "3": {
+      "status": "completed",
+      "completed_at": "2026-06-27T07:00:10.557683"
+    },
+    "5": {
+      "status": "completed",
+      "completed_at": "2026-06-27T05:00:32.768824"
+    },
+    "7": {
+      "status": "skipped",
+      "completed_at": "2026-06-27T05:00:34.772500"
+    },
+    "8": {
+      "status": "skipped",
+      "completed_at": "2026-06-27T05:00:35.773798"
+    },
+    "9": {
+      "status": "completed",
+      "completed_at": "2026-06-27T21:00:03.870512"
+    },
+    "completed_at": "2026-06-27T05:00:39.701450",
+    "all_completed": true
+  },
+  "phase_history": [
+    {
+      "date": "2026-06-19",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "completed",
+        "8": "skipped",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-06-20",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "skipped",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "skipped",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-06-22",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "completed",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-06-23",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "skipped",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "skipped",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "skipped",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-06-26",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "completed",
+        "8": "skipped",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-06-27",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "skipped",
+        "9": "completed"
+      }
+    }
+  ],
+  "total_days_run": 9
+}

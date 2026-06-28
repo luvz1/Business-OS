@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "name": "Competitor-Intelligence-Agent",
+    "version": "1.0.0",
+    "domain": "Competitive intelligence — social monitoring, ad library scanning, content benchmarking, gap analysis, engagement tracking",
+    "owner": "User",
+    "department": "Product & Research"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily competitive brief",
+    "Content quality benchmarking",
+    "Competitive gap analysis"
+  ],
+  "skills": [
+    "Social media competitive monitoring",
+    "Competitor content analysis",
+    "Ad library scanning and analysis",
+    "Engagement tracking and benchmarking",
+    "Content quality scoring",
+    "Gap identification and opportunity scoring"
+  ],
+  "inputs": {
+    "primary": "Competitor URLs, ad library data, social account handles",
+    "secondary": ["Strategic focus areas", "Product positioning"]
+  },
+  "outputs": {
+    "primary": "Daily competitive brief, benchmarking reports, gap analysis, competitor alerts",
+    "formats": ["brief", "report", "scorecard", "alert"]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "name": "Funnel-Agent",
+    "version": "1.0.0",
+    "domain": "Funnel optimization — sales pages, landing pages, upsells, checkout optimization, A/B testing, heatmap analysis",
+    "owner": "User"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["playwright"],
+    "system": []
+  },
+  "workflows": [
+    "Daily funnel monitoring and optimization",
+    "A/B testing loop",
+    "Weekly funnel audit",
+    "Checkout optimization"
+  ],
+  "skills": [
+    "Sales page design",
+    "Landing page optimization",
+    "Upsell flow architecture",
+    "A/B testing methodology",
+    "Conversion rate optimization",
+    "Heatmap analysis"
+  ],
+  "inputs": {
+    "primary": "Funnel performance data, traffic source data, offer details",
+    "secondary": ["A/B test data", "Heatmap data", "User behavior analytics"]
+  },
+  "outputs": {
+    "primary": "Optimized sales pages, landing pages, upsell flows, A/B test reports, funnel audits",
+    "formats": ["page", "report", "test-data"]
+  }
+}

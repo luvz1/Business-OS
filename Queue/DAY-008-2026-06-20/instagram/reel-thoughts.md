@@ -1,0 +1,31 @@
+<!-- CONTENT METADATA
+goal: reach
+pain: Brain won't stop replaying/distorting thoughts
+desired_outcome: discover_product
+objection: never_heard_of_this
+cta: More tools are inside The Calm Mind Blueprint.
+category: discovery
+technique: Cognitive Defusion
+-->
+
+## Instagram Reel: Cognitive Defusion
+
+**Format:** Swipe-first, save-worthy. Talking head + text overlays, 30-60s.
+
+**Hook:** The Cognitive Defusion works on your cognitive system.
+
+**Body:** Walk through step-by-step. Use on-screen text for each step.
+End with the physical sensation to expect.
+
+**Text overlays:**
+1. "Step 1: [action]"
+2. "Step 2: [action]"
+3. "Why this works: ACT technique; reduces fusion with anxious thoughts"
+
+**Audio:** Calm voiceover. Background: lo-fi.
+
+**Caption:** Try this. More tools are inside The Calm Mind Blueprint.
+
+**Hashtags:** #anxietyrelief #thoughts #calmmind #overthinkinghelp
+
+**Thumbnail:** Text overlay: "Cognitive Defusion"

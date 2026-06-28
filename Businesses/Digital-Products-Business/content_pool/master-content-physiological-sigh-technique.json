@@ -1,0 +1,86 @@
+{
+  "topic": "Physiological Sigh Technique",
+  "core_message": "Physiological Sigh Technique \u2014 Audience: People struggling with nighttime anxiety and rumination. They describe their experience as",
+  "core_angle": "Science-backed quick techniques (30-60 seconds)",
+  "target_audience": "Audience: People struggling with nighttime anxiety and rumination. They describe their experience as: My brain won't shut up at night; I replay conversations in my head for hours; I can't stop thinking about what I said 5 years ago. They want solutions that are evidence-based, actionable, and don't require major life changes.",
+  "generated_at": "2026-06-28T02:23:54Z",
+  "platforms": {
+    "pinterest": {
+      "platform": "pinterest",
+      "hook": "The #1 mistake people make when [common_mistake].",
+      "body": "\u2713 Author describes structured worry containment technique that helped break the cycle\n\n\u2713 Author describes cognitive defusion technique using cloud metaphor\n\n\u2713 Workbook comparison notes that DBT-based approaches are recommended for people whose emotional arousal blocks CBT\n\n\u2713 Therapy blog describing nighttime anxiety patterns: thoughts about past conversations keeping people awake\n\n\u2713 Describes the cycle where fear of not sleeping itself prevents sleep",
+      "cta": "Save this for later. Follow for more science-backed anxiety tips.",
+      "hashtags": [
+        "#AnxietyRelief",
+        "#BreathingExercise",
+        "#Technique",
+        "#Overthinking",
+        "#Neuroscience",
+        "#Sigh",
+        "#calmmind",
+        "#Physiological"
+      ],
+      "media_prompt": "Visual content about Physiological Sigh Technique for pinterest",
+      "notes": "Template-generated content for pinterest",
+      "_llm_generated": false
+    },
+    "tiktok": {
+      "platform": "tiktok",
+      "hook": "Your [body_part/brain] is [doing X]. Here's why.",
+      "body": "\u2713 Author describes structured worry containment technique that helped break the cycle\n\n\u2713 Author describes cognitive defusion technique using cloud metaphor\n\n\u2713 Workbook comparison notes that DBT-based approaches are recommended for people whose emotional arousal blocks CBT\n\n\u2713 Therapy blog describing nighttime anxiety patterns: thoughts about past conversations keeping people awake\n\n\u2713 Describes the cycle where fear of not sleeping itself prevents sleep",
+      "cta": "Save this for later. Follow for more science-backed anxiety tips.",
+      "hashtags": [
+        "#AnxietyRelief",
+        "#BreathingExercise",
+        "#Technique",
+        "#Overthinking",
+        "#Neuroscience",
+        "#Sigh",
+        "#calmmind",
+        "#Physiological"
+      ],
+      "media_prompt": "Visual content about Physiological Sigh Technique for tiktok",
+      "notes": "Template-generated content for tiktok",
+      "_llm_generated": false
+    },
+    "youtube_short": {
+      "platform": "youtube_short",
+      "hook": "Your [body_part/brain] is [doing X]. Here's why.",
+      "body": "\u2713 Author describes structured worry containment technique that helped break the cycle\n\n\u2713 Author describes cognitive defusion technique using cloud metaphor\n\n\u2713 Workbook comparison notes that DBT-based approaches are recommended for people whose emotional arousal blocks CBT\n\n\u2713 Therapy blog describing nighttime anxiety patterns: thoughts about past conversations keeping people awake\n\n\u2713 Describes the cycle where fear of not sleeping itself prevents sleep",
+      "cta": "Save this for later. Follow for more science-backed anxiety tips.",
+      "hashtags": [
+        "#AnxietyRelief",
+        "#BreathingExercise",
+        "#Technique",
+        "#Overthinking",
+        "#Neuroscience",
+        "#Sigh",
+        "#calmmind",
+        "#Physiological"
+      ],
+      "media_prompt": "Visual content about Physiological Sigh Technique for youtube_short",
+      "notes": "Template-generated content for youtube_short",
+      "_llm_generated": false
+    },
+    "bluesky": {
+      "platform": "bluesky",
+      "hook": "Your [body_part/brain] is [doing X]. Here's why.",
+      "body": "\u2713 Author describes structured worry containment technique that helped break the cycle\n\n\u2713 Author describes cognitive defusion technique using cloud metaphor\n\n\u2713 Workbook comparison notes that DBT-based approaches are recommended for people whose emotional arousal blocks CBT\n\n\u2713 Therapy blog describing nighttime anxiety patterns: thoughts about past conversations keeping people awake\n\n\u2713 Describes the cycle where fear of not sleeping itself prevents sleep",
+      "cta": "Save this for later. Follow for more science-backed anxiety tips.",
+      "hashtags": [
+        "#AnxietyRelief",
+        "#BreathingExercise",
+        "#Technique",
+        "#Overthinking",
+        "#Neuroscience",
+        "#Sigh",
+        "#calmmind",
+        "#Physiological"
+      ],
+      "media_prompt": "Visual content about Physiological Sigh Technique for bluesky",
+      "notes": "Template-generated content for bluesky",
+      "_llm_generated": false
+    }
+  },
+  "llm_used": false
+}

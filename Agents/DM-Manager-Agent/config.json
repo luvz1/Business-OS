@@ -1,0 +1,37 @@
+{
+  "agent": {
+    "name": "DM-Manager-Agent",
+    "version": "1.0.0",
+    "domain": "Direct Message Communication",
+    "owner": "Content Department",
+    "department": "Content"
+  },
+  "runtime": {
+    "framework": "claude-code",
+    "entry_point": null,
+    "env": {}
+  },
+  "dependencies": {
+    "python_packages": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "campaign-planning",
+    "daily-dm-response",
+    "lead-qualification",
+    "template-refresh"
+  ],
+  "skills": [],
+  "inputs": [
+    "Content calendar from Planner-Analyst-Agent",
+    "Audience personas and brand voice",
+    "Engagement and follower data"
+  ],
+  "outputs": [
+    "DM campaign plans",
+    "Message templates and sequences",
+    "Qualified lead handoffs",
+    "DM performance reports"
+  ]
+}

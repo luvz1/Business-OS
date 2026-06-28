@@ -1,0 +1,411 @@
+{
+  "day": 11,
+  "date": "2026-06-24",
+  "items": {
+    "tiktok/tiktok-spiral-interrupt-1.md": {
+      "goal": "educate",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The STOP Technique"
+    },
+    "tiktok/tiktok-spiral-interrupt-2.md": {
+      "goal": "reach",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The STOP Technique"
+    },
+    "tiktok/tiktok-spiral-interrupt-3.md": {
+      "goal": "build_trust",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "The STOP Technique"
+    },
+    "instagram/reel-spiral-interrupt.md": {
+      "goal": "reach",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The STOP Technique"
+    },
+    "instagram/carousel-spiral-interrupt.md": {
+      "goal": "educate",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The STOP Technique"
+    },
+    "instagram/stories-spiral-interrupt.md": {
+      "goal": "build_trust",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "The STOP Technique"
+    },
+    "pinterest/pins-spiral-interrupt.json": {
+      "goal": "reach",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The STOP Technique"
+    },
+    "reddit/post-spiral-interrupt-1.md": {
+      "goal": "educate",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The STOP Technique"
+    },
+    "reddit/post-spiral-interrupt-2.md": {
+      "goal": "convert",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "The STOP Technique"
+    },
+    "reddit/comments-spiral-interrupt.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "The STOP Technique"
+    },
+    "quora/answer-spiral-interrupt-1.md": {
+      "goal": "educate",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The STOP Technique"
+    },
+    "quora/answer-spiral-interrupt-2.md": {
+      "goal": "educate",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The STOP Technique"
+    },
+    "quora/answer-spiral-interrupt-3.md": {
+      "goal": "reach",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The STOP Technique"
+    },
+    "medium/article-spiral-interrupt.md": {
+      "goal": "educate",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The STOP Technique"
+    },
+    "bluesky/posts-spiral-interrupt.json": {
+      "goal": "reach",
+      "pain": "Caught in a thought spiral I can't escape",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The STOP Technique"
+    },
+    "tiktok/tiktok-thinking-1.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Decatastrophising"
+    },
+    "tiktok/tiktok-thinking-2.md": {
+      "goal": "build_trust",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Decatastrophising"
+    },
+    "tiktok/tiktok-thinking-3.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Decatastrophising"
+    },
+    "instagram/reel-thinking.md": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Decatastrophising"
+    },
+    "instagram/carousel-thinking.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Decatastrophising"
+    },
+    "instagram/stories-thinking.md": {
+      "goal": "build_trust",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Decatastrophising"
+    },
+    "pinterest/pins-thinking.json": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Decatastrophising"
+    },
+    "reddit/post-thinking-1.md": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Decatastrophising"
+    },
+    "reddit/post-thinking-2.md": {
+      "goal": "convert",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "Decatastrophising"
+    },
+    "reddit/comments-thinking.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Decatastrophising"
+    },
+    "quora/answer-thinking-1.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Decatastrophising"
+    },
+    "quora/answer-thinking-2.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Decatastrophising"
+    },
+    "quora/answer-thinking-3.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Decatastrophising"
+    },
+    "medium/article-thinking.md": {
+      "goal": "build_trust",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Decatastrophising"
+    },
+    "bluesky/posts-thinking.json": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Decatastrophising"
+    },
+    "tiktok/tiktok-decisions-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "tiktok/tiktok-decisions-2.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "tiktok/tiktok-decisions-3.md": {
+      "goal": "build_trust",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "instagram/reel-decisions.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "instagram/carousel-decisions.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "instagram/stories-decisions.md": {
+      "goal": "build_trust",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "pinterest/pins-decisions.json": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "reddit/post-decisions-1.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "reddit/post-decisions-2.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "reddit/comments-decisions.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "quora/answer-decisions-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "quora/answer-decisions-2.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "quora/answer-decisions-3.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "medium/article-decisions.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    },
+    "bluesky/posts-decisions.json": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The 2-Minute Rule for Anxious Decision Making"
+    }
+  }
+}

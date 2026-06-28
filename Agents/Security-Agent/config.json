@@ -1,0 +1,45 @@
+{
+  "agent": {
+    "name": "Security-Agent",
+    "version": "1.0.0",
+    "domain": "Security and compliance — data protection, GDPR compliance, fraud detection, backup management, access control, incident response",
+    "owner": "User",
+    "department": "Executive & Engineering"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily security and compliance check",
+    "Incident response",
+    "Backup management",
+    "Access control audit",
+    "GDPR compliance audit"
+  ],
+  "skills": [
+    "Data protection policy and enforcement",
+    "GDPR compliance management",
+    "Fraud detection and monitoring",
+    "Backup management and verification",
+    "Access control and credential management",
+    "Security incident response",
+    "Compliance auditing"
+  ],
+  "inputs": {
+    "primary": "Security alerts, backup status, access logs, compliance requirements, vulnerability reports",
+    "secondary": ["System inventory", "Data flow documentation", "Regulatory updates"]
+  },
+  "outputs": {
+    "primary": "Security reports, compliance documentation, incident reports, backup verification, audit findings",
+    "formats": ["report", "audit", "incident", "policy"]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "$id": "https://business-os.local/schemas/upload_result.json",
+  "title": "UploadResult",
+  "description": "Result of uploading a media asset to WoopSocial. Produced by the Uploader, consumed by the Publishing Agent.",
+  "type": "object",
+  "required": [
+    "request_id", "platform", "topic", "asset_type",
+    "local_path", "status"
+  ],
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "description": "Matches the MediaRequest.request_id"
+    },
+    "platform": {
+      "type": "string",
+      "description": "Target platform"
+    },
+    "topic": {
+      "type": "string",
+      "description": "Content topic"
+    },
+    "asset_type": {
+      "type": "string",
+      "enum": ["image", "video", "thumb", "carousel", "reel"]
+    },
+    "local_path": {
+      "type": "string",
+      "description": "Local path to the uploaded file"
+    },
+    "file_size_bytes": {
+      "type": "integer",
+      "description": "File size in bytes"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["uploaded", "pending", "failed", "skipped"],
+      "description": "Upload status"
+    },
+    "media_id": {
+      "type": "string",
+      "description": "WoopSocial media library ID (populated on successful upload)"
+    },
+    "error": {
+      "type": "string",
+      "description": "Error message if status is 'failed'"
+    },
+    "uploaded_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 upload timestamp"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional metadata (call_spec path, etc.)"
+    }
+  }
+}

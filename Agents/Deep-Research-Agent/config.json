@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "name": "Deep-Research-Agent",
+    "version": "1.0.0",
+    "domain": "Market intelligence research — academic literature, trend forecasting, survey analysis, data synthesis, report writing",
+    "owner": "User",
+    "department": "Product & Research"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily intelligence brief",
+    "Deep-dive research brief",
+    "Survey design and analysis",
+    "Cross-agent research support"
+  ],
+  "skills": [
+    "Academic research and synthesis",
+    "Trend forecasting and pattern recognition",
+    "Survey design and statistical analysis",
+    "Data synthesis and report writing",
+    "Cross-domain research integration"
+  ],
+  "inputs": {
+    "primary": "Research questions from Product, Strategy, Content agents",
+    "secondary": ["Trend signals", "Competitor data", "Customer feedback"]
+  },
+  "outputs": {
+    "primary": "Daily intelligence brief, deep-dive research reports, survey analysis, topic angle recommendations",
+    "formats": ["report", "brief", "analysis"]
+  }
+}

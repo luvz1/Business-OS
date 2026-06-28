@@ -1,0 +1,38 @@
+{
+  "pinterest": [
+    {
+      "asset_type": "image",
+      "platform": "pinterest",
+      "purpose": "Visual content about Physiological Sigh Technique for pinterest",
+      "woopsocial_media_id": null,
+      "local_path": null,
+      "url": null,
+      "success": false,
+      "error": null
+    }
+  ],
+  "tiktok": [
+    {
+      "asset_type": "video",
+      "platform": "tiktok",
+      "purpose": "Visual content about Physiological Sigh Technique for tiktok",
+      "woopsocial_media_id": null,
+      "local_path": null,
+      "url": null,
+      "success": false,
+      "error": null
+    }
+  ],
+  "youtube_short": [
+    {
+      "asset_type": "video",
+      "platform": "youtube_short",
+      "purpose": "Visual content about Physiological Sigh Technique for youtube_short",
+      "woopsocial_media_id": null,
+      "local_path": null,
+      "url": null,
+      "success": false,
+      "error": null
+    }
+  ]
+}

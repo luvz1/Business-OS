@@ -1,0 +1,11 @@
+{
+  "agent": null,
+  "department": null,
+  "task": null,
+  "status": "idle",
+  "startedAt": null,
+  "startedAtISO": null,
+  "shiftId": null,
+  "lastHeartbeat": null,
+  "totalShiftsToday": 5
+}

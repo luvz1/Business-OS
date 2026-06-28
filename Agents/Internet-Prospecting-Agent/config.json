@@ -1,0 +1,45 @@
+{
+  "agent": {
+    "name": "Internet-Prospecting-Agent",
+    "version": "1.0.0",
+    "domain": "Internet promotion scouting — forum scanning, Reddit/Quora monitoring, marketplace listing, directory submission, real-time opportunity detection",
+    "owner": "User",
+    "department": "Product & Research"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily prospecting scan",
+    "Marketplace listing management",
+    "Directory and resource list submission",
+    "Promotion platform expansion"
+  ],
+  "skills": [
+    "Forum scanning and opportunity detection",
+    "Reddit monitoring for promotion opportunities",
+    "Quora monitoring and engagement identification",
+    "Facebook Group monitoring",
+    "Marketplace listing and optimization",
+    "Directory submission and tracking",
+    "Real-time opportunity detection and alerting",
+    "Promotion platform expansion research"
+  ],
+  "inputs": {
+    "primary": "Forum URLs, subreddit lists, Quora topics, marketplace dashboards, directory lists",
+    "secondary": ["Strategic focus areas", "Product positioning", "Target audience profiles"]
+  },
+  "outputs": {
+    "primary": "Daily opportunity report, real-time alerts, marketplace status, directory submissions",
+    "formats": ["report", "alert", "tracker", "list"]
+  }
+}

@@ -255,9 +255,11 @@ class WoopSocialAdapter(PlatformAdapter):
         if self.script_path and self.script_path.exists():
             return self.script_path
         candidates = [
+            Path("Businesses/Digital-Products-Business/Scripts/posting/woopsocial_post.py"),
             Path("Scripts/posting/woopsocial_post.py"),
             Path("../Scripts/posting/woopsocial_post.py"),
             Path(__file__).parent.parent.parent / "Scripts" / "posting" / "woopsocial_post.py",
+            Path(__file__).parent.parent.parent / "Businesses" / "Digital-Products-Business" / "Scripts" / "posting" / "woopsocial_post.py",
         ]
         for c in candidates:
             if c.exists():

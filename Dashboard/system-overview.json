@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-06-26T01:57:35.366557+00:00",
+  "system": {
+    "days_run": 6,
+    "last_orchestrator_run": "2026-06-24",
+    "today_orchestrator_status": "7/9 phases completed"
+  },
+  "queue": {
+    "total": 270,
+    "by_platform": {
+      "tiktok": 54,
+      "instagram": 54,
+      "pinterest": 18,
+      "reddit": 36,
+      "quora": 54,
+      "medium": 18,
+      "bluesky": 18,
+      "assets": 18
+    },
+    "days": 12
+  },
+  "posts": {
+    "today": 0,
+    "all_time": 0,
+    "by_platform": {}
+  },
+  "revenue": {
+    "total_revenue": 0.0,
+    "total_sales": 0,
+    "total_refunds": 0,
+    "aov": 0.0,
+    "today_revenue": 0.0,
+    "today_sales": 0,
+    "week_revenue": 0.0,
+    "week_sales": 0,
+    "month_revenue": 0.0,
+    "month_sales": 0
+  },
+  "note": "System overview \u2014 metrics snapshot"
+}

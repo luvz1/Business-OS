@@ -1,0 +1,34 @@
+{
+  "agent": {
+    "name": "KIE-Agent",
+    "version": "1.0.0",
+    "domain": "Multi-model AI content generation",
+    "owner": "Operations"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": ["KIE_AI_API_KEY"],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["kie-ai"],
+    "system": []
+  },
+  "workflows": [
+    "Generate asset for content pipeline",
+    "Batch asset production",
+    "Model capability discovery"
+  ],
+  "skills": ["kie-ai-generation"],
+  "inputs": {
+    "primary": "Asset request (type, prompt, quantity)",
+    "secondary": ["Content queue", "Publishing schedule"]
+  },
+  "outputs": {
+    "primary": "Generated media assets",
+    "formats": ["PNG", "JPG", "MP4", "MP3", "WAV"]
+  }
+}

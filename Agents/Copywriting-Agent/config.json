@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "name": "Copywriting-Agent",
+    "version": "1.0.0",
+    "domain": "Direct response copywriting — sales pages, email copy, VSL scripts, persuasion frameworks, testimonial integration, objection handling",
+    "owner": "User"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily copy operations",
+    "Sales page copy creation",
+    "VSL script writing",
+    "Objection handling"
+  ],
+  "skills": [
+    "Direct response copywriting",
+    "Persuasion frameworks (PAS, AIDA, 4Ps, BAB)",
+    "VSL script writing",
+    "Headline and CTA optimization",
+    "Objection handling",
+    "Sales page copy"
+  ],
+  "inputs": {
+    "primary": "Product details, target audience data, brand voice guide",
+    "secondary": ["Competitor copy analysis", "Customer feedback and objections", "A/B test results"]
+  },
+  "outputs": {
+    "primary": "Sales page copy, email copy, VSL scripts, ad copy, headline variations, objection handlers",
+    "formats": ["copy", "script", "variations"]
+  }
+}

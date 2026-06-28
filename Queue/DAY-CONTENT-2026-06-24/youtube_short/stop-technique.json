@@ -1,0 +1,72 @@
+{
+  "title": "Mastering Anxiety: The STOP Technique You Need to Know",
+  "caption": "Feeling overwhelmed? Discover the STOP Technique to break free from anxiety spirals. Learn to regain your peace with this simple method! \ud83d\udc49 Get The Calm Mind Blueprint \u2014 link in description. UTM: utm_source=youtube&utm_medium=social",
+  "hook": "Feeling overwhelmed? Discover a simple technique to regain control.",
+  "cta": {
+    "text": "Get The Calm Mind Blueprint \u2014 link in description",
+    "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+    "utm": {
+      "source": "youtube",
+      "medium": "social",
+      "campaign": "calm-mind-blueprint",
+      "content": "youtube-short-stop-technique"
+    }
+  },
+  "body": [
+    {
+      "time": "0-2s",
+      "content": "Feeling overwhelmed? Discover a simple technique to regain control."
+    },
+    {
+      "time": "2-30s",
+      "content": "Introducing the STOP Technique! S: Stop and breathe. T: Observe your thoughts. O: Organize what's causing your anxiety. P: Proceed with a plan. Quickly interrupt anxious thoughts!"
+    },
+    {
+      "time": "30-55s",
+      "content": "Demonstration: Let's practice the STOP Technique together. Stop, breathe deeply, and observe your thoughts without judgment. Organize them and create a simple plan to redirect your focus."
+    },
+    {
+      "time": "55-60s",
+      "content": "Take control of your anxiety with the STOP Technique."
+    }
+  ],
+  "hashtags": [
+    "#CalmMind",
+    "#AnxietyRelief",
+    "#MentalHealth",
+    "#Mindfulness",
+    "#SelfCare"
+  ],
+  "assets": {
+    "video": {
+      "format": "vertical",
+      "dimensions": {
+        "width": 1080,
+        "height": 1920
+      }
+    }
+  },
+  "publishing_interface": "mcp",
+  "platform_specific": {
+    "privacy": "public",
+    "made_for_kids": false,
+    "category": "Education",
+    "account_id": null
+  },
+  "platform": "youtube_short",
+  "content_idea": "The STOP Technique for interrupting anxiety spirals",
+  "technique": "stop-technique",
+  "derived_from": "2026-06-24T16:37:31.372625+00:00",
+  "content": {
+    "cta": {
+      "text": "Get The Calm Mind Blueprint",
+      "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+      "utm": {
+        "source": "youtube_short",
+        "medium": "social",
+        "campaign": "calm-mind-blueprint",
+        "content": "youtube_short-stop-technique"
+      }
+    }
+  }
+}

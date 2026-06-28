@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PlatformPublishRequest",
+  "description": "Content bundle delivered from Content Agent to Publishing Agent, enriched with media IDs from Media Agent",
+  "type": "object",
+  "required": ["platform", "topic", "category", "technique", "text", "media_requirements"],
+  "properties": {
+    "platform": {
+      "type": "string",
+      "description": "Target platform identifier",
+      "enum": ["tiktok", "instagram", "pinterest", "reddit", "bluesky", "quora", "medium", "youtube", "x_twitter"]
+    },
+    "topic": {
+      "type": "string",
+      "description": "Content topic (from content calendar)"
+    },
+    "category": {
+      "type": "string",
+      "description": "Content category (from content calendar)"
+    },
+    "technique": {
+      "type": "string",
+      "description": "Content technique (from content calendar)"
+    },
+    "text": {
+      "type": "string",
+      "description": "Post body text with platform-specific formatting"
+    },
+    "media_requirements": {
+      "type": "object",
+      "description": "Media type and count required by this post",
+      "properties": {
+        "requires_media": { "type": "boolean" },
+        "media_type": { "type": "string", "enum": ["image", "video", "none"] },
+        "count": { "type": "integer", "minimum": 0 }
+      },
+      "required": ["requires_media", "media_type", "count"]
+    },
+    "image_prompt": {
+      "type": "string",
+      "description": "Optional: DALL-E prompt used to generate image (informational)"
+    },
+    "video_prompt": {
+      "type": "string",
+      "description": "Optional: Kling/Veo prompt used to generate video (informational)"
+    },
+    "hooks": {
+      "type": "array",
+      "description": "Optional: hook variants for A/B testing",
+      "items": { "type": "string" }
+    },
+    "platform_overrides": {
+      "type": "object",
+      "description": "Platform-specific overrides (hashtags, mentions, formatting)",
+      "additionalProperties": true
+    }
+  }
+}

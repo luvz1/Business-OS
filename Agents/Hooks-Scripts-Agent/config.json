@@ -1,0 +1,36 @@
+{
+  "agent": {
+    "name": "Hooks-Scripts-Agent",
+    "version": "1.0.0",
+    "domain": "Content Hook & Script Development",
+    "owner": "Content Department",
+    "department": "Content"
+  },
+  "runtime": {
+    "framework": "claude-code",
+    "entry_point": null,
+    "env": {}
+  },
+  "dependencies": {
+    "python_packages": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "hook-sprint",
+    "script-development",
+    "hook-formula-refresh",
+    "script-review"
+  ],
+  "skills": [],
+  "inputs": [
+    "Idea briefs from Ideas-Agent",
+    "Brand voice guidelines",
+    "Platform format specs"
+  ],
+  "outputs": [
+    "Hook variants",
+    "Production-ready scripts",
+    "Hook formula library updates"
+  ]
+}

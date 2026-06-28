@@ -1,0 +1,226 @@
+{
+  "day": 7,
+  "date": "2026-06-19",
+  "total_items": 45,
+  "steps_covered": [
+    "Digital Boundaries",
+    "Building Your Support System",
+    "Relapse Prevention and the Anxiety-Free Identity"
+  ],
+  "category_split": {
+    "education": {
+      "count": 19,
+      "target_pct": 40
+    },
+    "discovery": {
+      "count": 14,
+      "target_pct": 30
+    },
+    "trust": {
+      "count": 7,
+      "target_pct": 20
+    },
+    "product": {
+      "count": 2,
+      "target_pct": 10
+    }
+  },
+  "platforms": {
+    "tiktok": [
+      {
+        "file": "tiktok/tiktok-tech-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-tech-2.md",
+        "category": "discovery"
+      },
+      {
+        "file": "tiktok/tiktok-tech-3.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-connection-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-connection-2.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-connection-3.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-long-term-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-long-term-2.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-long-term-3.md",
+        "category": "trust"
+      }
+    ],
+    "instagram": [
+      {
+        "file": "instagram/reel-tech.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-tech.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-tech.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-connection.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-connection.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-connection.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-long-term.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-long-term.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-long-term.md",
+        "category": "trust"
+      }
+    ],
+    "pinterest": [
+      {
+        "file": "pinterest/pins-tech.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-connection.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-long-term.json",
+        "category": "discovery"
+      }
+    ],
+    "reddit": [
+      {
+        "file": "reddit/post-tech-1.md",
+        "category": "education"
+      },
+      {
+        "file": "reddit/post-tech-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-connection-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-connection-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-long-term-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-long-term-2.md",
+        "category": "discovery"
+      }
+    ],
+    "quora": [
+      {
+        "file": "quora/answer-tech-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-tech-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-tech-3.md",
+        "category": "discovery"
+      },
+      {
+        "file": "quora/answer-connection-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-connection-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-connection-3.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-long-term-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-long-term-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-long-term-3.md",
+        "category": "education"
+      }
+    ],
+    "medium": [
+      {
+        "file": "medium/article-tech.md",
+        "category": "education"
+      },
+      {
+        "file": "medium/article-connection.md",
+        "category": "trust"
+      },
+      {
+        "file": "medium/article-long-term.md",
+        "category": "education"
+      }
+    ],
+    "bluesky": [
+      {
+        "file": "bluesky/posts-tech.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-connection.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-long-term.json",
+        "category": "discovery"
+      }
+    ],
+    "assets": [
+      {
+        "file": "assets/assets-tech.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-connection.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-long-term.json",
+        "category": "education"
+      }
+    ]
+  }
+}

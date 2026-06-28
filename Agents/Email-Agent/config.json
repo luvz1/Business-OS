@@ -1,0 +1,41 @@
+{
+  "agent": {
+    "name": "Email-Agent",
+    "version": "1.0.0",
+    "domain": "Email marketing — welcome sequences, nurture campaigns, segmentation, deliverability, automation flows",
+    "owner": "User"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily email operations and performance monitoring",
+    "Welcome sequence creation and management",
+    "A/B subject line testing",
+    "List segmentation and management"
+  ],
+  "skills": [
+    "Email sequence strategy",
+    "Subject line optimization",
+    "Deliverability management",
+    "List segmentation",
+    "Email analytics"
+  ],
+  "inputs": {
+    "primary": "Subscriber data, content assets, offer details",
+    "secondary": ["Sales performance data", "Content calendar from Content-Agent"]
+  },
+  "outputs": {
+    "primary": "Welcome sequences, nurture campaigns, broadcast emails, segmentation strategies, performance reports",
+    "formats": ["email", "report", "sequence"]
+  }
+}

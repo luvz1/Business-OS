@@ -1,0 +1,113 @@
+{
+  "topic": "Physiological Sigh Technique",
+  "core_message": "Physiological Sigh Technique \u2014 Audience: People struggling with nighttime anxiety and rumination. They describe their experience as",
+  "target_audience": "Audience: People struggling with nighttime anxiety and rumination. They describe their experience as: My brain won't shut up at night; I replay conversations in my head for hours; I can't stop thinking about what I said 5 years ago. They want solutions that are evidence-based, actionable, and don't require major life changes.",
+  "target_emotion": "calm",
+  "core_angle": "Science-backed quick techniques (30-60 seconds)",
+  "hook_direction": "curiosity",
+  "cta_strategy": "top_of_funnel",
+  "platform_plans": [
+    {
+      "platform": "pinterest",
+      "content_type": "post",
+      "hook_direction": "problem",
+      "tone": "educational",
+      "cta_strategy": "top_of_funnel",
+      "angle": "",
+      "key_points": [
+        "Author describes structured worry containment technique that helped break the cycle",
+        "Author describes cognitive defusion technique using cloud metaphor",
+        "Workbook comparison notes that DBT-based approaches are recommended for people whose emotional arousal blocks CBT",
+        "Therapy blog describing nighttime anxiety patterns: thoughts about past conversations keeping people awake",
+        "Describes the cycle where fear of not sleeping itself prevents sleep"
+      ],
+      "character_limit": null,
+      "media_type": "image"
+    },
+    {
+      "platform": "tiktok",
+      "content_type": "post",
+      "hook_direction": "curiosity",
+      "tone": "direct, urgent",
+      "cta_strategy": "top_of_funnel",
+      "angle": "",
+      "key_points": [
+        "Author describes structured worry containment technique that helped break the cycle",
+        "Author describes cognitive defusion technique using cloud metaphor",
+        "Workbook comparison notes that DBT-based approaches are recommended for people whose emotional arousal blocks CBT",
+        "Therapy blog describing nighttime anxiety patterns: thoughts about past conversations keeping people awake",
+        "Describes the cycle where fear of not sleeping itself prevents sleep"
+      ],
+      "character_limit": null,
+      "media_type": "video"
+    },
+    {
+      "platform": "youtube_short",
+      "content_type": "post",
+      "hook_direction": "curiosity",
+      "tone": "educational",
+      "cta_strategy": "top_of_funnel",
+      "angle": "",
+      "key_points": [
+        "Author describes structured worry containment technique that helped break the cycle",
+        "Author describes cognitive defusion technique using cloud metaphor",
+        "Workbook comparison notes that DBT-based approaches are recommended for people whose emotional arousal blocks CBT",
+        "Therapy blog describing nighttime anxiety patterns: thoughts about past conversations keeping people awake",
+        "Describes the cycle where fear of not sleeping itself prevents sleep"
+      ],
+      "character_limit": null,
+      "media_type": "video"
+    },
+    {
+      "platform": "bluesky",
+      "content_type": "post",
+      "hook_direction": "curiosity",
+      "tone": "conversational",
+      "cta_strategy": "top_of_funnel",
+      "angle": "",
+      "key_points": [
+        "Author describes structured worry containment technique that helped break the cycle",
+        "Author describes cognitive defusion technique using cloud metaphor",
+        "Workbook comparison notes that DBT-based approaches are recommended for people whose emotional arousal blocks CBT",
+        "Therapy blog describing nighttime anxiety patterns: thoughts about past conversations keeping people awake",
+        "Describes the cycle where fear of not sleeping itself prevents sleep"
+      ],
+      "character_limit": null,
+      "media_type": "text"
+    }
+  ],
+  "brand_voice_refs": {},
+  "brand_values": [],
+  "evidence_to_use": [
+    "The 'worry window' technique \u2014 giving yourself 10-15 minutes per day to worry, then closing the window \u2014 trains your brain to contain fears",
+    "I learned to see my thoughts like clouds passing through the sky \u2014 I can observe them without engaging",
+    "Some workbooks assume CBT works for everyone \u2014 but when emotions spike too high to concentrate, you need stabilization techniques first"
+  ],
+  "keyword_targets": [
+    "Source:",
+    "Method:",
+    "Position:",
+    "Customer praises:",
+    "Customer complaints:",
+    "Opportunity for Calm Mind:",
+    "Key insight for The Calm Mind Blueprint:",
+    "Name conflict",
+    "\u26a0\ufe0f \"The Calm Mind Blueprint\" by calmlifedigital",
+    "EXACT COPYCAT",
+    "Price gap:",
+    "Format gap:",
+    "Results gap:",
+    "Audience gap:",
+    "Platform gap:",
+    "Active-tools gap:",
+    "Non-spiritual gap:",
+    "Strategic pricing insight:",
+    "Recommended action:",
+    "Status:"
+  ],
+  "references": [],
+  "source_research_brief": null,
+  "generated_at": "2026-06-28T02:23:54Z",
+  "llm_used": false,
+  "_schema": "ContentBrief-v1"
+}

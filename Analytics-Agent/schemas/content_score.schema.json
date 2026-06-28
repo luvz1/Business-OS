@@ -1,0 +1,91 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ContentScore",
+  "description": "Scoring and ranking of content performance. Produced by Content Scorer.",
+  "type": "object",
+  "required": [
+    "date",
+    "generated_at",
+    "day",
+    "score_summary",
+    "ranked",
+    "top_performers",
+    "underperformers"
+  ],
+  "properties": {
+    "date": {
+      "type": "string",
+      "description": "Report date (YYYY-MM-DD)",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "generated_at": {
+      "type": "string",
+      "description": "ISO 8601 timestamp when scores were generated",
+      "format": "date-time"
+    },
+    "day": {
+      "type": "integer",
+      "description": "Business day number",
+      "minimum": 0
+    },
+    "score_summary": {
+      "type": "object",
+      "description": "Distribution statistics across all scored items",
+      "required": ["total_scored", "mean_score", "median_score", "top_threshold", "bottom_threshold"],
+      "properties": {
+        "total_scored": { "type": "integer", "minimum": 0 },
+        "mean_score": { "type": "number" },
+        "median_score": { "type": "number" },
+        "top_threshold": { "type": "number", "description": "Score above which an item is a top performer" },
+        "bottom_threshold": { "type": "number", "description": "Score below which an item is an underperformer" }
+      }
+    },
+    "ranked": {
+      "type": "array",
+      "description": "All scored items in descending order",
+      "items": {
+        "type": "object",
+        "required": ["file", "platform", "content_type", "score", "status"],
+        "properties": {
+          "file": { "type": "string" },
+          "platform": { "type": "string" },
+          "content_type": { "type": "string" },
+          "score": { "type": "number", "minimum": 0, "maximum": 100 },
+          "status": { "type": "string", "enum": ["success", "failed"] },
+          "rank": { "type": "integer", "minimum": 1 },
+          "engagement_weight": { "type": "number" }
+        }
+      }
+    },
+    "top_performers": {
+      "type": "array",
+      "description": "Highest-scoring items (top 25th percentile or configurable threshold)",
+      "items": {
+        "type": "object",
+        "required": ["file", "platform", "content_type", "score"],
+        "properties": {
+          "file": { "type": "string" },
+          "platform": { "type": "string" },
+          "content_type": { "type": "string" },
+          "score": { "type": "number" },
+          "rank": { "type": "integer" }
+        }
+      }
+    },
+    "underperformers": {
+      "type": "array",
+      "description": "Lowest-scoring items (bottom 25th percentile or configurable threshold)",
+      "items": {
+        "type": "object",
+        "required": ["file", "platform", "content_type", "score"],
+        "properties": {
+          "file": { "type": "string" },
+          "platform": { "type": "string" },
+          "content_type": { "type": "string" },
+          "score": { "type": "number" },
+          "rank": { "type": "integer" }
+        }
+      }
+    }
+  }
+}

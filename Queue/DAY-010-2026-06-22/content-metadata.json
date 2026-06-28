@@ -1,0 +1,411 @@
+{
+  "day": 10,
+  "date": "2026-06-22",
+  "items": {
+    "tiktok/tiktok-breathing-1.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Box Breathing"
+    },
+    "tiktok/tiktok-breathing-2.md": {
+      "goal": "reach",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Box Breathing"
+    },
+    "tiktok/tiktok-breathing-3.md": {
+      "goal": "build_trust",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Box Breathing"
+    },
+    "instagram/reel-breathing.md": {
+      "goal": "reach",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Box Breathing"
+    },
+    "instagram/carousel-breathing.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Box Breathing"
+    },
+    "instagram/stories-breathing.md": {
+      "goal": "build_trust",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Box Breathing"
+    },
+    "pinterest/pins-breathing.json": {
+      "goal": "reach",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Box Breathing"
+    },
+    "reddit/post-breathing-1.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Box Breathing"
+    },
+    "reddit/post-breathing-2.md": {
+      "goal": "convert",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "Box Breathing"
+    },
+    "reddit/comments-breathing.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Box Breathing"
+    },
+    "quora/answer-breathing-1.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Box Breathing"
+    },
+    "quora/answer-breathing-2.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Box Breathing"
+    },
+    "quora/answer-breathing-3.md": {
+      "goal": "reach",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Box Breathing"
+    },
+    "medium/article-breathing.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Box Breathing"
+    },
+    "bluesky/posts-breathing.json": {
+      "goal": "reach",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Box Breathing"
+    },
+    "tiktok/tiktok-body-1.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "tiktok/tiktok-body-2.md": {
+      "goal": "build_trust",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "tiktok/tiktok-body-3.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "instagram/reel-body.md": {
+      "goal": "reach",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "instagram/carousel-body.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "instagram/stories-body.md": {
+      "goal": "build_trust",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "pinterest/pins-body.json": {
+      "goal": "reach",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "reddit/post-body-1.md": {
+      "goal": "reach",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "reddit/post-body-2.md": {
+      "goal": "convert",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "reddit/comments-body.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "quora/answer-body-1.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "quora/answer-body-2.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "quora/answer-body-3.md": {
+      "goal": "educate",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "medium/article-body.md": {
+      "goal": "build_trust",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "bluesky/posts-body.json": {
+      "goal": "reach",
+      "pain": "Physical tension and somatic anxiety",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Progressive Muscle Relaxation"
+    },
+    "tiktok/tiktok-writing-1.md": {
+      "goal": "educate",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Journaling for Anxiety"
+    },
+    "tiktok/tiktok-writing-2.md": {
+      "goal": "educate",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Journaling for Anxiety"
+    },
+    "tiktok/tiktok-writing-3.md": {
+      "goal": "build_trust",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Journaling for Anxiety"
+    },
+    "instagram/reel-writing.md": {
+      "goal": "reach",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Journaling for Anxiety"
+    },
+    "instagram/carousel-writing.md": {
+      "goal": "educate",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Journaling for Anxiety"
+    },
+    "instagram/stories-writing.md": {
+      "goal": "build_trust",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Journaling for Anxiety"
+    },
+    "pinterest/pins-writing.json": {
+      "goal": "reach",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Journaling for Anxiety"
+    },
+    "reddit/post-writing-1.md": {
+      "goal": "reach",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Journaling for Anxiety"
+    },
+    "reddit/post-writing-2.md": {
+      "goal": "reach",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Journaling for Anxiety"
+    },
+    "reddit/comments-writing.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Journaling for Anxiety"
+    },
+    "quora/answer-writing-1.md": {
+      "goal": "educate",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Journaling for Anxiety"
+    },
+    "quora/answer-writing-2.md": {
+      "goal": "educate",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Journaling for Anxiety"
+    },
+    "quora/answer-writing-3.md": {
+      "goal": "educate",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Journaling for Anxiety"
+    },
+    "medium/article-writing.md": {
+      "goal": "educate",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Journaling for Anxiety"
+    },
+    "bluesky/posts-writing.json": {
+      "goal": "reach",
+      "pain": "Thoughts feel jumbled and overwhelming",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Journaling for Anxiety"
+    }
+  }
+}

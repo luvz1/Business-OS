@@ -1,0 +1,58 @@
+{
+  "topic": "Physiological Sigh Technique",
+  "started_at": "2026-06-28T02:23:54.805354Z",
+  "completed_at": "2026-06-28T02:23:54.907942Z",
+  "all_completed": true,
+  "output_dir": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool",
+  "steps": {
+    "research": {
+      "label": "Build Research Brief",
+      "step": "research",
+      "status": "completed",
+      "started_at": "2026-06-28T02:23:54.805387Z",
+      "output_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\research-brief-physiological-sigh-technique.json",
+      "elapsed_seconds": 0.01
+    },
+    "content_brief": {
+      "label": "Build Content Brief",
+      "step": "content_brief",
+      "status": "completed",
+      "started_at": "2026-06-28T02:23:54.819084Z",
+      "output_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\content-brief-physiological-sigh-technique.json",
+      "elapsed_seconds": 0.0
+    },
+    "writer": {
+      "label": "Generate Platform Content",
+      "step": "writer",
+      "status": "completed",
+      "started_at": "2026-06-28T02:23:54.821594Z",
+      "output_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\master-content-physiological-sigh-technique.json",
+      "elapsed_seconds": 0.0
+    },
+    "media": {
+      "label": "Generate Media Assets",
+      "step": "media",
+      "status": "completed",
+      "started_at": "2026-06-28T02:23:54.824150Z",
+      "output_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\media\\media-results.json",
+      "elapsed_seconds": 0.01
+    },
+    "publisher": {
+      "label": "Publish to Social Platforms",
+      "step": "publisher",
+      "status": "completed",
+      "started_at": "2026-06-28T02:23:54.829702Z",
+      "output_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\publish-summary.json",
+      "elapsed_seconds": 0.08
+    }
+  },
+  "output_paths": {
+    "research": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\research-brief-physiological-sigh-technique.json",
+    "content_brief": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\content-brief-physiological-sigh-technique.json",
+    "writer": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\master-content-physiological-sigh-technique.json",
+    "media": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\media\\media-results.json",
+    "publisher": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\publish-summary.json"
+  },
+  "errors": {},
+  "validation_results": {}
+}

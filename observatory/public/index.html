@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Observatory · Business-OS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{obs:{bg:'#0a0e1a',card:'#111827',border:'#1f2937',accent:'#06b6d4',green:'#10b981',amber:'#f59e0b',red:'#ef4444',purple:'#8b5cf6',pink:'#ec4899'}}},fontFamily:{mono:['JetBrains Mono','Fira Code','monospace']}}}</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *{font-family:'Inter',sans-serif}
+    body{background:#0a0e1a;overflow:hidden}
+    .glass{background:rgba(17,24,39,0.88);backdrop-filter:blur(14px);border:1px solid rgba(31,41,55,0.65)}
+    .pulse{animation:pulse 2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.3}}
+    .slide-in{animation:slideIn 0.25s ease-out}
+    @keyframes slideIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    .scroll-x::-webkit-scrollbar{height:3px}
+    .scroll-x::-webkit-scrollbar-thumb{background:#374151;border-radius:2px}
+    .scroll-x::-webkit-scrollbar-track{background:transparent}
+    .scroll-y::-webkit-scrollbar{width:4px}
+    .scroll-y::-webkit-scrollbar-thumb{background:#374151;border-radius:2px}
+    .scroll-y::-webkit-scrollbar-track{background:transparent}
+    .tab-nums{font-variant-numeric:tabular-nums}
+    .dept-card{transition:all 0.2s;cursor:pointer}
+    .dept-card:hover{transform:translateY(-2px)}
+    .dept-card.active{box-shadow:0 0 20px rgba(6,182,212,0.15)}
+    .quick-btn{transition:all 0.15s;cursor:pointer}
+    .quick-btn:hover{transform:scale(1.04)}
+    .quick-btn:active{transform:scale(0.96)}
+    .gantt-row{transition:all 0.15s}
+    .gantt-row:hover{background:rgba(31,41,55,0.4);border-radius:6px}
+    .gantt-bar{transition:left 0.5s ease,width 0.5s ease;min-width:4px;border-radius:4px;cursor:pointer;position:absolute;top:2px;height:calc(100% - 4px)}
+    .gantt-bar:hover{filter:brightness(1.25)}
+    .feed-item{transition:all 0.2s}
+    .feed-item:hover{background:rgba(31,41,55,0.4)}
+    .glow-green{box-shadow:0 0 25px rgba(16,185,129,0.12)}
+    .glow-green-active{box-shadow:0 0 30px rgba(16,185,129,0.25)}
+    .filter-chip{transition:all 0.15s;cursor:pointer}
+    .filter-chip:hover{filter:brightness(1.2)}
+    .filter-chip.active{filter:brightness(1.3)}
+    @media(max-width:1024px){.two-col{grid-template-columns:1fr}}
+  </style>
+</head>
+<body class="text-gray-100 h-screen flex flex-col">
+
+  <!-- ═══ TOP BAR ═══ -->
+  <header class="glass border-b border-obs-border px-5 py-2.5 flex items-center justify-between shrink-0 z-20">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-obs-accent to-obs-purple flex items-center justify-center text-sm font-bold shadow-lg">◉</div>
+      <div>
+        <h1 class="text-base font-bold tracking-tight">Agent Observatory</h1>
+        <p class="text-[10px] text-gray-500 flex items-center gap-2">
+          <span id="live-badge" class="inline-flex items-center gap-1 text-obs-green"><span class="w-1.5 h-1.5 rounded-full bg-obs-green pulse"></span> LIVE</span>
+          <span id="ws-status" class="text-gray-600">connecting</span>
+          <span class="text-gray-700">·</span>
+          <span id="shift-count-badge" class="text-gray-600">0 shifts today</span>
+        </p>
+      </div>
+    </div>
+    <div class="flex items-center gap-2">
+      <span id="header-agent-label" class="text-[10px] text-gray-600">Active:</span>
+      <span id="header-agent" class="text-xs font-medium text-gray-500">none</span>
+      <button onclick="clearFeed()" class="text-xs px-3 py-1.5 rounded-lg bg-obs-card border border-obs-border text-gray-400 hover:text-white hover:border-gray-600 transition-colors">❌ Clear</button>
+    </div>
+  </header>
+
+  <!-- ═══ SCROLLABLE CONTENT ═══ -->
+  <div class="flex-1 overflow-y-auto scroll-y">
+    <div class="p-4 lg:p-5 space-y-4 max-w-7xl mx-auto">
+
+      <!-- ═══ COMMAND CENTER ═══ -->
+      <section class="glass rounded-2xl p-5 glow-green">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+
+          <!-- Agent On Duty -->
+          <div class="lg:col-span-2">
+            <p class="text-[10px] font-semibold uppercase tracking-widest text-gray-500 mb-2 flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-obs-green"></span> ON DUTY
+            </p>
+
+            <div id="duty-idle" class="rounded-xl border border-dashed border-obs-border p-5 text-center">
+              <div class="text-4xl mb-2">💤</div>
+              <p class="text-gray-500 text-sm font-medium">No agent on duty</p>
+              <p class="text-xs text-gray-700 mt-0.5">Click a Quick Start button or use the custom form</p>
+            </div>
+
+            <div id="duty-active" class="hidden rounded-xl bg-gradient-to-r from-obs-green/8 to-transparent border border-obs-green/35 p-5 relative overflow-hidden glow-green-active">
+              <div class="absolute inset-0 bg-gradient-to-r from-obs-green/5 to-transparent pointer-events-none"></div>
+              <div class="relative">
+                <div class="flex items-start justify-between">
+                  <div class="min-w-0">
+                    <div class="flex items-center gap-2.5 mb-0.5">
+                      <span class="w-3 h-3 rounded-full bg-obs-green pulse shrink-0"></span>
+                      <span id="duty-name" class="text-xl font-bold text-white">—</span>
+                      <span id="duty-dept-badge" class="text-[10px] px-2 py-0.5 rounded-full bg-obs-accent/20 text-obs-accent font-medium">—</span>
+                    </div>
+                    <p id="duty-task" class="text-sm text-gray-400 mt-1 truncate">—</p>
+                    <p class="text-[10px] text-gray-600 mt-1 flex gap-3">
+                      <span id="duty-shift-num">Shift #—</span>
+                      <span id="duty-started">Started —</span>
+                    </p>
+                  </div>
+                  <div class="text-right shrink-0 ml-4">
+                    <div id="duty-timer" class="text-3xl font-mono font-bold text-obs-green tab-nums tracking-widest">00:00:00</div>
+                    <button onclick="stopShift()" class="mt-2 text-xs px-4 py-1.5 rounded-lg bg-obs-red/15 text-obs-red border border-obs-red/25 hover:bg-obs-red/25 transition-colors font-medium">⏹ End Shift</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Start + Custom -->
+          <div>
+            <p class="text-[10px] font-semibold uppercase tracking-widest text-gray-500 mb-2 flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-obs-accent"></span> ⚡ QUICK START
+            </p>
+            <div id="quick-start-grid" class="grid grid-cols-2 gap-1.5 mb-3">
+              <!-- JS populates -->
+            </div>
+
+            <p class="text-[10px] font-semibold uppercase tracking-widest text-gray-500 mb-2 mt-3 flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-gray-600"></span> ✏️ CUSTOM
+            </p>
+            <div class="flex flex-col gap-1.5">
+              <select id="custom-agent-sel" class="bg-obs-bg text-xs px-2.5 py-2 rounded-lg border border-obs-border focus:outline-none focus:border-obs-accent">
+                <option value="">Choose agent...</option>
+              </select>
+              <input id="custom-task-input" placeholder="What's the task?" class="bg-obs-bg text-xs px-2.5 py-2 rounded-lg border border-obs-border focus:outline-none focus:border-obs-accent placeholder-gray-600" />
+              <button onclick="startCustomShift()" class="text-xs px-3 py-2 rounded-lg bg-obs-accent text-black font-semibold hover:bg-cyan-400 transition-colors">▶ Start Shift</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ═══ DEPARTMENT PULSE ═══ -->
+      <section class="glass rounded-2xl p-5">
+        <div class="flex items-center justify-between mb-3">
+          <p class="text-[10px] font-semibold uppercase tracking-widest text-gray-500 flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-obs-purple"></span> DEPARTMENT PULSE
+          </p>
+          <button id="filter-all" class="filter-chip text-[10px] px-2.5 py-1 rounded-full bg-obs-accent/20 text-obs-accent border border-obs-accent/30 active" onclick="setDeptFilter(null)">All</button>
+        </div>
+        <div id="dept-pulse" class="flex gap-2 overflow-x-auto scroll-x pb-1">
+          <!-- JS populates -->
+        </div>
+      </section>
+
+      <!-- ═══ MAIN CONTENT ═══ -->
+      <section class="grid grid-cols-1 lg:grid-cols-5 gap-4">
+
+        <!-- Timeline -->
+        <div class="lg:col-span-3 glass rounded-2xl p-5">
+          <div class="flex items-center justify-between mb-3">
+            <p class="text-[10px] font-semibold uppercase tracking-widest text-gray-500 flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-obs-amber"></span> ⏳ TODAY'S SHIFTS <span id="tl-count" class="text-gray-600 font-normal">(0)</span>
+            </p>
+            <span id="tl-filter-label" class="text-[10px] text-obs-accent hidden"></span>
+          </div>
+
+          <!-- Gantt -->
+          <div id="gantt-container" class="mb-3">
+            <div id="gantt-header" class="flex mb-1 rounded-lg overflow-hidden bg-obs-bg/50">
+              <!-- time labels by JS -->
+            </div>
+            <div id="gantt-body" class="space-y-0.5 min-h-[60px]">
+              <div class="text-center py-6 text-gray-700 text-sm">
+                <div class="text-2xl mb-1">📅</div>
+                <p>No shifts yet today</p>
+                <p class="text-xs text-gray-700 mt-1">Start a shift to see it here</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shift list -->
+          <div id="shift-list" class="space-y-1 max-h-[240px] overflow-y-auto scroll-y">
+            <!-- JS populates -->
+          </div>
+        </div>
+
+        <!-- Feed -->
+        <div class="lg:col-span-2 glass rounded-2xl p-5 flex flex-col">
+          <div class="flex items-center justify-between mb-3 shrink-0">
+            <p class="text-[10px] font-semibold uppercase tracking-widest text-gray-500 flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-obs-accent"></span> 📡 LIVE FEED <span id="feed-count" class="text-gray-600 font-normal">(0)</span>
+            </p>
+          </div>
+          <div id="feed-container" class="flex-1 overflow-y-auto scroll-y space-y-0.5 min-h-[200px]">
+            <div class="flex items-center justify-center h-full text-gray-700 text-sm">
+              <div class="text-center"><div class="text-2xl mb-1">🛰️</div><p>Waiting for activity...</p></div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+  </div>
+
+  <script>
+  // ═══════════════════ CONFIG ═══════════════════
+
+  const QUICK_AGENTS = [
+    { agent:'Research-Agent',     task:'Market research & intelligence',        emoji:'🔬', dept:'Research & Intelligence' },
+    { agent:'Content-Agent',      task:'Content creation & writing',            emoji:'📝', dept:'Content & Creative' },
+    { agent:'Marketing-Agent',    task:'Campaign execution & publishing',       emoji:'📣', dept:'Marketing & Sales' },
+    { agent:'Sales-Agent',        task:'Revenue pipeline & affiliate mgmt',     emoji:'💰', dept:'Marketing & Sales' },
+    { agent:'Automation-Agent',   task:'Workflow automation & pipeline setup',  emoji:'⚙️', dept:'Operations & Automation' },
+    { agent:'Operations-Agent',   task:'Process management & routing',          emoji:'🔧', dept:'Operations & Automation' },
+    { agent:'Product-Agent',      task:'Product strategy & roadmap',            emoji:'🛠️', dept:'Product & Development' },
+    { agent:'Finance-Agent',      task:'Revenue & budget review',               emoji:'📊', dept:'Analytics & Finance' },
+  ];
+
+  const DEPT_CONFIG = {
+    'Executive':               { emoji:'🏛️', color:'slate',  bar:'bg-slate-400', text:'text-slate-300', bg:'bg-slate-500', border:'border-slate-500/40',  tag:'bg-slate-500/20 text-slate-300' },
+    'Research & Intelligence': { emoji:'🔬', color:'emerald', bar:'bg-emerald-400',text:'text-emerald-300',bg:'bg-emerald-500',border:'border-emerald-500/40',tag:'bg-emerald-500/20 text-emerald-300' },
+    'Content & Creative':      { emoji:'📝', color:'cyan',    bar:'bg-cyan-400',   text:'text-cyan-300',   bg:'bg-cyan-500',   border:'border-cyan-500/40',    tag:'bg-cyan-500/20 text-cyan-300' },
+    'Marketing & Sales':       { emoji:'📣', color:'violet',  bar:'bg-violet-400', text:'text-violet-300', bg:'bg-violet-500', border:'border-violet-500/40',  tag:'bg-violet-500/20 text-violet-300' },
+    'Customer & Community':    { emoji:'🤝', color:'pink',    bar:'bg-pink-400',   text:'text-pink-300',   bg:'bg-pink-500',   border:'border-pink-500/40',    tag:'bg-pink-500/20 text-pink-300' },
+    'Operations & Automation': { emoji:'⚙️', color:'amber',  bar:'bg-amber-400',  text:'text-amber-300',  bg:'bg-amber-500',  border:'border-amber-500/40',   tag:'bg-amber-500/20 text-amber-300' },
+    'Product & Development':   { emoji:'🛠️', color:'indigo', bar:'bg-indigo-400', text:'text-indigo-300', bg:'bg-indigo-500', border:'border-indigo-500/40',  tag:'bg-indigo-500/20 text-indigo-300' },
+    'Analytics & Finance':     { emoji:'📊', color:'teal',   bar:'bg-teal-400',   text:'text-teal-300',   bg:'bg-teal-500',   border:'border-teal-500/40',    tag:'bg-teal-500/20 text-teal-300' },
+    'Idea & Prospecting':      { emoji:'💡', color:'yellow', bar:'bg-yellow-400', text:'text-yellow-300', bg:'bg-yellow-500', border:'border-yellow-500/40',  tag:'bg-yellow-500/20 text-yellow-300' },
+    'Partnerships & HR':       { emoji:'🤝', color:'fuchsia',bar:'bg-fuchsia-400',text:'text-fuchsia-300',bg:'bg-fuchsia-500',border:'border-fuchsia-500/40',tag:'bg-fuchsia-500/20 text-fuchsia-300' },
+    'Education':               { emoji:'🎓', color:'sky',    bar:'bg-sky-400',    text:'text-sky-300',    bg:'bg-sky-500',    border:'border-sky-500/40',     tag:'bg-sky-500/20 text-sky-300' },
+  };
+
+  const GANTT_START = 6;   // 6 AM
+  const GANTT_END   = 22;  // 10 PM
+
+  // ═══════════════════ STATE ═══════════════════
+
+  const S = {
+    currentAgent: null,
+    shifts: [],
+    events: [],
+    departments: [],
+    filterDept: null,
+    timerInterval: null,
+    ws: null,
+    _reconn: null,
+  };
+
+  function dc(dept) { return DEPT_CONFIG[dept] || DEPT_CONFIG['Operations & Automation']; }
+
+  function agentEmoji(name) {
+    const q = QUICK_AGENTS.find(a => a.agent === name);
+    if (q) return q.emoji;
+    if (name.includes('Research')) return '🔬'; if (name.includes('Content')) return '📝';
+    if (name.includes('Market')) return '📣'; if (name.includes('Sales')) return '💰';
+    if (name.includes('Automation')) return '⚙️'; if (name.includes('Operations')) return '🔧';
+    if (name.includes('Product')) return '🛠️'; if (name.includes('Finance')) return '📊';
+    if (name.includes('Support')) return '🎧'; if (name.includes('Dev')) return '💻';
+    return '🤖';
+  }
+
+  function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+
+  function fd(ms) {
+    if (!ms || ms < 0) return '—';
+    const t = Math.floor(ms / 1000);
+    if (t < 60) return `${t}s`;
+    const m = Math.floor(t / 60), s = t % 60;
+    if (m < 60) return `${m}m ${s}s`;
+    return `${Math.floor(m/60)}h ${m%60}m`;
+  }
+
+  function ft(ts) {
+    if (!ts) return '—';
+    return new Date(ts).toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
+  }
+
+  // ═══════════════════ WS ═══════════════════
+
+  function connectWS() {
+    const p = location.protocol === 'https:' ? 'wss:' : 'ws:';
+    setStatus('connecting', 'text-obs-amber');
+    S.ws = new WebSocket(`${p}//${location.host}`);
+    S.ws.onopen = () => setStatus('connected', 'text-obs-green');
+    S.ws.onmessage = e => { try { handleMsg(JSON.parse(e.data)); } catch(_) {} };
+    S.ws.onclose = () => {
+      setStatus('disconnected', 'text-obs-red');
+      document.getElementById('live-badge').innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-obs-red pulse"></span> OFF';
+      if (!S._reconn) S._reconn = setTimeout(connectWS, 3000);
+    };
+    S.ws.onerror = () => S.ws.close();
+  }
+
+  function setStatus(t, c) { const e = document.getElementById('ws-status'); if (e) { e.textContent = t; e.className = c; } }
+
+  // ═══════════════════ HANDLE MSG ═══════════════════
+
+  function handleMsg(msg) {
+    switch (msg.type) {
+      case 'INIT':
+        if (msg.data.currentAgent) { S.currentAgent = msg.data.currentAgent; renderDuty(); }
+        if (msg.data.agentHistory) { S.shifts = msg.data.agentHistory; renderAll(); }
+        fetchHist();
+        break;
+      case 'AGENT_SHIFT':
+        S.currentAgent = msg.data;
+        renderDuty();
+        renderDeptPulse();
+        break;
+      case 'AGENT_HISTORY':
+        if (msg.data.history) { S.shifts = msg.data.history; renderAll(); }
+        break;
+      case 'ACTIVITY': addEvent(msg.data); break;
+    }
+  }
+
+  async function fetchHist() {
+    try {
+      const r = await fetch('/api/history/recent');
+      if (!r.ok) return;
+      const d = await r.json();
+      if (d.entries) {
+        for (const e of d.entries.reverse()) {
+          S.events.push({...e, ts: e.timestamp||Date.now(), display:(e.display||'').substring(0,300), isHistorical:true});
+        }
+        S.events = S.events.slice(-200);
+        renderFeed();
+        document.getElementById('feed-count').textContent = `(${S.events.length})`;
+      }
+    } catch(_) {}
+    loadDepts();
+  }
+
+  async function loadDepts() {
+    try {
+      const r = await fetch('/api/agent/departments');
+      if (!r.ok) return;
+      const d = await r.json();
+      S.departments = d.departments || [];
+      renderDeptPulse();
+      populateCustom();
+    } catch(_) {}
+  }
+
+  function addEvent(data) {
+    if (!data || !data.display) return;
+    S.events.unshift({...data, ts: Date.now()});
+    if (S.events.length > 200) S.events.pop();
+    renderFeedItem(data);
+    document.getElementById('feed-count').textContent = `(${S.events.length})`;
+  }
+
+  // ═══════════════════ RENDER: Duty ═══════════════════
+
+  function renderDuty() {
+    const a = S.currentAgent;
+    const idle = document.getElementById('duty-idle');
+    const act = document.getElementById('duty-active');
+    const ha = document.getElementById('header-agent');
+
+    if (!a || !a.agent || a.status === 'idle') {
+      idle.classList.remove('hidden'); act.classList.add('hidden');
+      if (S.timerInterval) { clearInterval(S.timerInterval); S.timerInterval = null; }
+      ha.textContent = 'none'; ha.className = 'text-xs font-medium text-gray-500';
+      return;
+    }
+    idle.classList.add('hidden'); act.classList.remove('hidden');
+    document.getElementById('duty-name').textContent = a.agent;
+    document.getElementById('duty-dept-badge').textContent = a.department || 'General';
+    document.getElementById('duty-task').textContent = a.task || 'No task';
+    document.getElementById('duty-shift-num').textContent = `Shift #${a.totalShiftsToday || 1}`;
+    if (a.startedAtISO) document.getElementById('duty-started').textContent = `Started ${ft(a.startedAtISO)}`;
+    ha.textContent = a.agent; ha.className = 'text-xs font-medium text-obs-green';
+
+    if (S.timerInterval) clearInterval(S.timerInterval);
+    const startMs = a.startedAtISO ? new Date(a.startedAtISO).getTime() : (a.startedAt || Date.now());
+    function tick() {
+      const e = Math.floor((Date.now() - startMs) / 1000);
+      document.getElementById('duty-timer').textContent =
+        `${String(Math.floor(e/3600)).padStart(2,'0')}:${String(Math.floor((e%3600)/60)).padStart(2,'0')}:${String(e%60).padStart(2,'0')}`;
+    }
+    tick(); S.timerInterval = setInterval(tick, 1000);
+  }
+
+  // ═══════════════════ RENDER: Quick Start ═══════════════════
+
+  function renderQuickStart() {
+    const g = document.getElementById('quick-start-grid');
+    g.innerHTML = QUICK_AGENTS.map(q => {
+      const d = dc(q.dept);
+      return `<button onclick="startQuick('${q.agent}','${esc(q.task)}')" class="quick-btn rounded-xl border ${d.border} bg-obs-card/70 p-2.5 text-left flex flex-col items-center gap-0.5 hover:brightness-110">
+        <span class="text-lg">${q.emoji}</span>
+        <span class="text-[10px] font-semibold text-center leading-tight">${q.agent.replace('-Agent','')}</span>
+      </button>`;
+    }).join('');
+  }
+
+  function populateCustom() {
+    const sel = document.getElementById('custom-agent-sel');
+    if (!sel || !S.departments.length) return;
+    sel.innerHTML = '<option value="">Choose agent...</option>';
+    for (const dept of S.departments) {
+      if (!dept.agents) continue;
+      const g = document.createElement('optgroup');
+      g.label = dept.department;
+      for (const a of dept.agents) {
+        const o = document.createElement('option');
+        o.value = a.name; o.textContent = `${agentEmoji(a.name)} ${a.name}`;
+        g.appendChild(o);
+      }
+      sel.appendChild(g);
+    }
+  }
+
+  // ═══════════════════ RENDER: Dept Pulse ═══════════════════
+
+  function renderDeptPulse() {
+    const c = document.getElementById('dept-pulse');
+    if (!c) return;
+    if (!S.departments.length) { c.innerHTML = '<div class="text-xs text-gray-600 py-2">Loading...</div>'; return; }
+    c.innerHTML = S.departments.map(d => {
+      const cfg = dc(d.department);
+      const info = deptStats(d.department);
+      const active = info.active;
+      return `<div class="dept-card glass rounded-xl p-3 min-w-[130px] shrink-0 border ${active ? cfg.border : 'border-obs-border'} ${S.filterDept === d.department ? 'active ring-1 ring-obs-accent/50' : ''}" onclick="setDeptFilter('${d.department}')">
+        <div class="flex items-center gap-1.5 mb-1.5">
+          <span>${cfg.emoji}</span>
+          <span class="text-xs font-semibold truncate">${d.department.replace(/^[^\s]+\s/,'')}</span>
+          ${active ? '<span class="w-2 h-2 rounded-full bg-obs-green pulse"></span>' : ''}
+        </div>
+        <div class="text-lg font-bold tab-nums ${cfg.text}">${active ? '▶ NOW' : info.shifts > 0 ? info.shifts + ' shift' + (info.shifts>1?'s':'') : 'idle'}</div>
+        <div class="text-[10px] text-gray-600">${info.hours > 0 ? info.hours + 'h today' : '—'}</div>
+      </div>`;
+    }).join('');
+  }
+
+  function deptStats(dept) {
+    const s = S.shifts.filter(sh => sh.department === dept);
+    const active = s.some(sh => sh.agent === (S.currentAgent?.agent) && !sh.endedAt && !sh.endedAtISO);
+    const ms = s.reduce((sum, sh) => sum + (sh.duration || 0), 0);
+    return { shifts: s.length, hours: Math.round(ms / 3600000 * 10) / 10, active };
+  }
+
+  function setDeptFilter(dept) {
+    S.filterDept = S.filterDept === dept ? null : dept;
+    document.querySelectorAll('#dept-pulse .dept-card').forEach((el, i) => {
+      const d = S.departments[i];
+      if (d) el.classList.toggle('active', S.filterDept === d.department);
+    });
+    document.getElementById('filter-all').classList.toggle('active', !S.filterDept);
+    const lbl = document.getElementById('tl-filter-label');
+    if (S.filterDept) { lbl.textContent = `Filter: ${S.filterDept}`; lbl.classList.remove('hidden'); }
+    else { lbl.classList.add('hidden'); }
+    renderGantt(); renderShiftList();
+  }
+
+  // ═══════════════════ RENDER: Gantt + Shifts ═══════════════════
+
+  function renderAll() {
+    renderQuickStart();
+    renderDeptPulse();
+    renderGantt();
+    renderShiftList();
+    badge();
+  }
+
+  function badge() {
+    document.getElementById('shift-count-badge').textContent = `${S.shifts.length} shifts today`;
+    document.getElementById('tl-count').textContent = `(${S.shifts.length})`;
+  }
+
+  function renderGantt() {
+    const body = document.getElementById('gantt-body');
+    const head = document.getElementById('gantt-header');
+    if (!body) return;
+
+    const shifts = S.filterDept ? S.shifts.filter(s => s.department === S.filterDept) : S.shifts;
+    if (!shifts.length) {
+      body.innerHTML = '<div class="text-center py-6 text-gray-700 text-sm"><div class="text-2xl mb-1">📅</div><p>No shifts yet today</p><p class="text-xs text-gray-700 mt-1">Start a shift to see it here</p></div>';
+      head.innerHTML = ''; return;
+    }
+
+    const dayStart = new Date(); dayStart.setHours(GANTT_START,0,0,0);
+    const dayEnd   = new Date(); dayEnd.setHours(GANTT_END,0,0,0);
+    const span     = dayEnd.getTime() - dayStart.getTime();
+
+    const hrs = [];
+    for (let h = GANTT_START; h <= GANTT_END; h++) hrs.push(h);
+    head.innerHTML = hrs.map(h => {
+      const a = h < 12 ? 'AM' : 'PM'; const hh = (h > 12 ? h-12 : (h||12));
+      return `<div class="flex-1 text-[9px] text-gray-600 text-center py-1 border-r border-obs-border/50 last:border-0">${hh}${a}</div>`;
+    }).join('');
+
+    const sorted = [...shifts].sort((a,b) => (a.startedAt||0)-(b.startedAt||0));
+    body.innerHTML = sorted.map(s => {
+      const start = s.startedAtISO ? new Date(s.startedAtISO).getTime() : (s.startedAt||Date.now());
+      const end   = (s.endedAtISO ? new Date(s.endedAtISO).getTime() : (s.endedAt||Date.now()));
+      const active = !s.endedAt && !s.endedAtISO && s.agent === (S.currentAgent?.agent);
+      const cfg = dc(s.department||'');
+
+      const cs = Math.max(start, dayStart.getTime());
+      const ce = Math.min(end, dayEnd.getTime());
+      const left  = ((cs - dayStart.getTime()) / span) * 100;
+      const width = ((ce - cs) / span) * 100;
+
+      return `<div class="gantt-row flex items-center gap-2 py-1 px-1" onclick="showDetail('${s.shiftId||''}')">
+        <span class="text-[10px] w-16 shrink-0 truncate ${cfg.text} font-medium">${(s.agent||'?').replace('-Agent','')}</span>
+        <div class="flex-1 h-6 bg-obs-bg/60 rounded-md relative overflow-hidden">
+          <div class="gantt-bar ${cfg.bar} ${active?'pulse':''}" style="left:${Math.max(0,left)}%;width:${Math.max(0.5,width)}%">
+            <span class="text-[8px] text-white/80 px-1 leading-none block whitespace-nowrap overflow-hidden">${ft(start)}${active?'→now':''}</span>
+          </div>
+        </div>
+        <span class="text-[9px] text-gray-600 w-12 text-right shrink-0 tab-nums">${fd(end-start)}</span>
+      </div>`;
+    }).join('');
+  }
+
+  function showDetail(id) {
+    const s = S.shifts.find(sh => sh.shiftId === id);
+    if (!s) return;
+    const cfg = dc(s.department||'');
+    const start = s.startedAtISO ? new Date(s.startedAtISO).getTime() : (s.startedAt||0);
+    const end   = s.endedAtISO ? new Date(s.endedAtISO).getTime() : (s.endedAt||Date.now());
+    const active = !s.endedAt && !s.endedAtISO;
+    alert(`📋 ${s.agent}\n${s.department||''}\n${s.task||'No task'}\n\n⏰ ${new Date(start).toLocaleTimeString()} → ${active?'now':new Date(end).toLocaleTimeString()}\n⏱ ${fd(end-start)}`);
+  }
+
+  function renderShiftList() {
+    const c = document.getElementById('shift-list');
+    if (!c) return;
+    const shifts = S.filterDept ? S.shifts.filter(s => s.department === S.filterDept) : S.shifts;
+    if (!shifts.length) { c.innerHTML = ''; return; }
+    const sorted = [...shifts].sort((a,b) => (b.startedAt||0)-(a.startedAt||0));
+    c.innerHTML = sorted.map(s => {
+      const cfg = dc(s.department||'');
+      const start = s.startedAtISO ? new Date(s.startedAtISO).getTime() : (s.startedAt||0);
+      const end   = s.endedAtISO ? new Date(s.endedAtISO).getTime() : (s.endedAt||Date.now());
+      const active = !s.endedAt && !s.endedAtISO && s.agent === (S.currentAgent?.agent);
+      return `<div class="flex items-center gap-2 py-1.5 px-2 rounded-lg ${active ? 'bg-obs-green/5 border border-obs-green/20' : 'hover:bg-obs-card/50'} transition-colors cursor-pointer" onclick="showDetail('${s.shiftId||''}')">
+        ${active ? '<span class="w-2 h-2 rounded-full bg-obs-green pulse shrink-0"></span>' : '<span class="w-2 h-2 rounded-full bg-gray-600 shrink-0"></span>'}
+        <span class="text-xs font-medium ${cfg.text} w-28 shrink-0">${s.agent||'?'}</span>
+        <span class="text-[10px] text-gray-500 w-14 shrink-0 tab-nums">${ft(start)}</span>
+        <span class="text-[10px] text-gray-600 w-14 shrink-0 tab-nums">${fd(end-start)}</span>
+        <span class="text-[10px] text-gray-600 truncate flex-1">${s.task ? esc(s.task) : ''}</span>
+      </div>`;
+    }).join('');
+  }
+
+  // ═══════════════════ RENDER: Feed ═══════════════════
+
+  function renderFeed() {
+    const c = document.getElementById('feed-container');
+    if (!c) return;
+    if (!S.events.length) {
+      c.innerHTML = '<div class="flex items-center justify-center h-full text-gray-700 text-sm"><div class="text-center"><div class="text-2xl mb-1">🛰️</div><p>Waiting for activity...</p></div></div>';
+      return;
+    }
+    c.innerHTML = S.events.slice(0,60).map(a => feedHTML(a)).join('');
+  }
+
+  function renderFeedItem(data) {
+    const c = document.getElementById('feed-container');
+    if (!c) return;
+    const ph = c.querySelector('.flex.items-center.justify-center');
+    if (ph && S.events.length === 1) c.innerHTML = '';
+    c.insertAdjacentHTML('afterbegin', feedHTML(data));
+    while (c.children.length > 80) c.removeChild(c.lastChild);
+  }
+
+  function feedHTML(a) {
+    const t = a.type || 'prompt';
+    const icons = { bash:'🖥️', read:'📖', write:'✏️', api:'📡', prompt:'💬', git:'🔀', node:'📦', mcp:'🔌' };
+    const cols  = { bash:'text-obs-green', read:'text-obs-accent', write:'text-obs-amber', api:'text-obs-purple', prompt:'text-gray-400', git:'text-pink-400', node:'text-emerald-400', mcp:'text-obs-amber' };
+    const labs  = { bash:'Bash', read:'Read', write:'Write', api:'API', prompt:'Prompt', git:'Git', node:'Node', mcp:'MCP' };
+    return `<div class="feed-item rounded-lg px-2.5 py-1.5 flex items-start gap-2 ${a.isHistorical ? 'opacity-35' : 'slide-in'}">
+      <span class="text-xs mt-0.5 shrink-0 ${cols[t]||'text-gray-400'}">${icons[t]||'💬'}</span>
+      <div class="min-w-0 flex-1">
+        <div class="flex items-center gap-1.5">
+          <span class="text-[9px] font-mono text-gray-600 shrink-0">${a.time||''}</span>
+          <span class="text-[9px] font-medium ${a.agent&&a.agent!=='Claude'?'text-obs-accent':'text-gray-500'}">${a.agent||'Claude'}</span>
+          <span class="text-[7px] px-1 py-0.5 rounded-full bg-obs-border text-gray-600">${labs[t]||t}</span>
+        </div>
+        <p class="text-[10px] text-gray-300 mt-0.5 break-words line-clamp-1 font-mono">${esc(a.display.substring(0,160))}</p>
+      </div>
+    </div>`;
+  }
+
+  function clearFeed() {
+    S.events = [];
+    const c = document.getElementById('feed-container');
+    if (c) c.innerHTML = '<div class="flex items-center justify-center h-full text-gray-700 text-sm"><div class="text-center"><div class="text-2xl mb-1">🧹</div><p>Feed cleared</p></div></div>';
+    document.getElementById('feed-count').textContent = '(0)';
+  }
+
+  // ═══════════════════ ACTIONS ═══════════════════
+
+  async function startQuick(agent, task) {
+    try {
+      const r = await fetch('/api/agent/start', {
+        method:'POST', headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({ agent, task })
+      });
+      if (r.ok) refreshHist();
+    } catch(_) {}
+  }
+
+  async function startCustomShift() {
+    const agent = document.getElementById('custom-agent-sel').value;
+    const task  = document.getElementById('custom-task-input').value.trim();
+    if (!agent) return;
+    await startQuick(agent, task || 'Starting shift');
+    document.getElementById('custom-task-input').value = '';
+  }
+
+  async function stopShift() {
+    try { await fetch('/api/agent/stop', { method:'POST' }); refreshHist(); } catch(_) {}
+  }
+
+  async function refreshHist() {
+    try {
+      const r = await fetch('/api/agent/history');
+      if (r.ok) { const d = await r.json(); S.shifts = d.shifts || []; renderAll(); }
+    } catch(_) {}
+  }
+
+  // ═══════════════════ INIT ═══════════════════
+
+  document.addEventListener('DOMContentLoaded', () => {
+    renderQuickStart();
+    connectWS();
+  });
+  </script>
+</body>
+</html>

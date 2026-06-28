@@ -1,0 +1,440 @@
+{
+  "date": "2026-06-25",
+  "generated_at": "2026-06-26T01:57:35.351221+00:00",
+  "day": 1,
+  "score_summary": {
+    "total_scored": 31,
+    "mean_score": 47.0,
+    "median_score": 70.0,
+    "top_threshold": 80.0,
+    "bottom_threshold": 0.0
+  },
+  "ranked": [
+    {
+      "file": "pinterest/pinterest-trust-1.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 1
+    },
+    {
+      "file": "pinterest/pinterest-product-1.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 2
+    },
+    {
+      "file": "pinterest/pinterest-education-2.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 3
+    },
+    {
+      "file": "pinterest/pinterest-education-1.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 4
+    },
+    {
+      "file": "pinterest/pinterest-discovery-2.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 5
+    },
+    {
+      "file": "pinterest/pinterest-discovery-1.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 6
+    },
+    {
+      "file": "tiktok/tiktok-trust-1.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 7
+    },
+    {
+      "file": "tiktok/tiktok-product-1.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 8
+    },
+    {
+      "file": "tiktok/tiktok-education-2.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 9
+    },
+    {
+      "file": "tiktok/tiktok-education-1.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 10
+    },
+    {
+      "file": "tiktok/tiktok-discovery-2.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 11
+    },
+    {
+      "file": "tiktok/tiktok-discovery-1.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 12
+    },
+    {
+      "file": "platform:tiktok",
+      "platform": "tiktok",
+      "content_type": "aggregate",
+      "score": 70.0,
+      "status": "success",
+      "engagement_weight": 0.0,
+      "rank": 13
+    },
+    {
+      "file": "platform:pinterest",
+      "platform": "pinterest",
+      "content_type": "aggregate",
+      "score": 70.0,
+      "status": "success",
+      "engagement_weight": 0.0,
+      "rank": 14
+    },
+    {
+      "file": "platform:instagram",
+      "platform": "instagram",
+      "content_type": "aggregate",
+      "score": 70.0,
+      "status": "success",
+      "engagement_weight": 0.0,
+      "rank": 15
+    },
+    {
+      "file": "platform:system",
+      "platform": "system",
+      "content_type": "aggregate",
+      "score": 70.0,
+      "status": "success",
+      "engagement_weight": 0.0,
+      "rank": 16
+    },
+    {
+      "file": "content_type:discovery",
+      "platform": "all",
+      "content_type": "discovery",
+      "score": 36.9,
+      "status": "success",
+      "rank": 17
+    },
+    {
+      "file": "instagram/instagram-trust-1.md",
+      "platform": "instagram_stories",
+      "content_type": "unknown",
+      "score": 30.0,
+      "status": "failed",
+      "rank": 18
+    },
+    {
+      "file": "instagram/instagram-product-1.md",
+      "platform": "instagram_stories",
+      "content_type": "unknown",
+      "score": 30.0,
+      "status": "failed",
+      "rank": 19
+    },
+    {
+      "file": "instagram/instagram-education-2.md",
+      "platform": "instagram_stories",
+      "content_type": "unknown",
+      "score": 30.0,
+      "status": "failed",
+      "rank": 20
+    },
+    {
+      "file": "instagram/instagram-education-1.md",
+      "platform": "instagram_stories",
+      "content_type": "unknown",
+      "score": 30.0,
+      "status": "failed",
+      "rank": 21
+    },
+    {
+      "file": "instagram/instagram-discovery-2.md",
+      "platform": "instagram_stories",
+      "content_type": "unknown",
+      "score": 30.0,
+      "status": "failed",
+      "rank": 22
+    },
+    {
+      "file": "instagram/instagram-discovery-1.md",
+      "platform": "instagram_stories",
+      "content_type": "unknown",
+      "score": 30.0,
+      "status": "failed",
+      "rank": 23
+    },
+    {
+      "file": "platform:instagram_stories",
+      "platform": "instagram_stories",
+      "content_type": "aggregate",
+      "score": 0.0,
+      "status": "failed",
+      "engagement_weight": 0.0,
+      "rank": 24
+    },
+    {
+      "file": "platform:reddit",
+      "platform": "reddit",
+      "content_type": "aggregate",
+      "score": 0.0,
+      "status": "failed",
+      "engagement_weight": 0.0,
+      "rank": 25
+    },
+    {
+      "file": "platform:quora",
+      "platform": "quora",
+      "content_type": "aggregate",
+      "score": 0.0,
+      "status": "failed",
+      "engagement_weight": 0.0,
+      "rank": 26
+    },
+    {
+      "file": "platform:medium",
+      "platform": "medium",
+      "content_type": "aggregate",
+      "score": 0.0,
+      "status": "failed",
+      "engagement_weight": 0.0,
+      "rank": 27
+    },
+    {
+      "file": "platform:bluesky",
+      "platform": "bluesky",
+      "content_type": "aggregate",
+      "score": 0.0,
+      "status": "failed",
+      "engagement_weight": 0.0,
+      "rank": 28
+    },
+    {
+      "file": "content_type:education",
+      "platform": "all",
+      "content_type": "education",
+      "score": 0.0,
+      "status": "failed",
+      "rank": 29
+    },
+    {
+      "file": "content_type:product",
+      "platform": "all",
+      "content_type": "product",
+      "score": 0.0,
+      "status": "failed",
+      "rank": 30
+    },
+    {
+      "file": "content_type:trust",
+      "platform": "all",
+      "content_type": "trust",
+      "score": 0.0,
+      "status": "failed",
+      "rank": 31
+    }
+  ],
+  "top_performers": [
+    {
+      "file": "pinterest/pinterest-trust-1.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 1
+    },
+    {
+      "file": "pinterest/pinterest-product-1.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 2
+    },
+    {
+      "file": "pinterest/pinterest-education-2.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 3
+    },
+    {
+      "file": "pinterest/pinterest-education-1.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 4
+    },
+    {
+      "file": "pinterest/pinterest-discovery-2.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 5
+    },
+    {
+      "file": "pinterest/pinterest-discovery-1.md",
+      "platform": "pinterest",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 6
+    },
+    {
+      "file": "tiktok/tiktok-trust-1.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 7
+    },
+    {
+      "file": "tiktok/tiktok-product-1.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 8
+    },
+    {
+      "file": "tiktok/tiktok-education-2.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 9
+    },
+    {
+      "file": "tiktok/tiktok-education-1.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 10
+    },
+    {
+      "file": "tiktok/tiktok-discovery-2.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 11
+    },
+    {
+      "file": "tiktok/tiktok-discovery-1.md",
+      "platform": "tiktok",
+      "content_type": "unknown",
+      "score": 80.0,
+      "status": "success",
+      "rank": 12
+    }
+  ],
+  "underperformers": [
+    {
+      "file": "platform:instagram_stories",
+      "platform": "instagram_stories",
+      "content_type": "aggregate",
+      "score": 0.0,
+      "status": "failed",
+      "engagement_weight": 0.0,
+      "rank": 24
+    },
+    {
+      "file": "platform:reddit",
+      "platform": "reddit",
+      "content_type": "aggregate",
+      "score": 0.0,
+      "status": "failed",
+      "engagement_weight": 0.0,
+      "rank": 25
+    },
+    {
+      "file": "platform:quora",
+      "platform": "quora",
+      "content_type": "aggregate",
+      "score": 0.0,
+      "status": "failed",
+      "engagement_weight": 0.0,
+      "rank": 26
+    },
+    {
+      "file": "platform:medium",
+      "platform": "medium",
+      "content_type": "aggregate",
+      "score": 0.0,
+      "status": "failed",
+      "engagement_weight": 0.0,
+      "rank": 27
+    },
+    {
+      "file": "platform:bluesky",
+      "platform": "bluesky",
+      "content_type": "aggregate",
+      "score": 0.0,
+      "status": "failed",
+      "engagement_weight": 0.0,
+      "rank": 28
+    },
+    {
+      "file": "content_type:education",
+      "platform": "all",
+      "content_type": "education",
+      "score": 0.0,
+      "status": "failed",
+      "rank": 29
+    },
+    {
+      "file": "content_type:product",
+      "platform": "all",
+      "content_type": "product",
+      "score": 0.0,
+      "status": "failed",
+      "rank": 30
+    },
+    {
+      "file": "content_type:trust",
+      "platform": "all",
+      "content_type": "trust",
+      "score": 0.0,
+      "status": "failed",
+      "rank": 31
+    }
+  ]
+}

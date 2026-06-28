@@ -1,0 +1,34 @@
+{
+  "agent": {
+    "name": "Remotion-Agent",
+    "version": "1.0.0",
+    "domain": "Programmatic video creation with Remotion",
+    "owner": "Operations"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["remotion"],
+    "system": ["node", "npm"]
+  },
+  "workflows": [
+    "Create video from template",
+    "Document query",
+    "Template design"
+  ],
+  "skills": ["remotion-video"],
+  "inputs": {
+    "primary": "Video request (type, duration, assets, text)",
+    "secondary": ["Content queue", "Template library"]
+  },
+  "outputs": {
+    "primary": "Rendered video files",
+    "formats": ["MP4", "TSX"]
+  }
+}

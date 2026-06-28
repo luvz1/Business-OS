@@ -1,89 +1,82 @@
-# Daily Research Insights — 2026-06-12
+# Daily Research Insights — 2026-06-27
 
 **Product:** The Calm Mind Blueprint ($19)
 **Audience:** Global - people with chronic anxiety, overthinking, sleep anxiety
 **Status:** Building content queue — nothing published yet
+**Evidence Store:** 57 observations | 11 competitors tracked
 
 ---
 
-## 1. Search Trends & SEO Opportunities
+## 1. Evidence Store Summary
 
-| Keyword | Intent | Est. Volume | Content Type | Opportunity |
+**Status:** [READY] observations
+**Offer Gate:** [INCOMPLETE]
+
+### Themes Covered (4)
+
+### Overthinking
+- 25 observations
+- Sample: "Overthinking feels like being trapped in an endless loop of analyzing questions, moments, or scenarios with no clear res"
+
+### Physical_Anxiety
+- 9 observations
+- Sample: "Restlessness, racing heart, chest tightness - the nervous system is still activated"
+
+### Sleep_Anxiety
+- 10 observations
+- Sample: "Your brain decides now is the time to replay that awkward conversation from three days ago"
+
+### Treatment_Gap
+- 13 observations
+- Sample: "Therapy costs 50-250 per session, making it inaccessible for many people who need anxiety help"
+
+
+### Competitors Tracked (11)
+- **The Anxiety & Phobia Workbook (Bourne)** — $21.69 paperback / $14.99 Kindle — The gold standard — most comprehensive, but intimidating size
+- **DBT Skills Workbook (McKay, Wood, Brantley)** — $15.00 — Best for emotional intensity, emergency skills + daily practice
+- **CBT Workbook for Anxiety (Knaus)** — $25.95 / $14.99 Kindle — Deep cognitive work for people who are ready to challenge their thinking
+- **Retrain Your Brain: CBT in 7 Weeks (Gillihan)** — $9.18 / $6.99 Kindle — The 'ruthlessly doable' entry point — lowest barrier to completion
+- **Anxiety Workbook: 7-Week Plan (Cuncic)** — $8.45 / $8.03 Kindle — Most beginner-friendly — encouraging, non-clinical tone
+- **DBT Skills Workbook for Anxiety (Chapman, Gratz, Tull)** — $26.95 / $14.99 Kindle — For when classic CBT doesn't work because emotions run too high
+- **CBT Workbook for Mental Health (Rego, Fader)** — $10.99 / $8.99 Kindle — Flexible rather than linear — ideal for monthly maintenance resets
+- **Beyond Overwhelm Workbook** — $39 — Highest-reviewed anxiety workbook on Gumroad (8 reviews, 5 stars)
+- **Therapy Workbook for Overthinkers** — Unknown — Direct competitor in the overthinking niche on Gumroad
+- **The Calm Blueprint: 7 Science-Backed Strategies** — Unknown — Competing product with nearly identical name on Gumroad
+- **The Calm Mind Blueprint (calmlifedigital)** — Unknown — Copycat product using same name 'The Calm Mind Blueprint'
+
+
+## 2. Observation Details
+
+| # | Source | Theme | Confidence | Date |
 |---|---|---|---|---|
-| "how to stop overthinking" | Informational | Very High | TikTok, Medium | High — evergreen |
-| "grounding techniques for anxiety" | Informational | High | Instagram Carousel, Pinterest | High — visual format |
-| "box breathing" | Informational | High | TikTok, Reel | High — easy to demo |
-| "progressive muscle relaxation" | Informational | Medium | Video, Article | Medium |
-| "anxiety journal prompts" | Informational | Medium | Pin, Carousel | High — save-worthy |
-| "nervous system regulation" | Informational | Growing | Article, Thread | High — trending topic |
-| "cbt for anxiety at home" | Informational | High | Medium, SEO | Medium — competitive |
-| "how to calm anxiety fast" | Commercial | Very High | Short Video | High — quick demo |
-| "what is grounding technique" | Informational | High | Carousel, Pin | High — search intent match |
+| 38 | google_search | physical_anxiety | MEDIUM | ? |
+| 39 | google_search | sleep_anxiety | MEDIUM | ? |
+| 40 | google_search | sleep_anxiety | MEDIUM | ? |
+| 41 | google_search | treatment_gap | MEDIUM | ? |
+| 42 | google_search | overthinking | MEDIUM | ? |
+| 43 | google_search | overthinking | MEDIUM | ? |
+| 44 | google_search | overthinking | HIGH | ? |
+| 45 | google_search | overthinking | HIGH | ? |
+| 46 | google_search | overthinking | HIGH | ? |
+| 47 | google_search | overthinking | MEDIUM | ? |
+| 48 | google_search | physical_anxiety | MEDIUM | ? |
+| 49 | google_search | overthinking | MEDIUM | ? |
+| 50 | google_search | overthinking | MEDIUM | ? |
+| 51 | google_search | treatment_gap | MEDIUM | ? |
+| 52 | google_search | treatment_gap | HIGH | ? |
+| 53 | google_search | treatment_gap | MEDIUM | ? |
+| 54 | google_search | physical_anxiety | MEDIUM | ? |
+| 55 | google_search | overthinking | MEDIUM | ? |
+| 56 | google_search | overthinking | MEDIUM | ? |
+| 57 | google_search | sleep_anxiety | MEDIUM | ? |
 
-## 2. Platform Observations
+## 3. Next Actions
 
-### Reddit (r/Anxiety — 500k+)
-- Top posts this week: health anxiety spirals, sleep anxiety, "am I the only one"
-- Engagement pattern: validation-seeking posts get 2-3x more comments than advice posts
-- Comment strategy: share technique freely, never pitch, be one of them
-
-### TikTok (#anxiety — 8B+ views)
-- Trending format: "Therapist here" reaction videos to anxiety memes
-- Up-and-coming: nervous system education (vagus nerve, polyvagal theory)
-- Best hook style: relatable pain point -> quick technique demo -> open loop
-
-### Instagram
-- Carousels with 5-7 slides outperform single-image posts 3:1 for educational content
-- Save rate is the key metric (more important than likes)
-- Best-performing anxiety content uses calm color palette, clean typography
-
-### Pinterest
-- Longest content half-life (months to years)
-- Keyword-rich titles outperform clever ones 4:1
-- "Anxiety relief techniques" board covers are growing
-
-### Quora
-- Answer freshness matters: recent answers rank higher
-- Direct, practical answers outperform theoretical ones
-- Top anxiety questions have 50k-500k views each
-
-## 3. Topic Opportunities (Content Gaps)
-
-| Gap | Platform | Why It Works |
-|---|---|---|
-| Quick technique demos (<30s) | TikTok, Reels | Low attention, high shareability |
-| "Why it works" science explanations | Medium, Threads | Authority building, SEO |
-| Technique comparison (which one for which moment) | Carousel, Pin | Save-worthy reference |
-| Bedtime anxiety protocol | TikTok, Pin | High search volume, specific |
-| "What to do when you can't stop crying" | TikTok, Reddit | High empathy, high engagement |
-
-## 4. Hook Ideas (Fresh Angles)
-
-- Your brain at 3am has a name
-- The 30-second reset your nervous system needs
-- Stop scrolling. Try this instead.
-- Overthinking isn't a personality trait
-- Your thoughts are not facts
-- The technique therapists use on themselves
-
-- *Rotate hooks weekly to avoid fatigue*
-
-## 5. Evidence Level Guidance
-
-| Level | Meaning | Use When |
-|---|---|---|
-| HIGH | Multiple clinical studies support | Core techniques (breathing, CBT, exposure) |
-| MODERATE | Some evidence, emerging research | Lifestyle, emotional processing |
-| EXPLORATORY | Anecdotal, low research base | Novel combinations, self-experiment |
-
-## 6. Content Planning Notes
-
-- Focus this session on techniques with **high** evidence
-- Lead with grounding and breathing — highest search demand.
-- Pinterest pins need keyword-first titles
-- Reddit posts work best as "I tried X" personal narrative
-- Never fabricate authority — use evidence language carefully
+1. Minimum observations met — proceed to offer generation
+2. Run: python Scripts/offer.py to generate offer
+3. Continue building content queue with verified insights
 
 ---
 
-*Generated by Business-OS Research Engine — 2026-06-12*
+*Generated by Business-OS Research Engine — 2026-06-27*
+*All data from evidence store. No fabricated metrics.*

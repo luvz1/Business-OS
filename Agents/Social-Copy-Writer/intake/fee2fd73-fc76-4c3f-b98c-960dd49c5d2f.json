@@ -1,0 +1,31 @@
+{
+  "brief_id": "fee2fd73-fc76-4c3f-b98c-960dd49c5d2f",
+  "source_pde": "engine.py-day-1",
+  "platform": "reddit",
+  "format": "reddit_post",
+  "content_type": "discovery",
+  "cta": "Drop a \ud83e\uddd8 if this resonates with you",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "educational, inspirational",
+  "brand_voice": "professional, approachable",
+  "core_angle": "Introduce People managing anxiety looking for practical, science-backed relief techniques to [TOPIC] through a fresh, curiosity-driven lens that makes them want to learn more. Leverage trending angle: Nervous System Regulation for anxiety relief \u2014 growing interest in nervous system regulation and somatic practices",
+  "key_points": [
+    "Nervous System Regulation is one of the most effective tools for calming an overactive nervous system",
+    "Most people overcomplicate Nervous System Regulation \u2014 the real power is in consistency, not intensity",
+    "Research shows Nervous System Regulation activates the parasympathetic nervous system within 2-5 minutes",
+    "Nervous System Regulation works best when integrated into a complete anxiety management system",
+    "The surprising stat or hook that grabs attention",
+    "Why this matters now (timeliness)",
+    "The core insight or revelation"
+  ],
+  "hook_direction": "curiosity",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 40000,
+    "media_type": "image"
+  },
+  "cta_text": "Drop a \ud83e\uddd8 if this resonates with you",
+  "status": "draft",
+  "created_at": "2026-06-27T08:08:24.721954+00:00"
+}

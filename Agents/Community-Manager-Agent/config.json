@@ -1,0 +1,41 @@
+{
+  "agent": {
+    "name": "Community-Manager-Agent",
+    "version": "1.0.0",
+    "domain": "Community management — Facebook Groups, Discord, Telegram, audience engagement, community growth, conversation monitoring",
+    "owner": "User"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily community engagement",
+    "New member onboarding",
+    "Weekly event planning",
+    "Feedback collection"
+  ],
+  "skills": [
+    "Community management",
+    "Audience engagement",
+    "Conversation monitoring",
+    "Community growth",
+    "Event planning"
+  ],
+  "inputs": {
+    "primary": "Community activity data, member feedback",
+    "secondary": ["CSO-Agent trend insights", "Content-Agent content assets"]
+  },
+  "outputs": {
+    "primary": "Community growth reports, member insights, engagement metrics",
+    "formats": ["markdown", "report", "log"]
+  }
+}

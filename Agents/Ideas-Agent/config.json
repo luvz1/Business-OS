@@ -1,0 +1,36 @@
+{
+  "agent": {
+    "name": "Ideas-Agent",
+    "version": "1.0.0",
+    "domain": "Content Ideation",
+    "owner": "Content Department",
+    "department": "Content"
+  },
+  "runtime": {
+    "framework": "claude-code",
+    "entry_point": null,
+    "env": {}
+  },
+  "dependencies": {
+    "python_packages": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "daily-ideation-sprint",
+    "trend-scan",
+    "idea-validation",
+    "idea-bank-refresh"
+  ],
+  "skills": [],
+  "inputs": [
+    "Research briefs",
+    "Trend reports",
+    "Competitor intelligence"
+  ],
+  "outputs": [
+    "Validated content ideas",
+    "Concept briefs",
+    "Idea bank updates"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "agent": {
+    "name": "Dev-Agent",
+    "version": "1.0.0",
+    "domain": "Full-stack development — website development, API integrations, payment systems, Claude Code automation, bug fixing, infrastructure",
+    "owner": "User",
+    "department": "Executive & Engineering"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily system health check",
+    "Bug triage and resolution",
+    "API integration lifecycle",
+    "Deployment pipeline"
+  ],
+  "skills": [
+    "Website development and optimization",
+    "API integration and management",
+    "Payment system implementation",
+    "Claude Code automation",
+    "Bug diagnosis and resolution",
+    "System uptime monitoring",
+    "Deployment management"
+  ],
+  "inputs": {
+    "primary": "Bug reports, feature requests, integration requirements, deployment requests",
+    "secondary": ["System health data", "Error logs", "API documentation"]
+  },
+  "outputs": {
+    "primary": "Working systems, bug fixes, API integrations, deployment changelogs, uptime reports",
+    "formats": ["report", "changelog", "script", "documentation"]
+  }
+}

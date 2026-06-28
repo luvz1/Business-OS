@@ -1,0 +1,411 @@
+{
+  "day": 7,
+  "date": "2026-06-19",
+  "items": {
+    "tiktok/tiktok-tech-1.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Digital Boundaries"
+    },
+    "tiktok/tiktok-tech-2.md": {
+      "goal": "reach",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Digital Boundaries"
+    },
+    "tiktok/tiktok-tech-3.md": {
+      "goal": "build_trust",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Digital Boundaries"
+    },
+    "instagram/reel-tech.md": {
+      "goal": "reach",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Digital Boundaries"
+    },
+    "instagram/carousel-tech.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Digital Boundaries"
+    },
+    "instagram/stories-tech.md": {
+      "goal": "build_trust",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Digital Boundaries"
+    },
+    "pinterest/pins-tech.json": {
+      "goal": "reach",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Digital Boundaries"
+    },
+    "reddit/post-tech-1.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Digital Boundaries"
+    },
+    "reddit/post-tech-2.md": {
+      "goal": "convert",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "Digital Boundaries"
+    },
+    "reddit/comments-tech.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Digital Boundaries"
+    },
+    "quora/answer-tech-1.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Digital Boundaries"
+    },
+    "quora/answer-tech-2.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Digital Boundaries"
+    },
+    "quora/answer-tech-3.md": {
+      "goal": "reach",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Digital Boundaries"
+    },
+    "medium/article-tech.md": {
+      "goal": "educate",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Digital Boundaries"
+    },
+    "bluesky/posts-tech.json": {
+      "goal": "reach",
+      "pain": "Daily habits keep my nervous system on edge",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Digital Boundaries"
+    },
+    "tiktok/tiktok-connection-1.md": {
+      "goal": "educate",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Building Your Support System"
+    },
+    "tiktok/tiktok-connection-2.md": {
+      "goal": "build_trust",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Building Your Support System"
+    },
+    "tiktok/tiktok-connection-3.md": {
+      "goal": "educate",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Building Your Support System"
+    },
+    "instagram/reel-connection.md": {
+      "goal": "reach",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Building Your Support System"
+    },
+    "instagram/carousel-connection.md": {
+      "goal": "educate",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Building Your Support System"
+    },
+    "instagram/stories-connection.md": {
+      "goal": "build_trust",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Building Your Support System"
+    },
+    "pinterest/pins-connection.json": {
+      "goal": "reach",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Building Your Support System"
+    },
+    "reddit/post-connection-1.md": {
+      "goal": "reach",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Building Your Support System"
+    },
+    "reddit/post-connection-2.md": {
+      "goal": "convert",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "Building Your Support System"
+    },
+    "reddit/comments-connection.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Building Your Support System"
+    },
+    "quora/answer-connection-1.md": {
+      "goal": "educate",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Building Your Support System"
+    },
+    "quora/answer-connection-2.md": {
+      "goal": "educate",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Building Your Support System"
+    },
+    "quora/answer-connection-3.md": {
+      "goal": "educate",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Building Your Support System"
+    },
+    "medium/article-connection.md": {
+      "goal": "build_trust",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Building Your Support System"
+    },
+    "bluesky/posts-connection.json": {
+      "goal": "reach",
+      "pain": "I feel alone in this and don't know who to turn to",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Building Your Support System"
+    },
+    "tiktok/tiktok-long-term-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "tiktok/tiktok-long-term-2.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "tiktok/tiktok-long-term-3.md": {
+      "goal": "build_trust",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "instagram/reel-long-term.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "instagram/carousel-long-term.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "instagram/stories-long-term.md": {
+      "goal": "build_trust",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "pinterest/pins-long-term.json": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "reddit/post-long-term-1.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "reddit/post-long-term-2.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "reddit/comments-long-term.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "quora/answer-long-term-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "quora/answer-long-term-2.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "quora/answer-long-term-3.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "medium/article-long-term.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    },
+    "bluesky/posts-long-term.json": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Relapse Prevention and the Anxiety-Free Identity"
+    }
+  }
+}

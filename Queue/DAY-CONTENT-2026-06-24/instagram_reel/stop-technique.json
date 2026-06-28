@@ -1,0 +1,70 @@
+{
+  "title": "Regain Control with the STOP Technique",
+  "caption": "Feeling overwhelmed? Discover a simple technique to regain control. \ud83c\udf3f Link in bio \u2014 Get The Calm Mind Blueprint! #CalmMind #AnxietyRelief #MentalHealth",
+  "utm": "utm_source=instagram&utm_medium=social",
+  "hook": "Feeling overwhelmed? Discover a simple technique to regain control.",
+  "cta": {
+    "text": "Link in bio \u2014 Get The Calm Mind Blueprint",
+    "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+    "utm": {
+      "source": "instagram",
+      "medium": "social",
+      "campaign": "calm-mind-blueprint",
+      "content": "instagram-reel-stop-technique"
+    }
+  },
+  "body": {
+    "text_overlays": [
+      {
+        "time_range": "0-5s",
+        "text": "Feeling overwhelmed? Discover the STOP Technique!"
+      },
+      {
+        "time_range": "5-45s",
+        "text": "S: Stop and take a deep breath.\nT: Observe thoughts without judgment.\nO: Identify what's causing anxiety.\nP: Proceed with a plan."
+      },
+      {
+        "time_range": "45-60s",
+        "text": "Interrupt anxiety spirals and regain your peace!"
+      }
+    ]
+  },
+  "hashtags": [
+    "CalmMind",
+    "AnxietyRelief",
+    "MentalHealth",
+    "Mindfulness",
+    "SelfCare"
+  ],
+  "assets": {
+    "video": {
+      "format": "vertical",
+      "dimensions": {
+        "width": 1080,
+        "height": 1920
+      },
+      "scene": "full technique demonstration"
+    }
+  },
+  "publishing_interface": "mcp",
+  "platform_specific": {
+    "post_type": "REEL",
+    "account_id": null
+  },
+  "platform": "instagram_reel",
+  "content_idea": "The STOP Technique for interrupting anxiety spirals",
+  "technique": "stop-technique",
+  "derived_from": "2026-06-24T16:37:31.372625+00:00",
+  "content": {
+    "cta": {
+      "text": "Get The Calm Mind Blueprint",
+      "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+      "utm": {
+        "source": "instagram_reel",
+        "medium": "social",
+        "campaign": "calm-mind-blueprint",
+        "content": "instagram_reel-stop-technique"
+      }
+    }
+  }
+}

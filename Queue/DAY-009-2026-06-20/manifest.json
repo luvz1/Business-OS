@@ -1,0 +1,260 @@
+{
+  "day": 9,
+  "date": "2026-06-20",
+  "topic": "Relapse Prevention",
+  "total_items": 38,
+  "steps_covered": [
+    "Relapse Prevention"
+  ],
+  "category_split": {
+    "education": 13,
+    "discovery": 13,
+    "trust": 7,
+    "product": 5
+  },
+  "platforms": {
+    "bluesky": [
+      {
+        "file": "bluesky/bluesky-education-1.md",
+        "category": "education",
+        "hook": "Quick thread on relapse prevention and why it matters for anxiety...",
+        "media": "text or image"
+      },
+      {
+        "file": "bluesky/bluesky-education-2.md",
+        "category": "education",
+        "hook": "Quick thread on relapse prevention and why it matters for anxiety... (Part 2)",
+        "media": "text or image"
+      },
+      {
+        "file": "bluesky/bluesky-discovery-1.md",
+        "category": "discovery",
+        "hook": "Hot take: relapse prevention is underrated as an anxiety tool",
+        "media": "text or image"
+      },
+      {
+        "file": "bluesky/bluesky-discovery-2.md",
+        "category": "discovery",
+        "hook": "Hot take: relapse prevention is underrated as an anxiety tool (Part 2)",
+        "media": "text or image"
+      },
+      {
+        "file": "bluesky/bluesky-trust-1.md",
+        "category": "trust",
+        "hook": "Real talk about relapse prevention \u2014 it's okay if it feels hard",
+        "media": "text or image"
+      },
+      {
+        "file": "bluesky/bluesky-product-1.md",
+        "category": "product",
+        "hook": "The Calm Mind Blueprint covers relapse prevention in depth",
+        "media": "text or image"
+      }
+    ],
+    "instagram": [
+      {
+        "file": "instagram/instagram-education-1.md",
+        "category": "education",
+        "hook": "\ud83e\udde0 relapse prevention explained simply  \ud83e\uddf5 swipe through \u2192",
+        "media": "image (1080x1080) or carousel"
+      },
+      {
+        "file": "instagram/instagram-education-2.md",
+        "category": "education",
+        "hook": "\ud83e\udde0 relapse prevention explained simply  \ud83e\uddf5 swipe through \u2192 (Part 2)",
+        "media": "image (1080x1080) or carousel"
+      },
+      {
+        "file": "instagram/instagram-discovery-1.md",
+        "category": "discovery",
+        "hook": "Did you know this about relapse prevention? \ud83e\udd14",
+        "media": "image (1080x1080) or carousel"
+      },
+      {
+        "file": "instagram/instagram-discovery-2.md",
+        "category": "discovery",
+        "hook": "Did you know this about relapse prevention? \ud83e\udd14 (Part 2)",
+        "media": "image (1080x1080) or carousel"
+      },
+      {
+        "file": "instagram/instagram-trust-1.md",
+        "category": "trust",
+        "hook": "Your reminder that relapse prevention is a practice, not a destination \ud83d\udc9b",
+        "media": "image (1080x1080) or carousel"
+      },
+      {
+        "file": "instagram/instagram-product-1.md",
+        "category": "product",
+        "hook": "Want to master relapse prevention? The Calm Mind Blueprint has your back",
+        "media": "image (1080x1080) or carousel"
+      }
+    ],
+    "medium": [
+      {
+        "file": "medium/medium-education-1.md",
+        "category": "education",
+        "hook": "The Complete Guide to Relapse Prevention for Anxiety Relief",
+        "media": "text article"
+      },
+      {
+        "file": "medium/medium-discovery-1.md",
+        "category": "discovery",
+        "hook": "I Practiced Relapse Prevention Every Day for a Month \u2014 Here's What Changed",
+        "media": "text article"
+      },
+      {
+        "file": "medium/medium-trust-1.md",
+        "category": "trust",
+        "hook": "Why Relapse Prevention Is Harder Than It Looks (And Why That's OK)",
+        "media": "text article"
+      }
+    ],
+    "pinterest": [
+      {
+        "file": "pinterest/pinterest-education-1.md",
+        "category": "education",
+        "hook": "How to Practice Relapse Prevention: A Step-by-Step Guide",
+        "media": "vertical image (1000x1500)"
+      },
+      {
+        "file": "pinterest/pinterest-education-2.md",
+        "category": "education",
+        "hook": "How to Practice Relapse Prevention: A Step-by-Step Guide (Part 2)",
+        "media": "vertical image (1000x1500)"
+      },
+      {
+        "file": "pinterest/pinterest-discovery-1.md",
+        "category": "discovery",
+        "hook": "Why relapse prevention Is the Missing Piece in Your Anxiety Toolkit",
+        "media": "vertical image (1000x1500)"
+      },
+      {
+        "file": "pinterest/pinterest-discovery-2.md",
+        "category": "discovery",
+        "hook": "Why relapse prevention Is the Missing Piece in Your Anxiety Toolkit (Part 2)",
+        "media": "vertical image (1000x1500)"
+      },
+      {
+        "file": "pinterest/pinterest-trust-1.md",
+        "category": "trust",
+        "hook": "What Nobody Tells You About relapse prevention",
+        "media": "vertical image (1000x1500)"
+      },
+      {
+        "file": "pinterest/pinterest-product-1.md",
+        "category": "product",
+        "hook": "The Calm Mind Blueprint: Master relapse prevention in 21 Days",
+        "media": "vertical image (1000x1500)"
+      }
+    ],
+    "quora": [
+      {
+        "file": "quora/quora-education-1.md",
+        "category": "education",
+        "hook": "What is Relapse Prevention and how does it help with anxiety?",
+        "media": "text answer"
+      },
+      {
+        "file": "quora/quora-education-2.md",
+        "category": "education",
+        "hook": "What is Relapse Prevention and how does it help with anxiety? (Part 2)",
+        "media": "text answer"
+      },
+      {
+        "file": "quora/quora-discovery-1.md",
+        "category": "discovery",
+        "hook": "What happens when you practice relapse prevention consistently?",
+        "media": "text answer"
+      },
+      {
+        "file": "quora/quora-discovery-2.md",
+        "category": "discovery",
+        "hook": "What happens when you practice relapse prevention consistently? (Part 2)",
+        "media": "text answer"
+      },
+      {
+        "file": "quora/quora-trust-1.md",
+        "category": "trust",
+        "hook": "What's something about relapse prevention that isn't talked about enough?",
+        "media": "text answer"
+      }
+    ],
+    "reddit": [
+      {
+        "file": "reddit/reddit-education-1.md",
+        "category": "education",
+        "hook": "Relapse Prevention \u2014 what actually works according to research",
+        "media": "text post"
+      },
+      {
+        "file": "reddit/reddit-education-2.md",
+        "category": "education",
+        "hook": "Relapse Prevention \u2014 what actually works according to research (Part 2)",
+        "media": "text post"
+      },
+      {
+        "file": "reddit/reddit-discovery-1.md",
+        "category": "discovery",
+        "hook": "I started practicing relapse prevention and the results surprised me",
+        "media": "text post"
+      },
+      {
+        "file": "reddit/reddit-discovery-2.md",
+        "category": "discovery",
+        "hook": "I started practicing relapse prevention and the results surprised me (Part 2)",
+        "media": "text post"
+      },
+      {
+        "file": "reddit/reddit-trust-1.md",
+        "category": "trust",
+        "hook": "Can we talk about relapse prevention and how underrated it is?",
+        "media": "text post"
+      },
+      {
+        "file": "reddit/reddit-product-1.md",
+        "category": "product",
+        "hook": "I found a resource that finally made relapse prevention click for me",
+        "media": "text post"
+      }
+    ],
+    "tiktok": [
+      {
+        "file": "tiktok/tiktok-education-1.md",
+        "category": "education",
+        "hook": "The truth about relapse prevention most people don't know...",
+        "media": "video (15-60s)"
+      },
+      {
+        "file": "tiktok/tiktok-education-2.md",
+        "category": "education",
+        "hook": "The truth about relapse prevention most people don't know... (Part 2)",
+        "media": "video (15-60s)"
+      },
+      {
+        "file": "tiktok/tiktok-discovery-1.md",
+        "category": "discovery",
+        "hook": "I tried relapse prevention for 7 days and here's what happened",
+        "media": "video (15-60s)"
+      },
+      {
+        "file": "tiktok/tiktok-discovery-2.md",
+        "category": "discovery",
+        "hook": "I tried relapse prevention for 7 days and here's what happened (Part 2)",
+        "media": "video (15-60s)"
+      },
+      {
+        "file": "tiktok/tiktok-trust-1.md",
+        "category": "trust",
+        "hook": "Real talk: relapse prevention isn't easy, but here's what helped me",
+        "media": "video (15-60s)"
+      },
+      {
+        "file": "tiktok/tiktok-product-1.md",
+        "category": "product",
+        "hook": "This one technique from The Calm Mind Blueprint changed everything",
+        "media": "video (15-60s)"
+      }
+    ]
+  },
+  "generated_at": "2026-06-20T18:46:31Z"
+}

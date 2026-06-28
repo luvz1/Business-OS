@@ -1,0 +1,31 @@
+{
+  "brief_id": "2723946e-9eb4-4e91-910b-3ebe5858fabb",
+  "source_pde": "manual-test",
+  "platform": "reddit",
+  "format": "reddit_post",
+  "content_type": "education",
+  "cta": "What productivity system actually works for you? Share in the comments",
+  "target_audience": "Reddit users in productivity and self-improvement communities",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Authentic, conversational, peer-to-peer. No marketing speak, no hype.",
+  "core_angle": "Teach Reddit users in productivity and self-improvement communities a specific, actionable [TOPIC] skill or framework they can apply immediately. Leverage trending angle: Evidence-based productivity systems that survive real-world testing",
+  "key_points": [
+    "Reddit users value anecdotal evidence and personal experience over generic advice",
+    "Long-form text posts outperform link posts in r/productivity",
+    "The problem this solves",
+    "Step-by-step framework or process",
+    "Real-world example or case study",
+    "Common mistakes to avoid",
+    "Key takeaway and action items"
+  ],
+  "hook_direction": "story",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 40000,
+    "media_type": "text"
+  },
+  "cta_text": "What productivity system actually works for you? Share in the comments",
+  "status": "draft",
+  "created_at": "2026-06-27T06:48:23.442249+00:00"
+}

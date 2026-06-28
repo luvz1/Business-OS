@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "$id": "https://business-os.local/schemas/master_content.json",
+  "title": "MasterContent",
+  "description": "Canonical source-of-truth for one topic across all platforms. Produced by Content Agent, consumed by Media Agent and Publishing Agent.",
+  "type": "object",
+  "required": [
+    "topic", "core_message", "target_emotion", "content_type",
+    "metadata", "platform_content"
+  ],
+  "properties": {
+    "topic": {
+      "type": "string",
+      "description": "Content topic — the subject of this MasterContent"
+    },
+    "core_message": {
+      "type": "string",
+      "description": "Single sentence — the ONE thing to communicate"
+    },
+    "target_emotion": {
+      "type": "string",
+      "description": "Emotional target for this content (e.g., curiosity, hope, urgency, relief)"
+    },
+    "content_type": {
+      "type": "string",
+      "enum": ["educational", "inspirational", "entertaining", "promotional", "trust-building", "storytelling"]
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["goal", "pain", "desired_outcome", "objection", "category"],
+      "properties": {
+        "goal": { "type": "string" },
+        "pain": { "type": "string" },
+        "desired_outcome": { "type": "string" },
+        "objection": { "type": "string" },
+        "category": {
+          "type": "string",
+          "enum": ["education", "discovery", "trust", "product"]
+        }
+      }
+    },
+    "platform_content": {
+      "type": "object",
+      "description": "Platform-specific content — keyed by platform name (e.g., tiktok, instagram)",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["platform", "topic", "pieces"],
+        "properties": {
+          "platform": { "type": "string" },
+          "topic": { "type": "string" },
+          "pieces": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["hook", "body", "cta"],
+              "properties": {
+                "hook": { "type": "string" },
+                "body": { "type": "string" },
+                "cta": { "type": "string" },
+                "hashtags": {
+                  "type": "array",
+                  "items": { "type": "string" }
+                },
+                "media_prompt": { "type": "string" },
+                "notes": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "seo_title": { "type": "string" },
+    "seo_keywords": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "seo_description": { "type": "string" },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "generation_id": {
+      "type": "string",
+      "description": "Unique identifier for this generation run"
+    },
+    "model_used": {
+      "type": "string",
+      "description": "LLM model used for generation"
+    }
+  }
+}

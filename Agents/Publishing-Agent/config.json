@@ -1,0 +1,30 @@
+{
+  "agent": "Publishing-Agent",
+  "version": "1.0.0",
+  "description": "Platform-ready content publishing — dispatch, schedule, dedup, and monitor",
+  "pipeline_position": 4,
+  "publishers": {
+    "woopsocial": ["tiktok", "instagram", "pinterest"],
+    "browser": ["reddit", "bluesky", "quora"],
+    "not_implemented": ["medium", "youtube", "x_twitter"]
+  },
+  "cycles": {
+    "1": { "name": "Midday Visuals", "platforms": ["tiktok", "pinterest"] },
+    "2": { "name": "Afternoon Engagement", "platforms": ["instagram", "reddit"] },
+    "3": { "name": "Evening Discussion", "platforms": ["bluesky", "quora"] },
+    "4": { "name": "Night Long-Form", "platforms": ["reddit"] }
+  },
+  "retry": {
+    "max_retries": 3,
+    "backoff_base_seconds": 5,
+    "circuit_breaker": {
+      "failure_threshold": 5,
+      "reset_timeout_seconds": 300
+    }
+  },
+  "outputs": {
+    "publish_log": "state/publish-log.jsonl",
+    "publish_log_mirror": "Analytics/posting-logs/publish-log.jsonl",
+    "cycles_log": "state/cycles.jsonl"
+  }
+}

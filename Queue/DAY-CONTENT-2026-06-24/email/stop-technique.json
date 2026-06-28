@@ -1,0 +1,44 @@
+{
+  "email": {
+    "title": "Regain Control: The STOP Technique for Anxiety",
+    "caption": "Feeling overwhelmed? Discover a simple technique to regain control over anxiety.",
+    "hook": "Regain Control: The STOP Technique for Anxiety",
+    "cta": {
+      "text": "Get The Calm Mind Blueprint",
+      "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+      "utm": "utm_source=email&utm_medium=email&utm_campaign=calm-mind-blueprint&utm_content=email-nurture-stop-technique"
+    },
+    "body": "<p>Hi there,</p>\n<p>Do you often find yourself feeling overwhelmed by anxiety? It\u2019s a common struggle, but there\u2019s hope. Today, I want to share a simple yet effective technique that can help you regain control: The STOP Technique.</p>\n<p>Here\u2019s how it works:</p>\n<ol>\n<li><strong>S:</strong> Stop what you're doing and take a deep breath. This moment of pause is essential.</li>\n<li><strong>T:</strong> Take a moment to observe your thoughts without judgment. Acknowledge them as just thoughts.</li>\n<li><strong>O:</strong> Organize your thoughts by identifying what\u2019s causing your anxiety. This clarity can make a big difference.</li>\n<li><strong>P:</strong> Proceed with a plan to address your anxiety or redirect your focus. This gives you a sense of control.</li>\n</ol>\n<p>By using the STOP Technique, you can quickly interrupt anxious thoughts and regain your peace. Imagine feeling relief and control over your mind instead of being trapped in a spiral of anxiety.</p>\n<p>If you want to dive deeper and explore more strategies for managing anxiety, I encourage you to check out <a href=\"https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint\">The Calm Mind Blueprint</a> for a comprehensive guide.</p>\n<p>Wishing you calm and clarity,</p>\n<p>Your Calm Mind Team</p>\n<p><strong>P.S.</strong> Remember, you\u2019re not alone in this journey. With the right tools, you can find your way to a calmer mind.</p>",
+    "assets": {
+      "image": {
+        "url": "https://example.com/image.jpg",
+        "dimensions": {
+          "width": 600,
+          "height": 300
+        }
+      }
+    },
+    "publishing_interface": "mcp",
+    "platform_specific": {
+      "email_type": "nurture",
+      "sequence_position": 3,
+      "list_segment": "anxiety-relief"
+    }
+  },
+  "platform": "email",
+  "content_idea": "The STOP Technique for interrupting anxiety spirals",
+  "technique": "stop-technique",
+  "derived_from": "2026-06-24T16:37:31.372625+00:00",
+  "content": {
+    "cta": {
+      "text": "Get The Calm Mind Blueprint",
+      "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+      "utm": {
+        "source": "email",
+        "medium": "email",
+        "campaign": "calm-mind-blueprint",
+        "content": "email-stop-technique"
+      }
+    }
+  }
+}

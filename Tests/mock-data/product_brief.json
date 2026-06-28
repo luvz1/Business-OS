@@ -1,0 +1,21 @@
+{
+  "brief_id": "brief-001",
+  "product_name": "BrainForge AI",
+  "topic": "How to build a second brain with AI note-taking",
+  "product_description": "BrainForge AI is an AI-powered note-taking app that automatically categorizes, summarizes, and connects your notes using GPT-4 level intelligence. It works as an Obsidian plugin and standalone web app.",
+  "target_audience": "Knowledge workers, note-taking enthusiasts, productivity geeks",
+  "ideal_customer": "A 28-45 year old professional who takes notes regularly but struggles to find and connect them later",
+  "brand": {
+    "voice": "Smart, approachable, authoritative without being academic",
+    "forbidden_terms": ["revolutionary", "disruptive", "game-changer"],
+    "required_disclaimers": ["AI outputs may contain errors — always verify"],
+    "visual_brand_guidelines": "Clean, minimal design with purple (#7C3AED) as primary accent"
+  },
+  "content_goal": "education",
+  "target_platform": "reddit",
+  "unique_selling_points": [
+    "Automatically surfaces connections between seemingly unrelated notes",
+    "AI-powered weekly digests that summarize your learning",
+    "Works offline-first with end-to-end encryption"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "$id": "https://business-os.local/schemas/media_request.json",
+  "title": "MediaRequest",
+  "description": "A single media asset generation request. Produced by the Media Planner, consumed by the Generator.",
+  "type": "object",
+  "required": [
+    "request_id", "platform", "topic", "asset_type",
+    "prompt", "width", "height", "aspect_ratio", "format"
+  ],
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "description": "Unique identifier: <platform>-<asset_type>-<content_hash>"
+    },
+    "platform": {
+      "type": "string",
+      "description": "Target platform name"
+    },
+    "topic": {
+      "type": "string",
+      "description": "Content topic"
+    },
+    "asset_type": {
+      "type": "string",
+      "enum": ["image", "video", "thumb", "carousel", "reel"],
+      "description": "Type of asset to generate"
+    },
+    "prompt": {
+      "type": "string",
+      "description": "AI generation prompt for the asset"
+    },
+    "width": {
+      "type": "integer",
+      "description": "Target width in pixels"
+    },
+    "height": {
+      "type": "integer",
+      "description": "Target height in pixels"
+    },
+    "aspect_ratio": {
+      "type": "string",
+      "description": "Aspect ratio string (e.g. '16:9', '9:16', '1:1', '2:3')"
+    },
+    "format": {
+      "type": "string",
+      "enum": ["jpeg", "png", "mp4", "svg"],
+      "description": "Output format"
+    },
+    "max_duration_s": {
+      "type": "integer",
+      "description": "Maximum duration in seconds (for video assets)"
+    },
+    "content_hash": {
+      "type": "string",
+      "description": "SHA256 hash prefix for dedup/caching"
+    },
+    "cache_hit": {
+      "type": "boolean",
+      "description": "Whether this request was satisfied from cache"
+    },
+    "cached_path": {
+      "type": "string",
+      "description": "Path to cached asset (if cache_hit is true)"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional metadata from the source bundle"
+    }
+  }
+}

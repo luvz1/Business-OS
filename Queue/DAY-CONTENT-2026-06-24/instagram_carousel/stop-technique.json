@@ -1,0 +1,137 @@
+{
+  "carousel": {
+    "slides": [
+      {
+        "title": "Feeling overwhelmed? Discover a simple technique to regain control.",
+        "caption": "Feeling overwhelmed? Use the STOP Technique to break free from anxiety spirals. \ud83c\udf3f\u2728 Link in bio \u2014 Get The Calm Mind Blueprint",
+        "hook": "Feeling overwhelmed?",
+        "cta": {
+          "text": "Link in bio \u2014 Get The Calm Mind Blueprint",
+          "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+          "utm": "utm_source=instagram&utm_medium=social&utm_campaign=calm-mind-blueprint&utm_content=instagram-carousel-stop-technique"
+        },
+        "body": null,
+        "hashtags": [
+          "CalmMind",
+          "AnxietyRelief",
+          "MentalHealth",
+          "Mindfulness",
+          "SelfCare"
+        ],
+        "asset": {
+          "image_url": "https://example.com/image1.jpg",
+          "description": "Opener: The STOP Technique for interrupting anxiety spirals."
+        }
+      },
+      {
+        "title": "The Struggle: Anxiety can feel overwhelming.",
+        "caption": "Anxiety often comes with racing thoughts and tension. Recognizing this is the first step. \ud83c\udf2c\ufe0f\ud83d\udcad Link in bio \u2014 Get The Calm Mind Blueprint",
+        "hook": "Anxiety can feel overwhelming.",
+        "cta": {
+          "text": "Link in bio \u2014 Get The Calm Mind Blueprint",
+          "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+          "utm": "utm_source=instagram&utm_medium=social&utm_campaign=calm-mind-blueprint&utm_content=instagram-carousel-stop-technique"
+        },
+        "body": null,
+        "hashtags": [
+          "CalmMind",
+          "AnxietyRelief",
+          "MentalHealth",
+          "Mindfulness",
+          "SelfCare"
+        ],
+        "asset": {
+          "image_url": "https://example.com/image2.jpg",
+          "description": "Struggle: Understanding the feelings of anxiety."
+        }
+      },
+      {
+        "title": "The Solution: Use the STOP Technique.",
+        "caption": "S: Stop, T: Take a moment, O: Organize your thoughts, P: Proceed with a plan. This technique can help you regain your peace. \ud83c\udf08\ud83e\udde0 Link in bio \u2014 Get The Calm Mind Blueprint",
+        "hook": "Use the STOP Technique.",
+        "cta": {
+          "text": "Link in bio \u2014 Get The Calm Mind Blueprint",
+          "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+          "utm": "utm_source=instagram&utm_medium=social&utm_campaign=calm-mind-blueprint&utm_content=instagram-carousel-stop-technique"
+        },
+        "body": null,
+        "hashtags": [
+          "CalmMind",
+          "AnxietyRelief",
+          "MentalHealth",
+          "Mindfulness",
+          "SelfCare"
+        ],
+        "asset": {
+          "image_url": "https://example.com/image3.jpg",
+          "description": "Solution: Steps of the STOP Technique."
+        }
+      },
+      {
+        "title": "The Outcome: Regain your calm and control.",
+        "caption": "By applying the STOP Technique, you can achieve immediate relief and build resilience against anxiety. \ud83c\udf3c\ud83c\udf3f Link in bio \u2014 Get The Calm Mind Blueprint",
+        "hook": "Regain your calm and control.",
+        "cta": {
+          "text": "Link in bio \u2014 Get The Calm Mind Blueprint",
+          "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+          "utm": "utm_source=instagram&utm_medium=social&utm_campaign=calm-mind-blueprint&utm_content=instagram-carousel-stop-technique"
+        },
+        "body": null,
+        "hashtags": [
+          "CalmMind",
+          "AnxietyRelief",
+          "MentalHealth",
+          "Mindfulness",
+          "SelfCare"
+        ],
+        "asset": {
+          "image_url": "https://example.com/image4.jpg",
+          "description": "Outcome: Feeling calm and in control."
+        }
+      },
+      {
+        "title": "Take Control Today!",
+        "caption": "Don't let anxiety hold you back. Start using the STOP Technique today and find your inner peace. \ud83c\udf1f\ud83d\udc96 Link in bio \u2014 Get The Calm Mind Blueprint",
+        "hook": "Take Control Today!",
+        "cta": {
+          "text": "Link in bio \u2014 Get The Calm Mind Blueprint",
+          "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+          "utm": "utm_source=instagram&utm_medium=social&utm_campaign=calm-mind-blueprint&utm_content=instagram-carousel-stop-technique"
+        },
+        "body": null,
+        "hashtags": [
+          "CalmMind",
+          "AnxietyRelief",
+          "MentalHealth",
+          "Mindfulness",
+          "SelfCare"
+        ],
+        "asset": {
+          "image_url": "https://example.com/image5.jpg",
+          "description": "CTA: Encouraging viewers to take action."
+        }
+      }
+    ],
+    "publishing_interface": "mcp",
+    "platform_specific": {
+      "post_type": "CAROUSEL",
+      "account_id": null
+    }
+  },
+  "platform": "instagram_carousel",
+  "content_idea": "The STOP Technique for interrupting anxiety spirals",
+  "technique": "stop-technique",
+  "derived_from": "2026-06-24T16:37:31.372625+00:00",
+  "content": {
+    "cta": {
+      "text": "Get The Calm Mind Blueprint",
+      "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+      "utm": {
+        "source": "instagram_carousel",
+        "medium": "social",
+        "campaign": "calm-mind-blueprint",
+        "content": "instagram_carousel-stop-technique"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "agent": {
+    "name": "Ads-Agent",
+    "version": "1.0.0",
+    "domain": "Paid advertising management — Meta Ads, Google Ads, ad copywriting, A/B testing, audience targeting, ROAS optimization",
+    "owner": "User"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily campaign performance review",
+    "Creative testing and optimization",
+    "Audience research and expansion"
+  ],
+  "skills": [
+    "Meta Ads management",
+    "Google Ads management",
+    "Ad copywriting",
+    "A/B testing",
+    "Audience targeting",
+    "ROAS optimization"
+  ],
+  "inputs": {
+    "primary": "Ad performance data, competitor ad intelligence",
+    "secondary": ["Content-Agent landing page copy", "Video Content Agent ad creative"]
+  },
+  "outputs": {
+    "primary": "Campaign performance reports, new ad creative, testing results",
+    "formats": ["markdown", "report", "CSV"]
+  }
+}

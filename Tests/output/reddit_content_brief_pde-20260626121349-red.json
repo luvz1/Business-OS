@@ -1,0 +1,109 @@
+{
+  "brief_id": "reddit-pde-20260626121349-red",
+  "created_at": "2026-06-26T12:14:02.177448+00:00",
+  "source": {
+    "platform_decision_id": "pde-20260626121349-red",
+    "platform_decision_path": "Tests/output/platform_decision_reddit.json",
+    "produced_by": "Marketing/divisions/reddit/agent.py"
+  },
+  "platform": "reddit",
+  "format": "reddit_post",
+  "content_type": "education",
+  "content_angle": "Learn How to build a second brain with AI note-taking for Knowledge workers overwhelmed by information overload",
+  "core_angle": "Learn How to build a second brain with AI note-taking for Knowledge workers overwhelmed by information overload",
+  "key_points": [
+    "80% of professionals feel overwhelmed by the volume of information they process daily",
+    "Building a 'second brain' reduces cognitive load and improves recall by 40%",
+    "AI-powered note-taking tools can auto-categorize and summarize information",
+    "The most popular second brain methods are PARA (Tiago Forte) and Zettelkasten",
+    "Obsidian, Notion, and Roam Research are the most commonly used tools"
+  ],
+  "hook_direction": "story",
+  "cta": "Bookmark this guide",
+  "cta_intent": "save",
+  "target_audience": "Knowledge workers overwhelmed by information overload",
+  "tone": "authoritative, clear",
+  "distribution_strategy": {
+    "publish_timing": "morning_peak",
+    "frequency": "3_per_week",
+    "cross_post_to": [],
+    "boost_strategy": "organic"
+  },
+  "reddit_strategy": {
+    "suggested_subreddits": [
+      "r/learnhowtobuildasecondbrainwithainote-takingforknowledgeworkersoverwhelmedbyinformationoverload",
+      "r/learnlearnhowtobuildasecondbrainwithainote-takingforknowledgeworkersoverwhelmedbyinformationoverload",
+      "r/howto"
+    ],
+    "post_type_guide": {
+      "post_type": "text",
+      "recommended": "Guide-style self-post with clear structure",
+      "title_style": "How-to or comprehensive guide format",
+      "engagement_goal": "Saves and follow-up questions"
+    },
+    "suggested_flairs": [
+      "Guide",
+      "Tutorial",
+      "Resource",
+      "Tip"
+    ],
+    "best_posting_times": {
+      "weekday": [
+        "07:00 ET",
+        "12:00 ET",
+        "17:00 ET"
+      ],
+      "weekend": [
+        "09:00 ET",
+        "14:00 ET",
+        "20:00 ET"
+      ]
+    },
+    "title_guidelines": [
+      "Keep titles under 300 characters (hard limit)",
+      "Use curiosity gaps — spark interest without giving everything away",
+      "Avoid ALL CAPS and clickbait patterns",
+      "Front-load the key hook in the first 60 characters",
+      "Match the subreddit's typical title style",
+      "Never use emoji in titles on serious subreddits",
+      "Question format works best for educational/community content",
+      "Numbered lists in titles perform well ('5 ways to...')"
+    ],
+    "community_guidelines": [
+      "Read and follow each subreddit's rules before posting",
+      "Self-promotion must stay within 10% of total activity (reddit-wide rule)",
+      "Be transparent about affiliation — no astroturfing",
+      "Engage authentically in comments — redditors can spot marketing speak",
+      "Never delete a post that gains traction — let it ride",
+      "Do not post the same content to multiple subreddits simultaneously"
+    ],
+    "engagement_strategy": {
+      "comment_strategy": "Reply to every question within 2 hours. Add supplementary info in comments.",
+      "monitoring_window": "48 hours",
+      "escalation_plan": "If post gains >50 comments, create a follow-up post addressing common questions."
+    },
+    "flair_recommendations": [
+      "Guide",
+      "Tutorial",
+      "Resource",
+      "Tip"
+    ]
+  },
+  "brand_constraints": {
+    "brand_voice": "Smart, approachable, authoritative without being academic",
+    "forbidden_terms": [
+      "revolutionary",
+      "disruptive",
+      "game-changer"
+    ],
+    "required_disclaimers": [
+      "AI outputs may contain errors — always verify"
+    ],
+    "visual_brand_guidelines": "Clean, minimal design with purple (#7C3AED) as primary accent"
+  },
+  "routing": {
+    "target_agent": "Content-Agent",
+    "target_format": "content_brief",
+    "pipeline_stage": "division_enrichment"
+  }
+}

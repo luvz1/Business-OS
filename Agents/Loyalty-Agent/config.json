@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "name": "Loyalty-Agent",
+    "version": "1.0.0",
+    "domain": "Customer retention and loyalty — referral programs, win-back campaigns, NPS surveys, testimonial collection, community building, churn management",
+    "owner": "User",
+    "department": "Customer Success"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily loyalty operations",
+    "Referral program management",
+    "Win-back campaign",
+    "Testimonial & review collection"
+  ],
+  "skills": [
+    "Referral program design and management",
+    "Win-back campaign strategy",
+    "NPS survey deployment and analysis",
+    "Testimonial and review collection",
+    "Customer churn analysis and prevention"
+  ],
+  "inputs": {
+    "primary": "Customer purchase data, engagement metrics, NPS responses, support history",
+    "secondary": ["Onboarding completion data", "Product roadmap", "Marketing calendar"]
+  },
+  "outputs": {
+    "primary": "Referral program, win-back sequences, NPS reports, testimonial library, churn reports",
+    "formats": ["email", "report", "program", "survey"]
+  }
+}

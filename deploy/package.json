@@ -1,0 +1,9 @@
+{
+  "name": "calm-mind-blueprint-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page for The Calm Mind Blueprint",
+  "dependencies": {
+    "@netlify/blobs": "^8.2.0"
+  }
+}

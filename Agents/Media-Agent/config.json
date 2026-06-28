@@ -1,0 +1,34 @@
+{
+  "agent_name": "Media-Agent",
+  "version": "1.0.0",
+  "description": "Plan, generate, and upload platform-ready media assets",
+  "actions": ["plan", "generate", "upload", "all"],
+  "fallback_chain": ["ai_primary", "ai_fallback", "template", "generic", "skip"],
+  "model_preferences": {
+    "image": {
+      "primary": "flux2_image",
+      "fallback": "seedream_image"
+    },
+    "video": {
+      "primary": "kling_video",
+      "fallback": "veo3_generate_video"
+    }
+  },
+  "cache": {
+    "enabled": true,
+    "directory": ".media-cache"
+  },
+  "platforms": {
+    "tiktok": { "media_required": true, "asset_type": "video" },
+    "instagram": { "media_required": true, "asset_type": "image" },
+    "instagram_story": { "media_required": true, "asset_type": "image" },
+    "pinterest": { "media_required": true, "asset_type": "image" },
+    "reddit": { "media_required": false, "asset_type": "none" },
+    "quora": { "media_required": false, "asset_type": "none" },
+    "bluesky": { "media_required": false, "asset_type": "none" },
+    "medium": { "media_required": true, "asset_type": "image" },
+    "youtube": { "media_required": true, "asset_type": "video" },
+    "youtube_short": { "media_required": true, "asset_type": "video" },
+    "x_twitter": { "media_required": false, "asset_type": "none" }
+  }
+}

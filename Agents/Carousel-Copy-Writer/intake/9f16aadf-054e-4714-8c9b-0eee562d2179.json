@@ -1,0 +1,31 @@
+{
+  "brief_id": "9f16aadf-054e-4714-8c9b-0eee562d2179",
+  "source_pde": "engine.py-day-33",
+  "platform": "instagram",
+  "format": "instagram_carousel",
+  "content_type": "discovery",
+  "cta": "Share this with someone who needs to hear it",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "educational, inspirational",
+  "brand_voice": "professional, approachable",
+  "core_angle": "Introduce People managing anxiety looking for practical, science-backed relief techniques to [TOPIC] through a fresh, curiosity-driven lens that makes them want to learn more. Leverage trending angle: Relapse Prevention for anxiety relief \u2014 growing interest in nervous system regulation and somatic practices",
+  "key_points": [
+    "Relapse Prevention is one of the most effective tools for calming an overactive nervous system",
+    "Most people overcomplicate Relapse Prevention \u2014 the real power is in consistency, not intensity",
+    "Research shows Relapse Prevention activates the parasympathetic nervous system within 2-5 minutes",
+    "Relapse Prevention works best when integrated into a complete anxiety management system",
+    "The surprising stat or hook that grabs attention",
+    "Why this matters now (timeliness)",
+    "The core insight or revelation"
+  ],
+  "hook_direction": "curiosity",
+  "visual_notes": "Slide-by-slide visual progression with consistent branding",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image_carousel"
+  },
+  "cta_text": "Share this with someone who needs to hear it",
+  "status": "draft",
+  "created_at": "2026-06-27T12:00:08.420441+00:00"
+}

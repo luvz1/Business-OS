@@ -1,0 +1,41 @@
+{
+  "brief_id": "c0548e7f-1a25-43e2-95ac-6d72d3c77160",
+  "source_pde": "pde",
+  "platform": "reddit",
+  "format": "reddit_post",
+  "content_type": "education",
+  "cta": "Bookmark this guide",
+  "target_audience": "Knowledge workers overwhelmed by information overload",
+  "tone": "authoritative, clear",
+  "brand_voice": "Smart, approachable, authoritative without being academic",
+  "core_angle": "Teach Knowledge workers overwhelmed by information overload a specific, actionable [TOPIC] skill or framework they can apply immediately. Leverage trending angle: Learn How to build a second brain with AI note-taking for Knowledge workers overwhelmed by information overload",
+  "key_points": [
+    "80% of professionals feel overwhelmed by the volume of information they process daily",
+    "Building a 'second brain' reduces cognitive load and improves recall by 40%",
+    "AI-powered note-taking tools can auto-categorize and summarize information",
+    "The most popular second brain methods are PARA (Tiago Forte) and Zettelkasten",
+    "Obsidian, Notion, and Roam Research are the most commonly used tools",
+    "The problem this solves",
+    "Step-by-step framework or process"
+  ],
+  "hook_direction": "story",
+  "visual_notes": "Standard format production",
+  "references": [
+    "https://fortelabs.com/blog/para/",
+    "https://obsidian.md/about",
+    "https://en.wikipedia.org/wiki/Zettelkasten"
+  ],
+  "constraints": {
+    "character_limit": 40000,
+    "media_type": "image"
+  },
+  "video_personality": {
+    "tone": "authoritative, clear",
+    "energy": 6,
+    "authority": 7,
+    "pace": "moderate"
+  },
+  "cta_text": "Bookmark this guide",
+  "status": "draft",
+  "created_at": "2026-06-26T13:21:29.303710+00:00"
+}

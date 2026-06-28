@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "$id": "https://business-os.local/schemas/platform_bundle.json",
+  "title": "PlatformBundle",
+  "description": "Derived content bundle for one platform. Produced by Content Agent, consumed by Publishing Agent.",
+  "type": "object",
+  "required": [
+    "platform", "source_topic", "content_type", "hook",
+    "body", "cta", "category", "metadata",
+    "media_requirements", "publish_config"
+  ],
+  "properties": {
+    "platform": {
+      "type": "string",
+      "enum": [
+        "tiktok", "instagram", "instagram_story", "pinterest",
+        "reddit", "quora", "medium", "bluesky", "youtube",
+        "youtube_short", "x_twitter"
+      ]
+    },
+    "source_topic": { "type": "string" },
+    "content_type": { "type": "string" },
+    "category": {
+      "type": "string",
+      "enum": ["education", "discovery", "trust", "product"]
+    },
+    "hook": { "type": "string" },
+    "body": { "type": "string" },
+    "cta": { "type": "string" },
+    "hashtags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "seo": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "goal": { "type": "string" },
+        "pain": { "type": "string" },
+        "desired_outcome": { "type": "string" },
+        "objection": { "type": "string" }
+      }
+    },
+    "media_requirements": {
+      "type": "object",
+      "required": ["media_required", "asset_type", "specs"],
+      "properties": {
+        "media_required": { "type": "boolean" },
+        "asset_type": {
+          "type": "string",
+          "enum": ["image", "video", "none"]
+        },
+        "specs": {
+          "type": "object",
+          "properties": {
+            "aspect_ratio": { "type": "string" },
+            "dimensions": {
+              "type": "object",
+              "properties": {
+                "width": { "type": "integer" },
+                "height": { "type": "integer" }
+              }
+            },
+            "max_duration_s": { "type": "integer" },
+            "format": { "type": "string" }
+          }
+        },
+        "prompt": {
+          "type": "string",
+          "description": "AI generation prompt for media"
+        }
+      }
+    },
+    "publish_config": {
+      "type": "object",
+      "required": ["platform", "publish_now"],
+      "properties": {
+        "platform": { "type": "string" },
+        "publish_now": { "type": "boolean" },
+        "schedule_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "privacy_level": {
+          "type": "string",
+          "enum": [
+            "PUBLIC_TO_EVERYONE", "SELF_ONLY",
+            "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR"
+          ]
+        },
+        "allow_comments": { "type": "boolean" },
+        "allow_duet": { "type": "boolean" },
+        "allow_stitch": { "type": "boolean" },
+        "is_brand_content": { "type": "boolean" },
+        "auto_add_music": { "type": "boolean" },
+        "post_mode": { "type": "string" },
+        "social_account_id": { "type": "string" },
+        "pinterest_board_id": { "type": "string" },
+        "youtube_privacy": {
+          "type": "string",
+          "enum": ["public", "private", "unlisted"]
+        },
+        "extra": { "type": "object" }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent": {
+    "name": "Trend-Research-Agent",
+    "version": "1.0.0",
+    "domain": "Trend research — Google Trends analysis, Reddit/Twitter/TikTok/YouTube monitoring, market pattern recognition",
+    "owner": "User",
+    "department": "Product & Research"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily trend scan",
+    "Deep trend analysis",
+    "Google Trends keyword opportunity report",
+    "Cross-platform pattern correlation"
+  ],
+  "skills": [
+    "Google Trends analysis",
+    "Reddit monitoring and analysis",
+    "Twitter/X trend tracking",
+    "TikTok trend tracking",
+    "YouTube trend tracking",
+    "Market pattern recognition",
+    "Daily trend reporting"
+  ],
+  "inputs": {
+    "primary": "Platform trend data, Google Trends queries, social listening data",
+    "secondary": ["Strategic focus areas", "Product roadmap", "Content calendar"]
+  },
+  "outputs": {
+    "primary": "Daily trend bulletin, keyword opportunity reports, cross-platform pattern analysis",
+    "formats": ["bulletin", "report", "analysis", "alert"]
+  }
+}

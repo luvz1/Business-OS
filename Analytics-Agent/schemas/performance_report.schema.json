@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PerformanceReport",
+  "description": "Aggregated performance metrics from publishing logs. Produced by Performance Tracker.",
+  "type": "object",
+  "required": [
+    "date",
+    "generated_at",
+    "day",
+    "summary",
+    "by_platform",
+    "by_content_type",
+    "recent_posts"
+  ],
+  "properties": {
+    "date": {
+      "type": "string",
+      "description": "Report date (YYYY-MM-DD)",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "generated_at": {
+      "type": "string",
+      "description": "ISO 8601 timestamp when the report was generated",
+      "format": "date-time"
+    },
+    "day": {
+      "type": "integer",
+      "description": "Business day number",
+      "minimum": 0
+    },
+    "summary": {
+      "type": "object",
+      "description": "Top-level aggregate counts",
+      "required": ["total_published", "total_success", "total_failed", "unique_days"],
+      "properties": {
+        "total_published": { "type": "integer", "minimum": 0 },
+        "total_success": { "type": "integer", "minimum": 0 },
+        "total_failed": { "type": "integer", "minimum": 0 },
+        "unique_days": { "type": "integer", "minimum": 0 },
+        "average_daily": { "type": "number", "minimum": 0 }
+      }
+    },
+    "by_platform": {
+      "type": "object",
+      "description": "Metrics grouped by platform name",
+      "patternProperties": {
+        "^[a-z_]+$": {
+          "type": "object",
+          "required": ["published", "success", "failed", "engagement_score"],
+          "properties": {
+            "published": { "type": "integer", "minimum": 0 },
+            "success": { "type": "integer", "minimum": 0 },
+            "failed": { "type": "integer", "minimum": 0 },
+            "engagement_score": { "type": "number" },
+            "topics": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "by_content_type": {
+      "type": "object",
+      "description": "Metrics grouped by content type (discovery, education, product, trust)",
+      "patternProperties": {
+        "^[a-z_]+$": {
+          "type": "object",
+          "required": ["published", "success", "failed"],
+          "properties": {
+            "published": { "type": "integer", "minimum": 0 },
+            "success": { "type": "integer", "minimum": 0 },
+            "failed": { "type": "integer", "minimum": 0 }
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "by_campaign": {
+      "type": "object",
+      "description": "Metrics grouped by campaign identifier",
+      "patternProperties": {
+        "^[a-zA-Z0-9_-]+$": {
+          "type": "object",
+          "required": ["published", "success", "failed"],
+          "properties": {
+            "published": { "type": "integer", "minimum": 0 },
+            "success": { "type": "integer", "minimum": 0 },
+            "failed": { "type": "integer", "minimum": 0 }
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "recent_posts": {
+      "type": "array",
+      "description": "Most recent publish entries with raw data",
+      "items": {
+        "type": "object",
+        "properties": {
+          "day": { "type": "integer" },
+          "platform": { "type": "string" },
+          "file": { "type": "string" },
+          "status": { "type": "string", "enum": ["success", "failed", "pending"] },
+          "timestamp": { "type": "string" },
+          "content_type": { "type": "string" }
+        }
+      }
+    }
+  }
+}

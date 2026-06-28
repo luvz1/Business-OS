@@ -1,0 +1,34 @@
+{
+  "agent": {
+    "name": "CEO-Agent",
+    "version": "1.0.0",
+    "domain": "Executive leadership & company-wide strategy",
+    "owner": "User"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily executive review",
+    "Campaign go/no-go",
+    "Weekly strategic review"
+  ],
+  "skills": [],
+  "inputs": {
+    "primary": "Department reports and KPI data",
+    "secondary": ["Market intelligence", "Revenue data"]
+  },
+  "outputs": {
+    "primary": "Executive decisions and strategic directives",
+    "formats": ["markdown", "report"]
+  }
+}

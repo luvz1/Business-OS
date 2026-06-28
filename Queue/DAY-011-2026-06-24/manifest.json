@@ -1,0 +1,226 @@
+{
+  "day": 11,
+  "date": "2026-06-24",
+  "total_items": 45,
+  "steps_covered": [
+    "The STOP Technique",
+    "Decatastrophising",
+    "The 2-Minute Rule for Anxious Decision Making"
+  ],
+  "category_split": {
+    "education": {
+      "count": 19,
+      "target_pct": 40
+    },
+    "discovery": {
+      "count": 14,
+      "target_pct": 30
+    },
+    "trust": {
+      "count": 7,
+      "target_pct": 20
+    },
+    "product": {
+      "count": 2,
+      "target_pct": 10
+    }
+  },
+  "platforms": {
+    "tiktok": [
+      {
+        "file": "tiktok/tiktok-spiral-interrupt-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-spiral-interrupt-2.md",
+        "category": "discovery"
+      },
+      {
+        "file": "tiktok/tiktok-spiral-interrupt-3.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-thinking-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-thinking-2.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-thinking-3.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-decisions-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-decisions-2.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-decisions-3.md",
+        "category": "trust"
+      }
+    ],
+    "instagram": [
+      {
+        "file": "instagram/reel-spiral-interrupt.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-spiral-interrupt.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-spiral-interrupt.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-thinking.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-thinking.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-thinking.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-decisions.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-decisions.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-decisions.md",
+        "category": "trust"
+      }
+    ],
+    "pinterest": [
+      {
+        "file": "pinterest/pins-spiral-interrupt.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-thinking.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-decisions.json",
+        "category": "discovery"
+      }
+    ],
+    "reddit": [
+      {
+        "file": "reddit/post-spiral-interrupt-1.md",
+        "category": "education"
+      },
+      {
+        "file": "reddit/post-spiral-interrupt-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-thinking-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-thinking-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-decisions-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-decisions-2.md",
+        "category": "discovery"
+      }
+    ],
+    "quora": [
+      {
+        "file": "quora/answer-spiral-interrupt-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-spiral-interrupt-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-spiral-interrupt-3.md",
+        "category": "discovery"
+      },
+      {
+        "file": "quora/answer-thinking-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-thinking-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-thinking-3.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-decisions-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-decisions-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-decisions-3.md",
+        "category": "education"
+      }
+    ],
+    "medium": [
+      {
+        "file": "medium/article-spiral-interrupt.md",
+        "category": "education"
+      },
+      {
+        "file": "medium/article-thinking.md",
+        "category": "trust"
+      },
+      {
+        "file": "medium/article-decisions.md",
+        "category": "education"
+      }
+    ],
+    "bluesky": [
+      {
+        "file": "bluesky/posts-spiral-interrupt.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-thinking.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-decisions.json",
+        "category": "discovery"
+      }
+    ],
+    "assets": [
+      {
+        "file": "assets/assets-spiral-interrupt.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-thinking.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-decisions.json",
+        "category": "education"
+      }
+    ]
+  }
+}

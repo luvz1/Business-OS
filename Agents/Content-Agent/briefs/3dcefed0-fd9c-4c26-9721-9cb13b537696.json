@@ -1,0 +1,33 @@
+{
+  "brief_id": "3dcefed0-fd9c-4c26-9721-9cb13b537696",
+  "source_pde": "manual-test",
+  "platform": "pinterest",
+  "format": "pinterest_pin",
+  "content_type": "education",
+  "cta": "Save this pin to your productivity board",
+  "target_audience": "Busy professionals looking for practical productivity systems",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Practical, confident, research-backed. Speaks to professionals who want systems, not hacks.",
+  "core_angle": "Teach Busy professionals looking for practical productivity systems a specific, actionable [TOPIC] skill or framework they can apply immediately. Leverage trending angle: Visual productivity frameworks for busy professionals",
+  "key_points": [
+    "Pinterest users save content 3x more than they engage with it",
+    "Infographic pins have 4x longer shelf life than social posts",
+    "The problem this solves",
+    "Step-by-step framework or process",
+    "Real-world example or case study",
+    "Common mistakes to avoid",
+    "Key takeaway and action items"
+  ],
+  "hook_direction": "data",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 500,
+    "media_type": "image",
+    "aspect_ratio": "2:3",
+    "requires_title": true
+  },
+  "cta_text": "Save this pin to your productivity board",
+  "status": "draft",
+  "created_at": "2026-06-27T06:46:33.814900+00:00"
+}

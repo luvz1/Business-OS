@@ -1,0 +1,31 @@
+{
+  "brief_id": "725250ed-2e0d-4e78-b7f3-389ed9a6e121",
+  "source_pde": "engine.py-day-35",
+  "platform": "pinterest",
+  "format": "pinterest_pin",
+  "content_type": "discovery",
+  "cta": "Share this with someone who needs to hear it",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "educational, inspirational",
+  "brand_voice": "professional, approachable",
+  "core_angle": "Introduce People managing anxiety looking for practical, science-backed relief techniques to [TOPIC] through a fresh, curiosity-driven lens that makes them want to learn more. Leverage trending angle: Social Anxiety for anxiety relief \u2014 growing interest in nervous system regulation and somatic practices",
+  "key_points": [
+    "Social Anxiety is one of the most effective tools for calming an overactive nervous system",
+    "Most people overcomplicate Social Anxiety \u2014 the real power is in consistency, not intensity",
+    "Research shows Social Anxiety activates the parasympathetic nervous system within 2-5 minutes",
+    "Social Anxiety works best when integrated into a complete anxiety management system",
+    "The surprising stat or hook that grabs attention",
+    "Why this matters now (timeliness)",
+    "The core insight or revelation"
+  ],
+  "hook_direction": "curiosity",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image"
+  },
+  "cta_text": "Share this with someone who needs to hear it",
+  "status": "draft",
+  "created_at": "2026-06-27T14:00:06.022310+00:00"
+}

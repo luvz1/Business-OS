@@ -1,0 +1,411 @@
+{
+  "day": 9,
+  "date": "2026-06-22",
+  "items": {
+    "tiktok/tiktok-scheduling-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Worry Window"
+    },
+    "tiktok/tiktok-scheduling-2.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The Worry Window"
+    },
+    "tiktok/tiktok-scheduling-3.md": {
+      "goal": "build_trust",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "The Worry Window"
+    },
+    "instagram/reel-scheduling.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The Worry Window"
+    },
+    "instagram/carousel-scheduling.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Worry Window"
+    },
+    "instagram/stories-scheduling.md": {
+      "goal": "build_trust",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "The Worry Window"
+    },
+    "pinterest/pins-scheduling.json": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The Worry Window"
+    },
+    "reddit/post-scheduling-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Worry Window"
+    },
+    "reddit/post-scheduling-2.md": {
+      "goal": "convert",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "The Worry Window"
+    },
+    "reddit/comments-scheduling.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "The Worry Window"
+    },
+    "quora/answer-scheduling-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Worry Window"
+    },
+    "quora/answer-scheduling-2.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Worry Window"
+    },
+    "quora/answer-scheduling-3.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The Worry Window"
+    },
+    "medium/article-scheduling.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Worry Window"
+    },
+    "bluesky/posts-scheduling.json": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The Worry Window"
+    },
+    "tiktok/tiktok-CBT-1.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Thought Record"
+    },
+    "tiktok/tiktok-CBT-2.md": {
+      "goal": "build_trust",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "The Thought Record"
+    },
+    "tiktok/tiktok-CBT-3.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Thought Record"
+    },
+    "instagram/reel-CBT.md": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The Thought Record"
+    },
+    "instagram/carousel-CBT.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Thought Record"
+    },
+    "instagram/stories-CBT.md": {
+      "goal": "build_trust",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "The Thought Record"
+    },
+    "pinterest/pins-CBT.json": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The Thought Record"
+    },
+    "reddit/post-CBT-1.md": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The Thought Record"
+    },
+    "reddit/post-CBT-2.md": {
+      "goal": "convert",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "The Thought Record"
+    },
+    "reddit/comments-CBT.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "The Thought Record"
+    },
+    "quora/answer-CBT-1.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Thought Record"
+    },
+    "quora/answer-CBT-2.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Thought Record"
+    },
+    "quora/answer-CBT-3.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "The Thought Record"
+    },
+    "medium/article-CBT.md": {
+      "goal": "build_trust",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "The Thought Record"
+    },
+    "bluesky/posts-CBT.json": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "The Thought Record"
+    },
+    "tiktok/tiktok-action-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Behavioural Activation"
+    },
+    "tiktok/tiktok-action-2.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Behavioural Activation"
+    },
+    "tiktok/tiktok-action-3.md": {
+      "goal": "build_trust",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Behavioural Activation"
+    },
+    "instagram/reel-action.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Behavioural Activation"
+    },
+    "instagram/carousel-action.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Behavioural Activation"
+    },
+    "instagram/stories-action.md": {
+      "goal": "build_trust",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Behavioural Activation"
+    },
+    "pinterest/pins-action.json": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Behavioural Activation"
+    },
+    "reddit/post-action-1.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Behavioural Activation"
+    },
+    "reddit/post-action-2.md": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Behavioural Activation"
+    },
+    "reddit/comments-action.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Behavioural Activation"
+    },
+    "quora/answer-action-1.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Behavioural Activation"
+    },
+    "quora/answer-action-2.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Behavioural Activation"
+    },
+    "quora/answer-action-3.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Behavioural Activation"
+    },
+    "medium/article-action.md": {
+      "goal": "educate",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Behavioural Activation"
+    },
+    "bluesky/posts-action.json": {
+      "goal": "reach",
+      "pain": "Stuck in avoidance and inaction",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Behavioural Activation"
+    }
+  }
+}

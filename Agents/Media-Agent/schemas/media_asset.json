@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "$id": "https://business-os.local/schemas/media_asset.json",
+  "title": "MediaAsset",
+  "description": "Record of a generated or fallback media asset. Produced by the Generator, consumed by the Uploader.",
+  "type": "object",
+  "required": [
+    "request_id", "platform", "topic", "asset_type",
+    "file_path", "width", "height", "format",
+    "model_used", "status", "prompt"
+  ],
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "description": "Matches the MediaRequest.request_id"
+    },
+    "platform": {
+      "type": "string",
+      "description": "Target platform"
+    },
+    "topic": {
+      "type": "string",
+      "description": "Content topic"
+    },
+    "asset_type": {
+      "type": "string",
+      "enum": ["image", "video", "thumb", "carousel", "reel"]
+    },
+    "file_path": {
+      "type": "string",
+      "description": "Local path to the generated file"
+    },
+    "file_size_bytes": {
+      "type": "integer",
+      "description": "File size in bytes"
+    },
+    "width": {
+      "type": "integer",
+      "description": "Actual width in pixels"
+    },
+    "height": {
+      "type": "integer",
+      "description": "Actual height in pixels"
+    },
+    "format": {
+      "type": "string",
+      "enum": ["jpeg", "png", "mp4", "svg"]
+    },
+    "model_used": {
+      "type": "string",
+      "description": "AI model or method used (flux2_image, kling_video, generic-svg, cache, etc.)"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["generated", "fallback", "pending", "skipped"],
+      "description": "Generation status"
+    },
+    "prompt": {
+      "type": "string",
+      "description": "The prompt used for generation"
+    },
+    "error": {
+      "type": "string",
+      "description": "Error message if status is 'skipped'"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 generation timestamp"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional metadata (call_spec path, etc.)"
+    }
+  }
+}

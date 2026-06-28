@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:01.777675",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:01.778656",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:01.779383",
+        "brief_id": "48d9d35d-ed8e-4473-9b52-2a913ff7d189"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:01.894937",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-48d9d35d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.007697",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:01.777663"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.010093",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.010925",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.011206",
+        "brief_id": "73caa499-ce54-49b9-8019-fc23046795c8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.121477",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-73caa499"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.233585",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:02.010085"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.239074",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.239958",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.240193",
+        "brief_id": "f63f0ff7-d3b5-4dc5-8f45-f9d89fd213ea"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.361197",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f63f0ff7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.472942",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:02.239067"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.475566",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.476496",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.476728",
+        "brief_id": "4e0b1b00-df33-4082-8ee8-77004d49f7bf"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.589720",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-4e0b1b00"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.703579",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:02.475559"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.706253",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.707278",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.707615",
+        "brief_id": "ac7fe062-4b0f-4a0d-9ba6-9f73ebbf8654"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.823299",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-ac7fe062"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.938484",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:02.706245"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.941233",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.942070",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:02.942398",
+        "brief_id": "100ec1e1-80ae-410e-ae23-1f7be3150915"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.054522",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-100ec1e1"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.170642",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:02.941226"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.176009",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.176900",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.177210",
+        "brief_id": "9e29adc7-0746-4878-b15b-24cbb6104477"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.290061",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-9e29adc7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.405318",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:03.175999"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.407418",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.408214",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.408474",
+        "brief_id": "a7ef76ad-130c-4659-a9b6-30605bd0e0d9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.520051",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-a7ef76ad"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.640268",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:03.407412"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.646214",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.646935",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.647154",
+        "brief_id": "5dea9342-0099-477f-91bc-4780f14a4d50"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.755607",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-5dea9342"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.870410",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:03.646207"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.872571",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.873312",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.873531",
+        "brief_id": "fcc0ad26-f0be-4e8f-a68f-3f672f70dcb3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:03.981667",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-fcc0ad26"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.094393",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:03.872564"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.096658",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.097497",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.097735",
+        "brief_id": "78495bd6-ac4e-4648-ada3-82264d99e6e6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.206313",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-78495bd6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.336064",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:04.096652"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.338729",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.339789",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.340150",
+        "brief_id": "067d4bd4-3e12-4db3-a8bf-fd3b919f3222"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.449773",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-067d4bd4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.561737",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:04.338720"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.564211",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.564973",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.565183",
+        "brief_id": "b0e04dcd-42ef-406c-bcba-c9fa378d38a4"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.673924",
+        "writer": "Article-Writer",
+        "script_id": "art-b0e04dcd"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.785743",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:04.564204"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.788305",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.788975",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.789201",
+        "brief_id": "808dc07a-2a05-4d95-a215-684d7816dd85"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:04.897453",
+        "writer": "Article-Writer",
+        "script_id": "art-808dc07a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.010790",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:04.788299"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.016172",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.016968",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.017190",
+        "brief_id": "d1a2d214-73d1-4177-8564-7524b438bc45"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.125030",
+        "writer": "Article-Writer",
+        "script_id": "art-d1a2d214"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.244966",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:05.016165"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.247539",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.248201",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.248431",
+        "brief_id": "65f9b26b-06b1-410b-841d-5cfe85957fed"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.360421",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-65f9b26b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.472440",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:05.247532"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.474794",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.478524",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.478826",
+        "brief_id": "9114c2ae-831a-4c09-b981-e98f41bd2789"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.587495",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-9114c2ae"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.700557",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:05.474787"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.702944",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.703749",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.704023",
+        "brief_id": "e13533dc-0bb2-4435-977a-42a790c8d6bd"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.811860",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-e13533dc"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.923340",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:05.702938"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.925659",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.926511",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:05.926733",
+        "brief_id": "725250ed-2e0d-4e78-b7f3-389ed9a6e121"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.034665",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-725250ed"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.150580",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:05.925652"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.152881",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.153675",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.153901",
+        "brief_id": "48816b43-d08c-408f-aa4c-af0d4230c1b8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.323482",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-48816b43"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.443737",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:06.152874"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.446054",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.446775",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.447057",
+        "brief_id": "009b0b09-0c0a-47df-9708-fa22caf0428b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.560071",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-009b0b09"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.672603",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:06.446048"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.675391",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.676191",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.676417",
+        "brief_id": "2d3667c4-4226-48b8-923b-a9034fb65176"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.790837",
+        "writer": "Article-Writer",
+        "script_id": "art-2d3667c4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.904180",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:06.675380"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.906777",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.907541",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:06.907766",
+        "brief_id": "dc38fdb3-eadd-48f7-9e8f-9976a5aae427"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.016943",
+        "writer": "Article-Writer",
+        "script_id": "art-dc38fdb3"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.130054",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:06.906770"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.134307",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.135119",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.135337",
+        "brief_id": "3349cbb3-45d3-43cd-a844-4f0ceb7d79f1"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.245281",
+        "writer": "Article-Writer",
+        "script_id": "art-3349cbb3"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.360038",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:07.134300"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.362600",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.363358",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.363594",
+        "brief_id": "7b9b0b19-3fff-4c63-b762-2f0a0a56709b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.471389",
+        "writer": "Article-Writer",
+        "script_id": "art-7b9b0b19"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.591730",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:07.362593"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.594196",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.595092",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.595329",
+        "brief_id": "fe71208b-d2dc-4f37-9f93-e2ee5c48c5cf"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.705713",
+        "writer": "Article-Writer",
+        "script_id": "art-fe71208b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.817961",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:07.594190"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.820846",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.821579",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.821805",
+        "brief_id": "c2747a21-4d18-4184-ad97-9085cb54ed99"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:07.930549",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-c2747a21"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.042410",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:07.820836"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.045058",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.045890",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.046121",
+        "brief_id": "e57f4ecd-efd4-448d-b107-8acb3324494e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.154344",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-e57f4ecd"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.270624",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:08.045051"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.275161",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.275917",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.276142",
+        "brief_id": "55e84216-55df-4bf4-97b0-83b4f3cdd238"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.392490",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-55e84216"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.503976",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:08.275154"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.506573",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.507225",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.507440",
+        "brief_id": "7b3dfa88-722b-47b3-a522-c68c6d57e802"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.614824",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-7b3dfa88"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.728932",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:08.506566"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.731503",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.732192",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.732434",
+        "brief_id": "1096d9b5-7608-47ee-8ee1-5c0604fe4611"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.840298",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-1096d9b5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.951924",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:08.731497"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.954358",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.955076",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:08.955343",
+        "brief_id": "b74baa69-ac24-48a8-9b9d-9bb765b74999"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.063100",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-b74baa69"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.175245",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:08.954352"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.178233",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.178936",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.179161",
+        "brief_id": "59fd6567-307e-4858-a340-41feb4f53478"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.289059",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-59fd6567"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.400951",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:09.178220"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.403449",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.406156",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.406511",
+        "brief_id": "56368654-b427-4dd0-92ba-a6872a748297"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.515160",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-56368654"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.626813",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:09.403442"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.631874",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.632695",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.632936",
+        "brief_id": "620f6e97-dc03-49e0-974b-8bf5dc0ded4d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.742882",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-620f6e97"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.856846",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:09.631867"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.859615",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.860381",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.860608",
+        "brief_id": "13c974c4-d1da-49b0-abbf-bd9f37ff9d2a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:09.968122",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-13c974c4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:10.082914",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:09.859609"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:10.086053",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:10.086810",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:10.087027",
+        "brief_id": "b8a01573-2aba-4be1-b2dc-1495d5f9f858"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:10.194620",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-b8a01573"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:10.314931",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:10.086046"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Social Anxiety",
+    "day": 35,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:10.318563",
+        "pde_path": "Queue\\DAY-035-2026-06-27\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:10.319560",
+        "research_dir": "Queue\\DAY-035-2026-06-27\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:10.319904",
+        "brief_id": "449f64d0-db25-4786-9957-06e6b4617f9f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:10.429994",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-449f64d0"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-06-27T07:00:10.543338",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-06-27T07:00:10.318550"
+  }
+]

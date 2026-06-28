@@ -1,0 +1,226 @@
+{
+  "day": 10,
+  "date": "2026-06-23",
+  "total_items": 45,
+  "steps_covered": [
+    "Box Breathing",
+    "Progressive Muscle Relaxation",
+    "Journaling for Anxiety"
+  ],
+  "category_split": {
+    "education": {
+      "count": 19,
+      "target_pct": 40
+    },
+    "discovery": {
+      "count": 14,
+      "target_pct": 30
+    },
+    "trust": {
+      "count": 7,
+      "target_pct": 20
+    },
+    "product": {
+      "count": 2,
+      "target_pct": 10
+    }
+  },
+  "platforms": {
+    "tiktok": [
+      {
+        "file": "tiktok/tiktok-breathing-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-breathing-2.md",
+        "category": "discovery"
+      },
+      {
+        "file": "tiktok/tiktok-breathing-3.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-body-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-body-2.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-body-3.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-writing-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-writing-2.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-writing-3.md",
+        "category": "trust"
+      }
+    ],
+    "instagram": [
+      {
+        "file": "instagram/reel-breathing.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-breathing.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-breathing.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-body.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-body.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-body.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-writing.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-writing.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-writing.md",
+        "category": "trust"
+      }
+    ],
+    "pinterest": [
+      {
+        "file": "pinterest/pins-breathing.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-body.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-writing.json",
+        "category": "discovery"
+      }
+    ],
+    "reddit": [
+      {
+        "file": "reddit/post-breathing-1.md",
+        "category": "education"
+      },
+      {
+        "file": "reddit/post-breathing-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-body-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-body-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-writing-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-writing-2.md",
+        "category": "discovery"
+      }
+    ],
+    "quora": [
+      {
+        "file": "quora/answer-breathing-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-breathing-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-breathing-3.md",
+        "category": "discovery"
+      },
+      {
+        "file": "quora/answer-body-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-body-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-body-3.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-writing-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-writing-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-writing-3.md",
+        "category": "education"
+      }
+    ],
+    "medium": [
+      {
+        "file": "medium/article-breathing.md",
+        "category": "education"
+      },
+      {
+        "file": "medium/article-body.md",
+        "category": "trust"
+      },
+      {
+        "file": "medium/article-writing.md",
+        "category": "education"
+      }
+    ],
+    "bluesky": [
+      {
+        "file": "bluesky/posts-breathing.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-body.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-writing.json",
+        "category": "discovery"
+      }
+    ],
+    "assets": [
+      {
+        "file": "assets/assets-breathing.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-body.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-writing.json",
+        "category": "education"
+      }
+    ]
+  }
+}

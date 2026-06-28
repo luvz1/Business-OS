@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-1096d9b5",
+  "brief_id": "1096d9b5-7608-47ee-8ee1-5c0604fe4611",
+  "source_brief": "1096d9b5-7608-47ee-8ee1-5c0604fe4611",
+  "platform": "reddit",
+  "format": "reddit_post",
+  "script_body": "I learned this about Build People managing anxiety looking for practical, science-backed relief techniques's confidence in [TOPIC] through transparent, relatable storytelling that aligns with the hard\n\n\u2022 Social Anxiety is one of the most effective tools for calming an overactive nervous system\n\u2022 Most people overcomplicate Social Anxiety \u2014 the real power is in consistency, not intensity\n\u2022 Research shows Social Anxiety activates the parasympathetic nervous system within 2-5 minutes\n\u2022 Social Anxiety works best when integrated into a complete anxiety management system\n\u2022 Relatable opening scenario\n\n\n\nFollow @thecalmmindz for daily anxiety relief tips",
+  "hook": "I learned this about Build People managing anxiety looking for practical, science-backed relief techniques's confidence in [TOPIC] through transparent, relatable storytelling that aligns with the hard",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "references": [],
+  "content_type": "trust",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "I learned this about Build People managing anxiety looking for practical, science-backed relief techniques's confidence in [TOPIC] through transparent, relatable storytelling that aligns with the hard"
+    },
+    {
+      "type": "body",
+      "text": "\u2022 Social Anxiety is one of the most effective tools for calming an overactive nervous system\n\u2022 Most people overcomplicate Social Anxiety \u2014 the real power is in consistency, not intensity\n\u2022 Research shows Social Anxiety activates the parasympathetic nervous system within 2-5 minutes\n\u2022 Social Anxiety works best when integrated into a complete anxiety management system\n\u2022 Relatable opening scenario"
+    },
+    {
+      "type": "cta",
+      "text": "\n\nFollow @thecalmmindz for daily anxiety relief tips"
+    }
+  ],
+  "character_count": 653,
+  "formatting_notes": "Story format with paragraphs. Subreddit-specific tone. Value-first.",
+  "status": "completed",
+  "created_at": "2026-06-27T14:00:08.937331+00:00"
+}

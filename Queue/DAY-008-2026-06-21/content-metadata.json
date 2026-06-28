@@ -1,0 +1,411 @@
+{
+  "day": 8,
+  "date": "2026-06-21",
+  "items": {
+    "tiktok/tiktok-grounding-1.md": {
+      "goal": "educate",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "tiktok/tiktok-grounding-2.md": {
+      "goal": "reach",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "tiktok/tiktok-grounding-3.md": {
+      "goal": "build_trust",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "instagram/reel-grounding.md": {
+      "goal": "reach",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "instagram/carousel-grounding.md": {
+      "goal": "educate",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "instagram/stories-grounding.md": {
+      "goal": "build_trust",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "pinterest/pins-grounding.json": {
+      "goal": "reach",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "reddit/post-grounding-1.md": {
+      "goal": "educate",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "reddit/post-grounding-2.md": {
+      "goal": "convert",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "reddit/comments-grounding.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "quora/answer-grounding-1.md": {
+      "goal": "educate",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "quora/answer-grounding-2.md": {
+      "goal": "educate",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "quora/answer-grounding-3.md": {
+      "goal": "reach",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "medium/article-grounding.md": {
+      "goal": "educate",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "bluesky/posts-grounding.json": {
+      "goal": "reach",
+      "pain": "Body feels disconnected and overwhelmed",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "5-4-3-2-1 Grounding Technique"
+    },
+    "tiktok/tiktok-breathing-1.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Physiological Sighing"
+    },
+    "tiktok/tiktok-breathing-2.md": {
+      "goal": "build_trust",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Physiological Sighing"
+    },
+    "tiktok/tiktok-breathing-3.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Physiological Sighing"
+    },
+    "instagram/reel-breathing.md": {
+      "goal": "reach",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Physiological Sighing"
+    },
+    "instagram/carousel-breathing.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Physiological Sighing"
+    },
+    "instagram/stories-breathing.md": {
+      "goal": "build_trust",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Physiological Sighing"
+    },
+    "pinterest/pins-breathing.json": {
+      "goal": "reach",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Physiological Sighing"
+    },
+    "reddit/post-breathing-1.md": {
+      "goal": "reach",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Physiological Sighing"
+    },
+    "reddit/post-breathing-2.md": {
+      "goal": "convert",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "purchase",
+      "objection": "should_i_buy",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "product",
+      "technique": "Physiological Sighing"
+    },
+    "reddit/comments-breathing.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Physiological Sighing"
+    },
+    "quora/answer-breathing-1.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Physiological Sighing"
+    },
+    "quora/answer-breathing-2.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Physiological Sighing"
+    },
+    "quora/answer-breathing-3.md": {
+      "goal": "educate",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Physiological Sighing"
+    },
+    "medium/article-breathing.md": {
+      "goal": "build_trust",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Physiological Sighing"
+    },
+    "bluesky/posts-breathing.json": {
+      "goal": "reach",
+      "pain": "Can't catch a breath, heart racing",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Physiological Sighing"
+    },
+    "tiktok/tiktok-thoughts-1.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Cognitive Defusion"
+    },
+    "tiktok/tiktok-thoughts-2.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Cognitive Defusion"
+    },
+    "tiktok/tiktok-thoughts-3.md": {
+      "goal": "build_trust",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Cognitive Defusion"
+    },
+    "instagram/reel-thoughts.md": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Cognitive Defusion"
+    },
+    "instagram/carousel-thoughts.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Cognitive Defusion"
+    },
+    "instagram/stories-thoughts.md": {
+      "goal": "build_trust",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "believe_it_works",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "trust",
+      "technique": "Cognitive Defusion"
+    },
+    "pinterest/pins-thoughts.json": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Cognitive Defusion"
+    },
+    "reddit/post-thoughts-1.md": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Cognitive Defusion"
+    },
+    "reddit/post-thoughts-2.md": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Cognitive Defusion"
+    },
+    "reddit/comments-thoughts.json": {
+      "category": "trust",
+      "goal": "build_trust",
+      "pain": "general",
+      "desired_outcome": "engage",
+      "objection": "is_this_real",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "technique": "Cognitive Defusion"
+    },
+    "quora/answer-thoughts-1.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Cognitive Defusion"
+    },
+    "quora/answer-thoughts-2.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Cognitive Defusion"
+    },
+    "quora/answer-thoughts-3.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Cognitive Defusion"
+    },
+    "medium/article-thoughts.md": {
+      "goal": "educate",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "understand_technique",
+      "objection": "I_dont_know_how",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "education",
+      "technique": "Cognitive Defusion"
+    },
+    "bluesky/posts-thoughts.json": {
+      "goal": "reach",
+      "pain": "Brain won't stop replaying/distorting thoughts",
+      "desired_outcome": "discover_product",
+      "objection": "never_heard_of_this",
+      "cta": "More tools are inside The Calm Mind Blueprint.",
+      "category": "discovery",
+      "technique": "Cognitive Defusion"
+    }
+  }
+}

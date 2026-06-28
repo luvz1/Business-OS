@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "name": "Support-Agent",
+    "version": "1.0.0",
+    "domain": "Customer support — ticket resolution, FAQ management, refund handling, empathy-first communication, product knowledge",
+    "owner": "User",
+    "department": "Customer Success"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily support operations",
+    "Refund handling with retention",
+    "Knowledge base management",
+    "Escalation & crisis response"
+  ],
+  "skills": [
+    "Empathy-first communication",
+    "Ticket triage and classification",
+    "Refund retention strategies",
+    "Knowledge base management",
+    "Crisis response"
+  ],
+  "inputs": {
+    "primary": "Support tickets, customer inquiries, refund requests",
+    "secondary": ["Product specs", "FAQ content", "Customer feedback patterns"]
+  },
+  "outputs": {
+    "primary": "Resolved tickets, KB articles, support metrics, retention outcomes",
+    "formats": ["resolution", "article", "report"]
+  }
+}

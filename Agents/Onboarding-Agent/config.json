@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "name": "Onboarding-Agent",
+    "version": "1.0.0",
+    "domain": "Customer onboarding — welcome sequences, tutorial creation, progress tracking, milestone nudges, first-win acceleration",
+    "owner": "User",
+    "department": "Customer Success"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "New buyer onboarding sequence",
+    "Daily onboarding check",
+    "Tutorial content creation",
+    "Disengaged buyer recovery"
+  ],
+  "skills": [
+    "Post-purchase welcome sequences",
+    "Tutorial and guide creation",
+    "Customer engagement tracking",
+    "Milestone and nudge campaigns",
+    "First-win acceleration"
+  ],
+  "inputs": {
+    "primary": "New purchase notifications, customer engagement data, product specs",
+    "secondary": ["Support-Agent friction reports", "Customer feedback", "Content library"]
+  },
+  "outputs": {
+    "primary": "Welcome sequences, tutorial content, check-in emails, engagement metrics",
+    "formats": ["email", "guide", "report"]
+  }
+}

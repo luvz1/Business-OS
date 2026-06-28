@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-35",
+  "decision_id": "ddc-035-instagram-33a31fff",
+  "platform": "instagram",
+  "topic": "Social Anxiety",
+  "format": "instagram_carousel",
+  "content_type": "product",
+  "cta": "Get The Calm Mind Blueprint \u2014 329 pages, 4.8/5 \u2605, 10K+ downloads \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=instagram&utm_medium=social&utm_campaign=day-35&utm_content=product-1",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "persuasive, benefit-focused",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Show people managing anxiety how Social Anxiety \u2014 and The Calm Mind Blueprint \u2014 solves their specific pain point with clear, benefit-focused messaging.",
+  "key_points": [
+    "How Social Anxiety addresses the root of your anxiety",
+    "The Calm Mind Blueprint's approach to Social Anxiety",
+    "What makes Social Anxiety different from other techniques",
+    "Results that show Social Anxiety really works",
+    "Your next step: master Social Anxiety with a complete system"
+  ],
+  "hook_direction": "problem",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image"
+  }
+}

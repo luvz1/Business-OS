@@ -1,0 +1,226 @@
+{
+  "day": 9,
+  "date": "2026-06-21",
+  "total_items": 45,
+  "steps_covered": [
+    "The Worry Window",
+    "The Thought Record",
+    "Behavioural Activation"
+  ],
+  "category_split": {
+    "education": {
+      "count": 19,
+      "target_pct": 40
+    },
+    "discovery": {
+      "count": 14,
+      "target_pct": 30
+    },
+    "trust": {
+      "count": 7,
+      "target_pct": 20
+    },
+    "product": {
+      "count": 2,
+      "target_pct": 10
+    }
+  },
+  "platforms": {
+    "tiktok": [
+      {
+        "file": "tiktok/tiktok-scheduling-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-scheduling-2.md",
+        "category": "discovery"
+      },
+      {
+        "file": "tiktok/tiktok-scheduling-3.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-CBT-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-CBT-2.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-CBT-3.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-action-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-action-2.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-action-3.md",
+        "category": "trust"
+      }
+    ],
+    "instagram": [
+      {
+        "file": "instagram/reel-scheduling.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-scheduling.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-scheduling.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-CBT.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-CBT.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-CBT.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-action.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-action.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-action.md",
+        "category": "trust"
+      }
+    ],
+    "pinterest": [
+      {
+        "file": "pinterest/pins-scheduling.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-CBT.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-action.json",
+        "category": "discovery"
+      }
+    ],
+    "reddit": [
+      {
+        "file": "reddit/post-scheduling-1.md",
+        "category": "education"
+      },
+      {
+        "file": "reddit/post-scheduling-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-CBT-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-CBT-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-action-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-action-2.md",
+        "category": "discovery"
+      }
+    ],
+    "quora": [
+      {
+        "file": "quora/answer-scheduling-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-scheduling-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-scheduling-3.md",
+        "category": "discovery"
+      },
+      {
+        "file": "quora/answer-CBT-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-CBT-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-CBT-3.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-action-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-action-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-action-3.md",
+        "category": "education"
+      }
+    ],
+    "medium": [
+      {
+        "file": "medium/article-scheduling.md",
+        "category": "education"
+      },
+      {
+        "file": "medium/article-CBT.md",
+        "category": "trust"
+      },
+      {
+        "file": "medium/article-action.md",
+        "category": "education"
+      }
+    ],
+    "bluesky": [
+      {
+        "file": "bluesky/posts-scheduling.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-CBT.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-action.json",
+        "category": "discovery"
+      }
+    ],
+    "assets": [
+      {
+        "file": "assets/assets-scheduling.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-CBT.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-action.json",
+        "category": "education"
+      }
+    ]
+  }
+}

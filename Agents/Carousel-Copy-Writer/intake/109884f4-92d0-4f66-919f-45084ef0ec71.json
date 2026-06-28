@@ -1,0 +1,35 @@
+{
+  "brief_id": "109884f4-92d0-4f66-919f-45084ef0ec71",
+  "source_pde": "manual-test",
+  "platform": "instagram",
+  "format": "instagram_carousel",
+  "content_type": "education",
+  "cta": "Save this for your next deep work session",
+  "target_audience": "Knowledge workers and creators struggling with focus and deep work",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Educational but not academic. Inspiring but not hype-driven.",
+  "core_angle": "Teach Knowledge workers and creators struggling with focus and deep work a specific, actionable [TOPIC] skill or framework they can apply immediately. Leverage trending angle: Visual systems for managing information overload",
+  "key_points": [
+    "Visual frameworks help retain information 65% better than text alone",
+    "The problem this solves",
+    "Step-by-step framework or process",
+    "Real-world example or case study",
+    "Common mistakes to avoid",
+    "Key takeaway and action items"
+  ],
+  "hook_direction": "curiosity",
+  "visual_notes": "Slide-by-slide visual progression with consistent branding",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image_carousel",
+    "slide_count": 5,
+    "brand_colors": [
+      "warm_neutral",
+      "accent_blue"
+    ]
+  },
+  "cta_text": "Save this for your next deep work session",
+  "status": "draft",
+  "created_at": "2026-06-27T06:45:29.061602+00:00"
+}

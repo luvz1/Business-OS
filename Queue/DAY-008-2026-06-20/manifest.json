@@ -1,0 +1,226 @@
+{
+  "day": 8,
+  "date": "2026-06-20",
+  "total_items": 45,
+  "steps_covered": [
+    "5-4-3-2-1 Grounding Technique",
+    "Physiological Sighing",
+    "Cognitive Defusion"
+  ],
+  "category_split": {
+    "education": {
+      "count": 19,
+      "target_pct": 40
+    },
+    "discovery": {
+      "count": 14,
+      "target_pct": 30
+    },
+    "trust": {
+      "count": 7,
+      "target_pct": 20
+    },
+    "product": {
+      "count": 2,
+      "target_pct": 10
+    }
+  },
+  "platforms": {
+    "tiktok": [
+      {
+        "file": "tiktok/tiktok-grounding-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-grounding-2.md",
+        "category": "discovery"
+      },
+      {
+        "file": "tiktok/tiktok-grounding-3.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-breathing-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-breathing-2.md",
+        "category": "trust"
+      },
+      {
+        "file": "tiktok/tiktok-breathing-3.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-thoughts-1.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-thoughts-2.md",
+        "category": "education"
+      },
+      {
+        "file": "tiktok/tiktok-thoughts-3.md",
+        "category": "trust"
+      }
+    ],
+    "instagram": [
+      {
+        "file": "instagram/reel-grounding.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-grounding.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-grounding.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-breathing.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-breathing.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-breathing.md",
+        "category": "trust"
+      },
+      {
+        "file": "instagram/reel-thoughts.md",
+        "category": "discovery"
+      },
+      {
+        "file": "instagram/carousel-thoughts.md",
+        "category": "education"
+      },
+      {
+        "file": "instagram/stories-thoughts.md",
+        "category": "trust"
+      }
+    ],
+    "pinterest": [
+      {
+        "file": "pinterest/pins-grounding.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-breathing.json",
+        "category": "discovery"
+      },
+      {
+        "file": "pinterest/pins-thoughts.json",
+        "category": "discovery"
+      }
+    ],
+    "reddit": [
+      {
+        "file": "reddit/post-grounding-1.md",
+        "category": "education"
+      },
+      {
+        "file": "reddit/post-grounding-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-breathing-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-breathing-2.md",
+        "category": "product"
+      },
+      {
+        "file": "reddit/post-thoughts-1.md",
+        "category": "discovery"
+      },
+      {
+        "file": "reddit/post-thoughts-2.md",
+        "category": "discovery"
+      }
+    ],
+    "quora": [
+      {
+        "file": "quora/answer-grounding-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-grounding-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-grounding-3.md",
+        "category": "discovery"
+      },
+      {
+        "file": "quora/answer-breathing-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-breathing-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-breathing-3.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-thoughts-1.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-thoughts-2.md",
+        "category": "education"
+      },
+      {
+        "file": "quora/answer-thoughts-3.md",
+        "category": "education"
+      }
+    ],
+    "medium": [
+      {
+        "file": "medium/article-grounding.md",
+        "category": "education"
+      },
+      {
+        "file": "medium/article-breathing.md",
+        "category": "trust"
+      },
+      {
+        "file": "medium/article-thoughts.md",
+        "category": "education"
+      }
+    ],
+    "bluesky": [
+      {
+        "file": "bluesky/posts-grounding.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-breathing.json",
+        "category": "discovery"
+      },
+      {
+        "file": "bluesky/posts-thoughts.json",
+        "category": "discovery"
+      }
+    ],
+    "assets": [
+      {
+        "file": "assets/assets-grounding.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-breathing.json",
+        "category": "education"
+      },
+      {
+        "file": "assets/assets-thoughts.json",
+        "category": "education"
+      }
+    ]
+  }
+}

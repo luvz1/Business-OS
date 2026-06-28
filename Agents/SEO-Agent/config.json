@@ -1,0 +1,41 @@
+{
+  "agent": {
+    "name": "SEO-Agent",
+    "version": "1.0.0",
+    "domain": "Search engine optimization — keyword research, on-page SEO, link building, technical SEO, search intent mapping",
+    "owner": "User"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["gsc"],
+    "system": []
+  },
+  "workflows": [
+    "Keyword research and gap analysis",
+    "On-page SEO optimization",
+    "Technical SEO audit",
+    "Rank tracking and performance reporting"
+  ],
+  "skills": [
+    "Keyword research",
+    "On-page SEO",
+    "Link building",
+    "Technical SEO",
+    "Search intent mapping"
+  ],
+  "inputs": {
+    "primary": "Content briefs from Content-Agent, ranking data from GSC",
+    "secondary": ["Competitor analysis from CSO-Agent", "Content performance from Analytics-Agent"]
+  },
+  "outputs": {
+    "primary": "Keyword research briefs, on-page optimization scorecards, SEO performance reports",
+    "formats": ["markdown", "scorecard", "report"]
+  }
+}

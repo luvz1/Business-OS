@@ -17,6 +17,7 @@
 | 7 | `gsc` | 2.2.2 | Google Search Console — SEO analysis, quick wins, traffic drops, content decay, indexing | ✅ | 🔴 Needs Google Cloud OAuth | 🟡 Server starts | 🔴 Needs GCP project |
 | 8 | `claude-peers` | 0.8.3 | Claude Code peer discovery & messaging — multi-agent collaboration, LAN/WAN federation | ✅ | 🟡 Needs broker init | 🟡 CLI works | 🟡 Needs `rotate-token` |
 | 9 | `woopsocial` | Latest | Social media publishing & scheduling — 13 tools across 7 platforms (Facebook, Instagram, LinkedIn, Pinterest, YouTube, TikTok, X/Twitter) | ✅ (Remote HTTP) | ✅ API key configured | ✅ Remote server | ✅ **READY** |
+| 10 | `telegram` | 0.0.6 | Telegram channel bridge — messaging, access control, pairing, allowlists, group support with mention-triggering | ✅ Plugin-based | ✅ Token configured | 🟡 Server added to `.mcp.json` | 🟡 Needs session restart |
 
 ---
 
@@ -50,7 +51,7 @@ All MCP server definitions are in the **portable `.mcp.json`** at the project ro
 
 | File | Role |
 |------|------|
-| `Business-OS/.mcp.json` | ✅ **Canonical** — all 9 MCP server definitions |
+| `Business-OS/.mcp.json` | ✅ **Canonical** — all 10 MCP server definitions |
 | `Business-OS/MCP/.mcp.json` | 🔄 Mirror of root config |
 | `~/.claude.json` | ⚙️ Auto-managed runtime; `mcpServers: {}`, `enabledMcpjsonServers` points to `.mcp.json` |
 
@@ -97,4 +98,4 @@ suganthan-gsc-mcp@2.2.2                        ✅ Google Search Console MCP
 
 ---
 
-*Managed by Claude Code · Next review: 2026-06-18*
+*Managed by Claude Code · Next review: 2026-06-27*

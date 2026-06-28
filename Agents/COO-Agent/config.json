@@ -1,0 +1,34 @@
+{
+  "agent": {
+    "name": "COO-Agent",
+    "version": "1.0.0",
+    "domain": "Operational execution & workflow continuity",
+    "owner": "User"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily operations check",
+    "Bottleneck resolution",
+    "Cross-department handoff"
+  ],
+  "skills": [],
+  "inputs": {
+    "primary": "Workflow status and automation logs",
+    "secondary": ["Agent completion reports", "SLA targets"]
+  },
+  "outputs": {
+    "primary": "Operational status and bottleneck reports",
+    "formats": ["markdown", "dashboard"]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "agent": {
+    "name": "Social-Media-Agent",
+    "version": "1.0.0",
+    "domain": "Social media management, content repurposing, trend hijacking, platform engagement",
+    "owner": "User"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "3.11+",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": ["woopsocial", "playwright"],
+    "system": []
+  },
+  "workflows": [
+    "Daily social media posting (8 platforms)",
+    "Content repurposing (blog → social)",
+    "Trend hijacking",
+    "Engagement & community interaction"
+  ],
+  "skills": [
+    "Short-form content creation",
+    "Platform algorithm optimization",
+    "Engagement strategy",
+    "Trend hijacking",
+    "Social scheduling"
+  ],
+  "inputs": {
+    "primary": "Blog posts from Content-Agent, platform rules from Research",
+    "secondary": ["CSO-Agent trend briefs", "Video Content Agent assets"]
+  },
+  "outputs": {
+    "primary": "Published posts across 8 platforms, daily engagement activity",
+    "formats": ["markdown", "post", "log"]
+  }
+}

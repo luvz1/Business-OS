@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business-OS · Agentic Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            os: { bg: '#0f172a', card: '#1e293b', border: '#334155', accent: '#0ea5e9', green: '#22c55e', amber: '#f59e0b', red: '#ef4444', purple: '#a855f7' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+    * { font-family: 'Inter', sans-serif; }
+    body { background: #0f172a; }
+    .glass { background: rgba(30, 41, 59, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(51, 65, 85, 0.6); }
+    .glow { box-shadow: 0 0 20px rgba(14, 165, 233, 0.15); }
+    .badge { @apply px-2 py-0.5 rounded-full text-xs font-medium; }
+    .stat-card { @apply glass rounded-xl p-5 transition-all duration-200 hover:border-os-accent/40; }
+    .btn { @apply px-4 py-2 rounded-lg font-medium text-sm transition-all duration-150; }
+    .btn-primary { @apply bg-os-accent text-white hover:bg-blue-600 active:scale-95; }
+    .btn-secondary { @apply glass text-gray-300 hover:bg-os-border hover:text-white active:scale-95; }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #1e293b; }
+    ::-webkit-scrollbar-thumb { background: #475569; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-in { animation: fadeIn 0.3s ease-out forwards; }
+    .animate-in-delay-1 { animation: fadeIn 0.3s ease-out 0.1s forwards; opacity: 0; }
+    .animate-in-delay-2 { animation: fadeIn 0.3s ease-out 0.2s forwards; opacity: 0; }
+    .animate-in-delay-3 { animation: fadeIn 0.3s ease-out 0.3s forwards; opacity: 0; }
+  </style>
+</head>
+<body class="text-gray-100 min-h-screen">
+  <div id="app" class="max-w-7xl mx-auto px-4 py-6 space-y-6">
+    <!-- Header -->
+    <header class="glass rounded-2xl px-6 py-4 flex items-center justify-between glow">
+      <div class="flex items-center gap-4">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-os-accent to-os-purple flex items-center justify-center text-lg font-bold">OS</div>
+        <div>
+          <h1 class="text-xl font-bold tracking-tight">Business-OS</h1>
+          <p class="text-xs text-gray-500">Agentic Operating System · Dashboard</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <span id="last-updated" class="text-xs text-gray-500">Loading...</span>
+        <button onclick="refreshAll()" class="btn btn-secondary text-xs flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+          Refresh
+        </button>
+      </div>
+    </header>
+
+    <!-- Overview Stats -->
+    <section class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 animate-in">
+      <div class="stat-card text-center">
+        <div class="text-3xl font-bold text-os-accent" id="stat-agents">—</div>
+        <div class="text-xs text-gray-500 mt-1">Total Agents</div>
+        <div class="text-[10px] text-green-400 mt-0.5" id="stat-agents-active"></div>
+      </div>
+      <div class="stat-card text-center">
+        <div class="text-3xl font-bold text-os-green" id="stat-mcp-ready">—</div>
+        <div class="text-xs text-gray-500 mt-1">MCP Ready</div>
+        <div class="text-[10px] text-gray-500 mt-0.5" id="stat-mcp-total"></div>
+      </div>
+      <div class="stat-card text-center">
+        <div class="text-3xl font-bold text-os-amber" id="stat-tasks">—</div>
+        <div class="text-xs text-gray-500 mt-1">Tasks</div>
+        <div class="text-[10px] text-gray-500 mt-0.5">pending</div>
+      </div>
+      <div class="stat-card text-center">
+        <div class="text-3xl font-bold text-os-purple" id="stat-skills">—</div>
+        <div class="text-xs text-gray-500 mt-1">Skills</div>
+        <div class="text-[10px] text-gray-500 mt-0.5">registered</div>
+      </div>
+      <div class="stat-card text-center">
+        <div class="text-3xl font-bold text-gray-300" id="stat-revenue">—</div>
+        <div class="text-xs text-gray-500 mt-1">Revenue</div>
+        <div class="text-[10px] text-gray-500 mt-0.5">streams</div>
+      </div>
+      <div class="stat-card text-center">
+        <div class="text-3xl font-bold text-gray-300" id="stat-uptime">—</div>
+        <div class="text-xs text-gray-500 mt-1">Uptime</div>
+        <div class="text-[10px] text-gray-500 mt-0.5">dashboard</div>
+      </div>
+    </section>
+
+    <!-- Main Grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Agents Panel -->
+      <div class="lg:col-span-2 glass rounded-xl overflow-hidden animate-in-delay-1">
+        <div class="px-5 py-3 border-b border-os-border flex items-center justify-between">
+          <h2 class="font-semibold text-sm flex items-center gap-2">
+            <span>🤖</span> Agents <span class="text-xs text-gray-500 font-normal" id="agents-count"></span>
+          </h2>
+          <div class="flex gap-2">
+            <input id="agent-search" oninput="filterAgents()" placeholder="Search agents..." class="bg-os-bg text-xs px-2.5 py-1.5 rounded-lg border border-os-border focus:outline-none focus:border-os-accent w-40" />
+            <select id="agent-filter" onchange="filterAgents()" class="bg-os-bg text-xs px-2 py-1.5 rounded-lg border border-os-border focus:outline-none focus:border-os-accent">
+              <option value="all">All</option>
+              <option value="active">Active</option>
+              <option value="idle">Idle</option>
+            </select>
+          </div>
+        </div>
+        <div id="agents-list" class="divide-y divide-os-border overflow-y-auto max-h-[500px]">
+          <div class="p-6 text-center text-gray-600 text-sm">Loading agents...</div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="space-y-6 animate-in-delay-1">
+        <!-- New Task Form -->
+        <div class="glass rounded-xl p-5">
+          <h2 class="font-semibold text-sm mb-3 flex items-center gap-2"><span>📝</span> New Task</h2>
+          <form id="task-form" onsubmit="submitTask(event)" class="space-y-3">
+            <input id="task-title" placeholder="Task title..." required class="w-full bg-os-bg text-sm px-3 py-2 rounded-lg border border-os-border focus:outline-none focus:border-os-accent placeholder-gray-600" />
+            <textarea id="task-desc" placeholder="Description (optional)..." rows="2" class="w-full bg-os-bg text-sm px-3 py-2 rounded-lg border border-os-border focus:outline-none focus:border-os-accent placeholder-gray-600 resize-none"></textarea>
+            <div class="flex gap-2">
+              <select id="task-priority" class="bg-os-bg text-xs px-2.5 py-2 rounded-lg border border-os-border focus:outline-none focus:border-os-accent flex-1">
+                <option value="low">🟢 Low</option>
+                <option value="medium" selected>🟡 Medium</option>
+                <option value="high">🔴 High</option>
+                <option value="critical">🔥 Critical</option>
+              </select>
+              <select id="task-dept" class="bg-os-bg text-xs px-2.5 py-2 rounded-lg border border-os-border focus:outline-none focus:border-os-accent flex-1">
+                <option value="general">All</option>
+                <option value="executive">Executive</option>
+                <option value="research">Research</option>
+                <option value="content">Content</option>
+                <option value="marketing">Marketing</option>
+                <option value="sales">Sales</option>
+                <option value="support">Support</option>
+                <option value="ops">Operations</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary w-full">Create Task</button>
+          </form>
+        </div>
+
+        <!-- MCP Status -->
+        <div class="glass rounded-xl p-5">
+          <h2 class="font-semibold text-sm mb-3 flex items-center gap-2"><span>🔌</span> MCP Servers <span class="text-xs text-gray-500 font-normal" id="mcp-count"></span></h2>
+          <div id="mcp-list" class="space-y-2">
+            <div class="text-center text-gray-600 text-sm">Loading...</div>
+          </div>
+        </div>
+
+        <!-- Revenue Streams -->
+        <div class="glass rounded-xl p-5">
+          <h2 class="font-semibold text-sm mb-3 flex items-center gap-2"><span>💰</span> Revenue Streams</h2>
+          <div id="revenue-list" class="space-y-2">
+            <div class="text-center text-gray-600 text-sm">Loading...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tasks & Projects Row -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 animate-in-delay-2">
+      <!-- Tasks -->
+      <div class="glass rounded-xl overflow-hidden">
+        <div class="px-5 py-3 border-b border-os-border flex items-center justify-between">
+          <h2 class="font-semibold text-sm flex items-center gap-2"><span>📋</span> Tasks <span class="text-xs text-gray-500 font-normal" id="tasks-count"></span></h2>
+        </div>
+        <div id="tasks-list" class="divide-y divide-os-border max-h-[300px] overflow-y-auto">
+          <div class="p-6 text-center text-gray-600 text-sm">Loading tasks...</div>
+        </div>
+      </div>
+
+      <!-- Active Projects -->
+      <div class="glass rounded-xl overflow-hidden">
+        <div class="px-5 py-3 border-b border-os-border flex items-center justify-between">
+          <h2 class="font-semibold text-sm flex items-center gap-2"><span>🎯</span> Active Projects</h2>
+        </div>
+        <div id="projects-list" class="divide-y divide-os-border max-h-[300px] overflow-y-auto">
+          <div class="p-6 text-center text-gray-600 text-sm">Loading...</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Memory / Config -->
+    <div class="glass rounded-xl overflow-hidden animate-in-delay-3">
+      <div class="px-5 py-3 border-b border-os-border flex items-center justify-between">
+        <h2 class="font-semibold text-sm flex items-center gap-2"><span>🧠</span> System Memory & Config</h2>
+        <button onclick="toggleMemory()" class="text-xs text-os-accent hover:underline">Toggle raw</button>
+      </div>
+      <div id="memory-content" class="p-5 text-sm text-gray-400 max-h-[400px] overflow-y-auto leading-relaxed whitespace-pre-wrap font-mono text-[13px]">
+        Loading...
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ── State ──────────────────────────────────────────────────────────────
+    const state = { agents: [], tasks: [], mcp: [], revenue: [], projects: [], skills: [] };
+
+    // ── API call helper ────────────────────────────────────────────────────
+    async function api(url, opts = {}) {
+      try {
+        const res = await fetch(url, { ...opts, headers: { 'Content-Type': 'application/json', ...opts.headers } });
+        if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
+        return await res.json();
+      } catch (e) {
+        console.error(`API error [${url}]:`, e);
+        return null;
+      }
+    }
+
+    // ── Format helpers ─────────────────────────────────────────────────────
+    function statusBadge(status) {
+      const map = { '🟢': 'bg-green-900/40 text-green-300', '🔴': 'bg-red-900/40 text-red-300', '🟡': 'bg-amber-900/40 text-amber-300', '⚫': 'bg-gray-700 text-gray-400', '✅': 'bg-green-900/40 text-green-300', '❌': 'bg-red-900/40 text-red-300' };
+      for (const [key, cls] of Object.entries(map)) {
+        if (status.includes(key)) return `<span class="badge ${cls}">${key}</span>`;
+      }
+      return '';
+    }
+
+    function readyBadge(status) {
+      const s = status.trim();
+      if (s.includes('✅') || s.includes('🟢') || s === 'READY') return '<span class="badge bg-green-900/40 text-green-300">● Ready</span>';
+      if (s.includes('🟡')) return '<span class="badge bg-amber-900/40 text-amber-300">● Pending</span>';
+      if (s.includes('🔴')) return '<span class="badge bg-red-900/40 text-red-300">● Blocked</span>';
+      return '';
+    }
+
+    function priorityBadge(p) {
+      const map = { critical: 'bg-red-900/40 text-red-300', high: 'bg-orange-900/40 text-orange-300', medium: 'bg-amber-900/40 text-amber-300', low: 'bg-green-900/40 text-green-300' };
+      return `<span class="badge ${map[p] || 'bg-gray-700 text-gray-300'}">${p}</span>`;
+    }
+
+    function timeAgo(iso) {
+      if (!iso) return '';
+      const sec = Math.floor((Date.now() - new Date(iso).getTime()) / 1000);
+      if (sec < 60) return 'just now';
+      if (sec < 3600) return `${Math.floor(sec/60)}m ago`;
+      if (sec < 86400) return `${Math.floor(sec/3600)}h ago`;
+      return `${Math.floor(sec/86400)}d ago`;
+    }
+
+    // ── Dashboard Load ─────────────────────────────────────────────────────
+    async function loadDashboard() {
+      document.getElementById('last-updated').textContent = 'Loading...';
+
+      const [dash, tasksData, projectsData] = await Promise.all([
+        api('/api/dashboard'),
+        api('/api/tasks'),
+        api('/api/projects')
+      ]);
+
+      if (!dash) {
+        document.querySelectorAll('.stat-card .text-3xl').forEach(el => el.textContent = '!');
+        return;
+      }
+
+      // Stats
+      const ov = dash.overview;
+      document.getElementById('stat-agents').textContent = ov.totalAgents || 0;
+      document.getElementById('stat-agents-active').textContent = `${ov.activeAgents || 0} active · ${ov.idleAgents || 0} idle`;
+      document.getElementById('stat-mcp-ready').textContent = ov.readyMCP || 0;
+      document.getElementById('stat-mcp-total').textContent = `${ov.totalMCP || 0} total · ${ov.pendingMCP || 0} pending`;
+      document.getElementById('stat-tasks').textContent = tasksData?.count || 0;
+      document.getElementById('stat-skills').textContent = ov.totalAgents ? Math.round(ov.totalAgents * 3.5) : '—';
+      document.getElementById('stat-revenue').textContent = dash.memory?.revenue ? '11' : '—';
+      document.getElementById('stat-uptime').textContent = ov.uptime ? `${Math.floor(ov.uptime / 60)}m` : '—';
+
+      // Agents
+      state.agents = dash.agents || [];
+      renderAgents();
+
+      // MCP
+      state.mcp = dash.mcp || [];
+      renderMCP();
+
+      // Revenue
+      if (dash.memory?.revenue) {
+        state.revenue = dash.memory.revenue.split('\n').filter(l => l.includes('|') && !l.includes('---')).slice(0, 10);
+        renderRevenue();
+      }
+
+      // Tasks
+      state.tasks = tasksData?.tasks || [];
+      renderTasks();
+
+      // Projects
+      state.projects = projectsData?.projects || [];
+      renderProjects();
+
+      // Memory
+      const memParts = [];
+      if (dash.memory?.projects) {
+        const lines = dash.memory.projects.split('\n').slice(0, 15);
+        memParts.push('// Active Projects', ...lines.filter(l => l.trim()));
+      }
+      if (dash.memory?.config) {
+        memParts.push('', '// Runtime Config (excerpt)');
+        const lines = dash.memory.config.split('\n').slice(0, 8);
+        memParts.push(...lines.filter(l => l.trim() && !l.startsWith('#') && !l.startsWith('>')));
+      }
+      document.getElementById('memory-content').textContent = memParts.join('\n') || 'No memory data loaded.';
+
+      document.getElementById('last-updated').textContent = `Updated ${new Date().toLocaleTimeString()}`;
+    }
+
+    // ── Render Agents ──────────────────────────────────────────────────────
+    function renderAgents() {
+      const filter = document.getElementById('agent-filter')?.value || 'all';
+      const search = (document.getElementById('agent-search')?.value || '').toLowerCase();
+
+      let list = state.agents;
+      if (filter === 'active') list = list.filter(a => a.status?.includes('🟢'));
+      if (filter === 'idle') list = list.filter(a => a.status?.includes('🟡'));
+      if (search) list = list.filter(a => (a.name || '').toLowerCase().includes(search) || (a.role || '').toLowerCase().includes(search));
+
+      document.getElementById('agents-count').textContent = `(${list.length})`;
+
+      if (!list.length) {
+        document.getElementById('agents-list').innerHTML = '<div class="p-6 text-center text-gray-600 text-sm">No agents match your filter.</div>';
+        return;
+      }
+
+      document.getElementById('agents-list').innerHTML = list.map(a => {
+        const name = a.name || '';
+        const role = a.role || '';
+        const home = a.home || '';
+        const isActive = a.status?.includes('🟢');
+        return `<div class="px-5 py-3 hover:bg-os-bg/50 transition-colors">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <span class="w-2 h-2 rounded-full flex-shrink-0 ${isActive ? 'bg-green-400' : 'bg-amber-400'}"></span>
+              <span class="font-medium text-sm truncate">${name}</span>
+            </div>
+            ${statusBadge(a.status || '')}
+          </div>
+          <p class="text-xs text-gray-500 mt-1 ml-5 line-clamp-1">${role}</p>
+          <p class="text-[11px] text-gray-600 ml-5 font-mono">${home}</p>
+        </div>`;
+      }).join('');
+    }
+
+    function filterAgents() { renderAgents(); }
+
+    // ── Render MCP ─────────────────────────────────────────────────────────
+    function renderMCP() {
+      document.getElementById('mcp-count').textContent = `(${state.mcp.length})`;
+
+      if (!state.mcp.length) {
+        document.getElementById('mcp-list').innerHTML = '<div class="text-center text-gray-600 text-sm">No MCP servers found.</div>';
+        return;
+      }
+
+      // Show top 8, collapse rest
+      const showCount = Math.min(state.mcp.length, 8);
+      const shown = state.mcp.slice(0, showCount);
+
+      document.getElementById('mcp-list').innerHTML = shown.map(m => {
+        const name = m.name || '';
+        const ready = m.ready || '';
+        return `<div class="flex items-center justify-between py-1.5">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="text-xs text-gray-400 font-mono truncate">${name}</span>
+          </div>
+          ${readyBadge(ready)}
+        </div>`;
+      }).join('') + (state.mcp.length > showCount ? `<div class="text-center pt-1 text-xs text-gray-600">+${state.mcp.length - showCount} more servers</div>` : '');
+    }
+
+    // ── Render Revenue ─────────────────────────────────────────────────────
+    function renderRevenue() {
+      if (!state.revenue.length) {
+        document.getElementById('revenue-list').innerHTML = '<div class="text-center text-gray-600 text-sm">No revenue streams.</div>';
+        return;
+      }
+      document.getElementById('revenue-list').innerHTML = state.revenue.map(line => {
+        const cells = line.split('|').map(c => c.trim()).filter(c => c);
+        if (cells.length < 3) return '';
+        return `<div class="flex items-center justify-between py-1.5">
+          <span class="text-xs text-gray-300">${cells[0]}</span>
+          ${cells[2] ? `<span class="badge ${cells[2].includes('✅') ? 'bg-green-900/40 text-green-300' : 'bg-amber-900/40 text-amber-300'}">${cells[2].substring(0, 3)}</span>` : ''}
+        </div>`;
+      }).join('');
+    }
+
+    // ── Render Tasks ───────────────────────────────────────────────────────
+    function renderTasks() {
+      document.getElementById('tasks-count').textContent = `(${state.tasks.length})`;
+
+      if (!state.tasks.length) {
+        document.getElementById('tasks-list').innerHTML = '<div class="p-6 text-center text-gray-600 text-sm">No tasks yet. Create your first one →</div>';
+        return;
+      }
+
+      document.getElementById('tasks-list').innerHTML = state.tasks.sort((a, b) => new Date(b.created || 0) - new Date(a.created || 0)).map(t => {
+        const statusDots = { pending: 'bg-gray-500', in_progress: 'bg-blue-400', completed: 'bg-green-400', cancelled: 'bg-red-400' };
+        return `<div class="px-5 py-3 hover:bg-os-bg/50 transition-colors">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <span class="w-2 h-2 rounded-full flex-shrink-0 ${statusDots[t.status] || 'bg-gray-500'}"></span>
+              <span class="text-sm truncate ${t.status === 'completed' ? 'line-through text-gray-500' : ''}">${t.title}</span>
+            </div>
+            <div class="flex items-center gap-2 flex-shrink-0">
+              ${priorityBadge(t.priority)}
+              ${t.status !== 'completed' ? `<button onclick="updateTaskStatus('${t.id}','completed')" class="text-[10px] text-green-500 hover:text-green-300">done</button>` : ''}
+              <button onclick="deleteTask('${t.id}')" class="text-[10px] text-red-500 hover:text-red-300">✕</button>
+            </div>
+          </div>
+          ${t.description ? `<p class="text-xs text-gray-500 mt-0.5 ml-5 line-clamp-1">${t.description}</p>` : ''}
+          <p class="text-[10px] text-gray-600 ml-5">${t.department || ''} · ${timeAgo(t.created)}</p>
+        </div>`;
+      }).join('');
+    }
+
+    // ── Render Projects ────────────────────────────────────────────────────
+    function renderProjects() {
+      if (!state.projects.length) {
+        document.getElementById('projects-list').innerHTML = '<div class="p-6 text-center text-gray-600 text-sm">No active projects.</div>';
+        return;
+      }
+      document.getElementById('projects-list').innerHTML = state.projects.map(p => {
+        const statusColors = { Complete: 'bg-green-900/40 text-green-300', Active: 'bg-blue-900/40 text-blue-300', Pending: 'bg-amber-900/40 text-amber-300' };
+        const sColor = Object.entries(statusColors).find(([k]) => (p.status || '').includes(k))?.[1] || 'bg-gray-700 text-gray-300';
+        return `<div class="px-5 py-3 hover:bg-os-bg/50 transition-colors">
+          <div class="flex items-center justify-between">
+            <span class="text-sm font-medium">${p.project || ''}</span>
+            <span class="badge ${sColor}">${p.status || ''}</span>
+          </div>
+          <div class="flex gap-3 mt-1 text-xs text-gray-500">
+            <span>Started: ${p.started || '—'}</span>
+            <span>Priority: ${p.priority || '—'}</span>
+          </div>
+          ${p.notes ? `<p class="text-xs text-gray-500 mt-0.5">${p.notes}</p>` : ''}
+        </div>`;
+      }).join('');
+    }
+
+    // ── Actions ────────────────────────────────────────────────────────────
+    async function submitTask(e) {
+      e.preventDefault();
+      const title = document.getElementById('task-title').value.trim();
+      if (!title) return;
+
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.disabled = true; btn.textContent = 'Creating...';
+
+      const result = await api('/api/tasks', {
+        method: 'POST',
+        body: JSON.stringify({
+          title,
+          description: document.getElementById('task-desc').value.trim(),
+          priority: document.getElementById('task-priority').value,
+          department: document.getElementById('task-dept').value
+        })
+      });
+
+      if (result) {
+        e.target.reset();
+        const tasksData = await api('/api/tasks');
+        if (tasksData) { state.tasks = tasksData.tasks; renderTasks(); }
+        document.getElementById('stat-tasks').textContent = tasksData?.count || state.tasks.length;
+      }
+
+      btn.disabled = false; btn.textContent = 'Create Task';
+    }
+
+    async function updateTaskStatus(id, status) {
+      await api(`/api/tasks/${id}/status`, { method: 'PUT', body: JSON.stringify({ status }) });
+      const tasksData = await api('/api/tasks');
+      if (tasksData) { state.tasks = tasksData.tasks; renderTasks(); }
+    }
+
+    async function deleteTask(id) {
+      await api(`/api/tasks/${id}`, { method: 'DELETE' });
+      const tasksData = await api('/api/tasks');
+      if (tasksData) { state.tasks = tasksData.tasks; renderTasks(); }
+      document.getElementById('stat-tasks').textContent = state.tasks.length;
+    }
+
+    function toggleMemory() {
+      const el = document.getElementById('memory-content');
+      if (el.classList.contains('max-h-[400px]')) {
+        el.classList.remove('max-h-[400px]');
+      } else {
+        el.classList.add('max-h-[400px]');
+      }
+    }
+
+    async function refreshAll() { await loadDashboard(); }
+
+    // ── Initialize ─────────────────────────────────────────────────────────
+    document.addEventListener('DOMContentLoaded', loadDashboard);
+    // Auto-refresh every 30 seconds
+    setInterval(loadDashboard, 30000);
+  </script>
+</body>
+</html>

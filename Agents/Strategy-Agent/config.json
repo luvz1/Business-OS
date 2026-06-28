@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "name": "Strategy-Agent",
+    "version": "1.0.0",
+    "domain": "Daily strategy planning — sales strategy, offer positioning, platform prioritization, winning angle identification, opportunity mapping",
+    "owner": "User",
+    "department": "Product & Research"
+  },
+  "runtime": {
+    "framework": "none",
+    "python_version": "",
+    "entry_point": "",
+    "env_required": [],
+    "env_optional": []
+  },
+  "dependencies": {
+    "python": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "Daily strategy plan creation",
+    "Weekly strategy review",
+    "Opportunity urgency assessment"
+  ],
+  "skills": [
+    "Sales strategy building",
+    "Offer positioning optimization",
+    "Platform prioritization",
+    "Winning angle identification",
+    "Opportunity mapping and scoring",
+    "Cross-agent strategy orchestration"
+  ],
+  "inputs": {
+    "primary": "Trend bulletins, competitive briefs, social audits, opportunity reports, research insights",
+    "secondary": ["Long-term strategic goals", "Performance data", "Content calendar"]
+  },
+  "outputs": {
+    "primary": "Daily strategy plan, weekly strategy synthesis, opportunity assessments",
+    "formats": ["plan", "synthesis", "assessment", "brief"]
+  }
+}

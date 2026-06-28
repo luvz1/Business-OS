@@ -1,0 +1,260 @@
+{
+  "day": 15,
+  "date": "2026-06-26",
+  "topic": "People with anxiety often feel they are losing years of their life",
+  "total_items": 38,
+  "steps_covered": [
+    "People with anxiety often feel they are losing years of their life"
+  ],
+  "category_split": {
+    "education": 13,
+    "discovery": 13,
+    "trust": 7,
+    "product": 5
+  },
+  "platforms": {
+    "bluesky": [
+      {
+        "file": "bluesky/bluesky-education-1.md",
+        "category": "education",
+        "hook": "Quick thread on people with anxiety often feel they are losing years of their life and why it matters for anxiety...",
+        "media": "text or image"
+      },
+      {
+        "file": "bluesky/bluesky-education-2.md",
+        "category": "education",
+        "hook": "Quick thread on people with anxiety often feel they are losing years of their life and why it matters for anxiety... (Part 2)",
+        "media": "text or image"
+      },
+      {
+        "file": "bluesky/bluesky-discovery-1.md",
+        "category": "discovery",
+        "hook": "Hot take: people with anxiety often feel they are losing years of their life is underrated as an anxiety tool",
+        "media": "text or image"
+      },
+      {
+        "file": "bluesky/bluesky-discovery-2.md",
+        "category": "discovery",
+        "hook": "Hot take: people with anxiety often feel they are losing years of their life is underrated as an anxiety tool (Part 2)",
+        "media": "text or image"
+      },
+      {
+        "file": "bluesky/bluesky-trust-1.md",
+        "category": "trust",
+        "hook": "Real talk about people with anxiety often feel they are losing years of their life \u2014 it's okay if it feels hard",
+        "media": "text or image"
+      },
+      {
+        "file": "bluesky/bluesky-product-1.md",
+        "category": "product",
+        "hook": "The Calm Mind Blueprint covers people with anxiety often feel they are losing years of their life in depth",
+        "media": "text or image"
+      }
+    ],
+    "instagram": [
+      {
+        "file": "instagram/instagram-education-1.md",
+        "category": "education",
+        "hook": "\ud83e\udde0 people with anxiety often feel they are losing years of their life explained simply  \ud83e\uddf5 swipe through \u2192",
+        "media": "image (1080x1080) or carousel"
+      },
+      {
+        "file": "instagram/instagram-education-2.md",
+        "category": "education",
+        "hook": "\ud83e\udde0 people with anxiety often feel they are losing years of their life explained simply  \ud83e\uddf5 swipe through \u2192 (Part 2)",
+        "media": "image (1080x1080) or carousel"
+      },
+      {
+        "file": "instagram/instagram-discovery-1.md",
+        "category": "discovery",
+        "hook": "Did you know this about people with anxiety often feel they are losing years of their life? \ud83e\udd14",
+        "media": "image (1080x1080) or carousel"
+      },
+      {
+        "file": "instagram/instagram-discovery-2.md",
+        "category": "discovery",
+        "hook": "Did you know this about people with anxiety often feel they are losing years of their life? \ud83e\udd14 (Part 2)",
+        "media": "image (1080x1080) or carousel"
+      },
+      {
+        "file": "instagram/instagram-trust-1.md",
+        "category": "trust",
+        "hook": "Your reminder that people with anxiety often feel they are losing years of their life is a practice, not a destination \ud83d\udc9b",
+        "media": "image (1080x1080) or carousel"
+      },
+      {
+        "file": "instagram/instagram-product-1.md",
+        "category": "product",
+        "hook": "Want to master people with anxiety often feel they are losing years of their life? The Calm Mind Blueprint has your back",
+        "media": "image (1080x1080) or carousel"
+      }
+    ],
+    "medium": [
+      {
+        "file": "medium/medium-education-1.md",
+        "category": "education",
+        "hook": "The Complete Guide to People with anxiety often feel they are losing years of their life for Anxiety Relief",
+        "media": "text article"
+      },
+      {
+        "file": "medium/medium-discovery-1.md",
+        "category": "discovery",
+        "hook": "I Practiced People with anxiety often feel they are losing years of their life Every Day for a Month \u2014 Here's What Changed",
+        "media": "text article"
+      },
+      {
+        "file": "medium/medium-trust-1.md",
+        "category": "trust",
+        "hook": "Why People with anxiety often feel they are losing years of their life Is Harder Than It Looks (And Why That's OK)",
+        "media": "text article"
+      }
+    ],
+    "pinterest": [
+      {
+        "file": "pinterest/pinterest-education-1.md",
+        "category": "education",
+        "hook": "How to Practice People with anxiety often feel they are losing years of their life: A Step-by-Step Guide",
+        "media": "vertical image (1000x1500)"
+      },
+      {
+        "file": "pinterest/pinterest-education-2.md",
+        "category": "education",
+        "hook": "How to Practice People with anxiety often feel they are losing years of their life: A Step-by-Step Guide (Part 2)",
+        "media": "vertical image (1000x1500)"
+      },
+      {
+        "file": "pinterest/pinterest-discovery-1.md",
+        "category": "discovery",
+        "hook": "Why people with anxiety often feel they are losing years of their life Is the Missing Piece in Your Anxiety Toolkit",
+        "media": "vertical image (1000x1500)"
+      },
+      {
+        "file": "pinterest/pinterest-discovery-2.md",
+        "category": "discovery",
+        "hook": "Why people with anxiety often feel they are losing years of their life Is the Missing Piece in Your Anxiety Toolkit (Part 2)",
+        "media": "vertical image (1000x1500)"
+      },
+      {
+        "file": "pinterest/pinterest-trust-1.md",
+        "category": "trust",
+        "hook": "What Nobody Tells You About people with anxiety often feel they are losing years of their life",
+        "media": "vertical image (1000x1500)"
+      },
+      {
+        "file": "pinterest/pinterest-product-1.md",
+        "category": "product",
+        "hook": "The Calm Mind Blueprint: Master people with anxiety often feel they are losing years of their life in 21 Days",
+        "media": "vertical image (1000x1500)"
+      }
+    ],
+    "quora": [
+      {
+        "file": "quora/quora-education-1.md",
+        "category": "education",
+        "hook": "What is People with anxiety often feel they are losing years of their life and how does it help with anxiety?",
+        "media": "text answer"
+      },
+      {
+        "file": "quora/quora-education-2.md",
+        "category": "education",
+        "hook": "What is People with anxiety often feel they are losing years of their life and how does it help with anxiety? (Part 2)",
+        "media": "text answer"
+      },
+      {
+        "file": "quora/quora-discovery-1.md",
+        "category": "discovery",
+        "hook": "What happens when you practice people with anxiety often feel they are losing years of their life consistently?",
+        "media": "text answer"
+      },
+      {
+        "file": "quora/quora-discovery-2.md",
+        "category": "discovery",
+        "hook": "What happens when you practice people with anxiety often feel they are losing years of their life consistently? (Part 2)",
+        "media": "text answer"
+      },
+      {
+        "file": "quora/quora-trust-1.md",
+        "category": "trust",
+        "hook": "What's something about people with anxiety often feel they are losing years of their life that isn't talked about enough?",
+        "media": "text answer"
+      }
+    ],
+    "reddit": [
+      {
+        "file": "reddit/reddit-education-1.md",
+        "category": "education",
+        "hook": "People with anxiety often feel they are losing years of their life \u2014 what actually works according to research",
+        "media": "text post"
+      },
+      {
+        "file": "reddit/reddit-education-2.md",
+        "category": "education",
+        "hook": "People with anxiety often feel they are losing years of their life \u2014 what actually works according to research (Part 2)",
+        "media": "text post"
+      },
+      {
+        "file": "reddit/reddit-discovery-1.md",
+        "category": "discovery",
+        "hook": "I started practicing people with anxiety often feel they are losing years of their life and the results surprised me",
+        "media": "text post"
+      },
+      {
+        "file": "reddit/reddit-discovery-2.md",
+        "category": "discovery",
+        "hook": "I started practicing people with anxiety often feel they are losing years of their life and the results surprised me (Part 2)",
+        "media": "text post"
+      },
+      {
+        "file": "reddit/reddit-trust-1.md",
+        "category": "trust",
+        "hook": "Can we talk about people with anxiety often feel they are losing years of their life and how underrated it is?",
+        "media": "text post"
+      },
+      {
+        "file": "reddit/reddit-product-1.md",
+        "category": "product",
+        "hook": "I found a resource that finally made people with anxiety often feel they are losing years of their life click for me",
+        "media": "text post"
+      }
+    ],
+    "tiktok": [
+      {
+        "file": "tiktok/tiktok-education-1.md",
+        "category": "education",
+        "hook": "The truth about people with anxiety often feel they are losing years of their life most people don't know...",
+        "media": "video (15-60s)"
+      },
+      {
+        "file": "tiktok/tiktok-education-2.md",
+        "category": "education",
+        "hook": "The truth about people with anxiety often feel they are losing years of their life most people don't know... (Part 2)",
+        "media": "video (15-60s)"
+      },
+      {
+        "file": "tiktok/tiktok-discovery-1.md",
+        "category": "discovery",
+        "hook": "I tried people with anxiety often feel they are losing years of their life for 7 days and here's what happened",
+        "media": "video (15-60s)"
+      },
+      {
+        "file": "tiktok/tiktok-discovery-2.md",
+        "category": "discovery",
+        "hook": "I tried people with anxiety often feel they are losing years of their life for 7 days and here's what happened (Part 2)",
+        "media": "video (15-60s)"
+      },
+      {
+        "file": "tiktok/tiktok-trust-1.md",
+        "category": "trust",
+        "hook": "Real talk: people with anxiety often feel they are losing years of their life isn't easy, but here's what helped me",
+        "media": "video (15-60s)"
+      },
+      {
+        "file": "tiktok/tiktok-product-1.md",
+        "category": "product",
+        "hook": "This one technique from The Calm Mind Blueprint changed everything",
+        "media": "video (15-60s)"
+      }
+    ]
+  },
+  "generated_at": "2026-06-26T17:10:59Z"
+}

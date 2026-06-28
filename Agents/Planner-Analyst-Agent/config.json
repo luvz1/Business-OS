@@ -1,0 +1,38 @@
+{
+  "agent": {
+    "name": "Planner-Analyst-Agent",
+    "version": "1.0.0",
+    "domain": "Content Planning & Analysis",
+    "owner": "Content Department",
+    "department": "Content"
+  },
+  "runtime": {
+    "framework": "claude-code",
+    "entry_point": null,
+    "env": {}
+  },
+  "dependencies": {
+    "python_packages": [],
+    "mcp_servers": [],
+    "system": []
+  },
+  "workflows": [
+    "calendar-build",
+    "pipeline-health-check",
+    "performance-analysis",
+    "weekly-report"
+  ],
+  "skills": [],
+  "inputs": [
+    "Idea bank from Ideas-Agent",
+    "Performance data from Analytics-Agent",
+    "Queue status",
+    "Campaign and launch timelines"
+  ],
+  "outputs": [
+    "Content calendar",
+    "Performance reports",
+    "Schedule optimizations",
+    "Pipeline health updates"
+  ]
+}

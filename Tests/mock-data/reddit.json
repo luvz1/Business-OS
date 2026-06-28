@@ -1,0 +1,22 @@
+{
+  "research_id": "enrich-001",
+  "topic": "How to build a second brain with AI note-taking",
+  "platform": "reddit",
+  "trending_angle": "Learn How to build a second brain with AI note-taking for Knowledge workers overwhelmed by information overload",
+  "key_points": [
+    "80% of professionals feel overwhelmed by the volume of information they process daily",
+    "Building a 'second brain' reduces cognitive load and improves recall by 40%",
+    "AI-powered note-taking tools can auto-categorize and summarize information",
+    "The most popular second brain methods are PARA (Tiago Forte) and Zettelkasten",
+    "Obsidian, Notion, and Roam Research are the most commonly used tools"
+  ],
+  "hook_recommendation": "story",
+  "audience_signals": "Reddit r/productivity users seek practical, actionable knowledge organization systems. They value first-hand experience and evidence-based recommendations over theoretical frameworks.",
+  "competitive_landscape": "Competing content on Reddit focuses on tool comparisons (Obsidian vs Notion) and personal workflows. Few posts address AI-powered note-taking or automated knowledge connection.",
+  "references": [
+    "https://fortelabs.com/blog/para/",
+    "https://obsidian.md/about",
+    "https://en.wikipedia.org/wiki/Zettelkasten"
+  ],
+  "visual_notes": "Clean screenshots of Obsidian graph view. Purple (#7C3AED) accent overlays showing AI-powered connections between notes."
+}

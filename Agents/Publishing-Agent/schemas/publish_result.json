@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PublishResult",
+  "description": "Result record for a single platform publish attempt, written to publish-log.jsonl",
+  "type": "object",
+  "required": ["day", "platform", "file", "status", "timestamp", "topic", "category", "technique"],
+  "properties": {
+    "day": {
+      "type": "integer",
+      "description": "Business day number"
+    },
+    "platform": {
+      "type": "string",
+      "description": "Target platform identifier"
+    },
+    "file": {
+      "type": "string",
+      "description": "Bundle filename that was published"
+    },
+    "status": {
+      "type": "string",
+      "description": "Publish outcome",
+      "enum": ["success", "failed", "skipped_dedup", "skipped_no_media", "skipped_circuit_breaker", "not_implemented"]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp of the publish attempt"
+    },
+    "topic": {
+      "type": "string",
+      "description": "Content topic from the bundle"
+    },
+    "category": {
+      "type": "string",
+      "description": "Content category from the bundle"
+    },
+    "technique": {
+      "type": "string",
+      "description": "Content technique from the bundle"
+    },
+    "error": {
+      "type": "string",
+      "description": "Error message if status is 'failed'"
+    },
+    "retry_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of retry attempts"
+    },
+    "duration_ms": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Publish duration in milliseconds"
+    },
+    "media_ids": {
+      "type": "array",
+      "description": "Media IDs used in the post",
+      "items": { "type": "string" }
+    },
+    "publish_response": {
+      "type": "object",
+      "description": "Raw response from the publisher API"
+    }
+  }
+}

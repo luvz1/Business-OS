@@ -1,0 +1,59 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "description": "Editorial calendar topics for the Calm Mind Blueprint content pipeline.",
+    "rotation_policy": "Topics are generated in order. Mark 'generated: true' when processed.",
+    "created_at": "2026-06-24T00:00:00Z"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "topic": "Physiological Sigh",
+      "core_message": "A double inhale followed by a long exhale \u2014 the fastest known way to reset your nervous system in 10 seconds.",
+      "generated": false,
+      "date_added": "2026-06-24"
+    },
+    {
+      "id": 2,
+      "topic": "Box Breathing",
+      "core_message": "Breathe in for 4 counts, hold for 4, out for 4, hold for 4. Used by Navy SEALs to stay calm under pressure.",
+      "generated": false,
+      "date_added": "2026-06-24"
+    },
+    {
+      "id": 3,
+      "topic": "5-4-3-2-1 Grounding",
+      "core_message": "Name 5 things you see, 4 you can touch, 3 you hear, 2 you smell, 1 you taste. This pulls you out of your head and into the present moment.",
+      "generated": false,
+      "date_added": "2026-06-24"
+    },
+    {
+      "id": 4,
+      "topic": "Cognitive Defusion",
+      "core_message": "Instead of fighting anxious thoughts, observe them as passing mental events. Thoughts are not commands \u2014 you don't have to obey them.",
+      "generated": false,
+      "date_added": "2026-06-24"
+    },
+    {
+      "id": 5,
+      "topic": "The Worry Window",
+      "core_message": "Set aside a specific 15-minute window each day for worrying. When anxious thoughts show up outside that window, tell them 'I'll meet you at my worry window.'",
+      "generated": false,
+      "date_added": "2026-06-24"
+    },
+    {
+      "id": 6,
+      "topic": "Progressive Muscle Relaxation",
+      "core_message": "Tense each muscle group for 5 seconds, then release. The contrast between tension and relaxation trains your body to recognize calm.",
+      "generated": false,
+      "date_added": "2026-06-24"
+    },
+    {
+      "id": 7,
+      "topic": "STOP Technique",
+      "core_message": "Stop. Take a breath. Observe your thoughts. Proceed with intention. A 4-second intervention that interrupts the anxiety spiral before it takes hold.",
+      "generated": false,
+      "date_added": "2026-06-24"
+    }
+  ]
+}

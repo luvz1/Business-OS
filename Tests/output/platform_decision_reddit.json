@@ -1,0 +1,57 @@
+{
+  "decision_id": "pde-20260626121349-red",
+  "created_at": "2026-06-26T12:13:49.901437+00:00",
+  "source": {
+    "research_package_id": "research-001",
+    "product_brief_id": "brief-001"
+  },
+  "platform": "reddit",
+  "format": "reddit_post",
+  "content_type": "education",
+  "media_type": "text",
+  "publishing_format": "self_post",
+  "content_angle": "Learn How to build a second brain with AI note-taking for Knowledge workers overwhelmed by information overload",
+  "key_points": [
+    "80% of professionals feel overwhelmed by the volume of information they process daily",
+    "Building a 'second brain' reduces cognitive load and improves recall by 40%",
+    "AI-powered note-taking tools can auto-categorize and summarize information",
+    "The most popular second brain methods are PARA (Tiago Forte) and Zettelkasten",
+    "Obsidian, Notion, and Roam Research are the most commonly used tools"
+  ],
+  "hook_direction": "story",
+  "cta": "Bookmark this guide",
+  "cta_intent": "save",
+  "target_audience": "Knowledge workers overwhelmed by information overload",
+  "distribution_strategy": {
+    "publish_timing": "morning_peak",
+    "frequency": "3_per_week",
+    "cross_post_to": [],
+    "boost_strategy": "organic"
+  },
+  "publishing_metadata": {
+    "max_length": 40000,
+    "supports_media": true,
+    "media_format": "image",
+    "requires_title": true,
+    "allows_links": true,
+    "formatting_rules": "Use clear paragraphs. Bold for key points. No hashtags."
+  },
+  "video_personality": {
+    "tone": "authoritative, clear",
+    "energy": 6,
+    "authority": 7,
+    "pace": "moderate"
+  },
+  "brand_constraints": {
+    "brand_voice": "Smart, approachable, authoritative without being academic",
+    "forbidden_terms": [
+      "revolutionary",
+      "disruptive",
+      "game-changer"
+    ],
+    "required_disclaimers": [
+      "AI outputs may contain errors — always verify"
+    ],
+    "visual_brand_guidelines": "Clean, minimal design with purple (#7C3AED) as primary accent"
+  }
+}

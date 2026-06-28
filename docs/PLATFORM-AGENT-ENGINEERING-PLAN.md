@@ -1,0 +1,962 @@
+# Platform Agent Engineering Plan
+
+> **Purpose:** Transform 27 documentation-only social media agent divisions into fully executable agent divisions with deterministic data pipelines, reusable code patterns, and priority-ordered rollout.
+> **Authority:** Engineering Plan — Phase 1–5 (Agent Reality Check → Platform Blueprint → Communication Design → Buildability Analysis → Implementation Roadmap)
+> **Status:** Engineering Spec — Ready for Build Execution
+
+---
+
+## Table of Contents
+
+1. [Phase 1: Agent Reality Check](#phase-1-agent-reality-check)
+2. [Phase 2: Platform Division Blueprint](#phase-2-platform-division-blueprint)
+3. [Phase 3: Agent Communication Design](#phase-3-agent-communication-design)
+4. [Phase 4: Buildability Analysis](#phase-4-buildability-analysis)
+5. [Phase 5: Implementation Roadmap](#phase-5-implementation-roadmap)
+6. [Appendix: Code Pattern Reference](#appendix-code-pattern-reference)
+
+---
+
+## Phase 1: Agent Reality Check
+
+### 1.1 Current State Summary
+
+96 agent folders exist in `Agents/`. **Only 4 have executable `agent.py` files** (Content-Agent, Launch-Agent, Product-Agent, Research-Agent). The remaining 92 are documentation-only (`role.md`, `goals.md`, `memory.md`, `tools.md`, `workflows.md`).
+
+**27 social media platform agents span 9 platforms**, organised in triples (Agent, Publisher-Agent, Viral-Agent). Every single one is documentation-only.
+
+### 1.2 Platform-by-Platform Reality Check
+
+| # | Platform | Agents | Doc Only? | Content Source | Publisher Exists? | Method | Status |
+|---|----------|--------|-----------|----------------|-------------------|--------|--------|
+| 1 | **TikTok** | TikTok-Agent, TikTok-Publisher-Agent, TikTok-Viral-Agent | ✅ ALL .md | `Queue/*/tiktok/*.md` (9 per day) | ✅ `woopsocial_post.py` → WoopSocial API VIDEO-first | Programmatic API | **Posting works but content is hand-authored** |
+| 2 | **Instagram** | Instagram-Agent, Instagram-Publisher-Agent, Instagram-Viral-Agent | ✅ ALL .md | `Queue/*/instagram/*.md` (3 per day: reel, carousel, stories) | ✅ `woopsocial_post.py` → WoopSocial API (stories only) | Programmatic API | **Stories only — no Reel/Post publishing** |
+| 3 | **Pinterest** | Pinterest-Agent, Pinterest-Publisher-Agent, Pinterest-Viral-Agent | ✅ ALL .md | `Queue/*/pinterest/*.json` (3 per day) | ✅ `woopsocial_post.py` → WoopSocial API | Programmatic API | **Posting works but content is hand-authored** |
+| 4 | **Reddit** | Reddit-Agent, Reddit-Publisher-Agent, Reddit-Viral-Agent | ✅ ALL .md | `Queue/*/reddit/*.md` (2 per day) | ✅ `daily_poster.py` → Playwright | Browser script gen | **Fragile — temp script generated at runtime** |
+| 5 | **Quora** | Quora-Agent, Quora-Publisher-Agent, Quora-Viral-Agent | ✅ ALL .md | `Queue/*/quora/*.md` (3 per day) | ✅ `daily_poster.py` → Playwright | Browser script gen | **Fragile — temp script generated at runtime** |
+| 6 | **Bluesky** | Bluesky-Agent, Bluesky-Publisher-Agent, Bluesky-Viral-Agent | ✅ ALL .md | `Queue/*/bluesky/*.json` (3 posts) | ✅ `daily_poster.py` → Playwright | Browser script gen | **Fragile — temp script generated at runtime** |
+| 7 | **Medium** | Medium-Agent, Medium-Publisher-Agent, Medium-Viral-Agent | ✅ ALL .md | `Queue/*/medium/*.md` (1 article per day) | ❌ **NONE** | — | **No publishing code exists at all** |
+| 8 | **YouTube** | YouTube-Script-Agent (only) | ✅ .md | ❌ **Not in Queue structure** | ❌ **NONE** | — | **No pipeline at any level** |
+| 9 | **X/Twitter** | ❌ **No agent folders exist** | — | ❌ **Not in Queue structure** | ❌ **NONE** | — | **No pipeline at any level** |
+
+### 1.3 Existing Executable Infrastructure
+
+| Component | Path | Purpose | Reusable Pattern |
+|-----------|------|---------|------------------|
+| **Shared env** | `Agents/Shared/env.py` | Project root finder, .env loader, API key checker | **ALL agents reuse this** |
+| **Content-Agent** | `Agents/Content-Agent/agent.py` | PydanticAI + GPT-4o multi-platform content generation | **Primary template for content gen agents** |
+| **Research-Agent** | `Agents/Research-Agent/agent.py` | PydanticAI + MCPToolset (Playwright + Firecrawl) market research | **Template for MCP-using agents** |
+| **WoopSocial poster** | `Businesses/Digital-Products-Business/Scripts/posting/woopsocial_post.py` | Posts to TikTok/Instagram/Pinterest via WoopSocial REST API | **Reusable — add new platform profiles** |
+| **Daily poster** | `Businesses/Digital-Products-Business/Scripts/posting/daily_poster.py` | Queue-content reader + dispatcher to 6 platforms | **Shell that calls woopsocial + browser scripts** |
+| **Publishing orchestrator** | `Businesses/Digital-Products-Business/Scripts/posting/publishing_orchestrator.py` | 4-cycle dag (12:00/15:00/18:00/21:00 UTC) | **Add scheduling mode for MCP-based publishing** |
+
+### 1.4 Key Discovery: Content Pipeline Gap
+
+The **critical gap** is not publishing — it's **content creation**. All 45 daily queue items across 9 platforms are generated by the Content-Agent in a single pass, then saved as `.md` files. The Content-Agent runs `agent.run(prompt)` once per platform and writes static files. There is:
+
+- ❌ **No multi-agent pipeline** — single agent generates everything in one shot
+- ❌ **No platform-specific hook optimisation** — hooks are generic
+- ❌ **No media generation** — video/image content is described in text only
+- ❌ **No feedback loop** — no analytics data feeds back into content creation
+- ❌ **No trend awareness** — no trending topic research feeds into content
+
+---
+
+## Phase 2: Platform Division Blueprint
+
+### 2.1 Universal Agent Workflow Pipeline
+
+Every platform division runs the same 6-stage pipeline:
+
+```
+┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐
+│ RESEARCH │───▶│ STRATEGY │───▶│  CREATE  │───▶│   MEDIA  │───▶│ PUBLISH  │───▶│ ANALYSE  │
+│  Agent   │    │  Agent   │    │  Agent   │    │  Agent   │    │  Agent   │    │  Agent   │
+└──────────┘    └──────────┘    └──────────┘    └──────────┘    └──────────┘    └──────────┘
+     │               │               │               │               │               │
+     ▼               ▼               ▼               ▼               ▼               ▼
+ trends.json    strategy.json     content.md       media/        publish.log      analytics.json
+```
+
+### 2.2 Stage Definitions
+
+#### Stage 1: Research Agent
+
+| Field | Specification |
+|-------|---------------|
+| **Input** | Queue manifest json + date + platform |
+| **Execution trigger** | Daily cron / on-demand |
+| **Tools** | Firecrawl MCP (search), GSE MCP (search), NotebookLM (research) |
+| **Output schema** | `{ "trends": [{"topic", "volume", "angle"}], "keywords": [string], "competitors": [string], "viral_formats": [string], "audio_trends": [string] }` |
+| **Storage** | `Queue/<DAY>/research/<platform>-trends.json` |
+| **Next consumer** | Strategy Agent |
+
+#### Stage 2: Strategy Agent
+
+| Field | Specification |
+|-------|---------------|
+| **Input** | trends.json + content-metadata.json (goals, pain points, CTAs) |
+| **Execution trigger** | After Research Agent completes |
+| **Output schema** | `{ "posts": [{"format", "hook_angle", "body_focus", "cta_variant", "target_keyword", "post_type"}] }` |
+| **Storage** | `Queue/<DAY>/research/<platform>-strategy.json` |
+| **Next consumer** | Create Agent |
+
+#### Stage 3: Create Agent (Content Generation)
+
+| Field | Specification |
+|-------|---------------|
+| **Input** | strategy.json + content-metadata.json |
+| **Execution trigger** | After Strategy Agent completes |
+| **Tools** | LLM (OpenAI/Anthropic via PydanticAI or direct MCP) |
+| **Output** | Platform-specific content files (`.md` for text, `.json` for structured) |
+| **Storage** | `Queue/<DAY>/<platform>/` (same structure as current) |
+| **Next consumer** | Media Agent |
+
+#### Stage 4: Media Agent
+
+| Field | Specification |
+|-------|---------------|
+| **Input** | content.md (shot list, thumbnail prompt, visual specs) |
+| **Execution trigger** | After Create Agent completes |
+| **Tools** | KIE-AI (images for Instagram/Pinterest/TikTok), Remotion (video), Playwright (screenshots) |
+| **Output** | Media files + WoopSocial media library upload |
+| **Storage** | `Assets/Generated/<platform>/<DAY>/` + mediaId in WoopSocial |
+| **Next consumer** | Publish Agent |
+| **Notes** | Text-only platforms (Reddit, Quora, Bluesky, Medium, X) skip this stage |
+
+#### Stage 5: Publish Agent
+
+| Field | Specification |
+|-------|---------------|
+| **Input** | content.md + mediaIds |
+| **Execution trigger** | Per publishing cycle (12:00/15:00/18:00/21:00) |
+| **Tools** | WoopSocial MCP (API platforms), Playwright (browser platforms), Resend (email) |
+| **Output** | Post delivery status |
+| **Storage** | `Analytics/posting-logs/post-log-<date>.jsonl` |
+| **Next consumer** | Analyse Agent |
+| **Publishing method per platform** | See §2.3 |
+
+#### Stage 6: Analyse Agent
+
+| Field | Specification |
+|-------|---------------|
+| **Input** | Post delivery status from WoopSocial + manual engagement data |
+| **Execution trigger** | Daily/weekly after publishing cycle completes |
+| **Tools** | WoopSocial API (delivery status), Firecrawl (engagement scrape) |
+| **Output** | Performance report with engagement metrics |
+| **Storage** | `Analytics/performance/<platform>/<date>-performance.json` |
+| **Next consumer** | Research Agent (feedback loop) |
+
+### 2.3 Platform-Specific Pipeline Details
+
+#### TikTok Pipeline
+
+```
+Research(Trending audio, hashtags, challenges)
+  → Strategy(Which angle? Music? Format: talking head vs demo vs stitch)
+  → Create(9 posts: 3 education, 3 discovery, 3 trust — hook/body/CTA per metadata)
+  → Media(Video generation via KIE-AI Kling/Veo3 OR Remotion template)
+  → Publish(WoopSocial TIKTOK, VIDEO postType, DIRECT_POST mode, autoAddMusic=true)
+  → Analyse(Delivery status, engagement)
+```
+
+- **Posting method:** WoopSocial API (already working)
+- **Media:** KIE-AI kling_video or veo3_generate_video for video content
+- **Queue:** 9 files per day (3 topics × 3 categories)
+
+#### Instagram Pipeline
+
+```
+Research(Trending formats, audio, Reel patterns)
+  → Strategy(Reel vs Carousel vs Story — which format per category?)
+  → Create(3 posts: 1 reel, 1 carousel, 1 story)
+  → Media(Image generation via KIE-AI Flux/GPT-Image for carousel; video for Reel)
+  → Publish(WoopSocial INSTAGRAM, POST/REEL/STORY postType)
+  → Analyse(Delivery status)
+```
+
+- **Posting method:** WoopSocial API (currently stories-only — needs Reel/Post support)
+- **Media:** KIE-AI flux_kontext_image or nano_banana_image for carousel images; kling_video for Reels
+- **Queue:** 3 files per day
+
+#### Pinterest Pipeline
+
+```
+Research(Trending pin formats, SEO keywords, board strategy)
+  → Strategy(Pin title optimisation, keyword targeting, board assignment)
+  → Create(3 pin sets: titles, descriptions, image prompts)
+  → Media(Image generation via KIE-AI Flux/Z-Image — vertical 2:3 aspect)
+  → Publish(WoopSocial PINTEREST with boardId + image media)
+  → Analyse(Pin performance)
+```
+
+- **Posting method:** WoopSocial API (already working)
+- **Media:** KIE-AI flux_kontext_image or z_image for pin graphics
+- **Queue:** 3 pin JSON files per day
+
+#### Reddit Pipeline
+
+```
+Research(Subreddit trending, question patterns, competitor posts)
+  → Strategy(Which subreddits? Flair? Title optimisation?)
+  → Create(2 posts: titles + bodies with subreddit-specific tone)
+  → Media: SKIP (text-only platform)
+  → Publish(Playwright browser automation → reddit.com)
+  → Analyse(Upvotes, comments, crossposts)
+```
+
+- **Posting method:** Playwright browser (currently works via temp script)
+- **Improvement:** Replace temp script generation with stable Playwright MCP calls
+- **Queue:** 2 posts per day
+
+#### Quora Pipeline
+
+```
+Research(Popular questions, answer patterns, upvote analysis)
+  → Strategy(Question selection, answer angle, CTA placement)
+  → Create(3 answers: structured with evidence and CTA)
+  → Media: SKIP (text-only platform)
+  → Publish(Playwright browser automation → quora.com)
+  → Analyse(Upvotes, views, comments)
+```
+
+- **Posting method:** Playwright browser (currently works via temp script)
+- **Improvement:** Replace temp script generation with stable Playwright MCP calls
+- **Queue:** 3 answers per day
+
+#### Bluesky Pipeline
+
+```
+Research(Trending topics, viral post patterns, network analysis)
+  → Strategy(Post sequencing — thread vs single post)
+  → Create(3 posts: short-form, hook-driven)
+  → Media: SKIP (text-first platform, images optional)
+  → Publish(Playwright browser automation → bsky.app)
+  → Analyse(Reposts, likes, replies)
+```
+
+- **Posting method:** Playwright browser (currently works via temp script)
+- **Improvement:** Replace temp script generation with stable Playwright MCP calls
+- **Queue:** 3 posts per day (JSON array)
+
+#### Medium Pipeline
+
+```
+Research(Trending topics, publication opportunities, SEO keywords)
+  → Strategy(Headline testing, publication targeting, read-time optimisation)
+  → Create(1 article: title, subtitle, body, SEO metadata)
+  → Media: Optional (featured image via KIE-AI)
+  → Publish(NEW: Medium API integration OR Playwright browser)
+  → Analyse(Claps, reads, comments, followers)
+```
+
+- **Posting method:** ❌ **NOT IMPLEMENTED** — must be built
+- **Queue:** 1 article per day
+
+#### YouTube Pipeline
+
+```
+Research(Trending topics, keyword competition, thumbnail analysis)
+  → Strategy(Content format: Short vs Long-form, series planning)
+  → Create(Script with timestamps, hook, body segments, CTA)
+  → Media(Shorts via KIE-AI Kling/Veo3; Long-form via Remotion or screen recording)
+  → Publish(NEW: WoopSocial YOUTUBE integration OR Playwright)
+  → Analyse(Views, watch time, CTR, subscriber growth)
+```
+
+- **Posting method:** ❌ **NOT IMPLEMENTED** — must be built
+- **Queue:** Not in current Queue structure
+
+#### X/Twitter Pipeline
+
+```
+Research(Trending topics, hashtag analysis, engagement patterns)
+  → Strategy(Thread vs single tweet, timing optimisation)
+  → Create(3-5 posts: short-form, hook-driven, hashtagged)
+  → Media: Optional (image via KIE-AI)
+  → Publish(NEW: WoopSocial X integration)
+  → Analyse(Impressions, engagement rate, follows)
+```
+
+- **Posting method:** ❌ **NOT IMPLEMENTED** — must be built
+- **Queue:** Not in current Queue structure
+
+---
+
+## Phase 3: Agent Communication Design
+
+### 3.1 File-Path-Based Data Flow Architecture
+
+All agent communication uses deterministic file paths — no inter-agent RPC, no shared memory, no in-memory message passing. Agents communicate by writing files that downstream agents read.
+
+```
+Queue/<DAY_NUM>-<DATE>/                              ← Shared content directory
+├── manifest.json                                    ← Master schedule (produced by Orchestrator)
+├── content-metadata.json                            ← Goals, pain points, CTAs per item
+├── research/                                        ← Stage 1: Research Agent output
+│   ├── tiktok-trends.json
+│   ├── instagram-trends.json
+│   ├── pinterest-research.json
+│   ├── reddit-trends.json
+│   ├── quora-research.json
+│   ├── bluesky-trends.json
+│   ├── medium-research.json
+│   └── youtube-research.json
+├── strategy/                                        ← Stage 2: Strategy Agent output
+│   ├── tiktok-strategy.json
+│   ├── instagram-strategy.json
+│   ├── pinterest-strategy.json
+│   └── ...
+├── tiktok/                                          ← Stage 3: Create Agent output
+│   ├── tiktok-purpose-1.md
+│   ├── tiktok-purpose-2.md
+│   ├── tiktok-body-1.md
+│   └── ...
+├── instagram/
+│   ├── reel-purpose.md
+│   ├── carousel-body.md
+│   └── stories-nutrition.md
+├── pinterest/
+│   ├── pins-purpose.json
+│   └── pins-body.json
+├── reddit/
+│   ├── post-purpose-1.md
+│   └── post-body-2.md
+├── quora/
+│   ├── answer-purpose-1.md
+│   └── answer-body-3.md
+├── bluesky/
+│   └── posts-purpose.json
+└── medium/
+    └── article-body.md
+
+Assets/Generated/<PLATFORM>/<DAY_NUM>/               ← Stage 4: Media Agent output
+├── tiktok-1.mp4
+├── tiktok-2.mp4
+├── instagram-carousel-1.png
+├── pinterest-pin-1.png
+└── ...
+
+Analytics/posting-logs/                              ← Stage 5-6: Publish + Analyse output
+├── post-log-<DATE>.jsonl                            ← Publish Agent writes
+├── cycles.jsonl                                     ← Orchestrator writes
+└── publish-log.jsonl                                ← Dedup check
+
+Analytics/performance/<PLATFORM>/                    ← Stage 6: Analyse Agent output
+└── <DATE>-performance.json
+```
+
+### 3.2 Cross-Agent Data Contracts
+
+#### Contract: Research → Strategy
+
+```json
+// Queue/<DAY>/research/<platform>-trends.json
+{
+  "platform": "tiktok",
+  "generated_at": "2026-06-25T06:00:00Z",
+  "trends": [
+    {
+      "id": "trend-001",
+      "topic": "grounding techniques for panic",
+      "volume": "high",
+      "angle": "3-2-1 method for immediate relief",
+      "viral_formats": ["talking head", "text overlay with demo"],
+      "trending_audio": ["calm background track", "ASMR voiceover"],
+      "hashtags": ["#anxietyrelief", "#grounding", "#calmmind"],
+      "source": "firecrawl_search"
+    }
+  ],
+  "keywords": ["anxiety grounding techniques", "panic attack relief", "calm mind blueprint"],
+  "competitors": ["@therapythoughts (1.2M followers)", "@anxietyjoe (850K)"]
+}
+```
+
+#### Contract: Strategy → Create
+
+```json
+// Queue/<DAY>/strategy/<platform>-strategy.json
+{
+  "platform": "tiktok",
+  "day": 13,
+  "posts": [
+    {
+      "slot": "purpose-1",
+      "category": "education",
+      "technique": "Values Clarification",
+      "pain_point": "Stuck in avoidance and inaction",
+      "hook_angle": "Your anxiety isn't broken. It just needs a 20 min reset.",
+      "body_focus": "What is values clarification + how to do it",
+      "cta_variant": "More tools are inside The Calm Mind Blueprint.",
+      "target_keyword": "values clarification anxiety",
+      "format": "talking head with text overlay",
+      "duration_seconds": 45,
+      "music_vibe": "calming background, low volume",
+      "evidence_level": "moderate"
+    }
+  ]
+}
+```
+
+#### Contract: Create → Media
+
+```json
+// Embedded in content file metadata comments
+<!-- MEDIA DIRECTIVES
+platform: tiktok
+format: video
+duration: 45s
+aspect_ratio: 9:16
+shot_list:
+  - talking head, direct eye contact, soft lighting
+  - text overlay: "Values Clarification"
+  - demo the technique visually
+  - text overlay: "Evidence: moderate"
+  - calming background music, low volume
+thumbnail_prompt: Text overlay: "Values Clarification | 20 min"
+music_vibe: calming background, low volume
+-->
+```
+
+#### Contract: Media → Publish
+
+```json
+// Assets/Generated/<platform>/<day>/media-manifest.json
+{
+  "platform": "tiktok",
+  "day": 13,
+  "items": [
+    {
+      "content_file": "Queue/DAY-013-2026-06-25/tiktok/tiktok-purpose-1.md",
+      "media_id": "woop_m_abc123",
+      "media_type": "video/mp4",
+      "file_path": "Assets/Generated/tiktok/13/tiktok-purpose-1.mp4",
+      "duration_seconds": 45,
+      "thumb_url": "https://...",
+      "uploaded": true
+    }
+  ]
+}
+```
+
+#### Contract: Publish → Analyse
+
+```json
+// Analytics/posting-logs/post-log-2026-06-25.jsonl  (one line per post)
+{"timestamp": "2026-06-25T12:00:00Z", "platform": "TikTok", "postId": "143250248540618752", "status": "success", "error": "", "day": 13, "content_file": "tiktok-purpose-1.md", "cycle": 1}
+```
+
+#### Contract: Analyse → Research (Feedback Loop)
+
+```json
+// Analytics/performance/<platform>/<date>-performance.json
+{
+  "platform": "tiktok",
+  "date": "2026-06-25",
+  "posts": [
+    {
+      "content_file": "tiktok-purpose-1.md",
+      "post_id": "143250248540618752",
+      "delivery_status": "PUBLISHED",
+      "engagement": {
+        "views": 1240,
+        "likes": 87,
+        "shares": 12,
+        "comments": 5
+      },
+      "hook_performance": "strong",
+      "cta_clicks": 8,
+      "learnings": ["Direct question hooks outperform statement hooks 2:1"]
+    }
+  ],
+  "recommendations": [
+    "Lead with questions in purpose-category hooks",
+    "Shorter videos (30s vs 45s) have higher completion rate"
+  ]
+}
+```
+
+### 3.3 Agent Communication Matrix
+
+| From Agent | To Agent | Trigger | File Path | Format |
+|------------|----------|---------|-----------|--------|
+| **Orchestrator** | All Research Agents | Daily cron | `Queue/DAY-*/manifest.json` | JSON |
+| **Research Agent** | Strategy Agent | File write watcher | `Queue/DAY-*/research/*.json` | JSON |
+| **Strategy Agent** | Create Agent | File write watcher | `Queue/DAY-*/strategy/*.json` | JSON |
+| **Create Agent** | Media Agent | File write watcher | `Queue/DAY-*/<platform>/*.md` (media directives) | MD+JSON frontmatter |
+| **Media Agent** | Publish Agent | File write watcher | `Assets/Generated/<platform>/<day>/media-manifest.json` | JSON |
+| **Publish Agent** | Analyse Agent | Post-completion webhook | `Analytics/posting-logs/post-log-*.jsonl` | JSONL |
+| **Analyse Agent** | Research Agent | Scheduled handoff | `Analytics/performance/<platform>/*.json` | JSON |
+
+---
+
+## Phase 4: Buildability Analysis
+
+### 4.1 Platform Publishing Method Matrix
+
+| Platform | Current Method | Build Status | New Tool/MCP Required? | Effort |
+|----------|---------------|--------------|------------------------|--------|
+| **TikTok** | WoopSocial API | ✅ **Working** | None | — |
+| **Instagram** | WoopSocial API (stories only) | ⚠️ **Partial** | Add Reel + POST postType to `woopsocial_post.py` | Small |
+| **Pinterest** | WoopSocial API | ✅ **Working** | None | — |
+| **Reddit** | Playwright (temp script) | ⚠️ **Fragile** | Replace with stable `playwright_mcp.py` wrapper | Medium |
+| **Bluesky** | Playwright (temp script) | ⚠️ **Fragile** | Replace with stable `playwright_mcp.py` wrapper | Medium |
+| **Quora** | Playwright (temp script) | ⚠️ **Fragile** | Replace with stable `playwright_mcp.py` wrapper | Medium |
+| **Medium** | ❌ None | 🔴 **BUILD** | Playwright browser OR Medium API | Medium |
+| **YouTube** | ❌ None | 🔴 **BUILD** | WoopSocial YOUTUBE OR Playwright | Medium |
+| **X/Twitter** | ❌ None | 🔴 **BUILD** | WoopSocial X integration | Small |
+
+### 4.2 Agent Buildability by Stage
+
+#### Stage 1: Research Agents (9 agents)
+
+| Agent | MCP/API/Code Available | Build Status | New Code Required |
+|-------|----------------------|--------------|-------------------|
+| TikTok Research | Firecrawl, GSE, Research-Agent pattern | ✅ **Full reuse** | 1 new agent.py |
+| Instagram Research | Firecrawl, GSE, Research-Agent pattern | ✅ **Full reuse** | 1 new agent.py |
+| Pinterest Research | Firecrawl, GSE, Research-Agent pattern | ✅ **Full reuse** | 1 new agent.py |
+| Reddit Research | Firecrawl, GSE, Research-Agent pattern | ✅ **Full reuse** | 1 new agent.py |
+| Quora Research | Firecrawl, GSE, Research-Agent pattern | ✅ **Full reuse** | 1 new agent.py |
+| Bluesky Research | Firecrawl, GSE, Research-Agent pattern | ✅ **Full reuse** | 1 new agent.py |
+| Medium Research | Firecrawl, GSE, Research-Agent pattern | ✅ **Full reuse** | 1 new agent.py |
+| YouTube Research | Firecrawl, GSE, Research-Agent pattern | ✅ **Full reuse** | 1 new agent.py |
+| X/Twitter Research | Firecrawl, GSE, Research-Agent pattern | ✅ **Full reuse** | 1 new agent.py |
+
+**Pattern:** Copy `Agents/Content-Agent/agent.py` — replace the `PLATFORM_PROMPTS` dict with a research-oriented prompt, and the output path to `Queue/<DAY>/research/`. The Research-Agent's MCPToolset pattern (`Agents/Research-Agent/agent.py` lines 69-100) provides the exact template for connecting Firecrawl and Playwright MCPs.
+
+#### Stage 2: Strategy Agents (9 agents)
+
+| Agent | MCP/API/Code Available | Build Status | New Code Required |
+|-------|----------------------|--------------|-------------------|
+| All Strategy Agents | None — pure LLM reasoning | ✅ **Template pattern** | 1 reusable agent.py (parameterised by platform) |
+
+**Pattern:** Single reusable `Strategy-Agent/agent.py` that reads `research/<platform>-trends.json` and `content-metadata.json`, applies platform-specific strategy prompts, and writes `strategy/<platform>-strategy.json`. No MCP tools needed — pure LLM reasoning.
+
+#### Stage 3: Create Agents (9 agents)
+
+| Agent | MCP/API/Code Available | Build Status | New Code Required |
+|-------|----------------------|--------------|-------------------|
+| TikTok Create | Content-Agent pattern | ✅ **Full reuse** | Platform prompt in Content-Agent |
+| Instagram Create | Content-Agent pattern | ✅ **Full reuse** | Already exists in PLATFORM_PROMPTS |
+| Pinterest Create | Content-Agent pattern | ✅ **Full reuse** | Already exists in PLATFORM_PROMPTS |
+| Reddit Create | Content-Agent pattern | ✅ **Full reuse** | 1 platform prompt |
+| Quora Create | Content-Agent pattern | ✅ **Full reuse** | 1 platform prompt |
+| Bluesky Create | Content-Agent pattern | ✅ **Full reuse** | 1 platform prompt |
+| Medium Create | Content-Agent pattern | ✅ **Full reuse** | 1 platform prompt |
+| YouTube Create | Content-Agent pattern | ✅ **Full reuse** | Already exists in PLATFORM_PROMPTS |
+| X/Twitter Create | Content-Agent pattern | ✅ **Full reuse** | Already exists in PLATFORM_PROMPTS (`twitter`) |
+
+**Pattern:** Extend the existing Content-Agent (`Agents/Content-Agent/agent.py`) to read from `strategy/` instead of generating from scratch. Add missing platform prompts for Reddit, Quora, Bluesky, Medium. The Content-Agent already handles 7 platforms — it just needs strategy-aware mode.
+
+#### Stage 4: Media Agents (image/video platforms — 5 agents)
+
+| Agent | MCP/API/Code Available | Build Status | New Code Required |
+|-------|----------------------|--------------|-------------------|
+| TikTok Media | **KIE-AI:** kling_video, veo3_generate_video, wan_video, hailo_video | ✅ **Full coverage** | 1 Media-Agent/agent.py |
+| Instagram Media | **KIE-AI:** flux_kontext_image, nano_banana_image, flux2_image | ✅ **Full coverage** | Same agent |
+| Pinterest Media | **KIE-AI:** z_image, flux_kontext_image, qwen_image | ✅ **Full coverage** | Same agent |
+| YouTube Media | **KIE-AI:** kling_video, veo3, Remotion | ✅ **Full coverage** | Same agent |
+| X/Twitter Media | **KIE-AI:** flux_kontext_image, z_image | ✅ **Full coverage** | Same agent |
+
+**Pattern:** Single `Media-Agent/agent.py` with KIE-AI MCP integration. Determines which generation tool to use based on platform + format:
+- TikTok/YouTube Shorts → `kling_video` or `veo3_generate_video`
+- Instagram Carousel/Pin → `flux_kontext_image` or `z_image`
+- Thumbnails → `flux_kontext_image` or `qwen_image`
+
+#### Stage 5: Publish Agents (9 agents)
+
+| Agent | MCP/API/Code Available | Build Status | New Code Required |
+|-------|----------------------|--------------|-------------------|
+| TikTok Publish | WoopSocial | ✅ **Working** | None |
+| Instagram Publish | WoopSocial | ⚠️ Stories only | Add Reel/Post to existing code |
+| Pinterest Publish | WoopSocial | ✅ **Working** | None |
+| Reddit Publish | Playwright | ⚠️ Fragile | Refactor into stable MCP script |
+| Bluesky Publish | Playwright | ⚠️ Fragile | Refactor into stable MCP script |
+| Quora Publish | Playwright | ⚠️ Fragile | Refactor into stable MCP script |
+| Medium Publish | Playwright (new) OR Medium API | 🔴 **Build** | New publisher script |
+| YouTube Publish | WoopSocial YOUTUBE OR Playwright | 🔴 **Build** | New publisher profile |
+| X/Twitter Publish | WoopSocial X integration | 🔴 **Build** | New publisher profile |
+
+#### Stage 6: Analyse Agents (9 agents)
+
+| Agent | MCP/API/Code Available | Build Status | New Code Required |
+|-------|----------------------|--------------|-------------------|
+| All Analyse Agents | WoopSocial delivery data + Firecrawl engagement scrape | ✅ **Template pattern** | 1 reusable agent.py |
+
+**Pattern:** Single `Analytics-Agent/agent.py` that reads `post-log-*.jsonl`, queries WoopSocial for delivery status, and generates performance reports per platform.
+
+### 4.3 Build vs Reuse Summary
+
+| Category | Total | Reuse Existing | Build New | Reuse % |
+|----------|-------|---------------|-----------|---------|
+| Research Agents | 9 | 0 (new .py files) | 9 agent.py files | Patterns only |
+| Strategy Agents | 1 (shared) | 0 | 1 agent.py + 9 configs | Patterns only |
+| Create Agents | 9 | 7 (in Content-Agent) | 2 new prompts + strategy-read mode | **78% reuse** |
+| Media Agents | 1 (shared) | 0 | 1 agent.py (KIE-AI) | MCP reuse |
+| Publish Agents | 9 | 3 (WoopSocial working) | 6 (3 refactor + 3 build) | **33% reuse** |
+| Analyse Agents | 1 (shared) | 0 | 1 agent.py | Patterns only |
+| **Total unique agent.py files** | **~18** | **3** | **~15** | |
+
+---
+
+## Phase 5: Implementation Roadmap
+
+### 5.1 Priority Tiers
+
+```
+P1 (Weeks 1-2): Content Generation  — Create Agents + Strategy Agent
+   │  Enables: Automated content pipeline from research → publishable files
+   │  Unblocks: Everything downstream
+   ▼
+P2 (Weeks 3-4): Publishing          — Publish Agents + Publishing Infrastructure
+   │  Enables: End-to-end execution from creation → post on platform
+   │  Unblocks: Measurement
+   ▼
+P3 (Week 5):   Analytics            — Analyse Agents + Feedback Loop
+   │  Enables: Performance measurement → content optimisation
+   │  Unblocks: Intelligence
+   ▼
+P4 (Week 6):   Media & Intelligence — Media Agents + Research Agents
+   │  Enables: Full auto-pilot with trend-aware, media-rich content
+```
+
+### 5.2 Sprint-by-Sprint Breakdown
+
+---
+### SPRINT 1 (Days 1-5): Content Generation Pipeline
+
+**Goal:** Create Agents read from strategy configs and produce platform-specific content. Keep existing publishing untouched.
+
+#### Build Tasks
+
+| Task | Files | Effort | Dependencies |
+|------|-------|--------|-------------|
+| **1.1 Create reusable Strategy Agent** | `Agents/Strategy-Agent/agent.py` + `role.md`, `goals.md`, `memory.md`, `tools.md`, `workflows.md` | 4h | None |
+| Read trends.json + content-metadata.json, produce strategy.json per platform. 9 platform configs. | | | |
+| **1.2 Extend Content-Agent for strategy mode** | `Agents/Content-Agent/agent.py` | 3h | 1.1 |
+| Add `--from-strategy` flag that reads `Queue/<DAY>/strategy/` and generates content matching strategy specs. | | | |
+| **1.3 Add missing platform prompts** | `Agents/Content-Agent/agent.py` (PLATFORM_PROMPTS) | 2h | None |
+| Add Reddit, Quora, Bluesky, Medium prompts (4 missing platforms). Twitter, Instagram, TikTok, YouTube, Pinterest, Blog, Email already exist. | | | |
+| **1.4 Content-Agent - create per-platform agent wrappers** | `Agents/TikTok-Agent/agent.py`, `Agents/Instagram-Agent/agent.py`, etc. (9 files) | 3h | 1.2 |
+| Thin wrappers that call Content-Agent with the right platform + strategy arguments. Each wrapper is ~50 lines. | | | |
+| **1.5 Daily content generation orchestrator** | `Businesses/Digital-Products-Business/Scripts/posting/daily_content_generator.py` | 3h | 1.1-1.4 |
+| Reads manifest.json → runs Strategy Agent × 1 → runs Create Agent × 9 → populates Queue files. Replaces manual Content-Agent invocation. | | | |
+
+**Sprint 1 Deliverable:** `python daily_content_generator.py --day 14` generates all 45+ queue items across all platforms from strategy-driven prompts.
+
+---
+### SPRINT 2 (Days 6-10): Publishing Agent Creation
+
+**Goal:** Every platform agent has a dedicated publisher that it can call to post content.
+
+#### Build Tasks
+
+| Task | Files | Effort | Dependencies |
+|------|-------|--------|-------------|
+| **2.1 WoopSocial publisher thin wrappers** | `Agents/TikTok-Publisher-Agent/agent.py`, `Agents/Instagram-Publisher-Agent/agent.py`, `Agents/Pinterest-Publisher-Agent/agent.py` | 2h | None |
+| Wrap `woopsocial_post.py` calls: read content file → post via WoopSocial → log result. Each is ~60 lines. | | | |
+| **2.2 Add Instagram Reel + POST support** | `Businesses/Digital-Products-Business/Scripts/posting/woopsocial_post.py` | 3h | None |
+| Add `post_to_instagram_reel()` and `post_to_instagram_post()` functions alongside existing `post_story()`. | | | |
+| **2.3 Stable Playwright publisher for browser platforms** | `Businesses/Digital-Products-Business/Scripts/posting/playwright_publisher.py` | 4h | None |
+| Replace fragile temp-script generation with stable MCP-callable publisher. Single file that handles Reddit, Bluesky, Quora with platform-specific formatters. Uses Playwright MCP instead of per-execution script. | | | |
+| **2.4 Browser platform publisher wrappers** | `Agents/Reddit-Publisher-Agent/agent.py`, `Agents/Bluesky-Publisher-Agent/agent.py`, `Agents/Quora-Publisher-Agent/agent.py` | 2h | 2.3 |
+| Call `playwright_publisher.py` with the right platform + content file. Each is ~50 lines. | | | |
+| **2.5 New platform publishers: Medium** | `Agents/Medium-Publisher-Agent/agent.py` + `Businesses/Digital-Products-Business/Scripts/posting/medium_publisher.py` | 4h | None |
+| Playwright-based Medium article publisher. Logs into Medium via browser session, navigates to editor, pastes article, sets title/tags, publishes. | | | |
+| **2.6 New platform publishers: YouTube** | `Businesses/Digital-Products-Business/Scripts/posting/youtube_publisher.py` + WoopSocial profile | 4h | WoopSocial YouTube OAuth |
+| If WoopSocial YouTube integration works → use WoopSocial. Otherwise → Playwright-based upload. | | | |
+| **2.7 New platform publishers: X/Twitter** | `Agents/X-Publisher-Agent/agent.py` + WoopSocial profile | 2h | WoopSocial X account |
+| Use WoopSocial X integration — text + optional image. | | | |
+
+**Sprint 2 Deliverable:** All 9 platforms have working publisher agents.
+
+---
+### SPRINT 3 (Days 11-15): Publishing Orchestration + Analytics
+
+**Goal:** Daily publishing is fully automated end-to-end. Analytics pipeline feeds back into content.
+
+#### Build Tasks
+
+| Task | Files | Effort | Dependencies |
+|------|-------|--------|-------------|
+| **3.1 Unified publishing orchestrator (MCP-native)** | `Businesses/Digital-Products-Business/Scripts/posting/publishing_engine.py` | 4h | Sprint 2 |
+| Replace `publishing_orchestrator.py` + `daily_poster.py` with single engine. Reads manifest, runs publisher agents per platform, logs results. Integrates with the 4-cycle scheduler. | | | |
+| **3.2 Analyse Agent** | `Agents/Analytics-Agent/agent.py` + `role.md`, `goals.md`, `memory.md`, `tools.md`, `workflows.md` | 4h | Sprint 2 |
+| Reads `post-log-*.jsonl`, queries WoopSocial delivery status, generates performance reports. Single shared agent across all platforms. | | | |
+| **3.3 Platform-specific viral analyser wrappers** | `Agents/TikTok-Viral-Agent/agent.py`, `Agents/Instagram-Viral-Agent/agent.py`, etc. (9 files) | 2h | 3.2 |
+| Thin wrappers that call Analyse Agent with platform filter. Each is ~40 lines. | | | |
+| **3.4 Performance dashboard** | `Analytics/performance/_dashboard_generator.py` | 3h | 3.2 |
+| Generates `Analytics/dashboard.md` from performance data. Shows per-platform posting success, delivery rates, cycle completion. | | | |
+| **3.5 Dedup + retry logic** | `publishing_engine.py` enhancement | 2h | 3.1 |
+| Check `publish-log.jsonl` before posting. Retry failed deliveries once. Mark permanent failures. | | | |
+| **3.6 Windows Task Scheduler update** | `publishing_orchestrator.py` (setup_tasks) | 1h | 3.1 |
+| Update scheduled tasks to run `publishing_engine.py` instead of `daily_poster.py`. | | | |
+
+**Sprint 3 Deliverable:** End-to-end automated pipeline: manifest → content generation → publishing → analytics → dashboard.
+
+---
+### SPRINT 4 (Days 16-20): Media Generation + Research Agents
+
+**Goal:** Content includes auto-generated video/images. Pipeline is trend-aware.
+
+#### Build Tasks
+
+| Task | Files | Effort | Dependencies |
+|------|-------|--------|-------------|
+| **4.1 Media Agent** | `Agents/Media-Agent/agent.py` + `role.md`, `goals.md`, `memory.md`, `tools.md`, `workflows.md` | 5h | KIE-AI MCP |
+| Reads content file metadata (shot list, thumbnail prompt, visual specs). Calls KIE-AI MCP for image/video generation. Uploads to WoopSocial media library. Returns mediaId. | | | |
+| **4.2 TikTok video generation integration** | Media Agent → `kling_video`, `veo3_generate_video`, `hailuo_video` | 2h | 4.1 |
+| TikTok videos generated from content shot lists. Aspect ratio 9:16. 15-45s duration. | | | |
+| **4.3 Instagram media generation** | Media Agent → `flux_kontext_image`, `nano_banana_image` | 2h | 4.1 |
+| Carousel images + Reel video from content visual prompts. | | | |
+| **4.4 Pinterest pin image generation** | Media Agent → `z_image`, `flux2_image` | 1h | 4.1 |
+| Vertical 2:3 pin graphics from pin descriptions. | | | |
+| **4.5 Research Agent template** | `Agents/Research-Agent/` (shared, already exists) | Reuse | None |
+| The Research-Agent already exists and works. Just needs platform-specific prompts. | | | |
+| **4.6 Platform research agent wrappers** | 9 thin wrappers calling Research-Agent with platform prompts | 3h | 4.5 |
+| Each reads manifest, runs research for the platform's topics, writes `research/<platform>-trends.json`. | | | |
+| **4.7 Feedback loop integration** | Research Agent reads Analyse Agent output | 2h | 3.2, 4.6 |
+| Research Agent incorporates `Analytics/performance/*.json` recommendations into trend analysis. | | | |
+| **4.8 YouTube Shorts generation** | Media Agent → Remotion OR `veo3_generate_video` | 3h | 4.1 |
+| Short-form YouTube content from script agent output. | | | |
+
+**Sprint 4 Deliverable:** Full auto-pilot mode — research feeds strategy, strategy feeds creation, creation feeds media, media feeds publishing, publishing feeds analytics, analytics feeds research.
+
+---
+
+### 5.3 Total Build Inventory
+
+#### New Agent Files (with executable agent.py)
+
+| Agent | Type | Location | Lines Estimate | Pattern Source |
+|-------|------|----------|---------------|----------------|
+| Strategy-Agent | Shared | `Agents/Strategy-Agent/agent.py` | ~100 | Content-Agent |
+| TikTok-Agent | Platform | `Agents/TikTok-Agent/agent.py` | ~50 | Thin wrapper |
+| Instagram-Agent | Platform | `Agents/Instagram-Agent/agent.py` | ~50 | Thin wrapper |
+| Pinterest-Agent | Platform | `Agents/Pinterest-Agent/agent.py` | ~50 | Thin wrapper |
+| Reddit-Agent | Platform | `Agents/Reddit-Agent/agent.py` | ~50 | Thin wrapper |
+| Quora-Agent | Platform | `Agents/Quora-Agent/agent.py` | ~50 | Thin wrapper |
+| Bluesky-Agent | Platform | `Agents/Bluesky-Agent/agent.py` | ~50 | Thin wrapper |
+| Medium-Agent | Platform | `Agents/Medium-Agent/agent.py` | ~50 | Thin wrapper |
+| YouTube-Agent | Platform | `Agents/YouTube-Agent/agent.py` | ~50 | Thin wrapper |
+| X-Agent | New | `Agents/X-Agent/agent.py` | ~50 | Thin wrapper |
+| TikTok-Publisher-Agent | Platform | `Agents/TikTok-Publisher-Agent/agent.py` | ~60 | WoopSocial wrapper |
+| Instagram-Publisher-Agent | Platform | `Agents/Instagram-Publisher-Agent/agent.py` | ~60 | WoopSocial wrapper |
+| Pinterest-Publisher-Agent | Platform | `Agents/Pinterest-Publisher-Agent/agent.py` | ~60 | WoopSocial wrapper |
+| Reddit-Publisher-Agent | Platform | `Agents/Reddit-Publisher-Agent/agent.py` | ~60 | Playwright wrapper |
+| Bluesky-Publisher-Agent | Platform | `Agents/Bluesky-Publisher-Agent/agent.py` | ~60 | Playwright wrapper |
+| Quora-Publisher-Agent | Platform | `Agents/Quora-Publisher-Agent/agent.py` | ~60 | Playwright wrapper |
+| Medium-Publisher-Agent | Platform | `Agents/Medium-Publisher-Agent/agent.py` | ~60 | Playwright wrapper |
+| X-Publisher-Agent | New | `Agents/X-Publisher-Agent/agent.py` | ~60 | WoopSocial wrapper |
+| YouTube-Publisher-Agent | Update | `Agents/YouTube-Publisher-Agent/agent.py` | ~60 | WoopSocial wrapper |
+| Analytics-Agent | Shared | `Agents/Analytics-Agent/agent.py` | ~120 | Research-Agent |
+| Media-Agent | Shared | `Agents/Media-Agent/agent.py` | ~200 | Research-Agent + KIE-AI |
+| TikTok-Viral-Agent | Platform | `Agents/TikTok-Viral-Agent/agent.py` | ~40 | Analyse wrapper |
+| Instagram-Viral-Agent | Platform | `Agents/Instagram-Viral-Agent/agent.py` | ~40 | Analyse wrapper |
+| Pinterest-Viral-Agent | Platform | `Agents/Pinterest-Viral-Agent/agent.py` | ~40 | Analyse wrapper |
+| Reddit-Viral-Agent | Platform | `Agents/Reddit-Viral-Agent/agent.py` | ~40 | Analyse wrapper |
+| Bluesky-Viral-Agent | Platform | `Agents/Bluesky-Viral-Agent/agent.py` | ~40 | Analyse wrapper |
+| Quora-Viral-Agent | Platform | `Agents/Quora-Viral-Agent/agent.py` | ~40 | Analyse wrapper |
+| Medium-Viral-Agent | Platform | `Agents/Medium-Viral-Agent/agent.py` | ~40 | Analyse wrapper |
+| X-Agent | New | `Agents/X-Agent/ (role, goals, memory, tools, workflows)` | 5 files | Template |
+| X-Publisher-Agent | New | `Agents/X-Publisher-Agent/ (role, goals, memory, tools, workflows)` | 5 files | Template |
+| YouTube-Publisher-Agent | Update | `Agents/YouTube-Publisher-Agent/ (existing .md → +agent.py)` | 5+1 files | Template |
+| YouTube-Viral-Agent | Update | `Agents/YouTube-Viral-Agent/ (new triple for YouTube)` | 5 files | Template |
+
+#### New Script Files
+
+| Script | Purpose | Lines Estimate |
+|--------|---------|---------------|
+| `Businesses/Digital-Products-Business/Scripts/posting/daily_content_generator.py` | Reads manifest, runs Strategy + Create agents | ~150 |
+| `Businesses/Digital-Products-Business/Scripts/posting/playwright_publisher.py` | Stable browser automation for Reddit/Bluesky/Quora | ~300 |
+| `Businesses/Digital-Products-Business/Scripts/posting/medium_publisher.py` | Medium article posting via Playwright | ~200 |
+| `Businesses/Digital-Products-Business/Scripts/posting/youtube_publisher.py` | YouTube video upload via WoopSocial or Playwright | ~200 |
+| `Businesses/Digital-Products-Business/Scripts/posting/publishing_engine.py` | Unified MCP-native publishing engine | ~400 |
+| `Analytics/performance/_dashboard_generator.py` | Performance report generation | ~150 |
+
+#### Total Engineering Effort Summary
+
+| Component | Files | Estimated Lines | Build Time |
+|-----------|-------|----------------|------------|
+| New agent.py files | ~27 | ~1,500 | 4 sprints |
+| New script files | ~6 | ~1,400 | 4 sprints |
+| Existing code modifications | ~5 | ~200 | Sprint 1-2 |
+| Documentation updates (role.md, etc.) | ~60 | ~1,800 | Parallel |
+| **Total** | **~100** | **~4,900** | **~20 days** |
+
+---
+
+## Appendix: Code Pattern Reference
+
+### Pattern A: Platform Agent Wrapper (thin)
+
+```python
+#!/usr/bin/env python3
+"""TikTok Agent — generates and publishes TikTok content via pipeline.
+
+Usage:
+    python agent.py --day 14                   # Full pipeline
+    python agent.py --day 14 --skip-publish    # Generate only
+"""
+
+import argparse, sys, json
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from Shared.env import load_env, status_banner
+
+def main():
+    parser = argparse.ArgumentParser(description="TikTok Agent")
+    parser.add_argument("--day", type=int, required=True)
+    parser.add_argument("--skip-publish", action="store_true")
+    parser.add_argument("--skip-media", action="store_true")
+    args = parser.parse_args()
+
+    keys = load_env("TikTok-Agent")
+    status_banner(keys, "TikTok Agent")
+
+    # Stage 1: Research (if research file doesn't exist)
+    # Stage 2: Strategy (if strategy file doesn't exist)
+    # Stage 3: Create content via Content-Agent
+    # Stage 4: Generate media via Media-Agent (unless --skip-media)
+    # Stage 5: Publish via Publisher-Agent (unless --skip-publish)
+    # Stage 6: Log results
+
+if __name__ == "__main__":
+    main()
+```
+
+### Pattern B: MCP-Native Publishing Engine
+
+```python
+#!/usr/bin/env python3
+"""Single publisher that dispatches to the right MCP per platform.
+
+Usage:
+    python playwright_publisher.py reddit --file Queue/DAY-013/reddit/post-1.md
+    python playwright_publisher.py bluesky --file Queue/DAY-013/bluesky/posts.json
+"""
+
+import argparse, asyncio, json
+from pathlib import Path
+
+PLATFORM_HANDLERS = {
+    "tiktok": {"mcp": "woopsocial", "method": "posts_create"},
+    "instagram": {"mcp": "woopsocial", "method": "posts_create"},
+    "pinterest": {"mcp": "woopsocial", "method": "posts_create"},
+    "reddit": {"mcp": "playwright", "url": "https://www.reddit.com/r/Anxiety/submit"},
+    "bluesky": {"mcp": "playwright", "url": "https://bsky.app/"},
+    "quora": {"mcp": "playwright", "url": "https://www.quora.com/"},
+    "medium": {"mcp": "playwright", "url": "https://medium.com/new-story"},
+    "youtube": {"mcp": "woopsocial", "method": "posts_create"},
+    "x": {"mcp": "woopsocial", "method": "posts_create"},
+}
+
+async def publish_via_mcp(platform: str, content_file: Path, media_ids: list[str] = None):
+    """Publish content using the appropriate MCP tool."""
+    handler = PLATFORM_HANDLERS[platform]
+    if handler["mcp"] == "woopsocial":
+        # Build WoopSocial post payload
+        pass
+    elif handler["mcp"] == "playwright":
+        # Navigate + fill + submit via Playwright MCP
+        pass
+```
+
+### Pattern C: Content Generation Pipeline (daily_content_generator.py)
+
+```python
+#!/usr/bin/env python3
+"""Daily content generation pipeline.
+
+Runs: Strategy Agent → Create Agent for all platforms.
+Produces: Queue/<DAY>/<platform>/ content files.
+
+Usage:
+    python Businesses/Digital-Products-Business/Scripts/posting/daily_content_generator.py --day 14
+    python Businesses/Digital-Products-Business/Scripts/posting/daily_content_generator.py --day 14 --platform tiktok
+"""
+
+STEPS = [
+    # Step 1: Generate strategies for all platforms
+    {"agent": "Strategy-Agent", "input": "manifest.json", "output": "strategy/"},
+    # Step 2: Generate content for each platform
+    {"agent": "Create-Agent", "input": "strategy/", "output": "{platform}/"},
+    # Step 3: Generate media (if applicable)
+    {"agent": "Media-Agent", "input": "{platform}/*.md", "output": "Assets/Generated/"},
+    # Step 4: Update manifest with generation status
+    {"agent": "orchestrator", "action": "update_finalized"},
+]
+```
+
+### Pattern D: Shared Platform Registry
+
+To avoid duplicating platform config across all agents, create a single registry:
+
+```python
+# Agents/Shared/platforms.py
+"""Platform registry — single source of truth for all platform agents."""
+
+PLATFORMS = {
+    "tiktok": {
+        "name": "TikTok",
+        "accounts": {"woopsocial_id": "141093572425285632"},
+        "publish_method": "woopsocial",
+        "publish_config": {"platform": "TIKTOK", "postType": "VIDEO"},
+        "has_media": True,
+        "media_type": "video",
+        "media_aspect": "9:16",
+        "daily_count": 9,
+        "research_prompt": "Research trending TikTok audio, hashtags, and content formats...",
+        "create_prompt": "You are a TikTok content creator. Generate short-form video scripts...",
+        "queue_dir": "tiktok",
+        "queue_ext": ".md",
+    },
+    "reddit": {
+        "name": "Reddit",
+        "publish_method": "playwright",
+        "publish_config": {"url": "https://www.reddit.com/r/Anxiety/submit"},
+        "has_media": False,
+        "daily_count": 2,
+        "research_prompt": "Research trending Reddit posts about anxiety tools...",
+        "create_prompt": "You are a Reddit poster. Generate thoughtful, helpful posts...",
+        "queue_dir": "reddit",
+        "queue_ext": ".md",
+    },
+    # ... 7 more platforms
+}
+```
+
+---
+
+## Deployment Checklist
+
+### Per-Sprint
+
+- [ ] Create/update agent agent.py files
+- [ ] Create/update agent documentation (role.md, goals.md, memory.md, tools.md, workflows.md)
+- [ ] Register new agents in `Agents/AGENTS.md`
+- [ ] Register new agents in `Stack/Installed-Agents.md`
+- [ ] Update `Dashboard/active-agents.md`
+- [ ] Run `python Scripts/validate_config_boundary.py` if MCP config changes
+- [ ] Run agent health checks and record in `MCP/MCP-HEALTHCHECK.md`
+
+### Per-Platform (When Adding a New Platform)
+
+- [ ] Create agent triple: Agent, Publisher-Agent, Viral-Agent
+- [ ] Add to `Agents/Shared/platforms.py`
+- [ ] Add platform prompts to Content-Agent (if new)
+- [ ] Add to Queue manifest structure
+- [ ] Add publishing handler (WoopSocial profile or Playwright script)
+- [ ] Add to publishing engine platform list
+- [ ] Add to publishing cycle if applicable
+
+---
+
+*End of Engineering Plan*
+
+**Total agent.py files to create:** ~27
+**Total lines of new code:** ~4,900
+**Estimated build time:** 4 sprints (~20 days)
+**Existing code reuse rate:** ~50% (patterns + MCP infra fully reusable)
+**Status:** Ready for Sprint 1 execution
