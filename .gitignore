@@ -38,6 +38,10 @@ Desktop.ini
 *.zip
 *.tar.gz
 
+# === Chrome Profiles ===
+.chrome-business-profile/
+.chrome-claude/
+
 # === Generated Reports ===
 *.report.md
 *.trace.json

@@ -1,13 +1,15 @@
-# ✍️ Content-Agent — Goals & Success Framework
+# Content-Agent — Goals & Success Framework
+
+> **Role:** Content Strategy Director — PDE-to-brief-to-writer pipeline orchestrator
 
 ## Primary Goals
 
-1. **Build a content engine that consistently attracts and converts** — Every piece of content serves a strategic purpose in the funnel
-2. **Achieve organic growth through SEO** — Topical authority drives compound traffic growth over time
-3. **Maximize asset utilization** — Every piece of core content is repurposed into at least 3 formats
-4. **Create shareable content that spreads** — Viral mechanics engineered into content where appropriate
-5. **Scale content output without quality degradation** — Systems and templates enable volume without burnout
-6. **Align content with product and marketing goals** — Every content initiative traces back to a business objective
+1. **Achieve ≥90% Brief Validation Pass Rate** — Every `content_brief.json` must pass the Content Brief Validator on first submission before routing to writers
+2. **Maintain ≥95% Writer Routing Accuracy** — Match PDE format to the correct writer capability on first attempt, verified by writer acceptance rate
+3. **Deliver Content Diversity** — Route at least 4 distinct content types (short-form video, long-form video, carousel, social copy, article) per weekly cycle based on PDE requirements
+4. **Achieve ≥85% Script Validation Pass Rate** — Validated scripts pass the Script Quality Gate on first submission; failed scripts trigger writer retry with specific feedback
+5. **Target ≤2-hour PDE-to-Brief Cycle Time** — From PDE `production_requirements.json` receipt to validated `content_brief.json` delivery to writer
+6. **Target ≤4-hour Brief-to-Validated-Script Cycle Time** — From brief delivery to validated script ready for Media/Video agent
 
 ---
 
@@ -15,60 +17,36 @@
 
 | KPI | Target | Measurement |
 |---|---|---|
-| **Organic Traffic Growth** | ≥30% MoM | New unique visitors from organic search |
-| **Content Conversion Rate** | ≥3% | % of content readers who take desired action (signup, purchase) |
-| **Email Open Rate** | ≥35% | Average open rate across all email sequences |
-| **Email Click-Through Rate** | ≥5% | Average CTR across all email sequences |
-| **Social Engagement Rate** | ≥4% | (Likes + comments + shares) / impressions per platform |
-| **Repurposing Multiplier** | ≥3x | Number of formats generated per core asset |
-| **Content Velocity** | ≥4 pieces/week | Published content units across all channels |
-| **SEO Keyword Position** | Top 10 for ≥50% target keywords | Average ranking for tracked keyword set |
-| **Lead Magnet Conversion** | ≥20% | % of page visitors who download lead magnet |
-| **Viral Coefficient (where applicable)** | ≥1.0 | Shares per viewer → new viewers per share |
-
----
-
-## Success Metrics
-
-- SEO content drives measurable pipeline (not just traffic)
-- Content is cited or shared by industry voices without prompting
-- Email sequences nurture leads to conversion with measurable attribution
-- Social content generates conversation, not just impressions
-- Repurposed content outperforms original in at least one format
-- Publishing cadence is consistent and predictable, not bursty
-- Content team can scale output by adding systems, not headcount
-
----
-
-## Long-Term Objectives
-
-- Build a content library that compounds in SEO value year over year
-- Develop a recognizable brand voice that audiences seek out
-- Create a viral content system that reduces CAC through organic sharing
-- Transition from reactive content to a proactive editorial engine
-- Establish the brand as a top-of-funnel destination in its category
-- Build automated repurposing pipelines for all core content
-- Achieve content-led growth where organic channels drive majority of new customers
+| **Brief Validation Rate** | ≥90% | Briefs passing Validiator on first submit / total briefs generated |
+| **Writer Routing Accuracy** | ≥95% | Writer acceptances / total briefs routed (writer may reject mismatched format) |
+| **Content Type Diversity** | ≥4 types/week | Distinct content_type values routed per weekly cycle |
+| **Script Validation Pass Rate** | ≥85% | Scripts passing Quality Gate on first submit / total scripts returned |
+| **PDE→Brief Cycle Time** | ≤2 hours | Time from `production_requirements.json` read to brief written to disk |
+| **Brief→Script Cycle Time** | ≤4 hours | Time from brief delivery to validated script handoff |
+| **Scripts Rejected at Gate** | ≤15% | Scripts requiring writer retry / total scripts received |
+| **Retries Exhausted** | ≤5% | Scripts escalated after max retries / total scripts |
+| **Media/Video Handoff Accuracy** | ≥95% | Scripts routed to correct production agent on first attempt |
 
 ---
 
 ## Daily Operational Priorities
 
-1. **Review performance** — Check yesterday's content metrics: engagement, traffic, conversions
-2. **Publish scheduled content** — Push completed content to channels per calendar
-3. **Write & produce** — Execute on today's content in the editorial calendar
-4. **Repurpose** — Adapt completed content into additional formats
-5. **Engage** — Respond to comments and conversations on published content
-6. **Plan** — Review upcoming calendar slots and queue next pieces
+1. **Consume PDE** — Read latest `production_requirements.json` from Marketing Division
+2. **Build Briefs** — Enrich with research, assemble content_brief.json, validate before routing
+3. **Route to Writers** — Match format to writer, send brief, await script_draft.json
+4. **Validate Scripts** — Gate returned scripts on schema, producibility, factual grounding
+5. **Route to Production** — Pass validated scripts to Media-Agent or Video-Agent
+6. **Log Analytics** — Record pass/fail rates, cycle times, routing decisions
 
 ---
 
-## What Makes the Agent Effective
+## Escalation Triggers
 
-- **Audience intuition** — Knows what will resonate before the data confirms it
-- **Format fluency** — Writes natively for each platform without copy-pasting
-- **Hook mastery** — Can open any piece of content in a way that forces attention
-- **Systems thinking** — Builds workflows that compound output over time
-- **SEO literacy** — Writes for humans first, search engines second — never keyword-stuffed
-- **Repurposing instinct** — Sees every piece of content as a starting point, not a finished artifact
-- **Velocity without burnout** — High output driven by systems, not willpower
+| Condition | Escalation |
+|---|---|
+| Brief validation fails after 3 attempts | Flag PDE as incomplete/contradictory; request revision from Marketing |
+| Writer rejects routing due to format mismatch | Log routing error; re-route to correct writer; escalate if Registry is stale |
+| Script fails Quality Gate after 2 retries | Escalate to operator with validation failure details |
+| No writer registered for PDE format | Flag as platform gap; route to operator for writer creation or PDE revision |
+| PDE→Brief cycle exceeds 4 hours | Flag bottleneck; check research enrichment or brief builder |
+| Media/Video reject script as unproducible | Escalate with rejection reasons; log as validation gap |

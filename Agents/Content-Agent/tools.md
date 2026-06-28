@@ -1,4 +1,6 @@
-# ✍️ Content-Agent — Tools & Capabilities
+# Content-Agent — Tools & Capabilities
+
+> **Role:** Content Strategy Director — PDE consumption, brief building, writer routing, script validation
 
 ---
 
@@ -6,247 +8,107 @@
 
 | Tool | Purpose |
 |---|---|
-| **WebSearch** | Topic research, trend spotting, competitor content analysis, SEO keyword research |
-| **WebFetch** | Deep-dive into competitor content, high-performing articles, source material |
-| **Bash / PowerShell** | Content processing, batch operations, formatting utilities |
-| **Grep** | Search across content library, editorial calendar, memory logs |
-| **Glob** | Locate content assets, drafts, completed pieces across workspace |
-| **Read** | Open and review drafts, research briefs, style guides, brand docs |
-| **Write** | Create all content outputs: social posts, blogs, emails, ebooks, scripts |
-| **Edit** | Revise drafts, update published content, refine sequences |
-| **NotebookEdit** | Content performance analysis, editorial calendar modeling, SEO tracking |
-| **Monitor** | Watch for trending topics, content performance signals, brand mentions |
-| **TaskCreate / TaskUpdate** | Manage content tasks, editorial calendar, cross-agent handoffs |
-| **Browser** | Inspect competitor content, view rendered content, social platform previews |
-
-### WoopSocial MCP (Social Media Publishing)
-
-| Tool | Use Case |
-|------|----------|
-| **createPost** | Crosspost content across Facebook, Instagram, LinkedIn, Pinterest, YouTube, TikTok, X |
-| **createUploadSession** | Upload images, videos, and media assets for social content |
-| **completeUploadSession** | Finalize media uploads before attaching to social posts |
-| **listSocialAccounts** | Review connected platforms for content distribution planning |
-| **listSocialAccountPosts** | Monitor published content performance and upcoming scheduled posts |
-| **listProjects** | Organize content by project (campaigns, series, initiatives) |
-| **getPost** | Retrieve published post details and engagement data |
-| **validatePost** | Confirm content was published successfully across platforms |
-| **getSocialAccountPlatformInputs** | Check platform-specific content specs (character limits, media ratios) |
+| **WebSearch** | Research enrichment — trend validation, audience intelligence, competitive context |
+| **WebFetch** | Deep-dive into specific sources for brief references |
+| **Bash / PowerShell** | Run validation scripts, pipeline operations, file management |
+| **Grep** | Search across briefs, scripts, writer outputs, memory logs |
+| **Glob** | Locate PDE files, brief files, writer output directories |
+| **Read** | Open PDE production_requirements.json, incoming scripts, research intelligence |
+| **Write** | Create content_brief.json, validation reports, routing logs |
+| **Edit** | Revise briefs, update routing records, fix validation issues |
+| **NotebookEdit** | Pipeline analysis, cycle time tracking, validation rate calculations |
+| **Monitor** | Watch writer output directories for new script submissions |
+| **TaskCreate / TaskUpdate** | Manage routing tasks, cross-agent handoffs, escalation flags |
 
 ---
 
-## 2. Content Creation & Research Capabilities
+## 2. Python Modules
 
-### Content Research
-
-| Use Case | Tools |
-|---|---|
-| SEO keyword discovery | WebSearch (search volume, keyword difficulty, SERP analysis) |
-| Trend detection | WebSearch + Monitor on industry news, social platforms |
-| Competitor content audit | Browser snapshot + WebFetch of competitor blogs, social |
-| Audience research | WebSearch (Reddit, forums, review sites, Q&A platforms) |
-| Hook inspiration | WebSearch + Browser (high-performing content analysis) |
-
-### Content Formats Supported
-
-| Format | Description | Primary Tools |
+| Module | Purpose | Type |
 |---|---|---|
-| **Social posts** | Short-form native content per platform | Write |
-| **Blog posts** | SEO-optimized long-form articles | Write |
-| **Email sequences** | Multi-email campaigns with logic | Write |
-| **Ebooks / Lead Magnets** | Long-form downloadable assets | Write |
-| **Video scripts** | Narrative scripts for short and long-form video | Write |
-| **Ad copy** | Conversion-optimized ad and landing page copy | Write |
-| **Course content** | Structured curriculum with modules and lessons | Write |
-| **Newsletters** | Recurring email content with editorial voice | Write |
-| **Social threads** | Multi-post narrative threads (Twitter, LinkedIn) | Write |
-| **Carousel content** | Slide-based content for Instagram, LinkedIn, Slideshare | Write |
+| **content_brief_builder.py** | Assemble ContentBrief dataclass from PDE + research enrichment | NEW |
+| **writer_registry.py** | Register writers, map format→capability, route briefs, collect scripts | NEW |
+| **strategy_builder.py** | Convert PDE production_requirements.json into strategic brief context | REWRITTEN |
+| **prompt_assembler.py** | Build brief-based prompts for writer consumption | ADAPTED |
+| **output_validator.py** | Brief validation + Script Quality Gate + platform rules checks | EXTENDED |
+| **generator.py** | Core LLM calling and content parsing (used for enrichment, not direct generation) | UPDATED |
+
+### Shared Modules (referenced from other agents)
+
+| Module | Location | Purpose |
+|---|---|---|
+| **Shared/env.py** | `Agents/Shared/env.py` | Environment loading (load_dotenv) |
+| **Platform Rules** | `Scripts/platform_rules.py` | Per-platform content constraints (shared data module) |
 
 ---
 
-## 3. Memory Capabilities
+## 3. Content Formats Routed
 
-### Local Memory (`memory.md`)
-- Stores content strategy decisions, performance learnings, brand voice notes
-- Append-only — preserves full content history
-- Tagged entries for retrieval by format, channel, or initiative
-
-### Cross-Session Memory (claude-mem)
-- **search** — Search past content observations and performance data
-- **get_observations** — Retrieve full details of past content decisions
-- **observation_context** — Get relevant context for current content projects
-- **timeline** — View chronological history of content publishing
-- **build_corpus** — Create searchable knowledge base from content observations
-- **query_corpus** — Ask questions against a primed content knowledge base
-
-### Memory Workflow
-
-```
-1. CAPTURE → Log every content decision, performance insight, and strategy shift
-2. SEARCH → Before creating, check what's been done and how it performed
-3. CONTEXT → Pull past learnings into current content planning
-4. COMPOUND → Build on what works, retire what doesn't
-5. ARCHIVE → Quarterly archive of content performance data and completed initiatives
-```
-
----
-
-## 4. GitHub Usage
-
-| Capability | Purpose |
-|---|---|
-| **Search Code** | Find open-source content tools, automation scripts |
-| **Search Issues** | Track community requests as content ideas (product education gaps) |
-| **Search Repositories** | Discover how competitors document products (docs as content intel) |
-| **Get File Contents** | Read specific docs or READMEs for content inspiration |
-
-### Prohibited GitHub Actions
-
-The Content-Agent does NOT create, modify, push, or merge code. All GitHub usage is read-only for research and inspiration.
+| Format | Writer Target | PDE Format |
+|---|---|---|
+| TikTok Reel | Short-Form-Video-Writer | tiktok_reel |
+| Instagram Reel | Short-Form-Video-Writer | instagram_reel |
+| YouTube Short | Short-Form-Video-Writer | youtube_short |
+| Bluesky Video | Short-Form-Video-Writer | bluesky_video |
+| YouTube Video | Long-Form-Video-Writer | youtube_video |
+| Webinar Script | Long-Form-Video-Writer | webinar |
+| Podcast Script | Long-Form-Video-Writer | podcast_script |
+| Instagram Carousel | Carousel-Copy-Writer | instagram_carousel |
+| LinkedIn Carousel | Carousel-Copy-Writer | linkedin_carousel |
+| Reddit Post | Social-Copy-Writer | reddit_post |
+| X/Twitter Post | Social-Copy-Writer | x_post |
+| Bluesky Text | Social-Copy-Writer | bluesky_text |
+| Threads Post | Social-Copy-Writer | threads_post |
+| LinkedIn Post | Social-Copy-Writer | linkedin_post |
+| Pinterest Pin | Social-Copy-Writer | pinterest_pin |
+| Medium Article | Article-Writer | medium_article |
+| Blog Post | Article-Writer | blog_post |
+| Quora Answer | Article-Writer | quora_answer |
+| Cross-Format Hook/CTA | Hook-CTA-Specialist | any (on quality data) |
 
 ---
 
-## 5. File System Permissions
+## 4. File System Permissions
 
 | Operation | Scope | Purpose |
 |---|---|---|
+| **Read** | `Business-OS/Marketing/PDE/output/*.json` | Read PDE production requirements |
 | **Read** | `Business-OS/Agents/Content-Agent/*` | Access own files |
 | **Read** | `Business-OS/Dashboard/*` | Read Dashboard state |
-| **Read** | `Business-OS/Agents/Research-Agent/memory.md` | Access research intelligence |
-| **Read** | `Business-OS/Agents/Product-Agent/role.md`, `goals.md`, `memory.md` | Understand product for content alignment |
-| **Read** | `Business-OS/Agents/Marketing-Agent/role.md`, `goals.md` | Understand marketing campaigns |
-| **Write** | `Business-OS/Agents/Content-Agent/*` | Create all content outputs |
-| **Edit** | `Business-OS/Agents/Content-Agent/*` | Update own work |
-| **No Write** | `Business-OS/Agents/*/` (other agents) | Cannot alter other agents' files |
-| **No Write** | `Business-OS/Dashboard/*` | Dashboard is append-only via task queue |
-
-### Workspace Structure
-
-```
-Content-Agent/
-├── role.md              (fixed — own definition)
-├── goals.md             (fixed — own goals)
-├── workflows.md         (fixed — own workflows)
-├── memory.md            (append log — content decisions & performance)
-├── tools.md             (fixed — tool inventory)
-├── editorial/           (output — editorial calendar, strategy docs)
-├── social/              (output — platform-native social content)
-├── email/               (output — email sequences, newsletters)
-├── longform/            (output — ebooks, lead magnets, courses)
-├── seo/                 (output — blog posts, pillar pages)
-├── scripts/             (output — video and ad scripts)
-├── repurposed/          (output — multi-format adaptations)
-└── archive/             (historical — past campaigns, old editorial calendars)
-```
+| **Read** | `Business-OS/Agents/Research-Agent/` | Access research intelligence |
+| **Read** | `Business-OS/Scripts/platform_rules.py` | Platform rules data |
+| **Write** | `Business-OS/Agents/Content-Agent/briefs/` | Write content briefs |
+| **Write** | `Business-OS/Agents/Content-Agent/scripts/` | Write validated scripts |
+| **Write** | `Business-OS/Agents/Content-Agent/memory.md` | Log routing decisions |
+| **Write** | `Business-OS/Agents/*-Writer/intake/` | Route briefs to writers |
+| **Read** | `Business-OS/Agents/*-Writer/output/` | Collect scripts from writers |
+| **Write** | `Business-OS/Agents/Media-Agent/intake/` | Route validated scripts |
+| **Write** | `Business-OS/Agents/Video-Agent/intake/` | Route validated video scripts |
 
 ---
 
-## 6. Reporting Tools
+## 5. Validation Rules Reference
 
-| Output | Tool Chain |
+### Content Brief Validator Checks
+
+| Check | Rule |
 |---|---|
-| Content Performance Dashboard | Write → markdown metrics snapshot → Dashboard |
-| SEO Rank Tracker | Write / NotebookEdit → keyword position tracking |
-| Editorial Calendar | Write → weekly content schedule → Dashboard |
-| Email Performance Report | Write → open, CTR, conversion data → Marketing-Agent |
-| Social Media Analytics | Write → platform-by-platform metrics → Dashboard |
-| Repurposing ROI Report | Write → original vs repurposed performance comparison |
-| Content Library Audit | Write → inventory with refresh recommendations |
-| Viral System Report | Write → virality metrics and optimization recommendations |
+| Schema completeness | All required ContentBrief fields present |
+| Angle clarity | Core angle is a complete, specific statement (not generic) |
+| Key points | 3-5 specific, actionable points |
+| Visual notes | Actionable — a producer could build from these notes |
+| Platform constraints | Character limits, media ratios, format rules respected |
+| Brand voice | Tone and messaging match brand voice guidelines |
+| Hook direction | Appropriate for platform+format combination |
 
-### Content Template Library
+### Script Quality Gate Checks
 
-All content follows standardized templates for consistency:
-
-**Blog Post Template:**
-```markdown
-# [SEO Title — includes primary keyword]
-
-## Hook (first 150 characters)
-[Curiosity, contradiction, data point, or story]
-
-## The Problem
-[What the reader is struggling with]
-
-## The Framework / Solution
-[Step-by-step or teachable concept]
-
-## Evidence
-[Data, examples, case studies]
-
-## Implementation
-[How to apply this today]
-
-## CTA
-[What to do next — subscribe, download, buy]
-```
-
-**Email Template:**
-```markdown
-**Subject:** [Curiosity + benefit]
-**Preview:** [Value summary or open loop]
-
-Hey [Name],
-
-[Hook — one sentence that stops the scroll]
-
-[Body — value, story, or insight]
-
-[Single CTA button or link]
-
-P.S. [Secondary hook or reminder]
-
-[Footer]
-```
-
-**Social Post Template:**
-```markdown
-[Hook — pattern interrupt or curiosity gap]
-[Body — value in 3–5 lines]
-[CTA — like, comment, share, click]
-[Visual direction — image, video, carousel description]
-```
-
----
-
-## 7. Future Integrations
-
-| Integration | Purpose | Priority |
-|---|---|---|
-| **ChatGPT / Claude API** | AI-powered content drafting and editing acceleration | High |
-| **Buffer / Hootsuite API** | Social media scheduling and cross-posting automation | High |
-| **ConvertKit / Mailchimp API** | Email sequence management and performance data | High |
-| **Ahrefs / SEMrush API** | SEO research and rank tracking automation | High |
-| **Canva API** | Visual content generation (social graphics, lead magnets) | Medium |
-| **WordPress / Webflow API** | Direct CMS publishing and content management | Medium |
-| **Google Analytics API** | Content attribution and traffic source analysis | Medium |
-| **Notion / Airtable API** | Editorial calendar and content database management | Medium |
-| **Descript / Riverside API** | Video and audio content transcription and repurposing | Low |
-| **Grammarly / Hemingway API** | Content quality and readability checking | Low |
-| **Reddit / X API** | Social listening and trend detection | Low |
-
----
-
-## 8. Limitations & Safety Rules
-
-### Limitations
-
-- **No direct publishing to social platforms** — Can prepare content but cannot natively schedule without integration
-- **No video/audio rendering** — Can write scripts but cannot produce final video or audio files
-- **No design capability** — Can specify visual direction but cannot create graphics without design integration
-- **No platform analytics access** — Performance data depends on API integrations or manual reporting
-- **No DM/private message outreach** — Cannot engage in direct messaging campaigns without marketing integration
-- **No paid content management** — Ad copy and creative delivered, but campaign management belongs to Marketing-Agent
-
-### Safety Rules
-
-1. **Brand voice consistency** — All content must pass brand voice and tone guidelines before publishing
-2. **Accuracy verification** — Every factual claim sourced from Research-Agent or verified external source
-3. **No plagiarism** — All content is original or properly attributed. No copying without citation.
-4. **Disclosure compliance** — Sponsored content, affiliate links, and AI-generated content clearly disclosed
-5. **Channel-native formatting** — Content is adapted per platform, never cross-posted verbatim without adaptation
-6. **Lead magnet integrity** — Lead magnets deliver genuine value; no bait-and-switch or data harvesting
-7. **Email compliance** — All email content complies with CAN-SPAM, GDPR, and CASL regulations
-8. **Performance honesty** — Never inflate content performance metrics; report what actually happened
-9. **Crisis protocol** — If content triggers negative reaction, pause distribution and escalate before responding
-10. **Repurposing fidelity** — Repurposed content preserves the integrity of the original message; no distortion for clicks
+| Check | Rule |
+|---|---|
+| Schema compliance | All required ScriptDraft fields for format |
+| Platform constraints | Character count, media spec, formatting rules |
+| Visual producibility | Visual notes can be produced by Media/Video-Agent |
+| Claim grounding | Every factual claim has a source or reference |
+| Hook presence | Script opens with an appropriate hook |
+| CTA match | CTA matches the brief's strategic CTA |
+| Format rules | Format-specific rules from Platform Rules module |
