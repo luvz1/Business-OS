@@ -209,7 +209,7 @@ def call_llm(prompt: str, model: str = "", max_retries: int = 3) -> Optional[str
             "key": os.environ.get("GEMINI_API_KEY"),
             "base_url": os.environ.get("GEMINI_BASE_URL",
                                        "https://generativelanguage.googleapis.com/v1beta/openai"),
-            "model": default_model or "gemini-2.0-flash-001",
+            "model": default_model or "gemini-2.5-flash",
             "label": "Gemini",
         },
     ]

@@ -27,19 +27,34 @@ import sys
 from datetime import datetime, timedelta
 from pathlib import Path
 
-# ---- Bootstrap: load .env and alias OpenRouter key to OPENAI_API_KEY ----
+# ---- Bootstrap: load .env ----
 try:
     from dotenv import load_dotenv
     load_dotenv()
 except ImportError:
     pass
 
-if not os.environ.get("OPENAI_API_KEY") and os.environ.get("OPENROUTER_API_KEY"):
-    os.environ["OPENAI_API_KEY"] = os.environ["OPENROUTER_API_KEY"]
-
-if not os.environ.get("OPENAI_API_KEY"):
+# ---- Provider chain: OpenRouter -> Gemini ----
+PROVIDERS = []
+or_key = os.environ.get("OPENROUTER_API_KEY", "")
+if or_key:
+    PROVIDERS.append({
+        "name": "OpenRouter",
+        "api_key": or_key,
+        "base_url": "https://openrouter.ai/api/v1",
+        "model": "openrouter/free",
+    })
+g_key = os.environ.get("GEMINI_API_KEY", "")
+if g_key:
+    PROVIDERS.append({
+        "name": "Gemini",
+        "api_key": g_key,
+        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+        "model": "gemini-2.5-flash",
+    })
+if not PROVIDERS:
     print("ERROR: No LLM API key found.")
-    print("       Set OPENROUTER_API_KEY in .env (or OPENAI_API_KEY)")
+    print("       Set OPENROUTER_API_KEY and/or GEMINI_API_KEY in .env")
     sys.exit(1)
 
 # ---- Paths ----
@@ -120,15 +135,43 @@ def _status_banner():
     print("=" * 60)
     print(f"  Started: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     llm_provider = "OpenRouter" if os.environ.get("OPENROUTER_API_KEY") else "OpenAI"
-    print(f"  LLM:     {llm_provider} via openrouter/free")
+    print(f"  LLM:     {', '.join(p['name'] + ' (' + p['model'] + ')' for p in PROVIDERS)}")
     print(f"  Output:  {OUTPUT_DIR}")
     print()
+
+
+# -- Provider Fallback Helpers -----------------------------------------------
+
+
+def _is_rate_limit(e: Exception) -> bool:
+    """Check if exception is a transient API error (429 rate-limit or 503 unavailable)."""
+    err_str = str(e)
+    # OpenRouter 429 (rate limit / quota exhausted)
+    if "429" in err_str and ("free" in err_str.lower() or "limit" in err_str.lower() or "rate" in err_str.lower()):
+        return True
+    # Gemini 503 (high demand / temporarily unavailable)
+    if "503" in err_str and ("unavailable" in err_str.lower() or "high demand" in err_str.lower()):
+        return True
+    return False
+
+
+async def _try_providers(mcp_servers: list, topic: str, provider_idx: int):
+    """Try to build an agent starting at provider_idx."""
+    for i in range(provider_idx, len(PROVIDERS)):
+        p = PROVIDERS[i]
+        try:
+            agent = await build_social_agent(mcp_servers, topic, p["api_key"], p["base_url"], p["model"])
+            return agent, p
+        except Exception as e:
+            print(f"  [!] {p['name']} setup failed: {e}")
+            continue
+    return None, None
 
 
 # -- Agent Implementation -------------------------------------------------
 
 
-async def build_social_agent(mcp_servers: list, topic: str):
+async def build_social_agent(mcp_servers: list, topic: str, api_key: str = "", base_url: str = "", model_name: str = ""):
     """Create a PydanticAI Agent for social intelligence."""
     from openai import AsyncOpenAI
     from pydantic_ai import Agent
@@ -136,11 +179,11 @@ async def build_social_agent(mcp_servers: list, topic: str):
     from pydantic_ai.models.openai import OpenAIChatModel
 
     client = AsyncOpenAI(
-        api_key=os.environ["OPENAI_API_KEY"],
-        base_url="https://openrouter.ai/api/v1",
+        api_key=api_key,
+        base_url=base_url,
     )
     provider = OpenAIProvider(openai_client=client)
-    model = OpenAIChatModel("openrouter/free", provider=provider)
+    model = OpenAIChatModel(model_name, provider=provider)
 
     return Agent(
         model,
@@ -462,16 +505,37 @@ async def main():
             else:
                 print(f"  [!] Firecrawl skipped (no FIRECRAWL_API_KEY)")
 
-        # -- Build Agent --
-        print(f"\n  Initializing social intelligence agent...")
-        agent = await build_social_agent(mcp_servers, args.topic)
+        # -- Build initial Agent --
+        provider_idx = 0
+        agent, provider = await _try_providers(mcp_servers, args.topic, 0)
+        if agent is None:
+            raise RuntimeError("No working LLM provider available")
         print(f"  Agent ready with {len(mcp_servers)} MCP toolset(s)")
+        print(f"  Active provider: {provider['name']} ({provider['model']})")
+
+        async def _run_phase(phase_fn, *phase_args):
+            """Run a phase with rate-limit fallback across providers."""
+            nonlocal agent, provider, provider_idx
+            try:
+                return await phase_fn(agent, *phase_args)
+            except Exception as e:
+                if _is_rate_limit(e) and provider_idx + 1 < len(PROVIDERS):
+                    nxt = provider_idx + 1
+                    print(f"\n  [RATE LIMIT] {provider['name']} exhausted, falling back to {PROVIDERS[nxt]['name']}...")
+                    agent2, prov2 = await _try_providers(mcp_servers, args.topic, nxt)
+                    if agent2 is None:
+                        raise
+                    agent, provider = agent2, prov2
+                    provider_idx = nxt
+                    print(f"  Active provider: {provider['name']} ({provider['model']})")
+                    return await phase_fn(agent, *phase_args)
+                raise
 
         # -- Phase 1: Trend Discovery --
         print(f"\n  {'='*50}")
         print(f"  PHASE 1: Trend Discovery")
         print(f"  {'='*50}")
-        phase1_result = await phase_trends(agent, args.topic)
+        phase1_result = await _run_phase(phase_trends, args.topic)
         phase1_path = OUTPUT_DIR / f"social-trends-{datetime.now().strftime('%Y-%m-%d')}.md"
         phase1_path.write_text(
             f"# Social Trends: {args.topic}\n\n"
@@ -485,7 +549,7 @@ async def main():
         print(f"\n  {'='*50}")
         print(f"  PHASE 2: Sentiment Analysis")
         print(f"  {'='*50}")
-        phase2_result = await phase_sentiment(agent, args.topic, phase1_result)
+        phase2_result = await _run_phase(phase_sentiment, args.topic, phase1_result)
         phase2_path = OUTPUT_DIR / f"sentiment-analysis-{datetime.now().strftime('%Y-%m-%d')}.md"
         phase2_path.write_text(
             f"# Sentiment Analysis: {args.topic}\n\n"
@@ -501,7 +565,7 @@ async def main():
             print(f"\n  {'='*50}")
             print(f"  PHASE 3: Question & Pain Point Mining")
             print(f"  {'='*50}")
-            phase3_result = await phase_questions(agent, args.topic, phase1_result, phase2_result)
+            phase3_result = await _run_phase(phase_questions, args.topic, phase1_result, phase2_result)
             phase3_path = OUTPUT_DIR / f"questions-pain-points-{datetime.now().strftime('%Y-%m-%d')}.md"
             phase3_path.write_text(
                 f"# Questions & Pain Points: {args.topic}\n\n"
@@ -518,7 +582,7 @@ async def main():
         print(f"\n  {'='*50}")
         print(f"  PHASE 4: Content Opportunity Brief")
         print(f"  {'='*50}")
-        phase4_result = await phase_content_opportunity(agent, args.topic, analysis_combined)
+        phase4_result = await _run_phase(phase_content_opportunity, args.topic, analysis_combined)
         phase4_path = OUTPUT_DIR / f"content-opportunity-brief-{datetime.now().strftime('%Y-%m-%d')}.md"
         phase4_path.write_text(phase4_result, encoding="utf-8")
         print(f"  [OK] Content opportunity brief saved: {phase4_path.name}")
@@ -552,7 +616,7 @@ async def main():
         print(f"  pip install pydantic-ai python-dotenv openai")
         sys.exit(1)
     except Exception as e:
-        # Graceful rate-limit handling: 429 from OpenRouter free tier
+        # Graceful rate-limit handling: 429 from OpenRouter, 503 from Gemini
         err_str = str(e)
         if "429" in err_str and ("free" in err_str.lower() or "limit" in err_str.lower() or "rate" in err_str.lower()):
             print(f"\n  [!] RATE LIMIT REACHED (OpenRouter free tier: 50 requests/day)")
@@ -560,8 +624,8 @@ async def main():
             print(f"  [!] Remaining phases will run when the limit resets (UTC midnight).")
             print(f"  [!] Pass --quick to skip Phase 3 on the next run.\n")
             sys.exit(0)  # Exit cleanly, not as an error
-        if hasattr(e, "status_code") and getattr(e, "status_code") == 429:
-            print(f"\n  [!] RATE LIMIT REACHED (OpenRouter free tier: 50 requests/day)")
+        if hasattr(e, "status_code") and getattr(e, "status_code") in (429, 503):
+            print(f"\n  [!] TRANSIENT API ERROR (all providers exhausted)")
             print(f"  [!] Generated phases completed successfully.\n")
             sys.exit(0)
         print(f"\nERROR: {e}")

@@ -1596,6 +1596,506 @@
       "source_url": "",
       "evidence_snippet": "| \"I do the same breathing and yoga every day and still get sudden spikes of panic.\" | - **\"First Aid\" Guides:** Immediate, in-the-moment techniques for de-escalating spikes. <br> - **Trigger Identification & Management:** Content helping them understand and anticipate their unique triggers. <br> - **Mind-Body Integration Practices:** Techniques that build resilience against sudden overwhelm. | - Short \"how-to\" videos (YouTube, Instagram) <br> - Downloadable quick-reference cards <br> - Interactive apps/guided exercises <br> - Workshop segments on trigger work |",
       "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| Reddit    | **Personal Journeys & Symptom Sharing** | Growing          | Frustration, Hope, Curiosity | Individuals with anxiety/trauma, chronic stress sufferers, self-helpers |",
+      "theme": "social_trend summary table",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "| Reddit    | **Personal Journeys & Symptom Sharing** | Growing          | Frustration, Hope, Curiosity | Individuals with anxiety/trauma, chronic stress sufferers, self-helpers |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| YouTube   | **Guided Practices & Educational Deep Dives** | Sustained        | Calm, Informative, Reassurance | Seekers of practical tools, learners, those needing guided support |",
+      "theme": "social_trend summary table",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "| YouTube   | **Guided Practices & Educational Deep Dives** | Sustained        | Calm, Informative, Reassurance | Seekers of practical tools, learners, those needing guided support |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Feeling completely overwhelmed and shut down after a stressful week. My chest feels tight and I can't focus. Has anyone had success with vagal nerve exercises for this? Just need something to ground me.",
+      "theme": "social_nervous system regulation: soc",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Signal (Representative Example):** \"Feeling completely overwhelmed and shut down after a stressful week. My chest feels tight and I can't focus. Has anyone had success with vagal nerve exercises for this? Just need something to ground me.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Signal (Representative Example):** \"Feeling completely overwhelmed and shut down after a stressful week. My chest feels tight and I can't focus. Has anyone had success with vagal nerve exercises for this? Just need something to ground me.\"",
+      "theme": "social_platform-by-platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Signal (Representative Example):** \"Feeling completely overwhelmed and shut down after a stressful week. My chest feels tight and I can't focus. Has anyone had success with vagal nerve exercises for this? Just need something to ground me.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Engagement:** Growing – posts often receive dozens to hundreds of upvotes and comments, fostering supportive communities around shared struggles.",
+      "theme": "social_platform-by-platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Engagement:** Growing – posts often receive dozens to hundreds of upvotes and comments, fostering supportive communities around shared struggles.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Emotional Tone:** Predominantly frustration, vulnerability, and a strong sense of seeking solutions and validation. There's also hope when sharing success stories.",
+      "theme": "social_platform-by-platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Emotional Tone:** Predominantly frustration, vulnerability, and a strong sense of seeking solutions and validation. There's also hope when sharing success stories.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "My go-to nervous system resets when anxiety hits HARD. You GOT this! #nervoussystemregulation #anxietyrelief #coldtherapy #breathwork",
+      "theme": "social_nervous system regulation: soc",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Signal (Representative Example):** *Video showing someone doing alternate nostril breathing, then a quick cold face plunge, followed by a calm smile.* Text overlay: \"My go-to nervous system resets when anxiety hits HARD. You GOT this! #nervoussystemregulation #anxietyrelief #coldtherapy #breathwork\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Signal (Representative Example):** *Video showing someone doing alternate nostril breathing, then a quick cold face plunge, followed by a calm smile.* Text overlay: \"My go-to nervous system resets when anxiety hits HARD. You GOT this! #nervoussystemregulation #anxietyrelief #coldtherapy #breathwork\"",
+      "theme": "social_platform-by-platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Signal (Representative Example):** *Video showing someone doing alternate nostril breathing, then a quick cold face plunge, followed by a calm smile.* Text overlay: \"My go-to nervous system resets when anxiety hits HARD. You GOT this! #nervoussystemregulation #anxietyrelief #coldtherapy #breathwork\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "coming back to center.",
+      "theme": "social_nervous system regulation: soc",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Language Patterns:** Short, punchy phrases; trending sounds; hashtags like #vagusnerve, #somatichealing, #traumarecovery, #dysregulation, #innerchild. Visual metaphors of \"unwinding,\" \"resetting,\" or \"coming back to center.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "The focus on *individual* nervous system regulation ignores the systemic factors creating dysregulation. We need to address societal stress, not just individual coping. #MentalHealthMatters #SystemicChange #NervousSystem",
+      "theme": "social_nervous system regulation: soc",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Signal (Representative Example):** \"The focus on *individual* nervous system regulation ignores the systemic factors creating dysregulation. We need to address societal stress, not just individual coping. #MentalHealthMatters #SystemicChange #NervousSystem\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Signal (Representative Example):** \"The focus on *individual* nervous system regulation ignores the systemic factors creating dysregulation. We need to address societal stress, not just individual coping. #MentalHealthMatters #SystemicChange #NervousSystem\"",
+      "theme": "social_platform-by-platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Signal (Representative Example):** \"The focus on *individual* nervous system regulation ignores the systemic factors creating dysregulation. We need to address societal stress, not just individual coping. #MentalHealthMatters #SystemicChange #NervousSystem\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "20-Minute Guided Vagus Nerve Reset: Calm Your Anxiety & Overwhelm.",
+      "theme": "social_nervous system regulation: soc",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Signal (Representative Example):** *Video title:* \"20-Minute Guided Vagus Nerve Reset: Calm Your Anxiety & Overwhelm.\" *Description often includes scientific explanation and benefits.*",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "cultivating inner peace.",
+      "theme": "social_nervous system regulation: soc",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Language Patterns:** Instructional, educational, compassionate tone. Metaphors of \"anchoring,\" \"re-wiring,\" \"cultivating inner peace.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "5 Ways to Soothe Your Nervous System: 1. Deep Belly Breathing 2. Cold Water on Face 3. Humming 4. Gentle Movement 5. Nature Time. Which is your favorite? 👇",
+      "theme": "social_nervous system regulation: soc",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Signal (Representative Example):** *Aesthetically pleasing infographic with bullet points:* \"5 Ways to Soothe Your Nervous System: 1. Deep Belly Breathing 2. Cold Water on Face 3. Humming 4. Gentle Movement 5. Nature Time. Which is your favorite? 👇\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Beyond individual resilience training: true nervous system regulation in the workplace requires leaders to cultivate psychological safety. How are you building a trauma-informed culture? #WorkplaceWellness #Leadership #MentalHealth",
+      "theme": "social_nervous system regulation: soc",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Signal (Representative Example):** \"Beyond individual resilience training: true nervous system regulation in the workplace requires leaders to cultivate psychological safety. How are you building a trauma-informed culture? #WorkplaceWellness #Leadership #MentalHealth\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "creating a supportive ecosystem.",
+      "theme": "social_nervous system regulation: soc",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Language Patterns:** Business jargon mixed with psychological terms; focus on ROI, productivity, retention, and corporate culture. Metaphors of \"resilience building,\" \"creating a supportive ecosystem.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Pattern**: A dominant theme of **hopeful exploration** amidst underlying **frustration and confusion**. Users are actively seeking solutions and understanding, driven by a desire for relief from distressing symptoms. There's also a rising current of **empowerment** as people discover tools.",
+      "theme": "social_1. overall sentiment",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Pattern**: A dominant theme of **hopeful exploration** amidst underlying **frustration and confusion**. Users are actively seeking solutions and understanding, driven by a desire for relief from distressing symptoms. There's also a rising current of **empowerment** as people discover tools.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Feeling completely overwhelmed and shut down... Has anyone had success...? Just need something to ground me.",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Feeling completely overwhelmed and shut down... Has anyone had success...? Just need something to ground me.\" (Frustration + Hope/Desire for solution). TikTok's \"Hope, Relief, Empowerment\" tone for quick biohacks also signals this.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Hope, Relief, Empowerment",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Feeling completely overwhelmed and shut down... Has anyone had success...? Just need something to ground me.\" (Frustration + Hope/Desire for solution). TikTok's \"Hope, Relief, Empowerment\" tone for quick biohacks also signals this.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Evidence**: \"Feeling completely overwhelmed and shut down... Has anyone had success...? Just need something to ground me.\" (Frustration + Hope/Desire for solution). TikTok's \"Hope, Relief, Empowerment\" tone for quick biohacks also signals this.",
+      "theme": "social_1. overall sentiment",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Feeling completely overwhelmed and shut down... Has anyone had success...? Just need something to ground me.\" (Frustration + Hope/Desire for solution). TikTok's \"Hope, Relief, Empowerment\" tone for quick biohacks also signals this.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Pattern**: **Embodiment and Physical Sensations** are common, linking emotional states directly to bodily experiences. There's heavy use of scientific terminology simplified for public consumption, alongside actionable, self-help verbs.",
+      "theme": "social_2. language patterns",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Pattern**: **Embodiment and Physical Sensations** are common, linking emotional states directly to bodily experiences. There's heavy use of scientific terminology simplified for public consumption, alongside actionable, self-help verbs.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "My chest feels tight,",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"My chest feels tight,\" \"shut down,\" \"ground me,\" \"vagal nerve exercises,\" \"fight or flight,\" \"freeze response,\" \"dysregulated,\" \"regulate,\" \"reset,\" \"rewire,\" \"anchor my system.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "vagal nerve exercises,",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"My chest feels tight,\" \"shut down,\" \"ground me,\" \"vagal nerve exercises,\" \"fight or flight,\" \"freeze response,\" \"dysregulated,\" \"regulate,\" \"reset,\" \"rewire,\" \"anchor my system.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "reset my nervous system,",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Biohacks,\" \"calm my system,\" \"reset my nervous system,\" \"rewire my brain,\" \"system dump.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Pattern**: **Frustration** with chronic stress, anxiety, and trauma responses, often expressed as a desperate plea for relief.",
+      "theme": "social_3. emotional drivers",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Pattern**: **Frustration** with chronic stress, anxiety, and trauma responses, often expressed as a desperate plea for relief.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Feeling completely overwhelmed and shut down after a stressful week. My chest feels tight and I can't focus.",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Feeling completely overwhelmed and shut down after a stressful week. My chest feels tight and I can't focus.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Has anyone had success with vagal nerve exercises for this?",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Has anyone had success with vagal nerve exercises for this?\", \"Just need something to ground me.\" (Implied hope for solutions). \"Scientific Explanations & Debates\" on X also points to curiosity.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Just need something to ground me.",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Has anyone had success with vagal nerve exercises for this?\", \"Just need something to ground me.\" (Implied hope for solutions). \"Scientific Explanations & Debates\" on X also points to curiosity.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Scientific Explanations & Debates",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Has anyone had success with vagal nerve exercises for this?\", \"Just need something to ground me.\" (Implied hope for solutions). \"Scientific Explanations & Debates\" on X also points to curiosity.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Evidence**: \"Has anyone had success with vagal nerve exercises for this?\", \"Just need something to ground me.\" (Implied hope for solutions). \"Scientific Explanations & Debates\" on X also points to curiosity.",
+      "theme": "social_3. emotional drivers",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Has anyone had success with vagal nerve exercises for this?\", \"Just need something to ground me.\" (Implied hope for solutions). \"Scientific Explanations & Debates\" on X also points to curiosity.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Feeling completely overwhelmed and shut down,",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Feeling completely overwhelmed and shut down,\" \"My chest feels tight and I can't focus,\" \"stuck in fight or flight,\" \"constant state of high alert,\" \"brain fog.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "My chest feels tight and I can't focus,",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Feeling completely overwhelmed and shut down,\" \"My chest feels tight and I can't focus,\" \"stuck in fight or flight,\" \"constant state of high alert,\" \"brain fog.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "stuck in fight or flight,",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Feeling completely overwhelmed and shut down,\" \"My chest feels tight and I can't focus,\" \"stuck in fight or flight,\" \"constant state of high alert,\" \"brain fog.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "constant state of high alert,",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Feeling completely overwhelmed and shut down,\" \"My chest feels tight and I can't focus,\" \"stuck in fight or flight,\" \"constant state of high alert,\" \"brain fog.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "feeling dysregulated,",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"feeling dysregulated,\" \"can't cope,\" \"everything feels too much.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "everything feels too much.",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"feeling dysregulated,\" \"can't cope,\" \"everything feels too much.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Just need something to ground me,",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Just need something to ground me,\" \"calm my system down,\" \"feel regulated again,\" \"find peace,\" \"be able to cope better,\" \"rewire my brain for calm.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "feel regulated again,",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Just need something to ground me,\" \"calm my system down,\" \"feel regulated again,\" \"find peace,\" \"be able to cope better,\" \"rewire my brain for calm.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "be able to cope better,",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Just need something to ground me,\" \"calm my system down,\" \"feel regulated again,\" \"find peace,\" \"be able to cope better,\" \"rewire my brain for calm.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "rewire my brain for calm.",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Just need something to ground me,\" \"calm my system down,\" \"feel regulated again,\" \"find peace,\" \"be able to cope better,\" \"rewire my brain for calm.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Evidence**: \"Just need something to ground me,\" \"calm my system down,\" \"feel regulated again,\" \"find peace,\" \"be able to cope better,\" \"rewire my brain for calm.\"",
+      "theme": "social_5. desire language",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: \"Just need something to ground me,\" \"calm my system down,\" \"feel regulated again,\" \"find peace,\" \"be able to cope better,\" \"rewire my brain for calm.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Does this *actually* work for real?",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: X's \"Scientific Explanations & Debates\" implying critical evaluation. Common implied questions: \"Does this *actually* work for real?\", \"Is this just another trend or backed by science?\", \"Why doesn't this work for *me* if it works for others?\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Is this just another trend or backed by science?",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: X's \"Scientific Explanations & Debates\" implying critical evaluation. Common implied questions: \"Does this *actually* work for real?\", \"Is this just another trend or backed by science?\", \"Why doesn't this work for *me* if it works for others?\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Why doesn't this work for *me* if it works for others?",
+      "theme": "social_sentiment results",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Evidence**: X's \"Scientific Explanations & Debates\" implying critical evaluation. Common implied questions: \"Does this *actually* work for real?\", \"Is this just another trend or backed by science?\", \"Why doesn't this work for *me* if it works for others?\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "How do I start regulating my nervous system if I'm a complete beginner and feel overwhelmed?**",
+      "theme": "social_6. skepticism points",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **How do I start regulating my nervous system if I'm a complete beginner and feel overwhelmed?**",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Can nervous system regulation really help with [specific symptom like chronic fatigue, anxiety attacks, digestive issues, hypervigilance]? How?**",
+      "theme": "social_6. skepticism points",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Can nervous system regulation really help with [specific symptom like chronic fatigue, anxiety attacks, digestive issues, hypervigilance]? How?**",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "How long does it typically take to feel the effects of nervous system regulation practices, and how do I know if it's working?**",
+      "theme": "social_6. skepticism points",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **How long does it typically take to feel the effects of nervous system regulation practices, and how do I know if it's working?**",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Implementation Gaps: Knowing *what* to do (e.g., \"breathe deeply\") but not *how* to do it effectively or consistently, especially when truly stressed.** Difficulty translating theory into practice.",
+      "theme": "social_6. skepticism points",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Implementation Gaps: Knowing *what* to do (e.g., \"breathe deeply\") but not *how* to do it effectively or consistently, especially when truly stressed.** Difficulty translating theory into practice.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Consistency Gaps: Struggling to integrate practices into daily life or stick with them long-term.** Feeling overwhelmed by the effort required or forgetting to practice until crisis hits.",
+      "theme": "social_6. skepticism points",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Consistency Gaps: Struggling to integrate practices into daily life or stick with them long-term.** Feeling overwhelmed by the effort required or forgetting to practice until crisis hits.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Feeling \"Stuck\" or \"Broken\": A deep sense of frustration that nothing has worked, leading to a feeling that their nervous system is inherently \"broken\" and beyond repair.**",
+      "theme": "social_6. skepticism points",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "social-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "*   **Feeling \"Stuck\" or \"Broken\": A deep sense of frustration that nothing has worked, leading to a feeling that their nervous system is inherently \"broken\" and beyond repair.**",
+      "date_collected": "2026-06-28"
     }
   ],
   "competitors": [
@@ -1819,14 +2319,15 @@
   "status": {
     "research_complete": false,
     "offer_complete": false,
-    "observations_count": 154,
+    "observations_count": 204,
     "last_updated": "2026-06-28"
   },
   "sources_consulted": [
     "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\deep-research-agent\\agent.py",
     "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\competitor-intelligence-agent\\agent.py",
     "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\comment-mining-agent\\agent.py",
-    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\voice-of-customer-agent\\agent.py"
+    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\voice-of-customer-agent\\agent.py",
+    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\social-intelligence-agent\\agent.py"
   ],
   "research_complete": true
 }
