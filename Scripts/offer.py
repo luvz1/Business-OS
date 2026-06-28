@@ -24,7 +24,7 @@ URL = "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint"
 CTA_ONLY = "More tools are inside The Calm Mind Blueprint."
 
 OFFER_DIR = ROOT / "Offer"
-EVIDENCE_STORE = ROOT / "Research" / "evidence-store.json"
+EVIDENCE_STORE = ROOT / "Businesses" / "Digital-Products-Business" / "Research" / "evidence-store.json"
 MINIMUM_OBSERVATIONS = 50
 
 

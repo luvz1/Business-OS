@@ -29,7 +29,7 @@ except ImportError:
     pass
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-INTELLIGENCE_DIR = ROOT / "Research" / "intelligence"
+INTELLIGENCE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Research" / "intelligence"
 ROUTED_DIR = INTELLIGENCE_DIR / "routed"
 REPORT_LOG_DIR = ROOT / "Analytics" / "reports"
 

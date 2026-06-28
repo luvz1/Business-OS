@@ -26,7 +26,7 @@ QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 AGENTS_DIR = ROOT / "Agents"
 MCP_DIR = ROOT / "MCP"
 LOG_DIR = ANALYTICS_DIR / "master-intel"
-INTELLIGENCE_DIR = ROOT / "Research" / "intelligence"
+INTELLIGENCE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Research" / "intelligence"
 
 IS_DAEMON_RUNNING = False  # global flag
 

@@ -25,7 +25,7 @@ from datetime import datetime
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
-RESEARCH_DIR = ROOT / "Research"
+RESEARCH_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Research"
 EVIDENCE_STORE = RESEARCH_DIR / "evidence-store.json"
 MINIMUM_OBSERVATIONS_FOR_OFFER = 50
 SOURCES = ["reddit", "youtube_comments", "amazon_reviews", "gumroad_reviews", "google_search"]

@@ -30,7 +30,7 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 MONITOR_DIR = ROOT / "Analytics" / "monitoring"
-INSIGHTS_DIR = ROOT / "Research" / "audience-insights"
+INSIGHTS_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Research" / "audience-insights"
 AGENTS_DIR = ROOT / "Agents"
 SCRIPTS_DIR = ROOT / "Scripts"
 

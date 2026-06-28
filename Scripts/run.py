@@ -56,7 +56,7 @@ def check_publish_readiness():
 
     # Check offer docs
     offer_files = list((ROOT / "Offer").glob("*.md"))
-    research_dirs = list((ROOT / "Research").iterdir()) if (ROOT / "Research").exists() else []
+    research_dirs = list((ROOT / "Businesses" / "Digital-Products-Business" / "Research").iterdir()) if (ROOT / "Businesses" / "Digital-Products-Business" / "Research").exists() else []
 
     # Check analytics
     perf_csv = ANALYTICS_DIR / "content-performance.csv"

@@ -201,7 +201,7 @@ class PerformanceTracker:
 
 def _load_evidence_store():
     """Load evidence store or return empty dict."""
-    store_path = ROOT / "Research" / "evidence-store.json"
+    store_path = ROOT / "Businesses" / "Digital-Products-Business" / "Research" / "evidence-store.json"
     if not store_path.exists():
         return {"observations": [], "competitors": [], "research_complete": False, "offer_complete": False}
     try:
@@ -1326,7 +1326,7 @@ def main():
     if args.research or args.all or (args.day is None and args.batch is None and not args.optimize):
         print("\n[RESEARCH] Running daily insights...")
         research, hook_ideas = run_research()
-        research_file = ROOT / "Research" / "daily-insights.md"
+        research_file = ROOT / "Businesses" / "Digital-Products-Business" / "Research" / "daily-insights.md"
         research_file.write_text(research, encoding="utf-8")
         print(f"  Saved: {research_file}")
 

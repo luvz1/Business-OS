@@ -37,7 +37,7 @@ except ImportError:
 ROOT = Path(__file__).resolve().parent.parent.parent
 GUMROAD_API_KEY = os.getenv("GUMROAD_API_KEY", "")
 REVENUE_DIR = ROOT / "Analytics" / "revenue"
-INTELLIGENCE_DIR = ROOT / "Research" / "intelligence"
+INTELLIGENCE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Research" / "intelligence"
 
 
 def log(message: str, level: str = "INFO"):

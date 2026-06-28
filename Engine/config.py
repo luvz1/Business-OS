@@ -29,7 +29,7 @@ AGENT_PATHS = {
 # Working directories
 QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 ANALYTICS_DIR = ROOT / "Analytics"
-RESEARCH_DIR = ROOT / "Research"
+RESEARCH_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Research"
 DASHBOARD_DIR = ROOT / "Dashboard"
 
 # Schedule configuration

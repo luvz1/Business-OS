@@ -29,7 +29,7 @@ logger = logging.getLogger("content_pipeline.research_brief_builder")
 
 # ── Paths ─────────────────────────────────────────────────────────────
 
-RESEARCH_DIR = Path(__file__).resolve().parent.parent.parent.parent / "Research"
+RESEARCH_DIR = Path(__file__).resolve().parent.parent.parent.parent / "Businesses" / "Digital-Products-Business" / "Research"
 EVIDENCE_STORE = RESEARCH_DIR / "evidence-store.json"
 COMPETITOR_ANALYSIS = RESEARCH_DIR / "competitors" / "competitor-analysis.md"
 BUYER_LANGUAGE = RESEARCH_DIR / "audience-language" / "buyer-language.md"

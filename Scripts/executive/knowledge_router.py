@@ -22,7 +22,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-INTELLIGENCE_DIR = ROOT / "Research" / "intelligence"
+INTELLIGENCE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Research" / "intelligence"
 ROUTED_DIR = INTELLIGENCE_DIR / "routed"
 AGENTS_DIR = ROOT / "Agents"
 ANALYTICS_DIR = ROOT / "Analytics"
