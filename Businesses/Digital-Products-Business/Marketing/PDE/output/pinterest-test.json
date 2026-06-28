@@ -1,0 +1,28 @@
+{
+  "_source": "manual-test",
+  "decision_id": "test-pinterest-001",
+  "platform": "pinterest",
+  "format": "pinterest_pin",
+  "content_type": "education",
+  "cta": "Save this pin to your productivity board",
+  "core_angle": "Give overwhelmed professionals a visual, actionable framework for building a personal productivity system that works with their brain, not against it.",
+  "key_points": [
+    "Why 'productivity hacks' don't work long-term",
+    "The 3 pillars of a sustainable productivity system",
+    "How to audit your current workflow in 10 minutes",
+    "The one metric that actually predicts productivity"
+  ],
+  "hook_direction": "data",
+  "target_audience": "Busy professionals looking for practical productivity systems",
+  "tone": "educational, practical, confident",
+  "formatting_notes": "Vertical pin format (2:3 aspect ratio). Clean infographic style. Title overlay on image. Bullet-point key takeaways in pin description.",
+  "brand_constraints": {
+    "brand_voice": "Practical, confident, research-backed. Speaks to professionals who want systems, not hacks.",
+    "constraints": {
+      "character_limit": 500,
+      "media_type": "image",
+      "aspect_ratio": "2:3",
+      "requires_title": true
+    }
+  }
+}

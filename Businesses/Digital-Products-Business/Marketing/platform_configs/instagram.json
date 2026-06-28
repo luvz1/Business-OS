@@ -1,0 +1,41 @@
+{
+  "platform": "instagram",
+  "display_name": "Instagram",
+  "formats": ["instagram_reel", "instagram_carousel", "instagram_post"],
+  "post_type": "mixed",
+  "constraints": {
+    "caption_max_length": 2200,
+    "hashtag_max_count": 30,
+    "max_posts_per_day": 3
+  },
+  "publishing": {
+    "format": "caption_with_media",
+    "requires_title": false,
+    "allows_links": false,
+    "link_in_bio_only": true,
+    "supports_media": true,
+    "media_types": ["image", "video", "carousel"]
+  },
+  "content_guidelines": {
+    "tone": "visual, inspirational, authentic",
+    "voice": "aesthetically-driven but real — not overly curated",
+    "formatting": "Keep captions tight. Line breaks for readability. Hashtags in comments or at end.",
+    "key_principles": [
+      "Lead with a visual hook",
+      "Front-load captions (truncated after 2 lines)",
+      "Use storytelling, not selling",
+      "Engage with community in comments"
+    ]
+  },
+  "video_defaults": {
+    "tone": "energetic",
+    "energy": 8,
+    "authority": 4,
+    "pace": "fast"
+  },
+  "reel_defaults": {
+    "max_duration_seconds": 90,
+    "aspect_ratio": "9:16",
+    "trending_audio_critical": true
+  }
+}

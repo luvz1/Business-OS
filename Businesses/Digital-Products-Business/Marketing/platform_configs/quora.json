@@ -1,0 +1,34 @@
+{
+  "platform": "quora",
+  "display_name": "Quora",
+  "formats": ["quora_answer"],
+  "post_type": "text",
+  "constraints": {
+    "body_max_length": 50000,
+    "max_answers_per_day": 5
+  },
+  "publishing": {
+    "format": "answer",
+    "requires_title": false,
+    "allows_links": true,
+    "supports_media": true,
+    "media_types": ["image", "link", "video"]
+  },
+  "content_guidelines": {
+    "tone": "expert, helpful, first-person",
+    "voice": "someone who has actual experience — back claims with personal stories",
+    "formatting": "Bold key takeaways. Use numbered lists for steps. Personal credentials in bio, not inline (unless relevant).",
+    "key_principles": [
+      "Answer the question directly first, then elaborate",
+      "Share personal experience — that's what Quora rewards",
+      "Cite sources when making factual claims",
+      "No hard selling — value first, relevant links naturally"
+    ]
+  },
+  "video_defaults": {
+    "tone": "knowledgeable",
+    "energy": 5,
+    "authority": 7,
+    "pace": "moderate"
+  }
+}

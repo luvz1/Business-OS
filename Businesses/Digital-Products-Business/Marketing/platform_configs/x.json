@@ -1,0 +1,34 @@
+{
+  "platform": "x",
+  "display_name": "X (Twitter)",
+  "formats": ["x_post"],
+  "post_type": "text",
+  "constraints": {
+    "post_max_length": 280,
+    "max_posts_per_day": 50
+  },
+  "publishing": {
+    "format": "post",
+    "requires_title": false,
+    "allows_links": true,
+    "supports_media": true,
+    "media_types": ["image", "video", "link", "poll"]
+  },
+  "content_guidelines": {
+    "tone": "concise, sharp, value-per-character",
+    "voice": "someone worth reading — every post earns its place in the timeline",
+    "formatting": "Every character counts. Line breaks for thread structure. Media attached for higher engagement. Hashtags minimal (1-2 max, use Trending when relevant).",
+    "key_principles": [
+      "Hook in the first 50 characters",
+      "Every word must earn its place",
+      "Thread structure for complex ideas",
+      "Reply to comments to boost reach"
+    ]
+  },
+  "video_defaults": {
+    "tone": "sharp",
+    "energy": 7,
+    "authority": 6,
+    "pace": "fast"
+  }
+}

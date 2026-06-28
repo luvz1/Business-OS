@@ -8,7 +8,7 @@ completed scripts, validates them through the Script Quality Gate, and routes
 validated scripts to production agents (Media-Agent / Video-Agent).
 
 **Architecture:**
-  - Input: Marketing/PDE/output/<pde-file>.json (production_requirements)
+  - Input: Businesses/Digital-Products-Business/Marketing/PDE/output/<pde-file>.json (production_requirements)
   - Process: PDE → ContentBrief → validation → writer routing → script collection
             → validation → production routing
   - Output: Agents/<Writer>/output/<brief_id>.json (script_draft)
@@ -18,8 +18,8 @@ validated scripts to production agents (Media-Agent / Video-Agent).
   PDE → Content-Agent → Writer → Content-Agent (validate) → Media/Video Agent
 
 Usage:
-    python agent.py produce --pde Marketing/PDE/output/requirements.json
-    python agent.py produce --pde Marketing/PDE/output/requirements.json --verbose
+    python agent.py produce --pde Businesses/Digital-Products-Business/Marketing/PDE/output/requirements.json
+    python agent.py produce --pde Businesses/Digital-Products-Business/Marketing/PDE/output/requirements.json --verbose
     python agent.py writer-status
     python agent.py validate --brief path/to/brief.json
     python agent.py validate --script path/to/script.json
@@ -75,6 +75,10 @@ def cmd_produce(args) -> None:
     except ImportError:
         logger.debug("Shared.env not available — relying on OS env vars")
 
+    # ── Feature flag ───────────────────────────────────────────────────
+    import os
+    USE_LLM = os.environ.get("USE_LLM_GENERATION", "").lower() in ("true", "1", "yes")
+
     # ── 1. Load PDE ────────────────────────────────────────────────────
     logger.info("Loading PDE from %s", pde_path)
     try:
@@ -97,12 +101,12 @@ def cmd_produce(args) -> None:
 
     brief_obj = build_brief(pde, research)
 
-    if research:
-        strategy = build_strategic_context(pde, research)
-        brief_obj.core_angle = strategy.core_angle
-        brief_obj.key_points = strategy.key_points
-        brief_obj.hook_direction = strategy.hook_direction
-        brief_obj.visual_notes = strategy.visual_notes
+    # Strategic enrichment works with or without research
+    strategy = build_strategic_context(pde, research)
+    brief_obj.core_angle = strategy.core_angle
+    brief_obj.key_points = strategy.key_points
+    brief_obj.hook_direction = strategy.hook_direction
+    brief_obj.visual_notes = strategy.visual_notes
 
     brief = brief_to_dict(brief_obj)
     logger.info("Built brief %s for %s / %s", brief["brief_id"], brief["platform"], brief["format"])
@@ -125,7 +129,42 @@ def cmd_produce(args) -> None:
     save_json(brief_path, brief)
     logger.info("Brief saved to %s", brief_path)
 
-    # ── 4. Route to writer ─────────────────────────────────────────────
+    # ── 4a. LLM Generation path (feature-gated) ────────────────────────
+    if USE_LLM:
+        from modules.llm_prompt_assembler import assemble_llm_prompt
+        from modules.generator import generate_content
+
+        prompt = assemble_llm_prompt(brief)
+        metadata = {
+            "content_type": brief["content_type"],
+            "goal": brief["core_angle"],
+            "pain": "",
+            "desired_outcome": "",
+            "objection": "",
+        }
+
+        master, packages = generate_content(
+            prompt=prompt,
+            topic=brief.get("topic", ""),
+            platform=brief["platform"],
+            metadata=metadata,
+            output_dir=Path(f"Content/generated/{brief['brief_id']}") if args.output_dir else None,
+        )
+
+        if master:
+            logger.info("LLM-generated content produced successfully for %s / %s",
+                        brief["platform"], brief["format"])
+            logger.info("=" * 60)
+            logger.info("  LLM GENERATION COMPLETE")
+            logger.info("  PDE:     %s", pde_path)
+            logger.info("  Brief:   %s (%s)", brief["brief_id"], brief["format"])
+            logger.info("  Packages: %d platform-specific variants", len(packages))
+            logger.info("=" * 60)
+            return
+        else:
+            logger.warning("LLM generation failed — falling back to template path")
+
+    # ── 4b. Route to writer (template path / fallback) ──────────────────
     from modules.writer_registry import find_writers_by_format, route_brief_to_writer
 
     fmt = brief.get("format", "")
@@ -247,12 +286,11 @@ def cmd_brief(args) -> None:
 
     brief_obj = build_brief(pde, research)
 
-    if research:
-        strategy = build_strategic_context(pde, research)
-        brief_obj.core_angle = strategy.core_angle
-        brief_obj.key_points = strategy.key_points
-        brief_obj.hook_direction = strategy.hook_direction
-        brief_obj.visual_notes = strategy.visual_notes
+    strategy = build_strategic_context(pde, research)
+    brief_obj.core_angle = strategy.core_angle
+    brief_obj.key_points = strategy.key_points
+    brief_obj.hook_direction = strategy.hook_direction
+    brief_obj.visual_notes = strategy.visual_notes
 
     brief = brief_to_dict(brief_obj)
 
@@ -350,6 +388,7 @@ def main() -> None:
     produce.add_argument("--scripts-dir", default="", help="Validated script output directory")
     produce.add_argument("--production-target", default="", help="Override production agent target")
     produce.add_argument("--timeout", type=int, default=4, help="Writer timeout in hours (default: 4)")
+    produce.add_argument("--output-dir", default="", help="Output directory for LLM-generated content")
 
     # ── brief ───────────────────────────────────────────────────────────
     brief_cmd = subparsers.add_parser("brief", help="Build and validate a content brief only")

@@ -1,0 +1,34 @@
+{
+  "_source": "manual-test",
+  "decision_id": "test-tiktok-001",
+  "platform": "tiktok",
+  "format": "tiktok_reel",
+  "content_type": "education",
+  "cta": "Follow for more productivity tips",
+  "core_angle": "Teach knowledge workers a specific, actionable productivity framework they can apply immediately to reduce overwhelm and get more done in less time.",
+  "key_points": [
+    "The paradox of productivity: doing less actually achieves more",
+    "The 4-quadrant priority matrix for daily decisions",
+    "How to batch deep work in 90-minute sprints",
+    "The 2-minute rule for eliminating task procrastination",
+    "Building a 'shutdown ritual' to prevent burnout"
+  ],
+  "hook_direction": "curiosity",
+  "target_audience": "Knowledge workers overwhelmed by information overload",
+  "tone": "authoritative, energetic, actionable",
+  "formatting_notes": "Fast-paced cuts with dynamic transitions. Text overlays for key stats. 15-60 second format. Energetic background music. On-screen captions throughout.",
+  "brand_constraints": {
+    "brand_voice": "Professional yet approachable. Authoritative without being preachy.",
+    "constraints": {
+      "character_limit": 2200,
+      "media_type": "video",
+      "max_duration_seconds": 60,
+      "requires_captions": true
+    }
+  },
+  "video_personality": {
+    "tone": "energetic, authoritative",
+    "energy": 8,
+    "authority": 7
+  }
+}

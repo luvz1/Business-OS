@@ -1,0 +1,27 @@
+{
+  "_source": "manual-test",
+  "decision_id": "test-reddit-001",
+  "platform": "reddit",
+  "format": "reddit_post",
+  "content_type": "education",
+  "cta": "What productivity system actually works for you? Share in the comments",
+  "core_angle": "Share a candid, experience-based breakdown of why most productivity advice fails and what actually works for real knowledge workers.",
+  "key_points": [
+    "Why I stopped using 'productivity hacks'",
+    "The 3 things that actually moved the needle for me",
+    "What the research says about sustainable productivity",
+    "The counterintuitive habit that doubled my output",
+    "How to build your own system starting today"
+  ],
+  "hook_direction": "story",
+  "target_audience": "Reddit users in productivity and self-improvement communities",
+  "tone": "conversational, authentic, slightly vulnerable",
+  "formatting_notes": "Long-form text post with section breaks. Casual, first-person narrative. Ends with discussion prompt to drive comments.",
+  "brand_constraints": {
+    "brand_voice": "Authentic, conversational, peer-to-peer. No marketing speak, no hype.",
+    "constraints": {
+      "character_limit": 40000,
+      "media_type": "text"
+    }
+  }
+}

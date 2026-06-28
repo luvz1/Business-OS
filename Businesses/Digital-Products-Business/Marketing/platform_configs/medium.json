@@ -1,0 +1,37 @@
+{
+  "platform": "medium",
+  "display_name": "Medium",
+  "formats": ["medium_article"],
+  "post_type": "text",
+  "constraints": {
+    "title_max_length": 100,
+    "subtitle_max_length": 140,
+    "recommended_min_words": 500,
+    "max_posts_per_day": 1
+  },
+  "publishing": {
+    "format": "article",
+    "requires_title": true,
+    "allows_links": true,
+    "supports_media": true,
+    "media_types": ["image", "embed", "link"],
+    "recommended_reading_time_minutes": 5
+  },
+  "content_guidelines": {
+    "tone": "thoughtful, narrative-driven, insight-rich",
+    "voice": "expert sharing hard-won wisdom — personal, generous, not academic",
+    "formatting": "Compelling title and subtitle. Header image. Pull quotes for key insights. Clear section breaks. End with clappable takeaway.",
+    "key_principles": [
+      "Start with a story or provocative insight",
+      "Subheadings every 300-500 words for scanability",
+      "One big idea per article — don't cram",
+      "End with a memorable takeaway readers will highlight"
+    ]
+  },
+  "video_defaults": {
+    "tone": "thoughtful",
+    "energy": 4,
+    "authority": 7,
+    "pace": "slow"
+  }
+}

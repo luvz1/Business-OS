@@ -1,0 +1,34 @@
+{
+  "platform": "bluesky",
+  "display_name": "Bluesky",
+  "formats": ["bluesky_text", "bluesky_video"],
+  "post_type": "mixed",
+  "constraints": {
+    "post_max_length": 300,
+    "max_posts_per_day": 20
+  },
+  "publishing": {
+    "format": "post",
+    "requires_title": false,
+    "allows_links": true,
+    "supports_media": true,
+    "media_types": ["image", "video", "link"]
+  },
+  "content_guidelines": {
+    "tone": "conversational, genuine, community-oriented",
+    "voice": "one human to another — no algorithm-gaming, no engagement-bait",
+    "formatting": "Short, punchy posts. Use line breaks for emphasis. Hashtags minimal or absent. Links in posts supported.",
+    "key_principles": [
+      "Authenticity over optimization",
+      "Engage in genuine conversation",
+      "No engagement bait or hashtag spam",
+      "Threads for longer content"
+    ]
+  },
+  "video_defaults": {
+    "tone": "genuine",
+    "energy": 6,
+    "authority": 5,
+    "pace": "moderate"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "platform": "youtube",
+  "display_name": "YouTube",
+  "formats": ["youtube_video", "youtube_short", "podcast_script"],
+  "post_type": "mixed",
+  "constraints": {
+    "title_max_length": 100,
+    "description_max_length": 5000,
+    "max_posts_per_day": 1
+  },
+  "publishing": {
+    "format": "long_form_video",
+    "requires_title": true,
+    "allows_links": true,
+    "supports_media": true,
+    "media_types": ["video", "thumbnail", "description"],
+    "short_constraints": {
+      "title_max_length": 100,
+      "aspect_ratio": "vertical",
+      "max_duration_seconds": 60
+    }
+  },
+  "content_guidelines": {
+    "tone": "authoritative, educational, story-driven",
+    "voice": "expert who teaches — clear, structured, memorable",
+    "formatting": "Strong intro hook. Clear sections with timestamps. End with CTA and subscribe reminder.",
+    "key_principles": [
+      "Hook in first 30 seconds",
+      "Provide structured, scannable value",
+      "Use chapters/timestamps for longer content",
+      "End screen with next-video recommendation"
+    ]
+  },
+  "video_defaults": {
+    "tone": "authoritative",
+    "energy": 6,
+    "authority": 8,
+    "pace": "moderate"
+  }
+}

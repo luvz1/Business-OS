@@ -1,0 +1,35 @@
+{
+  "_source": "evidence-test",
+  "decision_id": "evidence-test-llm-001",
+  "platform": "tiktok",
+  "format": "tiktok_reel",
+  "content_type": "education",
+  "topic": "Nervous System Regulation",
+  "cta": "Follow for more nervous system regulation tips",
+  "core_angle": "Teach overwhelmed professionals one specific nervous system regulation technique they can apply in under 60 seconds to reduce stress and improve focus.",
+  "key_points": [
+    "Why chronic stress dysregulates your nervous system",
+    "The 60-second box breathing technique for immediate calm",
+    "How to recognize your nervous system state (fight/flight/freeze)",
+    "Building a daily regulation practice in 5 minutes",
+    "The science behind vagus nerve stimulation"
+  ],
+  "hook_direction": "curiosity",
+  "target_audience": "Overwhelmed professionals seeking nervous system regulation techniques",
+  "tone": "calm, authoritative, actionable",
+  "formatting_notes": "Slow, intentional pacing. Text overlays for key techniques. 15-60 seconds. Calming background music. No sudden transitions.",
+  "brand_constraints": {
+    "brand_voice": "Calm, authoritative, science-backed. Makes complex nervous system concepts accessible and actionable.",
+    "constraints": {
+      "character_limit": 2200,
+      "media_type": "video",
+      "max_duration_seconds": 60,
+      "requires_captions": true
+    }
+  },
+  "video_personality": {
+    "tone": "calm, authoritative",
+    "energy": 4,
+    "authority": 9
+  }
+}

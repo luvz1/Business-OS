@@ -1,0 +1,29 @@
+{
+  "_source": "manual-test",
+  "decision_id": "test-instagram-001",
+  "platform": "instagram",
+  "format": "instagram_carousel",
+  "content_type": "education",
+  "cta": "Save this for your next deep work session",
+  "core_angle": "Show knowledge workers how to structure their day around peak cognitive performance using evidence-based productivity methods that actually stick.",
+  "key_points": [
+    "Why your morning routine is sabotaging your focus",
+    "The science of ultradian rhythms for peak performance",
+    "How to design your ideal deep work schedule in 3 steps",
+    "The tools that support (and hinder) deep work",
+    "Measuring what matters: output over activity"
+  ],
+  "hook_direction": "curiosity",
+  "target_audience": "Knowledge workers and creators struggling with focus and deep work",
+  "tone": "educational, inspirational, design-forward",
+  "formatting_notes": "Slide-by-slide carousel with consistent branding. Clean typography. Data visualizations on slides 2-4. Brand color scheme: warm neutrals with accent blue.",
+  "brand_constraints": {
+    "brand_voice": "Educational but not academic. Inspiring but not hype-driven.",
+    "constraints": {
+      "character_limit": 2200,
+      "media_type": "image_carousel",
+      "slide_count": 5,
+      "brand_colors": ["warm_neutral", "accent_blue"]
+    }
+  }
+}

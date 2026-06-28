@@ -21,7 +21,7 @@
 
 ### What is NOT stored
 
-- Raw PDE files (stored in Marketing/PDE/output/)
+- Raw PDE files (stored in Businesses/Digital-Products-Business/Marketing/PDE/output/)
 - Raw writer script drafts (stored in writer output directories)
 - Transient routing attempts rejected by writer acceptance
 - Writer creative process notes

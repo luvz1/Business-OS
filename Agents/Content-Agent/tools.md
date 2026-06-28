@@ -72,7 +72,7 @@
 
 | Operation | Scope | Purpose |
 |---|---|---|
-| **Read** | `Business-OS/Marketing/PDE/output/*.json` | Read PDE production requirements |
+| **Read** | `Businesses/Digital-Products-Business/Marketing/PDE/output/*.json` | Read PDE production requirements |
 | **Read** | `Business-OS/Agents/Content-Agent/*` | Access own files |
 | **Read** | `Business-OS/Dashboard/*` | Read Dashboard state |
 | **Read** | `Business-OS/Agents/Research-Agent/` | Access research intelligence |

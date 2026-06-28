@@ -1,0 +1,168 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://business-os/marketing/schemas/platform_decision.schema.json",
+  "title": "PlatformDecision",
+  "description": "The internal decision record produced by the Platform Decision Engine (PDE). Records which platform, format, content type, and strategy were selected based on research input.",
+  "type": "object",
+  "required": [
+    "decision_id",
+    "created_at",
+    "source",
+    "platform",
+    "format",
+    "content_type",
+    "media_type",
+    "publishing_format",
+    "content_angle",
+    "key_points",
+    "hook_direction",
+    "cta",
+    "target_audience",
+    "distribution_strategy",
+    "publishing_metadata",
+    "video_personality",
+    "brand_constraints"
+  ],
+  "properties": {
+    "decision_id": {
+      "type": "string",
+      "description": "Unique identifier for this decision (pde-{timestamp}-{short-hash})"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp of decision creation"
+    },
+    "source": {
+      "type": "object",
+      "description": "References to the input sources that informed this decision",
+      "required": ["research_package_id", "product_brief_id"],
+      "properties": {
+        "research_package_id": {
+          "type": "string",
+          "description": "ID of the research_package.json that informed this decision"
+        },
+        "product_brief_id": {
+          "type": "string",
+          "description": "ID of the product brief used"
+        },
+        "division": {
+          "type": "string",
+          "description": "Marketing division that produced this decision (e.g. reddit, instagram)"
+        }
+      }
+    },
+    "platform": {
+      "type": "string",
+      "description": "Target platform slug",
+      "enum": [
+        "reddit", "instagram", "tiktok", "youtube", "pinterest",
+        "quora", "medium", "bluesky", "x"
+      ]
+    },
+    "format": {
+      "type": "string",
+      "description": "Content format slug matched to writer capabilities",
+      "examples": ["reddit_post", "instagram_reel", "x_post", "medium_article"]
+    },
+    "content_type": {
+      "type": "string",
+      "description": "Strategic content category",
+      "enum": ["discovery", "education", "product", "trust", "entertainment", "community"]
+    },
+    "media_type": {
+      "type": "string",
+      "description": "Media type required for this format",
+      "enum": ["text", "image", "video", "carousel", "audio"]
+    },
+    "publishing_format": {
+      "type": "string",
+      "description": "Platform-specific publishing envelope type",
+      "examples": ["self_post", "link_post", "reel", "short", "pin", "answer"]
+    },
+    "content_angle": {
+      "type": "string",
+      "description": "The strategic angle / core narrative for this content"
+    },
+    "key_points": {
+      "type": "array",
+      "description": "3-5 key talking points for the content",
+      "items": { "type": "string" },
+      "minItems": 1,
+      "maxItems": 5
+    },
+    "hook_direction": {
+      "type": "string",
+      "description": "Recommended hook type for this platform + content",
+      "enum": ["curiosity", "contradiction", "story", "data", "aesthetic", "question", "direct"]
+    },
+    "cta": {
+      "type": "string",
+      "description": "Call to action text"
+    },
+    "cta_intent": {
+      "type": "string",
+      "description": "Strategic intent of the CTA",
+      "enum": ["engagement", "save", "share", "click", "convert", "subscribe"]
+    },
+    "target_audience": {
+      "type": "string",
+      "description": "Description of the intended audience segment"
+    },
+    "distribution_strategy": {
+      "type": "object",
+      "description": "How and when to distribute this content",
+      "properties": {
+        "publish_timing": {
+          "type": "string",
+          "description": "Best time/day to publish for this platform"
+        },
+        "frequency": {
+          "type": "string",
+          "description": "Recommended posting frequency"
+        },
+        "cross_post_to": {
+          "type": "array",
+          "description": "Other platforms to cross-post to",
+          "items": { "type": "string" }
+        },
+        "boost_strategy": {
+          "type": "string",
+          "description": "Organic or paid amplification recommendation"
+        }
+      }
+    },
+    "publishing_metadata": {
+      "type": "object",
+      "description": "Platform-specific publishing parameters",
+      "properties": {
+        "max_length": { "type": "integer" },
+        "supports_media": { "type": "boolean" },
+        "media_format": { "type": "string" },
+        "requires_title": { "type": "boolean" },
+        "allows_links": { "type": "boolean" },
+        "formatting_rules": { "type": "string" }
+      }
+    },
+    "video_personality": {
+      "type": "object",
+      "description": "Video content persona settings (used by Video-Agent)",
+      "properties": {
+        "tone": { "type": "string", "description": "Voice tone for video content" },
+        "energy": { "type": "integer", "minimum": 1, "maximum": 10, "description": "Energy level 1-10" },
+        "authority": { "type": "integer", "minimum": 1, "maximum": 10, "description": "Authority level 1-10" },
+        "pace": { "type": "string", "enum": ["slow", "moderate", "fast"], "description": "Speaking pace" }
+      }
+    },
+    "brand_constraints": {
+      "type": "object",
+      "description": "Brand voice and visual constraints",
+      "properties": {
+        "brand_voice": { "type": "string" },
+        "forbidden_terms": { "type": "array", "items": { "type": "string" } },
+        "required_disclaimers": { "type": "array", "items": { "type": "string" } },
+        "visual_brand_guidelines": { "type": "string" }
+      }
+    }
+  }
+}

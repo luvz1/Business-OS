@@ -1,0 +1,37 @@
+{
+  "platform": "pinterest",
+  "display_name": "Pinterest",
+  "formats": ["pinterest_pin"],
+  "post_type": "image",
+  "constraints": {
+    "title_max_length": 100,
+    "description_max_length": 500,
+    "max_pins_per_day": 25
+  },
+  "publishing": {
+    "format": "pin",
+    "requires_title": true,
+    "allows_links": true,
+    "supports_media": true,
+    "media_types": ["image", "video"],
+    "ideal_aspect_ratio": "2:3",
+    "board_organization_required": true
+  },
+  "content_guidelines": {
+    "tone": "helpful, aspirational, keyword-rich",
+    "voice": "valuable resource — pins should be saved and revisited",
+    "formatting": "Keyword-optimized titles. Rich descriptions with relevant terms. Vertical images (1000x1500px ideal).",
+    "key_principles": [
+      "Design for vertical mobile viewing",
+      "Keyword-optimize titles and descriptions",
+      "Rich, detailed descriptions add SEO value",
+      "Consistent pinning to relevant boards"
+    ]
+  },
+  "video_defaults": {
+    "tone": "helpful",
+    "energy": 5,
+    "authority": 6,
+    "pace": "moderate"
+  }
+}

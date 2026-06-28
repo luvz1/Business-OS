@@ -41,6 +41,9 @@ Desktop.ini
 # === Chrome Profiles ===
 .chrome-business-profile/
 .chrome-claude/
+.chrome-debug/
+.chrome-permanent/
+.playwright-mcp/
 
 # === Generated Reports ===
 *.report.md

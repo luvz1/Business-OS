@@ -1,0 +1,125 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://business-os/marketing/schemas/production_requirements.schema.json",
+  "title": "ProductionRequirements",
+  "description": "The PDE output that Content-Agent consumes to build ContentBriefs and route to writers. Must satisfy all fields expected by content_brief_builder.py, strategy_builder.py, and writer agent.py files.",
+  "type": "object",
+  "required": [
+    "_source",
+    "decision_id",
+    "platform",
+    "format",
+    "content_type",
+    "cta",
+    "core_angle",
+    "key_points"
+  ],
+  "properties": {
+    "_source": {
+      "type": "string",
+      "description": "PDE source identifier, consumed by content_brief_builder as brief.source_pde"
+    },
+    "decision_id": {
+      "type": "string",
+      "description": "Reference to the PlatformDecision that produced these requirements"
+    },
+    "platform": {
+      "type": "string",
+      "description": "Target platform slug. REQUIRED by content_brief_builder and writer agents",
+      "examples": ["reddit", "instagram", "tiktok", "youtube", "pinterest", "quora", "medium", "bluesky", "x"]
+    },
+    "format": {
+      "type": "string",
+      "description": "Content format slug. REQUIRED by content_brief_builder and writer_registry routing",
+      "examples": ["reddit_post", "instagram_reel", "x_post", "medium_article", "youtube_short"]
+    },
+    "content_type": {
+      "type": "string",
+      "description": "Strategic content category. REQUIRED by content_brief_builder and strategy_builder",
+      "enum": ["discovery", "education", "product", "trust", "entertainment", "community"]
+    },
+    "cta": {
+      "type": "string",
+      "description": "Call to action text. REQUIRED by content_brief_builder as dict key access"
+    },
+    "cta_intent": {
+      "type": "string",
+      "description": "Strategic intent of the CTA for writer guidance",
+      "enum": ["engagement", "save", "share", "click", "convert", "subscribe"]
+    },
+    "topic": {
+      "type": "string",
+      "description": "Content topic. Consumed by content_brief_builder for research enrichment and strategy_builder for angle derivation"
+    },
+    "core_angle": {
+      "type": "string",
+      "description": "Strategic core angle. REQUIRED by writer agents as brief.core_angle"
+    },
+    "key_points": {
+      "type": "array",
+      "description": "3-5 key talking points. REQUIRED by writer agents as brief.key_points",
+      "items": { "type": "string" },
+      "minItems": 1,
+      "maxItems": 5
+    },
+    "hook_direction": {
+      "type": "string",
+      "description": "Recommended hook type. Consumed by writers for hook generation",
+      "enum": ["curiosity", "contradiction", "story", "data", "aesthetic", "question", "direct"]
+    },
+    "target_audience": {
+      "type": "string",
+      "description": "Audience description. Consumed by strategy_builder and writers for tone/angle"
+    },
+    "tone": {
+      "type": "string",
+      "description": "Recommended writing tone. Passed to writers for content voice"
+    },
+    "formatting_notes": {
+      "type": "string",
+      "description": "Platform-specific formatting guidance. Passed to writers"
+    },
+    "video_personality": {
+      "type": "object",
+      "description": "Video persona settings. Consumed by strategy_builder for visual notes and tone derivation",
+      "properties": {
+        "tone": { "type": "string" },
+        "energy": { "type": "integer", "minimum": 1, "maximum": 10 },
+        "authority": { "type": "integer", "minimum": 1, "maximum": 10 },
+        "pace": { "type": "string", "enum": ["slow", "moderate", "fast"] }
+      }
+    },
+    "brand_constraints": {
+      "type": "object",
+      "description": "Brand voice and visual constraints. Consumed by content_brief_builder for brand_voice derivation",
+      "properties": {
+        "brand_voice": { "type": "string" },
+        "forbidden_terms": { "type": "array", "items": { "type": "string" } },
+        "required_disclaimers": { "type": "array", "items": { "type": "string" } },
+        "visual_brand_guidelines": { "type": "string" }
+      }
+    },
+    "distribution_strategy": {
+      "type": "object",
+      "description": "Publishing strategy metadata",
+      "properties": {
+        "publish_timing": { "type": "string" },
+        "frequency": { "type": "string" },
+        "cross_post_to": { "type": "array", "items": { "type": "string" } },
+        "boost_strategy": { "type": "string" }
+      }
+    },
+    "publishing_metadata": {
+      "type": "object",
+      "description": "Platform-specific publishing parameters",
+      "properties": {
+        "max_length": { "type": "integer" },
+        "supports_media": { "type": "boolean" },
+        "media_format": { "type": "string" },
+        "requires_title": { "type": "boolean" },
+        "allows_links": { "type": "boolean" },
+        "formatting_rules": { "type": "string" }
+      }
+    }
+  }
+}

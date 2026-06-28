@@ -1,0 +1,38 @@
+{
+  "platform": "tiktok",
+  "display_name": "TikTok",
+  "formats": ["tiktok_reel"],
+  "post_type": "video",
+  "constraints": {
+    "caption_max_length": 2200,
+    "hashtag_max_count": 5,
+    "max_posts_per_day": 3
+  },
+  "publishing": {
+    "format": "short_form_video",
+    "requires_title": false,
+    "allows_links": false,
+    "link_in_bio_only": true,
+    "supports_media": true,
+    "media_types": ["video"]
+  },
+  "content_guidelines": {
+    "tone": "entertaining, educational, trends-aware",
+    "voice": "native tiktok creator — not corporate, not trying too hard",
+    "formatting": "Short, punchy text overlay. Hook in first 2 seconds. On-screen captions essential.",
+    "key_principles": [
+      "Hook in first 2 seconds or lose them",
+      "Ride trends but add unique value",
+      "Text overlay for key messages",
+      "Show, don't tell — visual storytelling first"
+    ]
+  },
+  "video_defaults": {
+    "tone": "high_energy",
+    "energy": 9,
+    "authority": 3,
+    "pace": "fast",
+    "max_duration_seconds": 60,
+    "aspect_ratio": "9:16"
+  }
+}

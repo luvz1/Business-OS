@@ -1,0 +1,152 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://business-os/marketing/schemas/platform_package.schema.json",
+  "title": "PlatformPackage",
+  "description": "The final content package assembled by the content production pipeline. Contains all scripts, visual assets, and production notes ready for the Publishing-Agent to distribute.",
+  "type": "object",
+  "required": [
+    "package_id",
+    "created_at",
+    "source",
+    "platform",
+    "format",
+    "content_type",
+    "content",
+    "production_notes",
+    "status"
+  ],
+  "properties": {
+    "package_id": {
+      "type": "string",
+      "description": "Unique identifier for this platform package (pp-{timestamp}-{short-hash})"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp of package assembly"
+    },
+    "version": {
+      "type": "string",
+      "description": "Package version (v1.0.0 for initial, incremented on revisions)"
+    },
+    "source": {
+      "type": "object",
+      "description": "References to upstream decisions and briefs that produced this package",
+      "required": ["decision_id", "brief_id"],
+      "properties": {
+        "decision_id": { "type": "string", "description": "PlatformDecision ID from PDE" },
+        "brief_id": { "type": "string", "description": "ContentBrief ID from Content-Agent" },
+        "script_ids": {
+          "type": "array",
+          "description": "Script draft IDs from writers",
+          "items": { "type": "string" }
+        },
+        "production_target": {
+          "type": "string",
+          "description": "Production agent that handled this (Video-Agent, Media-Agent)"
+        }
+      }
+    },
+    "platform": {
+      "type": "string",
+      "description": "Target platform for this package"
+    },
+    "format": {
+      "type": "string",
+      "description": "Content format"
+    },
+    "content_type": {
+      "type": "string",
+      "description": "Strategic content category"
+    },
+    "content": {
+      "type": "object",
+      "description": "The assembled content — scripts, media references, metadata",
+      "required": ["script_drafts"],
+      "properties": {
+        "script_drafts": {
+          "type": "array",
+          "description": "One or more script drafts from writers (typically Hook-CTA + content writer)",
+          "items": {
+            "type": "object",
+            "properties": {
+              "script_id": { "type": "string" },
+              "type": { "type": "string", "enum": ["hook_cta", "body", "combined"] },
+              "content": { "type": "object" }
+            }
+          }
+        },
+        "final_text": {
+          "type": "string",
+          "description": "Fully assembled and validated final text content"
+        },
+        "media_assets": {
+          "type": "array",
+          "description": "References to visual/audio assets for publishing",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": { "type": "string", "enum": ["image", "video", "audio"] },
+              "url": { "type": "string", "format": "uri" },
+              "purpose": { "type": "string" },
+              "alt_text": { "type": "string" }
+            }
+          }
+        },
+        "cta": {
+          "type": "string",
+          "description": "Final CTA text"
+        }
+      }
+    },
+    "production_notes": {
+      "type": "object",
+      "description": "Production notes from Video-Agent or Media-Agent",
+      "properties": {
+        "storyboard": { "type": "string", "description": "Storyboard description or reference" },
+        "scene_plan": { "type": "array", "description": "Individual scene breakdowns", "items": { "type": "object" } },
+        "shot_list": { "type": "array", "description": "Shot-by-shot specifications", "items": { "type": "object" } },
+        "visual_instructions": { "type": "string", "description": "Visual style and rendering instructions" },
+        "voiceover_timing": { "type": "object", "description": "Voiceover script with timestamps" },
+        "avatar_requirements": { "type": "object", "description": "Avatar/b-roll requirements if applicable" },
+        "duration_seconds": { "type": "integer", "description": "Target duration in seconds" }
+      }
+    },
+    "publishing_targets": {
+      "type": "array",
+      "description": "Publishing platform targets",
+      "items": {
+        "type": "object",
+        "properties": {
+          "platform": { "type": "string" },
+          "account_id": { "type": "string" },
+          "scheduled_at": { "type": "string", "format": "date-time" },
+          "status": { "type": "string", "enum": ["pending", "published", "failed"] }
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "description": "Package lifecycle status",
+      "enum": ["draft", "validated", "in_production", "ready_to_publish", "published", "failed"]
+    },
+    "validation_results": {
+      "type": "object",
+      "description": "Validation gate results from Content-Agent",
+      "properties": {
+        "brief_validation": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "script_validation": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "production_validation": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

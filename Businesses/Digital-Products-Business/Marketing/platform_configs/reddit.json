@@ -1,0 +1,39 @@
+{
+  "platform": "reddit",
+  "display_name": "Reddit",
+  "formats": ["reddit_post"],
+  "post_type": "text",
+  "constraints": {
+    "title_max_length": 300,
+    "body_max_length": 40000,
+    "max_posts_per_day": 3
+  },
+  "publishing": {
+    "format": "self_post",
+    "requires_title": true,
+    "allows_links": true,
+    "supports_media": true,
+    "media_types": ["image", "video", "link"],
+    "rules": [
+      "Title must be 300 characters or fewer",
+      "Self-promotion limited to 10% of total activity"
+    ]
+  },
+  "content_guidelines": {
+    "tone": "conversational, authentic, community-first",
+    "voice": "one redditor talking to another — no marketing speak",
+    "formatting": "Use clear paragraphs. Bold for key points. No hashtags.",
+    "key_principles": [
+      "Lead with value, not promotion",
+      "Be transparent about affiliation",
+      "Engage authentically in comments",
+      "No clickbait titles"
+    ]
+  },
+  "video_defaults": {
+    "tone": "authentic",
+    "energy": 6,
+    "authority": 5,
+    "pace": "moderate"
+  }
+}
