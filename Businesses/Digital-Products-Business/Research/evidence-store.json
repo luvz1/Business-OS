@@ -766,6 +766,376 @@
       "source_url": "",
       "evidence_snippet": "- **Marketing Language**: \"Polyvagal theory in practice,\" \"therapeutic applications,\" \"nervous system literacy\"",
       "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "How do I stop panicking during anxiety attacks?",
+      "theme": "comment_seed discussion table",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| Reddit      | \"How do I stop panicking during anxiety attacks?\"     | 150+          | Help-seeking, advice | Reveals demand for actionable anxiety management tools |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| Reddit      | \"How do I stop panicking during anxiety attacks?\"     | 150+          | Help-seeking, advice | Reveals demand for actionable anxiety management tools |",
+      "theme": "comment_question_seed discussion tabl",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| Reddit      | \"How do I stop panicking during anxiety attacks?\"     | 150+          | Help-seeking, advice | Reveals demand for actionable anxiety management tools |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Nervous System Regulation for Beginners (Explained)",
+      "theme": "comment_seed discussion table",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| YouTube     | \"Nervous System Regulation for Beginners (Explained)\" | 800+ comments | Debate, share        | Exposes misconceptions vs. science-based approaches  |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "My 5-minute nervous system hack that changed everything",
+      "theme": "comment_seed discussion table",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| TikTok      | \"My 5-minute nervous system hack that changed everything\" | 200+ comments | Vinting, advice      | Shows audience seeks quick, transformative techniques |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "How to regulate your nervous system at work?",
+      "theme": "comment_seed discussion table",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| LinkedIn    | \"How to regulate your nervous system at work?\"        | 60+ comments  | Advice, share        | Highlights professional stress triggers              |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| LinkedIn    | \"How to regulate your nervous system at work?\"        | 60+ comments  | Advice, share        | Highlights professional stress triggers              |",
+      "theme": "comment_question_seed discussion tabl",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| LinkedIn    | \"How to regulate your nervous system at work?\"        | 60+ comments  | Advice, share        | Highlights professional stress triggers              |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Is nervous system regulation scientifically valid?",
+      "theme": "comment_seed discussion table",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| Quora       | \"Is nervous system regulation scientifically valid?\"  | 90+ comments  | Debate, insight      | Reveals skepticism about efficacy                    |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Thread 1:** *\"How do I stop panicking during anxiety attacks?\"*",
+      "theme": "comment_question_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "**Thread 1:** *\"How do I stop panicking during anxiety attacks?\"*",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Vibe:** Supportive but urgent. Users explicitly ask for non-medicinal solutions.",
+      "theme": "comment_objection_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Vibe:** Supportive but urgent. Users explicitly ask for non-medicinal solutions.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "3 science-backed grounding exercises for panic attacks.",
+      "theme": "comment_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Opportunity:** Content hook for \"3 science-backed grounding exercises for panic attacks.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Is nervous system regulation pseudoscience?",
+      "theme": "comment_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "**Thread 2:** *\"Is nervous system regulation pseudoscience?\"*",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Is this just deep breathing?",
+      "theme": "comment_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- \"Is this just deep breathing?\" (120 upvotes)",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "\"Can this help with PTSD?\" (30 replies, mixed opinions)",
+      "theme": "comment_question_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- \"Can this help with PTSD?\" (30 replies, mixed opinions)",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Did this help with panic disorders?",
+      "theme": "comment_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- \"Did this help with panic disorders?\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "What’s the science behind this haka?",
+      "theme": "comment_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- \"What’s the science behind this haka?\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "\"What’s the science behind this haka?\"",
+      "theme": "comment_question_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- \"What’s the science behind this haka?\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Vibe:** Enthusiastic but unfiltered. Users share raw, emotional testimonials.",
+      "theme": "comment_objection_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Vibe:** Enthusiastic but unfiltered. Users share raw, emotional testimonials.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Post:** *\"How to regulate your nervous system at work?\"*",
+      "theme": "comment_question_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "**Post:** *\"How to regulate your nervous system at work?\"*",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Can employers force employees to use this?",
+      "theme": "comment_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- \"Can employers force employees to use this?\" (ethical debate)",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "\"Can employers force employees to use this?\" (ethical debate)",
+      "theme": "comment_question_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- \"Can employers force employees to use this?\" (ethical debate)",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Valid for remote work stress?",
+      "theme": "comment_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- \"Valid for remote work stress?\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "It’s just stress management – no evidence for 'regulation' as a term.",
+      "theme": "comment_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- \"It’s just stress management – no evidence for 'regulation' as a term.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Polyvagal theory is backed by neuroscientists.",
+      "theme": "comment_platform breakdown",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "- \"Polyvagal theory is backed by neuroscientists.\"",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| A | Reddit | *“How do I stop panicking during anxiety attacks?”* | “How do I actually calm my nervous system when the panic comes on so fast that I can’t even think of breathing exercises?” | 45 replies (many suggestions, one‑to‑one coaching offers) | Frustrated / Curious |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| A | Reddit | *“How do I stop panicking during anxiety attacks?”* | “How do I actually calm my nervous system when the panic comes on so fast that I can’t even think of breathing exercises?” | 45 replies (many suggestions, one‑to‑one coaching offers) | Frustrated / Curious |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| A | YouTube (comment under “Nervous System Regulation for Beginners”) | Viewer's ask for starter steps | “Is it normal to feel a tingling in my hands when I start a grounding practice, or am I doing something wrong?” | 30 replies (experts explain somatic cues) | Curious |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| A | YouTube (comment under “Nervous System Regulation for Beginners”) | Viewer's ask for starter steps | “Is it normal to feel a tingling in my hands when I start a grounding practice, or am I doing something wrong?” | 30 replies (experts explain somatic cues) | Curious |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| A | TikTok (video: “5‑minute nervous system hack”) | Quick‑hack curiosity | “What worked for you exactly? I’ve tried the 4‑7‑8 breath but it makes me dizzy.” | 22 replies (alternatives listed) | Hopeful |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| A | TikTok (video: “5‑minute nervous system hack”) | Quick‑hack curiosity | “What worked for you exactly? I’ve tried the 4‑7‑8 breath but it makes me dizzy.” | 22 replies (alternatives listed) | Hopeful |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| A | LinkedIn | Post about workplace stress | “What’s the best micro‑break I can take at a desk to reset my autonomic nervous system without looking unprofessional?” | 18 replies (tech‑tool suggestions, HR policy notes) | Curious |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| A | LinkedIn | Post about workplace stress | “What’s the best micro‑break I can take at a desk to reset my autonomic nervous system without looking unprofessional?” | 18 replies (tech‑tool suggestions, HR policy notes) | Curious |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| A | Quora | Question “Is nervous system regulation scientifically valid?” | “Does anyone have peer‑reviewed studies that show HRV biofeedback actually improves anxiety scores?” | 28 replies (link shares, paper citations) | Inquisitive |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| A | Quora | Question “Is nervous system regulation scientifically valid?” | “Does anyone have peer‑reviewed studies that show HRV biofeedback actually improves anxiety scores?” | 28 replies (link shares, paper citations) | Inquisitive |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| B | YouTube | Video debunking “quick hacks” | “It’s too expensive to buy a heart‑rate variability monitor; why should I pay $200 for something that’s basically a fancy breath count?” | 37 replies (alternatives, free apps) | Angry / Frustrated |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| B | YouTube | Video debunking “quick hacks” | “It’s too expensive to buy a heart‑rate variability monitor; why should I pay $200 for something that’s basically a fancy breath count?” | 37 replies (alternatives, free apps) | Angry / Frustrated |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| B | LinkedIn | Post on corporate wellness | “Our company can’t afford a full‑blown nervous‑system training program. Is there a low‑cost version?” | 12 replies (budget‑friendly suggestions) | Concerned |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| B | LinkedIn | Post on corporate wellness | “Our company can’t afford a full‑blown nervous‑system training program. Is there a low‑cost version?” | 12 replies (budget‑friendly suggestions) | Concerned |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| C | Reddit | *“How do I stop panicking during anxiety attacks?”* | “I tried the 4‑7‑8 breath combined with a 30‑second cold shower each morning for two weeks – my panic attacks dropped from daily to once a month.” | 27 replies (people ask for the exact timing) | Grateful |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| C | Reddit | *“How do I stop panicking during anxiety attacks?”* | “I tried the 4‑7‑8 breath combined with a 30‑second cold shower each morning for two weeks – my panic attacks dropped from daily to once a month.” | 27 replies (people ask for the exact timing) | Grateful |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| C | TikTok | Hack video comment | “I was skeptical but the 5‑minute diaphragmatic breathing routine stopped my night‑time panic attacks. Sleep improved dramatically.” | 18 replies (users request a step‑by‑step) | Excited |",
+      "theme": "comment_objection_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| C | TikTok | Hack video comment | “I was skeptical but the 5‑minute diaphragmatic breathing routine stopped my night‑time panic attacks. Sleep improved dramatically.” | 18 replies (users request a step‑by‑step) | Excited |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| C | Quora | Answer to “Is it valid?” | “I ran a small pilot in my therapy practice – 70% of clients reported lower anxiety after a week of daily vagus nerve stimulation (non‑invasive device).” | 15 replies (methodology questions) | Confident |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| C | Quora | Answer to “Is it valid?” | “I ran a small pilot in my therapy practice – 70% of clients reported lower anxiety after a week of daily vagus nerve stimulation (non‑invasive device).” | 15 replies (methodology questions) | Confident |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| E | Reddit | *“Is nervous system regulation pseudoscience?”* | “The term ‘regulation’ implies you can *control* your autonomic system – that’s physiologically inaccurate. It’s really just relaxation.” | 68 replies (back‑and‑forth with neuroscientists) | Argumentative |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| E | Reddit | *“Is nervous system regulation pseudoscience?”* | “The term ‘regulation’ implies you can *control* your autonomic system – that’s physiologically inaccurate. It’s really just relaxation.” | 68 replies (back‑and‑forth with neuroscientists) | Argumentative |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| F | Reddit | *“How do I stop panicking during anxiety attacks?”* | “If you’re in a panic, try the 5‑4‑3‑2‑1 grounding technique – name 5 things you see, 4 you can touch, etc. It helped me reset my nervous system fast.” | 56 replies (people thank, ask for variations) | Supportive |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| F | Reddit | *“How do I stop panicking during anxiety attacks?”* | “If you’re in a panic, try the 5‑4‑3‑2‑1 grounding technique – name 5 things you see, 4 you can touch, etc. It helped me reset my nervous system fast.” | 56 replies (people thank, ask for variations) | Supportive |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "| F | Quora | Answer to “Is it valid?” | “Start with the *Science of the Breath* book – it breaks down the neurobiology and gives practical exercises. I’ve used it with clients successfully.” | 14 replies (resource requests) | Informative |",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "| F | Quora | Answer to “Is it valid?” | “Start with the *Science of the Breath* book – it breaks down the neurobiology and gives practical exercises. I’ve used it with clients successfully.” | 14 replies (resource requests) | Informative |",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Repeated “How do I…?” questions** signal demand for ultra‑specific, step‑by‑step guides (e.g., a “5‑minute office nervous‑system reset”).",
+      "theme": "comment_question_comment categories",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "comment-mining-agent",
+      "source_url": "",
+      "evidence_snippet": "* **Repeated “How do I…?” questions** signal demand for ultra‑specific, step‑by‑step guides (e.g., a “5‑minute office nervous‑system reset”).",
+      "date_collected": "2026-06-28"
     }
   ],
   "competitors": [
@@ -989,12 +1359,13 @@
   "status": {
     "research_complete": false,
     "offer_complete": false,
-    "observations_count": 71,
+    "observations_count": 108,
     "last_updated": "2026-06-28"
   },
   "sources_consulted": [
     "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\deep-research-agent\\agent.py",
-    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\competitor-intelligence-agent\\agent.py"
+    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\competitor-intelligence-agent\\agent.py",
+    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\comment-mining-agent\\agent.py"
   ],
   "research_complete": true
 }
