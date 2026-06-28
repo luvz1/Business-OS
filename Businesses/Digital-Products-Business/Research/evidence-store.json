@@ -736,6 +736,36 @@
       "source_url": "",
       "evidence_snippet": "Prioritize creating digestible, data-driven content addressing pain points while competing on affordability and accessibility. Partner with influencers to validate claims around evidence-based practices. Pilot bundled packages (e.g., \"Daily Calm + Assessment\") to convert interest into sales.",
       "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "2-minute nervous system reset",
+      "theme": "competitor_summary: competitive positioni",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "competitor-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "2. Pilot **on-demand, gamified micro-lessons** (e.g., \"2-minute nervous system reset\") for younger audiences.",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Mindfulness for everything,",
+      "theme": "competitor_detailed competitor profiles",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "competitor-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Marketing Language**: \"Mindfulness for everything,\" \"stress management,\" \"sleep stories,\" accessible wellness",
+      "date_collected": "2026-06-28"
+    },
+    {
+      "raw_quote": "Polyvagal theory in practice,",
+      "theme": "competitor_detailed competitor profiles",
+      "frequency": "MEDIUM",
+      "confidence": "MEDIUM",
+      "source": "competitor-intelligence-agent",
+      "source_url": "",
+      "evidence_snippet": "- **Marketing Language**: \"Polyvagal theory in practice,\" \"therapeutic applications,\" \"nervous system literacy\"",
+      "date_collected": "2026-06-28"
     }
   ],
   "competitors": [
@@ -859,16 +889,112 @@
       "last_verified": "2026-06-12",
       "confidence": "LOW",
       "status": "UNKNOWN"
+    },
+    {
+      "name": "Player",
+      "source": "competitor-intelligence-agent",
+      "last_verified": "2026-06-28",
+      "confidence": "MEDIUM",
+      "status": "HYPOTHESIS",
+      "price": "Emerging Angle",
+      "offer": "Why It’s Notable"
+    },
+    {
+      "name": "quadrant",
+      "source": "competitor-intelligence-agent",
+      "last_verified": "2026-06-28",
+      "confidence": "MEDIUM",
+      "status": "HYPOTHESIS",
+      "price": "Leaders",
+      "offer": "Followers"
+    },
+    {
+      "name": "HeartMath",
+      "source": "competitor-intelligence-agent",
+      "last_verified": "2026-06-28",
+      "confidence": "MEDIUM",
+      "status": "HYPOTHESIS",
+      "price": "App + Hardware + Programs",
+      "offer": "$199-499",
+      "audience": "Stress management seekers",
+      "positioning": "Science-based heart rhythm coherence"
+    },
+    {
+      "name": "Headspace",
+      "source": "competitor-intelligence-agent",
+      "last_verified": "2026-06-28",
+      "confidence": "MEDIUM",
+      "status": "HYPOTHESIS",
+      "price": "App",
+      "offer": "$12.99/month",
+      "audience": "General meditation users",
+      "positioning": "Mainstream mindfulness with nervous system content"
+    },
+    {
+      "name": "Calm",
+      "source": "competitor-intelligence-agent",
+      "last_verified": "2026-06-28",
+      "confidence": "MEDIUM",
+      "status": "HYPOTHESIS",
+      "price": "App",
+      "offer": "$14.99/month",
+      "audience": "Sleep/stress focused consumers",
+      "positioning": "Premium meditation and sleep content"
+    },
+    {
+      "name": "Polyvagal Academy",
+      "source": "competitor-intelligence-agent",
+      "last_verified": "2026-06-28",
+      "confidence": "MEDIUM",
+      "status": "HYPOTHESIS",
+      "price": "Online Course",
+      "offer": "$397-1,997",
+      "audience": "Therapists and coaches",
+      "positioning": "Stephen Porges' polyvagal theory application"
+    },
+    {
+      "name": "Somatic Experiencing",
+      "source": "competitor-intelligence-agent",
+      "last_verified": "2026-06-28",
+      "confidence": "MEDIUM",
+      "status": "HYPOTHESIS",
+      "price": "Certification",
+      "offer": "$5,000-15,000",
+      "audience": "Mental health professionals",
+      "positioning": "Trauma-focused nervous system regulation"
+    },
+    {
+      "name": "Breathwrk App",
+      "source": "competitor-intelligence-agent",
+      "last_verified": "2026-06-28",
+      "confidence": "MEDIUM",
+      "status": "HYPOTHESIS",
+      "price": "App",
+      "offer": "Free-$9.99/month",
+      "audience": "Health-conscious millennials",
+      "positioning": "Science-backed breathing exercises"
+    },
+    {
+      "name": "Wim Hof Method",
+      "source": "competitor-intelligence-agent",
+      "last_verified": "2026-06-28",
+      "confidence": "MEDIUM",
+      "status": "HYPOTHESIS",
+      "price": "App + Course",
+      "offer": "$14.99-$197",
+      "audience": "Wellness enthusiasts",
+      "positioning": "Cold exposure and breathing technique"
     }
   ],
   "status": {
     "research_complete": false,
     "offer_complete": false,
-    "observations_count": 57,
-    "last_updated": "2026-06-12"
+    "observations_count": 71,
+    "last_updated": "2026-06-28"
   },
   "sources_consulted": [
-    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\deep-research-agent\\agent.py"
+    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\deep-research-agent\\agent.py",
+    "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Research\\competitor-intelligence-agent\\agent.py"
   ],
   "research_complete": true
 }
