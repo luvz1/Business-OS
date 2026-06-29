@@ -1,0 +1,99 @@
+{
+  "script_id": "sfv-1e473a38",
+  "brief_id": "1e473a38",
+  "platform": "tiktok",
+  "content_type": "trust",
+  "script_body": "I tried [approach] for [timeframe]. The result? [outcome].\n\nA relatable moment: when Nervous System Regulation clicked for me\n\nWhy Nervous System Regulation aligns with how we naturally heal\n\nBehind the science: Nervous System Regulation isn't as complicated as it sounds\n\nReal stories from people who use Nervous System Regulation for anxiety\n\nFollow @thecalmmindz for daily anxiety relief tips",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "I tried [approach] for [timeframe]. The result? [outcome].",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "Opening visual hook",
+        "Text overlay: I tried [approach] for [timeframe]. The result? [outcome]."
+      ],
+      "audio_cues": [
+        "Hook music/beat drop",
+        "Voiceover: I tried [approach] for [timeframe]. The result? [outcome]."
+      ]
+    },
+    {
+      "type": "body",
+      "text": "A relatable moment: when Nervous System Regulation clicked for me",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: A relatable moment: when Nervous System Regulation clicked for me",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: A relatable moment: when Nervous System Regulation clicked for me"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Why Nervous System Regulation aligns with how we naturally heal",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Why Nervous System Regulation aligns with how we naturally heal",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Why Nervous System Regulation aligns with how we naturally heal"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Behind the science: Nervous System Regulation isn't as complicated as it sounds",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Behind the science: Nervous System Regulation isn't as complicated as it sounds",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Behind the science: Nervous System Regulation isn't as complicated as it sounds"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Real stories from people who use Nervous System Regulation for anxiety",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Real stories from people who use Nervous System Regulation for anxiety",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Real stories from people who use Nervous System Regulation for anxiety"
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Follow @thecalmmindz for daily anxiety relief tips",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "CTA overlay",
+        "Follow/comment animation"
+      ],
+      "audio_cues": [
+        "CTA voiceover",
+        "End screen music"
+      ]
+    }
+  ],
+  "visual_cues": [
+    "Visual: A relatable moment: when Nervous System Regulation clicked for me",
+    "Visual: Why Nervous System Regulation aligns with how we naturally heal",
+    "Visual: Behind the science: Nervous System Regulation isn't as complicated as it sounds",
+    "Visual: Real stories from people who use Nervous System Regulation for anxiety"
+  ],
+  "estimated_duration_seconds": 54,
+  "character_count": 395,
+  "status": "completed",
+  "created_at": "2026-06-29T00:42:00.798185+00:00",
+  "source_brief": "1e473a38",
+  "format": "tiktok_reel"
+}

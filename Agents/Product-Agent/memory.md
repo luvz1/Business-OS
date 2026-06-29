@@ -224,3 +224,5 @@ The following entry types are always preserved (never pruned):
 - All `[Correction]` entries
 - Any entry referenced within the last 90 days
 - Entries related to currently active roadmap items or agents
+
+| 2026-06-28 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\product-brief-2026-06-28.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\product-brief-2026-06-28.md) | intelligence |

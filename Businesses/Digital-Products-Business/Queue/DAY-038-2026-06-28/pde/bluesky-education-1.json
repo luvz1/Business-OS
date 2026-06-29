@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-38",
+  "decision_id": "ddc-038-bluesky-fcf9db1d",
+  "platform": "bluesky",
+  "topic": "Breathing Techniques",
+  "format": "bluesky_text",
+  "content_type": "education",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Teach people managing anxiety how Breathing Techniques works as a practical skill they can apply immediately for relief.",
+  "key_points": [
+    "What Breathing Techniques actually does to your nervous system",
+    "Step-by-step: How to practice Breathing Techniques",
+    "Real example: Breathing Techniques in action for anxiety relief",
+    "Common mistakes people make with Breathing Techniques",
+    "Key takeaway: making Breathing Techniques a daily habit"
+  ],
+  "hook_direction": "education",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 300,
+    "media_type": "text"
+  }
+}

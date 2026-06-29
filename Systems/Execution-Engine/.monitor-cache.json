@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-06-28T05:14:30.318717",
+  "last_update": "2026-06-28T20:50:01.627361",
   "mcp_status": {},
   "post_counts": {},
   "last_metrics": {
@@ -37,9 +37,9 @@
       }
     },
     "disk": {
-      "queue": "2995 KB",
-      "agents": "2915 KB",
-      "content": "7 KB",
+      "queue": "3337 KB",
+      "agents": "3217 KB",
+      "content": "144 KB",
       "engine": "213 KB"
     }
   }

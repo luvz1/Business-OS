@@ -39,3 +39,4 @@ Asset templates, version history, product file inventory
 | 2026-06-25 06:22 UTC | 📬 Intel brief routed: [Research\intelligence\routed\product-brief-2026-06-25.md](/Research\intelligence\routed\product-brief-2026-06-25.md) | intelligence |
 | 2026-06-26 06:22 UTC | 📬 Intel brief routed: [Research\intelligence\routed\product-brief-2026-06-26.md](/Research\intelligence\routed\product-brief-2026-06-26.md) | intelligence |
 | 2026-06-27 06:22 UTC | 📬 Intel brief routed: [Research\intelligence\routed\product-brief-2026-06-27.md](/Research\intelligence\routed\product-brief-2026-06-27.md) | intelligence |
+| 2026-06-28 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\product-brief-2026-06-28.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\product-brief-2026-06-28.md) | intelligence |

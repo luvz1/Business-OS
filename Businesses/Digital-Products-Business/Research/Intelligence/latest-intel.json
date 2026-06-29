@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-27T13:20:02Z",
+  "generated_at": "2026-06-28T13:20:02Z",
   "departments": {
     "Executive": {
       "agents": [
@@ -175,7 +175,7 @@
     },
     {
       "type": "queue_health",
-      "message": "Queue active: 20 days, 0 items, latest: DAY-CONTENT-2026-06-24",
+      "message": "Queue active: 22 days, 0 items, latest: DAY-CONTENT-2026-06-24",
       "severity": "good"
     },
     {
@@ -185,7 +185,7 @@
     },
     {
       "type": "mcp_health",
-      "message": "13/17 MCP servers healthy",
+      "message": "0/8 MCP servers healthy",
       "severity": "warning"
     },
     {
@@ -197,7 +197,7 @@
   "summary": {
     "total_agents": 101,
     "complete_agents": 101,
-    "queue_days": 20,
+    "queue_days": 22,
     "queue_items": 0,
     "posts_today": 0,
     "posts_success": 0,
@@ -205,10 +205,10 @@
     "revenue_streams": 7,
     "tracked_revenue": 0.0,
     "tracked_sales": 0,
-    "leads_total": 2,
-    "leads_new_week": 2,
-    "emails_sent": 8,
-    "mcp_health": "\u26a0\ufe0f 13/17 healthy (2 failed) \u2014 ~~Claude Peers~~ (unknown), Social Analytics",
+    "leads_total": 0,
+    "leads_new_week": 0,
+    "emails_sent": 0,
+    "mcp_health": "\u26a0\ufe0f 0/8 healthy (6 failed) \u2014 Playwright (unknown), Chrome DevTools (unknown), GitHub",
     "monitoring_events": 0,
     "insight_count": 5
   }

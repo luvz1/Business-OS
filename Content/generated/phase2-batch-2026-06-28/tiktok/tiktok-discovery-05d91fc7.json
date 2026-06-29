@@ -1,0 +1,99 @@
+{
+  "script_id": "sfv-05d91fc7",
+  "brief_id": "05d91fc7",
+  "platform": "tiktok",
+  "content_type": "discovery",
+  "script_body": "Most people think Introduce people managing anxiety to Nervous System Regulation through a fresh, , but here's what actually happens...\n\nThe surprising truth about Nervous System Regulation most people don't know\n\nWhy Nervous System Regulation matters for anxiety right now\n\nThe core insight that changes how you see Nervous System Regulation\n\nA practical first step for exploring Nervous System Regulation\n\nDrop a \ud83e\uddd8 if this resonates with you",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "Most people think Introduce people managing anxiety to Nervous System Regulation through a fresh, , but here's what actually happens...",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "Opening visual hook",
+        "Text overlay: Most people think Introduce people managing anxiety to Nervo"
+      ],
+      "audio_cues": [
+        "Hook music/beat drop",
+        "Voiceover: Most people think Introduce people managing anxiety to Nervous System Regulation through a fresh, , but here's what actually happens..."
+      ]
+    },
+    {
+      "type": "body",
+      "text": "The surprising truth about Nervous System Regulation most people don't know",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: The surprising truth about Nervous System Regulation most people don't know",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: The surprising truth about Nervous System Regulation most people don't know"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Why Nervous System Regulation matters for anxiety right now",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Why Nervous System Regulation matters for anxiety right now",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Why Nervous System Regulation matters for anxiety right now"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "The core insight that changes how you see Nervous System Regulation",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: The core insight that changes how you see Nervous System Regulation",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: The core insight that changes how you see Nervous System Regulation"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "A practical first step for exploring Nervous System Regulation",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: A practical first step for exploring Nervous System Regulation",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: A practical first step for exploring Nervous System Regulation"
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Drop a \ud83e\uddd8 if this resonates with you",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "CTA overlay",
+        "Follow/comment animation"
+      ],
+      "audio_cues": [
+        "CTA voiceover",
+        "End screen music"
+      ]
+    }
+  ],
+  "visual_cues": [
+    "Visual: The surprising truth about Nervous System Regulation most people don't know",
+    "Visual: Why Nervous System Regulation matters for anxiety right now",
+    "Visual: The core insight that changes how you see Nervous System Regulation",
+    "Visual: A practical first step for exploring Nervous System Regulation"
+  ],
+  "estimated_duration_seconds": 54,
+  "character_count": 443,
+  "status": "completed",
+  "created_at": "2026-06-29T00:42:00.790524+00:00",
+  "source_brief": "05d91fc7",
+  "format": "tiktok_reel"
+}

@@ -1,0 +1,53 @@
+{
+  "batch_id": "phase2-20260629-004200",
+  "generated_at": "2026-06-29T00:42:00.799199+00:00",
+  "elapsed_seconds": 0.1,
+  "total_pde_files": 38,
+  "total_generated": 38,
+  "total_failed": 0,
+  "total_validation_issues": 0,
+  "platforms": {
+    "bluesky": {
+      "total": 6,
+      "success": 6,
+      "failed": 0,
+      "validation_issues": 0
+    },
+    "instagram": {
+      "total": 6,
+      "success": 6,
+      "failed": 0,
+      "validation_issues": 0
+    },
+    "medium": {
+      "total": 3,
+      "success": 3,
+      "failed": 0,
+      "validation_issues": 0
+    },
+    "pinterest": {
+      "total": 6,
+      "success": 6,
+      "failed": 0,
+      "validation_issues": 0
+    },
+    "quora": {
+      "total": 5,
+      "success": 5,
+      "failed": 0,
+      "validation_issues": 0
+    },
+    "reddit": {
+      "total": 6,
+      "success": 6,
+      "failed": 0,
+      "validation_issues": 0
+    },
+    "tiktok": {
+      "total": 6,
+      "success": 6,
+      "failed": 0,
+      "validation_issues": 0
+    }
+  }
+}

@@ -180,44 +180,150 @@ PLATFORMS_REQUIRING_MEDIA = {
 PLATFORMS_WITH_SEO = {"pinterest", "medium", "youtube"}
 
 
+# ── Task-specific model routing ────────────────────────────────────────────
+#
+# Each task_type maps to a model per provider in the fallback chain:
+#   NVIDIA NIM → OpenRouter → Gemini → Template fallback
+#
+# Model selection rationale (Phase 2 audit, June 2026):
+#   Research (A): DeepSeek V4 Pro — 1M context, 80.6% SWE-bench, free on NIM
+#   Content (B):  Nemotron 3 Ultra 550B — best creative/hook quality, 1M ctx
+#   CEO (C):      DeepSeek V4 Pro — strongest reasoning for strategic decisions
+#   Cheap (D):    Nemotron Super 49B free on NIM; Mistral Small 4 fallback
+
+TASK_MODELS: dict[str, dict[str, str]] = {
+    "research": {
+        "nvidia": "deepseek-ai/deepseek-v4-pro",
+        "openrouter": "deepseek/deepseek-v4-pro",
+        "gemini": "gemini-2.5-flash",
+    },
+    "content": {
+        "nvidia": "deepseek-ai/deepseek-v4-pro",
+        "openrouter": "nvidia/nemotron-3-ultra-550b-a55b",
+        "gemini": "gemini-2.5-flash",
+    },
+    "ceo": {
+        "nvidia": "deepseek-ai/deepseek-v4-pro",
+        "openrouter": "deepseek/deepseek-v4-pro",
+        "gemini": "gemini-2.5-flash",
+    },
+    "cheap": {
+        "nvidia": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+        "openrouter": "mistralai/mistral-small-3.2-24b-instruct",
+        "gemini": "gemini-2.5-flash",
+    },
+}
+
+TASK_PARAMS: dict[str, dict[str, Any]] = {
+    "research": {"temperature": 0.3, "max_tokens": 8192},
+    "content": {"temperature": 0.8, "max_tokens": 4096},
+    "ceo": {"temperature": 0.3, "max_tokens": 4096},
+    "cheap": {"temperature": 0.1, "max_tokens": 1024},
+}
+
+# Provider chain definition (NVIDIA → OpenRouter → Gemini)
+_PROVIDER_DEFS: list[dict[str, Any]] = [
+    {
+        "key_var": "NVIDIA_API_KEY",
+        "base_url_var": "NVIDIA_BASE_URL",
+        "base_url_default": "https://integrate.api.nvidia.com/v1",
+        "key_attr": "nvidia",
+        "label": "NVIDIA NIM",
+    },
+    {
+        "key_var": "OPENROUTER_API_KEY",
+        "base_url_var": "OPENROUTER_BASE_URL",
+        "base_url_default": "https://openrouter.ai/api/v1",
+        "key_attr": "openrouter",
+        "label": "OpenRouter",
+    },
+    {
+        "key_var": "GEMINI_API_KEY",
+        "base_url_var": "GEMINI_BASE_URL",
+        "base_url_default": "https://generativelanguage.googleapis.com/v1beta/openai",
+        "key_attr": "gemini",
+        "label": "Gemini",
+    },
+]
+
+
 # ── LLM generation ─────────────────────────────────────────────────────────
 
 
-def call_llm(prompt: str, model: str = "", max_retries: int = 3) -> Optional[str]:
-    """Call the LLM with the given prompt and return the response text.
+def call_llm(
+    prompt: str,
+    model: str = "",
+    task_type: str = "content",
+    max_retries: int = 3,
+    temperature: Optional[float] = None,
+    max_tokens: Optional[int] = None,
+) -> Optional[str]:
+    """Call the LLM and return the response text.
 
-    Provider fallback chain (OpenAI-compatible API):
-      1. OpenRouter (OPENROUTER_API_KEY) — default model: openai/gpt-4o-2024-11-20
-      2. Gemini (GEMINI_API_KEY) — default model: gemini/gemini-2.0-flash-exp
+    Provider fallback chain (all OpenAI-compatible APIs):
+      1. NVIDIA NIM (NVIDIA_API_KEY) — task-optimised model
+      2. OpenRouter (OPENROUTER_API_KEY) — task-optimised model
+      3. Gemini (GEMINI_API_KEY) — gemini-2.5-flash
+      4. Returns None → caller falls back to template pipeline
 
-    When all providers are exhausted, returns None so callers can fall
-    back to the template-based writer pipeline.
+    Task-aware routing:
+      - ``task_type`` selects the model per provider from ``TASK_MODELS``
+      - ``temperature`` and ``max_tokens`` default from ``TASK_PARAMS``
+      - ``model`` override bypasses task routing and uses this model
+        for every provider that has the key configured
+
+    Args:
+        prompt: The prompt to send.
+        model: If set, bypasses task routing and uses this model everywhere.
+        task_type: One of "research", "content", "ceo", "cheap".
+        max_retries: Retries per provider (3 = 1 try + 2 retries).
+        temperature: Override the task default temperature.
+        max_tokens: Override the task default max_tokens.
+
+    Returns:
+        Response text, or None if all providers exhausted.
     """
     import openai
+    from openai import RateLimitError
 
-    default_model = model or os.environ.get("LLM_MODEL", "")
+    # Resolve task-specific parameters
+    task_params = TASK_PARAMS.get(task_type, TASK_PARAMS["content"])
+    temp = temperature if temperature is not None else task_params["temperature"]
+    tok = max_tokens if max_tokens is not None else task_params["max_tokens"]
 
-    providers = [
-        {
-            "key": os.environ.get("OPENROUTER_API_KEY"),
-            "base_url": os.environ.get("OPENROUTER_BASE_URL",
-                                       "https://openrouter.ai/api/v1"),
-            "model": default_model or "openai/gpt-4o-mini",
-            "label": "OpenRouter",
-        },
-        {
-            "key": os.environ.get("GEMINI_API_KEY"),
-            "base_url": os.environ.get("GEMINI_BASE_URL",
-                                       "https://generativelanguage.googleapis.com/v1beta/openai"),
-            "model": default_model or "gemini-2.5-flash",
-            "label": "Gemini",
-        },
-    ]
+    # If an explicit model was passed, build a flat provider list using it
+    if model:
+        providers: list[dict[str, Any]] = []
+        env_model = model or os.environ.get("LLM_MODEL", "")
+        for pd in _PROVIDER_DEFS:
+            key = os.environ.get(pd["key_var"])
+            if not key:
+                continue
+            providers.append({
+                "key": key,
+                "base_url": os.environ.get(pd["base_url_var"], pd["base_url_default"]),
+                "model": env_model,
+                "label": pd["label"],
+            })
+    else:
+        # Task-type routing: one model per provider
+        task_entry = TASK_MODELS.get(task_type, TASK_MODELS["content"])
+        providers = []
+        for pd in _PROVIDER_DEFS:
+            key = os.environ.get(pd["key_var"])
+            if not key:
+                continue
+            model_name = task_entry.get(pd["key_attr"])
+            if not model_name:
+                continue
+            providers.append({
+                "key": key,
+                "base_url": os.environ.get(pd["base_url_var"], pd["base_url_default"]),
+                "model": model_name,
+                "label": pd["label"],
+            })
 
     for provider in providers:
-        if not provider["key"]:
-            continue
-
         client = openai.OpenAI(api_key=provider["key"],
                                base_url=provider["base_url"])
 
@@ -226,21 +332,34 @@ def call_llm(prompt: str, model: str = "", max_retries: int = 3) -> Optional[str
                 response = client.chat.completions.create(
                     model=provider["model"],
                     messages=[{"role": "user", "content": prompt}],
-                    temperature=0.7,
-                    max_tokens=4096,
+                    temperature=temp,
+                    max_tokens=tok,
                 )
                 return response.choices[0].message.content
 
-            except Exception as exc:
+            except RateLimitError:
+                wait = 4 ** attempt  # Long backoff for rate limits
                 logger.warning(
-                    "LLM call attempt %d/%d via %s failed: %s",
-                    attempt + 1, max_retries, provider["label"], exc,
+                    "Rate limited on %s (%s), retry %d/%d in %.0fs",
+                    provider["label"], provider["model"],
+                    attempt + 1, max_retries, wait,
                 )
                 if attempt < max_retries - 1:
-                    time.sleep(2 ** attempt)  # Exponential backoff
+                    time.sleep(wait)
                 continue
 
-        logger.warning("All retries exhausted for %s", provider["label"])
+            except Exception as exc:
+                logger.warning(
+                    "LLM call attempt %d/%d via %s (%s) failed: %s",
+                    attempt + 1, max_retries,
+                    provider["label"], provider["model"], exc,
+                )
+                if attempt < max_retries - 1:
+                    time.sleep(2 ** attempt)
+                continue
+
+        logger.warning("All %d retries exhausted for %s (%s)",
+                       max_retries, provider["label"], provider["model"])
 
     logger.error("All LLM providers exhausted — returning None for template fallback")
     return None
@@ -502,6 +621,7 @@ def generate_content(
     metadata: dict[str, str],
     output_dir: Optional[Path] = None,
     model: str = "",
+    task_type: str = "content",
     core_message: str = "",
     target_emotion: str = "",
     seo_data: Optional[dict] = None,
@@ -514,7 +634,8 @@ def generate_content(
         platform: Target platform (or "all" for multi-platform).
         metadata: Strategic metadata dict.
         output_dir: If provided, write outputs to this directory.
-        model: Model name override.
+        model: Model name override (bypasses task routing).
+        task_type: One of "research", "content", "ceo", "cheap".
         core_message: One-sentence core message.
         target_emotion: Target emotional response.
         seo_data: Optional SEO data dict.
@@ -522,7 +643,7 @@ def generate_content(
     Returns:
         Tuple of (MasterContent or None, list of PlatformPackages).
     """
-    raw_output = call_llm(prompt, model=model)
+    raw_output = call_llm(prompt, model=model, task_type=task_type)
     if not raw_output:
         logger.error("LLM returned no output for %s/%s", platform, topic)
         return None, []

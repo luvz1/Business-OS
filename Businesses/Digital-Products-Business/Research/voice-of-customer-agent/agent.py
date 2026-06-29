@@ -34,30 +34,39 @@ try:
 except ImportError:
     pass
 
-# ---- Provider chain: OpenRouter -> Gemini -> exit ----
+# ---- Bootstrap: alias OpenRouter key to OPENAI_API_KEY ----
+if not os.environ.get("OPENAI_API_KEY") and os.environ.get("OPENROUTER_API_KEY"):
+    os.environ["OPENAI_API_KEY"] = os.environ["OPENROUTER_API_KEY"]
+
+# ---- Provider chain: Gemini -> OpenRouter ----
 PROVIDERS = []
-or_key = os.environ.get("OPENROUTER_API_KEY", "")
-if or_key:
-    PROVIDERS.append({
-        "name": "OpenRouter",
-        "api_key": or_key,
-        "base_url": "https://openrouter.ai/api/v1",
-        "model": "openrouter/free",
-    })
 g_key = os.environ.get("GEMINI_API_KEY", "")
 if g_key:
     PROVIDERS.append({
         "name": "Gemini",
         "api_key": g_key,
         "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
-        # Use latest stable Flash (2.0-flash-exp was deprecated; check list for current)
         "model": "gemini-2.5-flash",
+    })
+if g_key:
+    PROVIDERS.append({
+        "name": "Gemini 2.0 Flash",
+        "api_key": g_key,
+        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+        "model": "gemini-2.0-flash",
+    })
+o_key = os.environ.get("OPENAI_API_KEY", "")
+if o_key:
+    PROVIDERS.append({
+        "name": "OpenRouter",
+        "api_key": o_key,
+        "base_url": "https://openrouter.ai/api/v1",
+        "model": "openai/gpt-4o-2024-11-20",
     })
 if not PROVIDERS:
     print("ERROR: No LLM API key found.")
-    print("       Set OPENROUTER_API_KEY or GEMINI_API_KEY in .env")
+    print("       Set OPENAI_API_KEY or GEMINI_API_KEY in .env")
     sys.exit(1)
-os.environ["OPENAI_API_KEY"] = PROVIDERS[0]["api_key"]
 
 # ---- Paths ----
 ROOT = Path(__file__).resolve().parent.parent.parent.parent.parent

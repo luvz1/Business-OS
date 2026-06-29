@@ -1,0 +1,99 @@
+{
+  "script_id": "sfv-758e3758",
+  "brief_id": "758e3758",
+  "platform": "tiktok",
+  "content_type": "product",
+  "script_body": "Stop doing [mistake]. Here's why it's killing your results.\n\nHow Nervous System Regulation addresses the root of your anxiety\n\nThe Calm Mind Blueprint's approach to Nervous System Regulation\n\nWhat makes Nervous System Regulation different from other techniques\n\nResults that show Nervous System Regulation really works\n\nGet The Calm Mind Blueprint \u2014 329 pages, 4.8/5 \u2605, 10K+ downloads \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=tiktok&utm_medium=social&utm_campaign=day-1&utm_content=product-1",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "Stop doing [mistake]. Here's why it's killing your results.",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "Opening visual hook",
+        "Text overlay: Stop doing [mistake]. Here's why it's killing your results."
+      ],
+      "audio_cues": [
+        "Hook music/beat drop",
+        "Voiceover: Stop doing [mistake]. Here's why it's killing your results."
+      ]
+    },
+    {
+      "type": "body",
+      "text": "How Nervous System Regulation addresses the root of your anxiety",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: How Nervous System Regulation addresses the root of your anxiety",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: How Nervous System Regulation addresses the root of your anxiety"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "The Calm Mind Blueprint's approach to Nervous System Regulation",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: The Calm Mind Blueprint's approach to Nervous System Regulation",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: The Calm Mind Blueprint's approach to Nervous System Regulation"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "What makes Nervous System Regulation different from other techniques",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: What makes Nervous System Regulation different from other techniques",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: What makes Nervous System Regulation different from other techniques"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Results that show Nervous System Regulation really works",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Results that show Nervous System Regulation really works",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Results that show Nervous System Regulation really works"
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Get The Calm Mind Blueprint \u2014 329 pages, 4.8/5 \u2605, 10K+ downloads \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=tiktok&utm_medium=social&utm_campaign=day-1&utm_content=product-1",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "CTA overlay",
+        "Follow/comment animation"
+      ],
+      "audio_cues": [
+        "CTA voiceover",
+        "End screen music"
+      ]
+    }
+  ],
+  "visual_cues": [
+    "Visual: How Nervous System Regulation addresses the root of your anxiety",
+    "Visual: The Calm Mind Blueprint's approach to Nervous System Regulation",
+    "Visual: What makes Nervous System Regulation different from other techniques",
+    "Visual: Results that show Nervous System Regulation really works"
+  ],
+  "estimated_duration_seconds": 54,
+  "character_count": 526,
+  "status": "completed",
+  "created_at": "2026-06-29T00:42:00.796947+00:00",
+  "source_brief": "758e3758",
+  "format": "tiktok_reel"
+}

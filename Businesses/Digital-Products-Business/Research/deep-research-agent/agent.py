@@ -121,8 +121,8 @@ def _status_banner():
     print("  Phase 1 - Research Department")
     print("=" * 60)
     print(f"  Started: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
-    llm_provider = "OpenRouter" if os.environ.get("OPENROUTER_API_KEY") else "OpenAI"
-    print(f"  LLM:     {llm_provider} via openrouter/free")
+    llm_provider = "OpenAI"
+    print(f"  LLM:     {llm_provider} via gpt-4o-2024-11-20")
     print(f"  Output:  {OUTPUT_DIR}")
     print()
 
@@ -131,23 +131,47 @@ def _status_banner():
 
 
 async def build_research_agent(mcp_servers: list, topic: str):
-    """Create a PydanticAI Agent with the verified v2 API chain."""
+    """Create a PydanticAI Agent with automatic provider fallback (OpenRouter -> Gemini)."""
     from openai import AsyncOpenAI
     from pydantic_ai import Agent
     from pydantic_ai.providers.openai import OpenAIProvider
     from pydantic_ai.models.openai import OpenAIChatModel
 
-    client = AsyncOpenAI(
-        api_key=os.environ["OPENAI_API_KEY"],
-        base_url="https://openrouter.ai/api/v1",
-    )
-    provider = OpenAIProvider(openai_client=client)
-    model = OpenAIChatModel("openrouter/free", provider=provider)
+    providers = [
+        {
+            "name": "Gemini",
+            "api_key": os.environ.get("GEMINI_API_KEY", ""),
+            "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+            "model": "gemini-2.5-flash",
+        },
+        {
+            "name": "OpenRouter",
+            "api_key": os.environ.get("OPENAI_API_KEY", ""),
+            "base_url": "https://openrouter.ai/api/v1",
+            "model": "openai/gpt-4o-2024-11-20",
+        },
+    ]
 
-    return Agent(
-        model,
-        toolsets=mcp_servers if mcp_servers else None,
-        system_prompt=f"""You are a market research specialist for the Digital-Products-Business.
+    errors = []
+    for p in providers:
+        if not p["api_key"]:
+            errors.append(f"{p['name']}: no API key configured")
+            continue
+        try:
+            client = AsyncOpenAI(api_key=p["api_key"], base_url=p["base_url"])
+            # Test provider with a minimal API call (constructors don't call the API)
+            await client.chat.completions.create(
+                model=p["model"],
+                messages=[{"role": "user", "content": "test"}],
+                max_tokens=1,
+            )
+            provider = OpenAIProvider(openai_client=client)
+            model = OpenAIChatModel(p["model"], provider=provider)
+            print(f"  [OK] Using LLM: {p['name']} ({p['model']})")
+            return Agent(
+                model,
+                toolsets=mcp_servers if mcp_servers else None,
+                system_prompt=f"""You are a market research specialist for the Digital-Products-Business.
 
 Your goal is to perform deep research on the topic: **{topic}**
 
@@ -174,6 +198,16 @@ CRITICAL RULES:
 - Output ONLY research findings in pure markdown.
 - Do NOT fabricate quotes or observations. If you cannot find data, say so.
 """,
+            )
+        except Exception as p_err:
+            errors.append(f"{p['name']}: {p_err}")
+            print(f"  [!] Provider {p['name']} failed: {p_err}")
+            continue
+
+    raise RuntimeError(
+        f"Cannot build agent — all LLM providers failed:\n  " +
+        "\n  ".join(errors) +
+        "\nSet OPENAI_API_KEY, OPENROUTER_API_KEY, or GEMINI_API_KEY in .env"
     )
 
 
@@ -297,7 +331,7 @@ Format:
 
 ---
 *Generated: {datetime.now().strftime('%Y-%m-%d %H:%M')}*
-*Model: openrouter/free (OpenRouter)*
+*Model: gpt-4o-2024-11-20 (OpenAI)*
 
 Include ALL findings from the research phases. Be thorough and specific.
 

@@ -63,10 +63,10 @@
         "GSC_OAUTH_SECRETS_FILE": "SET_PATH_TO_OAUTH_SECRETS_JSON"
       }
     },
-    "telegram": {
+    "buffer": {
       "type": "stdio",
-      "command": "bun",
-      "args": ["run", "--cwd", "C:\\Users\\tnduk\\.claude\\plugins\\cache\\claude-plugins-official\\telegram\\0.0.6", "server.ts"],
+      "command": "npx",
+      "args": ["@damusix/buffer-mcp"],
       "env": {}
     }
   }

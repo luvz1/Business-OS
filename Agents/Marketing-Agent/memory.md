@@ -235,3 +235,5 @@ Memory is considered stale when:
 - All `[Correction]` entries
 - Any entry referenced within the last 90 days
 - Entries related to currently active campaigns, launches, or partnerships
+
+| 2026-06-28 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\marketing-brief-2026-06-28.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\marketing-brief-2026-06-28.md) | intelligence |

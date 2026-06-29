@@ -12,3 +12,4 @@ Core product: The Calm Mind Blueprint ($19 PDF ebook, 325+ pages on CBT/ACT/neur
 | 2026-06-25 06:22 UTC | 📬 Intel brief routed: [Research\intelligence\routed\finance-brief-2026-06-25.md](/Research\intelligence\routed\finance-brief-2026-06-25.md) | intelligence |
 | 2026-06-26 06:22 UTC | 📬 Intel brief routed: [Research\intelligence\routed\finance-brief-2026-06-26.md](/Research\intelligence\routed\finance-brief-2026-06-26.md) | intelligence |
 | 2026-06-27 06:22 UTC | 📬 Intel brief routed: [Research\intelligence\routed\finance-brief-2026-06-27.md](/Research\intelligence\routed\finance-brief-2026-06-27.md) | intelligence |
+| 2026-06-28 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\finance-brief-2026-06-28.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\finance-brief-2026-06-28.md) | intelligence |
