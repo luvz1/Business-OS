@@ -1,10 +1,10 @@
 # Health Summary
 
-**Last check:** 2026-07-05 05:08:26
+**Last check:** 2026-07-05 05:38:27
 
 ## Content Engine
 - Queue items: 270
-- Content days: 22
+- Content days: 6
 
 ## Distribution
 - Posted today: 0

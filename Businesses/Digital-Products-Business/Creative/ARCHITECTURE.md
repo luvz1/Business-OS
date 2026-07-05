@@ -218,7 +218,7 @@ Topic + Platform → VideoDirector (selects format)
 ## Integration Points
 
 ### Inbound (from Content Pipeline)
-- `Content-Factory/pipeline.py` → topic, platform, content text (canonical Content-Factory pipeline)
+- `Production/Content-Factory/pipeline.py` → topic, platform, content text (canonical Content-Factory pipeline)
 - `Creative/script.py`, `Creative/storyboard.py` → local creative pipeline modules
 
 ### Outbound (to Publishing)

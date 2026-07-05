@@ -13,7 +13,7 @@
       "bluesky": 18,
       "assets": 18
     },
-    "days": 22
+    "days": 6
   },
   "posts": {
     "today": 0,
@@ -27,5 +27,5 @@
     "today_completed": 7
   },
   "notes": "Auto-collected by monitor.py",
-  "last_update": "2026-07-05 05:08:26"
+  "last_update": "2026-07-05 05:38:27"
 }

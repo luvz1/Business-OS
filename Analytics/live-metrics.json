@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-05 05:08:26",
+  "timestamp": "2026-07-05 05:38:27",
   "date": "2026-07-05",
   "queue": {
     "total": 270,
@@ -13,7 +13,7 @@
       "bluesky": 18,
       "assets": 18
     },
-    "days": 22
+    "days": 6
   },
   "posts": {
     "today": 0,
@@ -35,7 +35,7 @@
     }
   },
   "disk": {
-    "queue": "8124 KB",
+    "queue": "516 KB",
     "agents": "6233 KB",
     "engine": "216 KB"
   }

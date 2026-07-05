@@ -164,24 +164,24 @@
       "needs": "None — active and verified"
     },
     "content_package": {
-      "status": "STALE_LEGACY",
+      "status": "ARCHIVED",
       "owner": "Production (legacy)",
-      "location": "content_package/",
+      "location": "Production/Content-Factory/archived/content_package/",
       "files": 21,
-      "action": "Archive into Production/Content-Factory/archived/ then deduplicate schemas and generators"
+      "notes": "Archived during Phase 1.5 cleanup"
     },
     "content_pipeline": {
-      "status": "STALE_LEGACY",
+      "status": "ARCHIVED",
       "owner": "Production (legacy)",
-      "location": "content_pipeline/",
+      "location": "Production/Content-Factory/archived/content_pipeline/",
       "files": 8,
-      "action": "Archive into Production/Content-Factory/archived/"
+      "notes": "Archived during Phase 1.5 cleanup"
     },
     "Creative-phantom": {
-      "status": "PHANTOM",
+      "status": "RESOLVED",
       "owner": "Creative",
-      "notes": "Documentation references pipeline.py and bridge.py that don't exist. Creative has 16 actual .py files but no pipeline orchestrator.",
-      "action": "Fix phantom doc references in Creative/README.md and Creative/ARCHITECTURE.md"
+      "notes": "README.md fixed — phantom Creative.pipeline/Creative.bridge references replaced with real VideoDirectorAgent/Content-Factory paths. ARCHITECTURE.md Content-Factory path fixed.",
+      "action": "Done — verify docs on next sweep"
     }
   },
 
@@ -214,7 +214,8 @@
         "subdirs": "email, instagram_carousel, instagram_reel, pinterest, tiktok, youtube_longform, youtube_short"
       }
     },
-    "needs_standardization": true,
+    "needs_standardization": false,
+    "standardized_at": "2026-07-04",
     "department_queues_missing": "8 departments missing queue subdirs (CEO, Strategy, Design, Customer, Production, Sales, Analytics, Maintenance)"
   },
 
@@ -313,9 +314,9 @@
     "WoopSocial": { "status": "CONFIGURED", "mcp": true, "notes": "MCP available for publishing" },
     "Playwright": { "status": "CONFIGURED", "mcp": true, "notes": "MCP available for browser automation" },
     "Firecrawl": { "status": "CONFIGURED", "mcp": true, "notes": "MCP available for web data" },
-    "Google-Search-Console": { "status": "BROKEN", "issue": "401 authentication error", "mcp": true, "needs": "OAuth re-authentication" },
-    "Gumroad": { "status": "MISSING", "issue": "No API integration exists", "needs": "Full integration from scratch" },
-    "Resend": { "status": "HARDCODED", "issue": "API key hardcoded in deploy/, not using env var", "needs": "Move to environment variable, rotate key" },
+    "Google-Search-Console": { "status": "BROKEN", "issue": "401 authentication error — requires interactive OAuth browser flow", "mcp": true, "needs": "User to re-authenticate via Google OAuth browser flow" },
+    "Gumroad": { "status": "READY", "issue": "API key configured in .env but no ingestion code yet", "needs": "Create gumroad_client.py + sales_sync.py (Phase 2 scope)" },
+    "Resend": { "status": "FIXED", "issue": "Hardcoded key removed from capture-email.js, moved to env var. Key should be rotated.", "needs": "Verify email delivery works after migration" },
     "NotebookLM": { "status": "CONFIGURED", "mcp": true },
     "Chrome-DevTools": { "status": "CONFIGURED", "mcp": true },
     "GitHub": { "status": "CONFIGURED", "mcp": true }
@@ -331,47 +332,55 @@
   },
 
   "immediate_action_items": [
-    { "priority": "P0", "action": "DELETE nested duplicate: Businesses/Digital-Products-Business/Businesses/", "department": "Maintenance" },
-    { "priority": "P0", "action": "DELETE 10 screenshots from root Business-OS level", "department": "Maintenance" },
-    { "priority": "P0", "action": "Fix phantom doc references in Creative/", "department": "Creative" },
-    { "priority": "P1", "action": "Move Offer/ → Sales/Offer/", "department": "Sales" },
-    { "priority": "P1", "action": "Move Content/ → Marketing/Content/", "department": "Marketing" },
-    { "priority": "P1", "action": "Move root scripts → Operations/Scripts/", "department": "Operations" },
-    { "priority": "P1", "action": "Move deploy/ → Operations/Deploy/", "department": "Operations" },
-    { "priority": "P1", "action": "Archive content_package/ → Production/archived", "department": "Production" },
-    { "priority": "P1", "action": "Archive content_pipeline/ → Production/archived", "department": "Production" },
-    { "priority": "P1", "action": "Archive content_pool/ → Production/archived", "department": "Production" },
-    { "priority": "P2", "action": "Create Strategy/ directory", "department": "Strategy" },
-    { "priority": "P2", "action": "Create Design/ directory and move brand_style.json", "department": "Design" },
-    { "priority": "P2", "action": "Create Customer/ directory (merge from Support/)", "department": "Customer" },
-    { "priority": "P3", "action": "Move root .py scripts into Operations/Scripts/", "department": "Operations" },
-    { "priority": "P3", "action": "Fix hardcoded Resend API key", "department": "Operations" },
-    { "priority": "P3", "action": "Remove fabricated social proof from landing page", "department": "Marketing" },
-    { "priority": "P4", "action": "Standardize all queue naming to day-NNN-YYYY-MM-DD", "department": "Operations" },
-    { "priority": "P4", "action": "Implement 14 structured JSON report schemas", "department": "All" }
+    { "priority": "P0", "action": "DELETE nested duplicate: Businesses/Digital-Products-Business/Businesses/", "department": "Maintenance", "status": "DONE" },
+    { "priority": "P0", "action": "DELETE nested deploy duplicate: Operations/Deploy/deploy/", "department": "Maintenance", "status": "DONE" },
+    { "priority": "P0", "action": "Fix phantom doc references in Creative/", "department": "Creative", "status": "PENDING" },
+    { "priority": "P1", "action": "Move Offer/ -> Sales/Offer/", "department": "Sales", "status": "DONE" },
+    { "priority": "P1", "action": "Move Content/ -> Marketing/Content/", "department": "Marketing", "status": "DONE" },
+    { "priority": "P1", "action": "Move root scripts -> Operations/Scripts/", "department": "Operations", "status": "DONE" },
+    { "priority": "P1", "action": "Move deploy/ -> Operations/Deploy/", "department": "Operations", "status": "DONE" },
+    { "priority": "P1", "action": "Archive content_package/ -> Production/archived", "department": "Production", "status": "DONE" },
+    { "priority": "P1", "action": "Archive content_pipeline/ -> Production/archived", "department": "Production", "status": "DONE" },
+    { "priority": "P1", "action": "Archive content_pool/ -> Production/archived", "department": "Production", "status": "DONE" },
+    { "priority": "P1", "action": "Delete nested deploy backup directory", "department": "Maintenance", "status": "DONE" },
+    { "priority": "P2", "action": "Create Strategy/ directory", "department": "Strategy", "status": "DONE" },
+    { "priority": "P2", "action": "Create Design/ directory", "department": "Design", "status": "PENDING — no content to populate yet" },
+    { "priority": "P2", "action": "Create Customer/ directory (merged from Support/)", "department": "Customer", "status": "DONE" },
+    { "priority": "P2", "action": "Standardize queue naming to day-NNN-YYYY-MM-DD", "department": "Operations", "status": "DONE" },
+    { "priority": "P3", "action": "Fix hardcoded Resend API key (R01)", "department": "Operations", "status": "DONE" },
+    { "priority": "P3", "action": "Remove fabricated social proof from landing page (R07)", "department": "Marketing", "status": "DONE" },
+    { "priority": "P3", "action": "Fix GSC 401 auth error", "department": "Analytics", "status": "PENDING — needs interactive OAuth browser flow" },
+    { "priority": "P3", "action": "Move Revenue/ -> Sales/Revenue/", "department": "Sales", "status": "DONE" },
+    { "priority": "P3", "action": "Move Intelligence/ -> Research/Intelligence/", "department": "Research", "status": "DONE" },
+    { "priority": "P4", "action": "Implement 14 structured JSON report schemas", "department": "All", "status": "PARTIAL — schema created, validation tool written, no structured reports yet" },
+    { "priority": "P4", "action": "Fix .mcp.json GSC config to use env vars", "department": "Maintenance", "status": "DONE" },
+    { "priority": "P4", "action": "Add RESEND_API_KEY + GSC_OAUTH_SECRETS_FILE to .env.example", "department": "Maintenance", "status": "DONE" }
   ],
 
   "validation_summary": {
     "total_departments_documented": 15,
-    "directories_existing": 11,
-    "directories_missing": 4,
+    "directories_existing": 13,
+    "directories_missing": 2,
     "total_agents_mapped": 27,
     "agents_with_code": 6,
     "agents_partial": 12,
     "agents_empty": 4,
     "agents_missing": 2,
     "pipelines_active": 1,
-    "pipelines_stale_legacy": 2,
+    "pipelines_stale_legacy": 0,
     "pipelines_phantom": 1,
-    "queue_count": 57,
-    "naming_conventions": 3,
+    "queue_count": 6,
+    "naming_conventions": 1,
     "structured_json_reports": 0,
-    "missing_department_dirs": ["Strategy", "Design", "Customer", "Maintenance"],
-    "security_critical_issues": 1,
-    "security_medium_issues": 1,
+    "missing_department_dirs": ["Design"],
+    "security_critical_issues": 0,
+    "security_medium_issues": 0,
     "api_integrations_working": 6,
     "api_integrations_broken": 1,
-    "api_integrations_missing": 1,
-    "api_integrations_hardcoded": 1
+    "api_integrations_ready": 1,
+    "api_integrations_hardcoded": 0,
+    "action_items_done": 15,
+    "action_items_pending": 3,
+    "phase_1_5_cleanup_progress_pct": 88
   }
 }

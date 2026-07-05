@@ -68,63 +68,65 @@ The Creative Director selects visual style automatically based on:
 
 ## Usage
 
-### Quick — Render one platform
+### Quick — Render via VideoDirectorAgent
 
 ```python
-from Creative.pipeline import creative_render
+from Creative.video_director import VideoDirectorAgent, ProductionStrategy
 
-output = creative_render(
+# Create strategy for your topic and platform
+strategy = ProductionStrategy(
     topic="Nervous System Regulation",
     platform="tiktok",
-    hooks=["Your body has an off-switch for anxiety. Here it is."],
-    body="The physiological sigh is the fastest known way to reset...",
-    cta="Follow @thecalmmindz for more science-backed anxiety relief.",
+    format="text_on_screen",
+    duration_seconds=34,
 )
-print(f"Video: {output}")
+
+agent = VideoDirectorAgent()
+result = agent.produce(strategy)
+print(f"Video: {result.output_path}")
 ```
 
-### Batch — Render all 3 platforms
+### Using individual Creative modules
 
 ```python
-from Creative.pipeline import batch_creative_render
+from Creative.director import CreativeDirector
+from Creative.script import ScriptWriter
+from Creative.storyboard import StoryboardCreator
+from Creative.renderer import CreativeRenderer
 
-results = batch_creative_render(
-    topic="Nervous System Regulation",
-    platforms=["tiktok", "instagram_reel", "youtube_short"],
-    hooks=["Your body has an off-switch for anxiety."],
-    body="The physiological sigh is the fastest known way to reset...",
-    cta="Follow @thecalmmindz for more science-backed anxiety relief.",
-)
+director = CreativeDirector()
+decision = director.decide(topic="Nervous System Regulation", platform="tiktok")
 
-for platform, path in results.items():
-    print(f"{platform}: {path}")
+script = ScriptWriter()
+shots = script.write(decision=decision, body="The physiological sigh is the fastest known way...")
+
+storyboard = StoryboardCreator()
+specs = storyboard.create(shots)
+
+renderer = CreativeRenderer()
+output = renderer.render(specs)
+print(f"Video: {output}")
 ```
 
 ### CLI — from terminal
 
-```bash
-# Single platform
-python -m Creative.pipeline \
-    --topic "Nervous System Regulation" \
-    --platform tiktok \
-    --hook "Your body has an off-switch for anxiety." \
-    --body "The physiological sigh is the fastest known way..." \
-    --cta "Follow for more."
+Creatives can be rendered via the VideoDirectorAgent module:
 
-# All platforms
-python -m Creative.pipeline \
-    --topic "Nervous System Regulation" \
-    --platform all \
-    --body "The physiological sigh is the fastest known way..."
+```bash
+python -m Creative.video_director --topic "Nervous System Regulation" --platform tiktok
 ```
 
 ### Pipeline integration
 
-```python
-from Creative.bridge import patch_media_executor
+The full production pipeline (Research -> Content -> Creative -> Production -> Publishing)
+lives in `Production/Content-Factory/pipeline.py`. The Creative department modules
+are used by the pipeline as the visual-media generation layer:
 
-# Call once at startup to route all media generation through Creative Dept
-patch_media_executor()
+```python
+from Production.Content_Factory.pipeline import run_content_factory
+
+# High-level: runs the complete pipeline including creative
+result = run_content_factory(topic="...", platform="...")
 ```
 
 ---
