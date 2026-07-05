@@ -287,8 +287,8 @@ Content Research + Creation Agents activate (the content factory):
                                    │
                                    ▼
                          ┌─────────────────────┐
-    Remotion-Agent ──────►  "Render programmatic│
-                         │   video content"     │
+    Remotion-Agent ------------- [Removed]│
+                         │   MPT Content Factory│
                          └─────────────────────┘
 ```
 
@@ -390,7 +390,7 @@ TIME      AGENT                     ACTION                    TRIGGER
 14:00     Content Research (3)      Template/pattern mining   Afternoon cycle
 15:00     Content Creation (8)      Write/generate content    Content time
 15:30     KIE-Agent                 Image generation          Content time
-16:00     Remotion-Agent            Video generation          Content time
+16:00     [Removed]                 MPT Content Factory       Content time
 16:30     Creative-Agent            Visual assets             Content time
 
 18:00     daily_poster.py           Retry failed posts        Scheduled

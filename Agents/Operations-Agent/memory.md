@@ -240,3 +240,9 @@ Memory is considered stale when:
 - Entries related to currently active projects or scaling initiatives
 
 | 2026-06-28 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-06-28.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-06-28.md) | intelligence |
+| 2026-06-29 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-06-29.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-06-29.md) | intelligence |
+| 2026-06-30 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-06-30.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-06-30.md) | intelligence |
+| 2026-07-01 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-07-01.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-07-01.md) | intelligence |
+| 2026-07-02 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-07-02.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-07-02.md) | intelligence |
+| 2026-07-03 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-07-03.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-07-03.md) | intelligence |
+| 2026-07-04 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-07-04.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\coo-brief-2026-07-04.md) | intelligence |

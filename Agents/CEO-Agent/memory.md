@@ -33,7 +33,7 @@
 | Lead Magnet | 🟡 Written, not uploaded | 7-day guide on disk |
 | Higgsfield Credits | 🔴 Insufficient | Can't generate visuals |
 | kie.ai MCP | ✅ Configured | 29 generation tools available |
-| Remotion MCP | ✅ Configured | Video framework MCP |
+| Remotion MCP | ❌ Removed | Replaced by MoneyPrinterTurbo Content Factory |
 
 ## Key Decisions Log
 
@@ -41,7 +41,7 @@
 |------|----------|-----------|
 | 2026-06-17 | Research-first approach | Avoid platform bans, ensure compliance |
 | 2026-06-17 | Playwright for 4 platforms | WoopSocial doesn't support Reddit, Quora, Medium, Bluesky |
-| 2026-06-18 | Added kie.ai + Remotion MCPs | Expand content generation capabilities |
+| 2026-06-18 | Added kie.ai MCP | Expand content generation capabilities |
 | 2026-06-20 | Restructured to Master Intelligence System | 20 new agents, 4x daily publishing cycles, 7 platform publishers, 7 viral optimizers |
 | 2026-06-20 | CEO-Agent activation at 06:45 | Moved from 07:00 to 06:45 — recieves Master Intelligence brief first |
 
@@ -61,3 +61,9 @@
 | 2026-06-26 06:22 UTC | 📬 Intel brief routed: [Research\intelligence\routed\ceo-brief-2026-06-26.md](/Research\intelligence\routed\ceo-brief-2026-06-26.md) | intelligence |
 | 2026-06-27 06:22 UTC | 📬 Intel brief routed: [Research\intelligence\routed\ceo-brief-2026-06-27.md](/Research\intelligence\routed\ceo-brief-2026-06-27.md) | intelligence |
 | 2026-06-28 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-06-28.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-06-28.md) | intelligence |
+| 2026-06-29 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-06-29.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-06-29.md) | intelligence |
+| 2026-06-30 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-06-30.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-06-30.md) | intelligence |
+| 2026-07-01 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-01.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-01.md) | intelligence |
+| 2026-07-02 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-02.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-02.md) | intelligence |
+| 2026-07-03 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-03.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-03.md) | intelligence |
+| 2026-07-04 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-04.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-04.md) | intelligence |

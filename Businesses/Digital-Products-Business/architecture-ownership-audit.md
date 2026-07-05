@@ -195,7 +195,7 @@ The 10 agents listed in AGENTS.md with zero files on disk:
 3. **GEO-Agent** — GEO Optimization skill exists but has no owner
 4. **Reddit-Agent** — Reddit posting is currently handled by Content-Agent/Marketing-Agent ad-hoc
 5. **Social-Intelligence-Agent** — Social Intelligence skill exists but has no owner
-6. **Creative-Agent** — No visual design agent exists AT ALL (Higgsfield, KIE.ai, Remotion skills unowned)
+6. **Creative-Agent** — No visual design agent exists AT ALL (Higgsfield, KIE.ai skills unowned; Remotion removed)
 7. **Ideas-Agent** — No structured idea generation
 8. **Hooks-Scripts-Agent** — Hook/script generation skill exists but unowned
 9. **Planner-Analyst-Agent** — No strategic planning agent
@@ -223,7 +223,7 @@ Agent Responsibility:  4/10 — 73% of deployed agents are documentation-only.
 
 63+ skill entries exist across 6 categories:
 - 7 system-level skills (auto-triggered executive workflows)
-- 10 active installed custom skills (Content Research Writer, Reddit Automation, SEO Optimization, GEO Optimization, Social Intelligence, Higgsfield, GSE Search, Last30Days, KIE.ai, Remotion)
+- 10 active installed custom skills (Content Research Writer, Reddit Automation, SEO Optimization, GEO Optimization, Social Intelligence, Higgsfield, GSE Search, Last30Days, KIE.ai, MPT Content Factory)
 - 14 Composio skills
 - 21 ECC reference skills
 - 2 CVV video-perception skills
@@ -261,7 +261,7 @@ Agent Responsibility:  4/10 — 73% of deployed agents are documentation-only.
 
 **FINDING S4 (MEDIUM): Critical production skills have no executable owner.**
 - **Content creation**: Content Research Writer skill exists as Composio reference but Content-Agent generates content via PydanticAI agent.py (not the skill).
-- **Visual design**: Higgsfield AI Creative, KIE.ai Generation, and Remotion Video skills exist but Creative-Agent (primary) is undeployed.
+- **Visual design**: Higgsfield AI Creative and KIE.ai Generation skills exist but Creative-Agent (primary) is undeployed. Remotion was removed — replaced by MPT Content Factory.
 - **Social analytics**: Social Intelligence skill exists but Social-Intelligence-Agent (primary) is undeployed. Social Analytics MCP is blocked (no API key).
 - **SEO**: SEO Optimization skill exists but SEO-Agent (primary) is undeployed. GSC MCP is blocked (needs first-time OAuth).
 - **Reddit**: Reddit Automation skill exists but Reddit-Agent (primary) is undeployed.

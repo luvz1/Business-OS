@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "agent_name": "Comment Mining Agent",
+    "topic": "Nervous System Regulation",
+    "run_date": "2026-06-29",
+    "phases_completed": [
+      "seed-discussions",
+      "comment-extraction-and-categorization"
+    ],
+    "phases_failed": [
+      "comment-pattern-recognition"
+    ],
+    "rate_limit_hit": true,
+    "llm_used": "Gemini (gemini-2.5-flash) → OpenRouter rate limited before Phase 3",
+    "output_files": [
+      "seed-discussions-2026-06-29.md",
+      "comment-categories-2026-06-29.md"
+    ],
+    "observation_count": 0,
+    "key_insights": [
+      "6 seed discussion threads analyzed across Reddit, YouTube, TikTok, Instagram, LinkedIn, Quora",
+      "18 categorized comments across 6 categories: Burning Questions (A), Objections (B), Success Stories (C), Desires (D), Debates (E), Help/Support (F)",
+      "Strong audience desire for decision-tree/flowchart tools for dysregulation moments",
+      "Skepticism of quick-fix 'hacks' is the highest-engagement objection category (60+ replies on TikTok)",
+      "Key objection: 'This sounds like pseudoscience — show me the studies' — must address with scientific grounding"
+    ]
+  },
+  "observations_added_today": [
+    {
+      "raw_quote": "Reddit: 'Does anyone else constantly feel dysregulated? What helps?' — heavily commented thread, help-seeking/sharing/advice vibe",
+      "theme": "comment_seed_discussion",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Reveals raw lived experience of dysregulation, common symptoms, and experimental strategies",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "YouTube: '5 Simple Exercises to Calm Your Nervous System' — heavily commented, demand for actionable techniques and scientific backing",
+      "theme": "comment_seed_discussion",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Audience wants clarity on application timing, duration, normal sensations, and how techniques work",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "TikTok: 'Quick hack for vagus nerve stimulation!' — viral, high curiosity, skepticism, demand for quick relief",
+      "theme": "comment_seed_discussion",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Shows desire for immediate accessible solutions + common points of confusion/skepticism about quick tips",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "LinkedIn: 'Burnout Prevention — Integrating NSR in the Workplace' — professional discourse, debate on implementation",
+      "theme": "comment_seed_discussion",
+      "frequency": "MEDIUM",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Reveals need for frameworks, evidence-based practices, and scalable solutions for organizations",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Quora: 'Most effective ways to regulate an overactive nervous system?' — in-depth comparative advice seeking",
+      "theme": "comment_seed_discussion",
+      "frequency": "MEDIUM",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Desire for comprehensive well-reasoned answers explaining why, when, and which methods suit different situations",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "A: 'I've been feeling constantly on edge for months, even small things trigger me. What's the one thing that actually helps?' — Reddit, 50+ replies",
+      "theme": "comment_burning_question",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Frustrated/desperate tone seeking one effective intervention for chronic hyperarousal",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "A: 'How long does it take to feel a difference? I've been doing exercises for a week and still feel anxious.' — YouTube, 25+ replies",
+      "theme": "comment_burning_question",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Anxious/questioning tone; wants timeline expectations and troubleshooting guidance",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "A: 'Is it normal to feel dizzy after vagal nerve hum? Or did I do it wrong?' — TikTok, 30+ replies",
+      "theme": "comment_burning_question",
+      "frequency": "MEDIUM",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Concerned/curious; needs safety reassurance and proper technique guidance",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "A: 'For chronic fight-or-flight from past trauma, what therapies have the most scientific backing?' — Quora, 15+ replies",
+      "theme": "comment_burning_question",
+      "frequency": "MEDIUM",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Overwhelmed, seeking evidence-based solutions; wants clarity amid too many options",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "B: 'Tried all these simple fixes for years and nothing truly touches my anxiety. What about real therapy?' — YouTube, 40+ replies",
+      "theme": "comment_objection",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Skeptical/frustrated; objections to surface-level solutions from those with deeper issues",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "B: 'This sounds like pseudoscience. How can humming for 30 seconds regulate your entire nervous system? Show me studies.' — TikTok, 60+ replies",
+      "theme": "comment_objection",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Strong skepticism demanding scientific evidence; needs grounding in research",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "B: 'Polyvagal theory is often presented as the ONLY answer, which feels reductive.' — Instagram, 20+ replies",
+      "theme": "comment_objection",
+      "frequency": "MEDIUM",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Critical/nuanced skepticism of one-size-fits-all claims",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "C: 'After years in freeze mode, somatic experiencing changed everything. It's slow but first time I've felt real calm.' — Reddit, 35+ replies",
+      "theme": "comment_success_story",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Testimonial for body-oriented therapy; validates long-term approach",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "C: 'Breathwork in this video has been a game changer for my panic attacks. Now I have a tool.' — YouTube, 50+ replies",
+      "theme": "comment_success_story",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Positive testimonial for breathwork as accessible tool for panic management",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "C: 'OMG the diving reflex hack actually worked! Cold water on my face shifted my heart rate.' — TikTok, 100+ replies",
+      "theme": "comment_success_story",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Viral success story for cold exposure technique; high engagement suggests strong curiosity",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "D: 'I wish there was an affordable interactive course breaking down polyvagal theory into daily actionable steps.' — Instagram, 18+ replies",
+      "theme": "comment_desire",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Desire for structured, affordable, action-oriented learning path for complex theory",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "D: 'What I really need is a simple flowchart/decision tree: If you feel X, try Y. If not, try Z.' — Reddit, 25+ replies",
+      "theme": "comment_desire",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Desire for practical decision-support tool for moments of dysregulation when cognition is impaired",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "D: 'Companies should recognize NSR isn't just an employee problem but a systemic issue.' — LinkedIn, 30+ replies",
+      "theme": "comment_desire",
+      "frequency": "MEDIUM",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Desire for systemic/organizational change, not just individual resilience training",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "E: 'These hacks are dangerous without understanding neurobiology. People self-diagnosing may do more harm.' — TikTok, 80+ replies",
+      "theme": "comment_debate",
+      "frequency": "HIGH",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Controversy about safety of quick-fix content without proper context/professional guidance",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "E: 'Is it the employer's responsibility to manage an employee's nervous system?' — LinkedIn, 70+ replies",
+      "theme": "comment_debate",
+      "frequency": "MEDIUM",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Debate about individual vs corporate responsibility for workplace stress management",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "E: 'Mindfulness can overwhelm trauma survivors by forcing confrontation with internal sensations too soon.' — Quora, 20+ replies",
+      "theme": "comment_debate",
+      "frequency": "MEDIUM",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Nuanced debate about when mindfulness is helpful vs harmful for trauma survivors",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "F: 'You are not alone! Nicole LePera's self-healing work helped me. Lots of free resources.' — Reddit, 40+ replies",
+      "theme": "comment_support",
+      "frequency": "MEDIUM",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Peer support recommending accessible self-help resources",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "F: 'Start cold exposure with just face/hands for 30 seconds — don't jump straight into ice bath.' — YouTube, 15+ replies",
+      "theme": "comment_support",
+      "frequency": "MEDIUM",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Community safety guidance on gradual cold exposure practice",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "F: 'For digestible Polyvagal intro, Deb Dana's work is fantastic. She makes it so accessible.' — Instagram, 10+ replies",
+      "theme": "comment_support",
+      "frequency": "MEDIUM",
+      "source": "comment_mining_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Peer recommendations for accessible entry points into complex theory",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    }
+  ]
+}

@@ -29,6 +29,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
 
+from dotenv import load_dotenv
+load_dotenv()
+
 logger = logging.getLogger(__name__)
 
 
@@ -185,11 +188,14 @@ PLATFORMS_WITH_SEO = {"pinterest", "medium", "youtube"}
 # Each task_type maps to a model per provider in the fallback chain:
 #   NVIDIA NIM → OpenRouter → Gemini → Template fallback
 #
-# Model selection rationale (Phase 2 audit, June 2026):
-#   Research (A): DeepSeek V4 Pro — 1M context, 80.6% SWE-bench, free on NIM
-#   Content (B):  Nemotron 3 Ultra 550B — best creative/hook quality, 1M ctx
-#   CEO (C):      DeepSeek V4 Pro — strongest reasoning for strategic decisions
-#   Cheap (D):    Nemotron Super 49B free on NIM; Mistral Small 4 fallback
+# Model selection rationale (Phase E benchmark, June 2026):
+#   Research:       DeepSeek V4 Pro — 1M context, 80.6% SWE-bench, fast AVG
+#   Content:        Llama 3.1 70B — 128K ctx, 10.5 tok/s, best creative output
+#   Strategy:       Llama 4 Maverick 17B — 128K ctx, 31.2 tok/s, high speed
+#   Classification: Llama 3.1 8B — 128K ctx, 25.4 tok/s, low latency
+#
+# NVIDIA free tier: ~40 RPM, 1000+ req/day
+# AVG = best verified model on Nvidia: 3.84s / 7.8 tok/s
 
 TASK_MODELS: dict[str, dict[str, str]] = {
     "research": {
@@ -198,17 +204,17 @@ TASK_MODELS: dict[str, dict[str, str]] = {
         "gemini": "gemini-2.5-flash",
     },
     "content": {
-        "nvidia": "deepseek-ai/deepseek-v4-pro",
+        "nvidia": "meta/llama-3.1-70b-instruct",
         "openrouter": "nvidia/nemotron-3-ultra-550b-a55b",
         "gemini": "gemini-2.5-flash",
     },
-    "ceo": {
-        "nvidia": "deepseek-ai/deepseek-v4-pro",
+    "strategy": {
+        "nvidia": "meta/llama-4-maverick-17b-128e-instruct",
         "openrouter": "deepseek/deepseek-v4-pro",
         "gemini": "gemini-2.5-flash",
     },
-    "cheap": {
-        "nvidia": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+    "classification": {
+        "nvidia": "meta/llama-3.1-8b-instruct",
         "openrouter": "mistralai/mistral-small-3.2-24b-instruct",
         "gemini": "gemini-2.5-flash",
     },
@@ -217,8 +223,8 @@ TASK_MODELS: dict[str, dict[str, str]] = {
 TASK_PARAMS: dict[str, dict[str, Any]] = {
     "research": {"temperature": 0.3, "max_tokens": 8192},
     "content": {"temperature": 0.8, "max_tokens": 4096},
-    "ceo": {"temperature": 0.3, "max_tokens": 4096},
-    "cheap": {"temperature": 0.1, "max_tokens": 1024},
+    "strategy": {"temperature": 0.3, "max_tokens": 4096},
+    "classification": {"temperature": 0.1, "max_tokens": 1024},
 }
 
 # Provider chain definition (NVIDIA → OpenRouter → Gemini)
@@ -275,7 +281,7 @@ def call_llm(
     Args:
         prompt: The prompt to send.
         model: If set, bypasses task routing and uses this model everywhere.
-        task_type: One of "research", "content", "ceo", "cheap".
+        task_type: One of "research", "content", "strategy", "classification".
         max_retries: Retries per provider (3 = 1 try + 2 retries).
         temperature: Override the task default temperature.
         max_tokens: Override the task default max_tokens.
@@ -635,7 +641,7 @@ def generate_content(
         metadata: Strategic metadata dict.
         output_dir: If provided, write outputs to this directory.
         model: Model name override (bypasses task routing).
-        task_type: One of "research", "content", "ceo", "cheap".
+        task_type: One of "research", "content", "strategy", "classification".
         core_message: One-sentence core message.
         target_emotion: Target emotional response.
         seo_data: Optional SEO data dict.

@@ -1,0 +1,75 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "narration": "Anxiety isn't mental — it's CO2 buildup.",
+      "visual_description": "A close-up of a person's wide eyes and rapid breathing, looking overwhelmed.",
+      "camera_direction": "Close-up",
+      "emotion": "curiosity",
+      "b_roll_prompt": "anxious person breathing heavily",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:05",
+      "narration": "Deep breaths trap CO2, making panic worse.",
+      "visual_description": "Static shot of a diagram showing CO2 accumulating in lungs with each deep breath.",
+      "camera_direction": "Static",
+      "emotion": "urgency",
+      "b_roll_prompt": "carbon dioxide molecule animation",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:10",
+      "narration": "Panic hits: chest crushes, mind blanks, frozen.",
+      "visual_description": "Slow zoom into a person clutching their chest, face pale, surroundings blur.",
+      "camera_direction": "Slow zoom",
+      "emotion": "distress",
+      "b_roll_prompt": "panic attack chest pain",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:15",
+      "narration": "Physiological sigh: double nose inhale, long mouth exhale.",
+      "visual_description": "Wide shot of a calm instructor demonstrating the double inhale through nose, long exhale through mouth.",
+      "camera_direction": "Wide shot",
+      "emotion": "hope",
+      "b_roll_prompt": "breathing exercise nose inhale",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:20",
+      "narration": "Reopens alveoli, activates vagus nerve, resets in seconds.",
+      "visual_description": "Pan across an animated illustration of alveoli opening and vagus nerve lighting up.",
+      "camera_direction": "Pan",
+      "emotion": "relief",
+      "b_roll_prompt": "vagus nerve anatomy illustration",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:25",
+      "narration": "Stanford proven, SEALs use it. Free, instant. Subscribe for calm.",
+      "visual_description": "Close-up of a smiling person holding a phone with a newsletter signup screen, looking relaxed.",
+      "camera_direction": "Close-up",
+      "emotion": "empowerment",
+      "b_roll_prompt": "calm person smiling newsletter",
+      "duration_s": 5
+    }
+  ],
+  "search_terms": "anxiety, breathing exercise, panic attack, vagus nerve, calm person, carbon dioxide, newsletter signup, stress relief",
+  "combined_script": "Anxiety isn't mental — it's CO2 buildup. Deep breaths trap CO2, making panic worse. Panic hits: chest crushes, mind blanks, frozen. Physiological sigh: double nose inhale, long mouth exhale. Reopens alveoli, activates vagus nerve, resets in seconds. Stanford proven, SEALs use it. Free, instant. Subscribe for calm.",
+  "metadata": {
+    "topic": "The 10-second anxiety reset using the physiological sigh",
+    "platform": "tiktok",
+    "audience": "people with anxiety who want quick relief",
+    "hook": "Anxiety isn't mental — it's CO2 buildup",
+    "duration_s": 30,
+    "generated_at": "2026-07-01T08:52:38Z",
+    "director_id": "b23d4eaa7629"
+  }
+}

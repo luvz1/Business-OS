@@ -82,7 +82,7 @@ TRIGGER: Content topic approved
 │
 → Step 3: Execute media generation (separate from content)
 │   ├── Read MediaAssetPrompt specs from each package
-│   ├── Generate via Higgsfield MCP, Remotion, or manual
+│   ├── Generate via Higgsfield MCP, Kie.ai, or manual
 │   └── Store generated assets with package
 │
 → Step 4: Publish per platform
@@ -121,7 +121,7 @@ TRIGGER: PlatformPackage with media_requirements available
    ├── Check asset_type: "video" vs "image" vs "carousel_slide"
    ├── Check purpose: "hook" vs "main_content" vs "end_card"
    ├── Generate:
-   │   ├── if video: Remotion MCP / Higgsfield
+   │   ├── if video: MPT Content Factory / Kie.ai / Higgsfield
    │   ├── if image: Higgsfield / Canva API
    │   └── if carousel: Slide-by-slide generation
    ├── Validate against brand_style.json

@@ -1,0 +1,75 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "narration": "Match panic's rhythm to stop it in ten seconds.",
+      "visual_description": "Close-up of a wide-eyed person with a pulsing heartbeat graphic overlay, conveying sudden panic.",
+      "camera_direction": "Close-up",
+      "emotion": "curiosity",
+      "b_roll_prompt": "anxious face closeup heartbeat animation",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:05",
+      "narration": "Deep breaths alone can actually spike anxiety.",
+      "visual_description": "Wide shot of someone taking a deep breath but looking more tense, shoulders rising.",
+      "camera_direction": "Wide shot",
+      "emotion": "urgency",
+      "b_roll_prompt": "person breathing heavily stressed",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:10",
+      "narration": "I froze before a meeting, heart hammering, thoughts spiraling.",
+      "visual_description": "Pan from a conference room to a chaotic mental storm illustration inside the person's head.",
+      "camera_direction": "Pan",
+      "emotion": "urgency",
+      "b_roll_prompt": "meeting room nervous person",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:15",
+      "narration": "Each episode rewires you for more panic.",
+      "visual_description": "Slow zoom into a stylized brain with neural pathways lighting up repeatedly.",
+      "camera_direction": "Slow zoom",
+      "emotion": "urgency",
+      "b_roll_prompt": "brain neural pathways lighting",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:20",
+      "narration": "Physiological sigh: two quick nasal inhales, one long slow exhale.",
+      "visual_description": "Close-up demonstration of the breathing technique with animated airflow arrows.",
+      "camera_direction": "Close-up",
+      "emotion": "relief",
+      "b_roll_prompt": "breathing exercise animation nasal exhale",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:25",
+      "narration": "Navy SEALs and Stanford confirm ten-second calm. Try now, follow for more.",
+      "visual_description": "Static shot of a calm person smiling while a newsletter signup overlay appears.",
+      "camera_direction": "Static",
+      "emotion": "empowerment",
+      "b_roll_prompt": "calm person smiling newsletter signup",
+      "duration_s": 5
+    }
+  ],
+  "search_terms": "anxiety, breathing exercise, nervous person, brain animation, calm person, newsletter signup",
+  "combined_script": "Match panic's rhythm to stop it in ten seconds. Deep breaths alone can actually spike anxiety. I froze before a meeting, heart hammering, thoughts spiraling. Each episode rewires you for more panic. Physiological sigh: two quick nasal inhales, one long slow exhale. Navy SEALs and Stanford confirm ten-second calm. Try now, follow for more.",
+  "metadata": {
+    "topic": "The 10-second anxiety reset using the physiological sigh",
+    "platform": "tiktok",
+    "audience": "people with anxiety who want quick relief",
+    "hook": "Match panic's rhythm to stop it in 10s",
+    "duration_s": 30,
+    "generated_at": "2026-07-01T09:10:59Z",
+    "director_id": "58f24f61a399"
+  }
+}

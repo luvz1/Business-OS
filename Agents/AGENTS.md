@@ -28,6 +28,7 @@ Each agent is a specialized function within the Business-OS. Agents:
 | **Operations-Agent** | Process management, resource tracking, compliance |
 | **Automation-Agent** | Workflow automation, integration maintenance, system health |
 | **Content-Auditor** | Content quality assurance, SEO audit, brand compliance |
+| **ViMax-Agent** | Multi-agent video generation pipeline, Script2Video orchestration |
 
 ---
 

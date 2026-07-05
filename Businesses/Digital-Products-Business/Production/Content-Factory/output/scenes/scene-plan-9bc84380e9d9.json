@@ -1,0 +1,75 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "narration": "Stop calming down. This 10-second switch kills panic.",
+      "visual_description": "Close-up of a young adult looking anxious, eyes wide, shallow breathing.",
+      "camera_direction": "Close-up",
+      "emotion": "curiosity",
+      "b_roll_prompt": "anxious young adult close up",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:05",
+      "narration": "Deep breaths spike panic. I spiraled before talks.",
+      "visual_description": "Wide shot of a meeting room, the same person hyperventilating at a podium.",
+      "camera_direction": "Wide shot",
+      "emotion": "urgency",
+      "b_roll_prompt": "person hyperventilating meeting room",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:10",
+      "narration": "Heart pounding. Mind blank. Chest tight. Thoughts racing.",
+      "visual_description": "Slow zoom on chest area with animated heartbeat, overlay of foggy mind graphics.",
+      "camera_direction": "Slow zoom",
+      "emotion": "urgency",
+      "b_roll_prompt": "heartbeat animation chest tight",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:15",
+      "narration": "Physiological sigh: two nasal inhales, long mouth exhale.",
+      "visual_description": "Static demonstration of the breathing technique with on-screen arrows for inhale/exhale.",
+      "camera_direction": "Static",
+      "emotion": "relief",
+      "b_roll_prompt": "breathing exercise nasal inhale exhale",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:20",
+      "narration": "Reopens alveoli. Triggers vagus nerve. Resets in seconds.",
+      "visual_description": "Pan across anatomical diagrams showing alveoli opening and vagus nerve activation.",
+      "camera_direction": "Pan",
+      "emotion": "relief",
+      "b_roll_prompt": "alveoli anatomy vagus nerve animation",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:25",
+      "narration": "Stanford tested. SEALs use it. Try now. Two inhales. Long exhale. Subscribe for weekly calm.",
+      "visual_description": "Tracking shot of a phone screen showing newsletter sign-up, user taps subscribe.",
+      "camera_direction": "Tracking shot",
+      "emotion": "empowerment",
+      "b_roll_prompt": "person subscribing newsletter phone screen",
+      "duration_s": 5
+    }
+  ],
+  "search_terms": "anxiety, breathing exercise, physiological sigh, vagus nerve, alveoli, Stanford research, Navy SEALs, calm newsletter",
+  "combined_script": "Stop calming down. This 10-second switch kills panic. Deep breaths spike panic. I spiraled before talks. Heart pounding. Mind blank. Chest tight. Thoughts racing. Physiological sigh: two nasal inhales, long mouth exhale. Reopens alveoli. Triggers vagus nerve. Resets in seconds. Stanford tested. SEALs use it. Try now. Two inhales. Long exhale. Subscribe for weekly calm.",
+  "metadata": {
+    "topic": "The 10-second anxiety reset using the physiological sigh",
+    "platform": "tiktok",
+    "audience": "people with anxiety who want quick relief",
+    "hook": "Stop calming down. This 10-second switch kills panic.",
+    "duration_s": 30,
+    "generated_at": "2026-07-01T10:45:14Z",
+    "director_id": "9bc84380e9d9"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "timestamp": "2026-06-30 00:48:07",
+  "total": 12,
+  "passed": 10,
+  "failed": 2,
+  "results": [
+    {
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "status": "200",
+      "response_preview": "hello from nvidia",
+      "success": true
+    },
+    {
+      "provider": "openrouter",
+      "model": "openai/gpt-4o-2024-11-20",
+      "status": "200",
+      "response_preview": "Hello from OpenRouter",
+      "success": true
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-2.5-flash",
+      "status": "200",
+      "response_preview": "hello from gemini",
+      "success": true
+    },
+    {
+      "provider": "task:strategy",
+      "model": "nvidia=nvidia/nemotron-3-ultra-550b-a55b, openrouter=openai/gpt-4o-2024-11-20, gemini=gemini-2.5-flash",
+      "status": "OK",
+      "response_preview": "This is a **high-value, high-competition niche**. The audience has money, acute pain (burnout/anxiety), and **zero time*",
+      "success": true
+    },
+    {
+      "provider": "task:scripting",
+      "model": "nvidia=nvidia/nemotron-3-ultra-550b-a55b, openrouter=openai/gpt-4o-2024-11-20, gemini=gemini-2.5-flash",
+      "status": "OK",
+      "response_preview": "**Format:** Fast-paced, visual demo + text overlay. **Total Time: ~15 Seconds.**  ---  ### **SCRIPT BREAKDOWN**  | Time ",
+      "success": true
+    },
+    {
+      "provider": "task:research",
+      "model": "nvidia=deepseek-ai/deepseek-v4-pro, openrouter=deepseek/deepseek-v4-pro, gemini=gemini-2.5-flash",
+      "status": "OK",
+      "response_preview": "**The physiological sigh is a breathing pattern consisting of two nasal inhales followed by one extended oral exhale.**",
+      "success": true
+    },
+    {
+      "provider": "task:hooks",
+      "model": "nvidia=deepseek-ai/deepseek-v4-pro, openrouter=deepseek/deepseek-v4-pro, gemini=gemini-2.5-flash",
+      "status": "OK",
+      "response_preview": "Here are 3 distinct hooks for a TikTok on nervous system regulation, tailored to different \"stop-the-scroll\" strategies:",
+      "success": true
+    },
+    {
+      "provider": "task:audience",
+      "model": "nvidia=moonshotai/kimi-k2.6, openrouter=moonshotai/kimi-k2.6, gemini=gemini-2.5-flash",
+      "status": "OK",
+      "response_preview": "The ideal audience for a **Nervous System Regulation (NSR) digital product** is not simply \"stressed people.\" It is a sp",
+      "success": true
+    },
+    {
+      "provider": "task:transcription",
+      "model": "nvidia=nvidia/whisper-large-v3",
+      "status": "OK",
+      "response_preview": "**Nervous System Regulation Through Breathwork: Key Points**  ### 1. The Core Mechanism: The Vagus Nerve & Respiratory S",
+      "success": true
+    },
+    {
+      "provider": "task:default",
+      "model": "nvidia=nvidia/nemotron-3-ultra-550b-a55b, openrouter=openai/gpt-4o-2024-11-20, gemini=gemini-2.5-flash",
+      "status": "OK",
+      "response_preview": "task routing works",
+      "success": true
+    },
+    {
+      "provider": "kie.ai",
+      "model": "kling/ai-avatar-v1-pro (talking_head)",
+      "status": "code:image_url is required",
+      "response_preview": "image_url is required",
+      "success": false
+    },
+    {
+      "provider": "kie.ai",
+      "model": "infinitalk/from-audio (lip_sync)",
+      "status": "code:image_url is required",
+      "response_preview": "image_url is required",
+      "success": false
+    }
+  ]
+}

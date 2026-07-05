@@ -1,0 +1,97 @@
+{
+  "script_id": "sfv-45c7c02f",
+  "brief_id": "45c7c02f-20c9-49c1-8137-7334644c487a",
+  "platform": "tiktok",
+  "content_type": "discovery",
+  "script_body": "Most people think Introduce People managing anxiety looking for practical, science-backed relief t, but here's what actually happens...\n\nIntegration & Identity is one of the most effective tools for calming an overactive nervous system\n\nMost people overcomplicate Integration & Identity \u2014 the real power is in consistency, not intensity\n\nResearch shows Integration & Identity activates the parasympathetic nervous system within 2-5 minutes\n\nIntegration & Identity works best when integrated into a complete anxiety management system\n\nShare this with someone who needs to hear it",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "Most people think Introduce People managing anxiety looking for practical, science-backed relief t, but here's what actually happens...",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "Opening visual hook",
+        "Text overlay: Most people think Introduce People managing anxiety looking "
+      ],
+      "audio_cues": [
+        "Hook music/beat drop",
+        "Voiceover: Most people think Introduce People managing anxiety looking for practical, science-backed relief t, but here's what actually happens..."
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Integration & Identity is one of the most effective tools for calming an overactive nervous system",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Integration & Identity is one of the most effective tools for calming an overactive nervous system",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Integration & Identity is one of the most effective tools for calming an overactive nervous system"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Most people overcomplicate Integration & Identity \u2014 the real power is in consistency, not intensity",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Most people overcomplicate Integration & Identity \u2014 the real power is in consistency, not intensity",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Most people overcomplicate Integration & Identity \u2014 the real power is in consistency, not intensity"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Research shows Integration & Identity activates the parasympathetic nervous system within 2-5 minutes",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Research shows Integration & Identity activates the parasympathetic nervous system within 2-5 minutes",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Research shows Integration & Identity activates the parasympathetic nervous system within 2-5 minutes"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Integration & Identity works best when integrated into a complete anxiety management system",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Integration & Identity works best when integrated into a complete anxiety management system",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Integration & Identity works best when integrated into a complete anxiety management system"
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Share this with someone who needs to hear it",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "CTA overlay",
+        "Follow/comment animation"
+      ],
+      "audio_cues": [
+        "CTA voiceover",
+        "End screen music"
+      ]
+    }
+  ],
+  "visual_cues": [
+    "Visual: Integration & Identity is one of the most effective tools for calming an overactive nervous system",
+    "Visual: Most people overcomplicate Integration & Identity \u2014 the real power is in consistency, not intensity",
+    "Visual: Research shows Integration & Identity activates the parasympathetic nervous system within 2-5 minutes",
+    "Visual: Integration & Identity works best when integrated into a complete anxiety management system"
+  ],
+  "estimated_duration_seconds": 54,
+  "character_count": 578,
+  "status": "completed",
+  "created_at": "2026-07-04T14:00:10.696072+00:00"
+}

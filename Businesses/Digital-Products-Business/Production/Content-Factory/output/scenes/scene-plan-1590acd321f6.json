@@ -1,0 +1,65 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "narration": "Your lungs have a panic button. Press it.",
+      "visual_description": "Extreme close-up of a hand pressing a glowing button on a chest X-ray, symbolizing lung control.",
+      "camera_direction": "Close-up",
+      "emotion": "curiosity",
+      "b_roll_prompt": "lungs anatomy glowing button press",
+      "duration_s": 6
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:06",
+      "narration": "Deep breaths spike anxiety, not calm. Before talks, I'd shake, sweat, sure I'd collapse.",
+      "visual_description": "Wide shot of a speaker backstage, taking a deep breath, then trembling visibly.",
+      "camera_direction": "Wide shot",
+      "emotion": "urgency",
+      "b_roll_prompt": "nervous speaker backstage deep breath trembling",
+      "duration_s": 6
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:12",
+      "narration": "Chest crushes, mind races, certain you'll die. Unchecked, attacks train your brain to panic more.",
+      "visual_description": "Split screen: left side chest tightening animation, right side chaotic thought bubbles.",
+      "camera_direction": "Slow zoom",
+      "emotion": "urgency",
+      "b_roll_prompt": "chest pain anxiety animation racing thoughts",
+      "duration_s": 6
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:18",
+      "narration": "Physiological sigh: two nose inhales, long mouth exhale. Reopens alveoli, triggers vagus nerve, kills panic.",
+      "visual_description": "Static shot of a person demonstrating the physiological sigh with on-screen text labels.",
+      "camera_direction": "Static",
+      "emotion": "relief",
+      "b_roll_prompt": "breathing exercise physiological sigh demonstration",
+      "duration_s": 6
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:24",
+      "narration": "Huberman verified. SEALs use it. Try: double inhale, slow exhale. Follow for more. Get calm in your inbox.",
+      "visual_description": "Montage: Huberman Lab logo, Navy SEAL silhouette, viewer trying the breath, newsletter signup screen.",
+      "camera_direction": "Pan",
+      "emotion": "empowerment",
+      "b_roll_prompt": "science lab logo military silhouette breathing practice newsletter signup",
+      "duration_s": 6
+    }
+  ],
+  "search_terms": "anxiety relief breathing, physiological sigh, vagus nerve stimulation, panic attack help, Huberman Lab, Navy SEALs training, newsletter signup, calm breathing exercise",
+  "combined_script": "Your lungs have a panic button. Press it. Deep breaths spike anxiety, not calm. Before talks, I'd shake, sweat, sure I'd collapse. Chest crushes, mind races, certain you'll die. Unchecked, attacks train your brain to panic more. Physiological sigh: two nose inhales, long mouth exhale. Reopens alveoli, triggers vagus nerve, kills panic. Huberman verified. SEALs use it. Try: double inhale, slow exhale. Follow for more. Get calm in your inbox.",
+  "metadata": {
+    "topic": "The 10-second anxiety reset using the physiological sigh",
+    "platform": "tiktok",
+    "audience": "people with anxiety who want quick relief",
+    "hook": "Your lungs have a panic button. Press it.",
+    "duration_s": 30,
+    "generated_at": "2026-07-01T09:21:04Z",
+    "director_id": "1590acd321f6"
+  }
+}

@@ -45,6 +45,13 @@ Desktop.ini
 .chrome-permanent/
 .playwright-mcp/
 
+# === Browser Auth Sessions ===
+.quora_auth/
+
+# === Credential / Account Templates ===
+kling_accounts.json
+magichour_keys.json
+
 # === Generated Reports ===
 *.report.md
 *.trace.json

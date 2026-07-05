@@ -45,7 +45,7 @@ DEPARTMENT_MAP = {
         "Content-Agent", "Content-Writing-Agent", "Copywriting-Agent",
         "SEO-Agent", "GEO-Agent",
         "Viral-Content-Generator-Agent", "YouTube-Script-Agent", "Video-Agent",
-        "KIE-Agent", "Remotion-Agent", "Creative-Agent",
+        "KIE-Agent", "Creative-Agent",
         "Content-Auditor"
     ],
     "Marketing": [
@@ -81,7 +81,7 @@ AGENT_ICONS = {
     "Content-Agent": "✍️", "Content-Writing-Agent": "📝", "Copywriting-Agent": "✍️",
     "SEO-Agent": "🔍", "GEO-Agent": "🤖",
     "Viral-Content-Generator-Agent": "🚀", "YouTube-Script-Agent": "🎬", "Video-Agent": "🎥",
-    "KIE-Agent": "🤖", "Remotion-Agent": "🎬", "Creative-Agent": "🎨", "Content-Auditor": "✅",
+    "KIE-Agent": "🤖", "Creative-Agent": "🎨", "Content-Auditor": "✅",
     "Social-Media-Agent": "📱", "Reddit-Agent": "🧵", "Internet-Prospecting-Agent": "🌐",
     "Partnerships-Agent": "🤝", "DM-Manager-Agent": "💬", "Email-Agent": "📧",
     "Ads-Agent": "📢", "Funnel-Agent": "🪜", "Sales-Agent": "💰", "Revenue-Agent": "💵", "Ecommerce-Agent": "🛒",
@@ -109,7 +109,7 @@ AGENT_TIMES = {
     "Content-Agent": "13:00", "Content-Writing-Agent": "13:30", "Copywriting-Agent": "14:00",
     "SEO-Agent": "14:30", "GEO-Agent": "15:00",
     "Viral-Content-Generator-Agent": "14:00", "YouTube-Script-Agent": "14:30",
-    "Video-Agent": "15:00", "KIE-Agent": "15:30", "Remotion-Agent": "16:00", "Creative-Agent": "16:30",
+    "Video-Agent": "15:00", "KIE-Agent": "15:30", "Creative-Agent": "16:30",
     "Content-Auditor": "15:00",
     "Social-Media-Agent": "07:15", "Reddit-Agent": "09:00", "Internet-Prospecting-Agent": "09:30",
     "Partnerships-Agent": "09:00", "DM-Manager-Agent": "10:00", "Email-Agent": "11:00",

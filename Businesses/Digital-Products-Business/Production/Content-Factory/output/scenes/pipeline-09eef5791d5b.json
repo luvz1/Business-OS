@@ -1,0 +1,346 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "duration_s": 4,
+      "narration": "This two-breath pattern resets anxiety instantly.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "extreme_close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "dramatic_shadows",
+        "key_source": "window"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Adult 30s, sudden wakefulness, disheveled",
+        "facial_expression": "concerned_furrow",
+        "body_language": "slumped_defeated",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "phone",
+          "pillow"
+        ]
+      },
+      "visual_action": "Character wakes abruptly, eyes darting, hand clutching chest, phone screen glowing with 3AM time.",
+      "emotional_objective": "Curiosity",
+      "transition": {
+        "in": "cut_from_black",
+        "out": "smash_cut"
+      },
+      "color_palette": {
+        "primary": "#0D1B2A",
+        "secondary": "#1B263B",
+        "accent": "#E0E1DD",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "anxious breathing close up",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:04",
+      "duration_s": 4,
+      "narration": "Heart racing? Thoughts spiraling? You're not broken.",
+      "camera": {
+        "movement": "handheld",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "mixed",
+        "mood": "cool_and_clinical",
+        "key_source": "overhead"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Same adult, restless energy, illuminated by harsh lamp",
+        "facial_expression": "concerned_furrow",
+        "body_language": "pacing_restless",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "phone",
+          "water glass"
+        ]
+      },
+      "visual_action": "Character paces tight circles, checks phone repeatedly, rubs temples, takes shallow rapid breaths.",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "smash_cut",
+        "out": "whip_pan_out"
+      },
+      "color_palette": {
+        "primary": "#1B263B",
+        "secondary": "#415A77",
+        "accent": "#778DA9",
+        "vibe": "cool"
+      },
+      "b_roll_prompt": "person pacing anxious night",
+      "b_roll_purpose": "atmosphere"
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:08",
+      "duration_s": 4,
+      "narration": "Try the physiological sigh: double inhale, long exhale.",
+      "camera": {
+        "movement": "dolly_in",
+        "shot_type": "medium_wide",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "soft_and_diffuse",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - DAY",
+      "character": {
+        "description": "Same adult, now centered, wearing neutral linen",
+        "facial_expression": "calm_focus",
+        "body_language": "upright_confident",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "yoga mat",
+          "timer"
+        ]
+      },
+      "visual_action": "Character sits cross-legged, places hand on lower belly, closes eyes, begins intentional breathing prep.",
+      "emotional_objective": "Intrigue",
+      "transition": {
+        "in": "whip_pan_in",
+        "out": "match_cut"
+      },
+      "color_palette": {
+        "primary": "#2A9D8F",
+        "secondary": "#264653",
+        "accent": "#E9C46A",
+        "vibe": "cool"
+      },
+      "b_roll_prompt": "meditation breathing technique demo",
+      "b_roll_purpose": "technique_demo"
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:12",
+      "duration_s": 4,
+      "narration": "Inhale through nose... top up with a second sniff.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "extreme_close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "rim",
+        "mood": "soft_and_diffuse",
+        "key_source": "ring_light"
+      },
+      "location": "INT. STUDIO - DAY",
+      "character": {
+        "description": "Profile view, nostrils flaring, subtle shoulder lift",
+        "facial_expression": "determined_set_jaw",
+        "body_language": "still_listening",
+        "wardrobe": "minimalist_neutral",
+        "props": []
+      },
+      "visual_action": "Character demonstrates double inhale: first deep nasal breath, then a tiny second sniff to fully inflate lungs.",
+      "emotional_objective": "Hope",
+      "transition": {
+        "in": "match_cut",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#2A9D8F",
+        "secondary": "#E9C46A",
+        "accent": "#F4A261",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "double inhale breathing close up",
+      "b_roll_purpose": "technique_demo"
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:16",
+      "duration_s": 4,
+      "narration": "Exhale slowly through mouth... empty completely.",
+      "camera": {
+        "movement": "tilt_down",
+        "shot_type": "close_up",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "backlit",
+        "mood": "golden_hour",
+        "key_source": "sun"
+      },
+      "location": "INT. STUDIO - DAY",
+      "character": {
+        "description": "Same adult, jaw relaxed, eyes closed, shoulders dropping",
+        "facial_expression": "relaxed_soft",
+        "body_language": "open_receptive",
+        "wardrobe": "minimalist_neutral",
+        "props": []
+      },
+      "visual_action": "Character exhales long and controlled through slightly parted mouth, visible tension release, shoulders sink, hand on belly falls.",
+      "emotional_objective": "Relief",
+      "transition": {
+        "in": "dissolve",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#F4A261",
+        "secondary": "#E9C46A",
+        "accent": "#2A9D8F",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "slow exhale relaxation",
+      "b_roll_purpose": "technique_demo"
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:20",
+      "duration_s": 4,
+      "narration": "Heart rate drops. Nervous system resets. Instantly.",
+      "camera": {
+        "movement": "crane_up",
+        "shot_type": "wide",
+        "framing": "full_body"
+      },
+      "lighting": {
+        "setup": "high_key",
+        "mood": "soft_and_diffuse",
+        "key_source": "overhead"
+      },
+      "location": "INT. STUDIO - DAY",
+      "character": {
+        "description": "Adult now serene, subtle smile, hand resting on heart",
+        "facial_expression": "gentle_smile",
+        "body_language": "upright_confident",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "heart rate monitor visual overlay"
+        ]
+      },
+      "visual_action": "Character breathes naturally, overlay shows heart rate declining from 110 to 68 BPM, posture opens, light expands around them.",
+      "emotional_objective": "Trust",
+      "transition": {
+        "in": "dissolve",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#E9C46A",
+        "secondary": "#F4A261",
+        "accent": "#2A9D8F",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "calm breathing heart rate drop",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 7,
+      "timestamp": "0:24",
+      "duration_s": 4,
+      "narration": "Use it before meetings, dates, panic moments. Anywhere.",
+      "camera": {
+        "movement": "tracking",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "natural",
+        "mood": "golden_hour",
+        "key_source": "sun"
+      },
+      "location": "EXT. PARK - DAY",
+      "character": {
+        "description": "Adult in light athletic wear, sitting on park bench",
+        "facial_expression": "calm_focus",
+        "body_language": "open_receptive",
+        "wardrobe": "athletic_gear",
+        "props": [
+          "water bottle",
+          "bench"
+        ]
+      },
+      "visual_action": "Character discreetly performs physiological sigh on bench, then looks at camera with confident nod, taps wrist as if checking watch.",
+      "emotional_objective": "Empowerment",
+      "transition": {
+        "in": "fade_in",
+        "out": "zoom_out"
+      },
+      "color_palette": {
+        "primary": "#2A9D8F",
+        "secondary": "#E9C46A",
+        "accent": "#F4A261",
+        "vibe": "vibrant"
+      },
+      "b_roll_prompt": "outdoor breathing exercise park",
+      "b_roll_purpose": "establishing_shot"
+    },
+    {
+      "scene_number": 8,
+      "timestamp": "0:28",
+      "duration_s": 2,
+      "narration": "Save this. Share with someone who needs it. Breathe.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "warm_and_intimate",
+        "key_source": "ring_light"
+      },
+      "location": "INT. STUDIO - DAY",
+      "character": {
+        "description": "Direct-to-camera, warm eye contact, subtle smile",
+        "facial_expression": "gentle_smile",
+        "body_language": "upright_confident",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "phone with save icon overlay"
+        ]
+      },
+      "visual_action": "Character points to floating 'Save' button overlay, then places hand on heart, inhales/exhales once slowly, screen fades to logo.",
+      "emotional_objective": "Empowerment",
+      "transition": {
+        "in": "zoom_in",
+        "out": "fade_out"
+      },
+      "color_palette": {
+        "primary": "#E9C46A",
+        "secondary": "#F4A261",
+        "accent": "#2A9D8F",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "save share button tutorial",
+      "b_roll_purpose": "transition_filler"
+    }
+  ],
+  "search_terms": [
+    "anxious breathing close up",
+    "person pacing anxious night",
+    "meditation breathing technique demo",
+    "double inhale breathing close up",
+    "slow exhale relaxation",
+    "calm breathing heart rate drop",
+    "outdoor breathing exercise park",
+    "save share button tutorial"
+  ],
+  "combined_script": "This two-breath pattern resets anxiety instantly. Heart racing? Thoughts spiraling? You're not broken. Try the physiological sigh: double inhale, long exhale. Inhale through nose... top up with a second sniff. Exhale slowly through mouth... empty completely. Heart rate drops. Nervous system resets. Instantly. Use it before meetings, dates, panic moments. Anywhere. Save this. Share with someone who needs it. Breathe.",
+  "metadata": {
+    "topic": "Physiological Sigh: The 2-Breath Anxiety Reset",
+    "platform": "tiktok",
+    "audience": "adults with chronic anxiety",
+    "hook": "This 2-breath pattern resets anxiety instantly",
+    "duration_s": 30,
+    "aspect_ratio": "9:16",
+    "director": "CinematicSceneDirector",
+    "director_id": "4808ed23e48b",
+    "generated_at": "2026-07-01T23:48:42Z"
+  }
+}

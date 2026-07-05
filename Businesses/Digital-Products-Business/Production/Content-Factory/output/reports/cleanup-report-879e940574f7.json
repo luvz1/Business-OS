@@ -1,0 +1,20 @@
+{
+  "report_id": "879e940574f7",
+  "generated_at": "2026-07-01T17:55:13Z",
+  "dry_run": false,
+  "action_summary": {
+    "temp_renders_deleted": 3,
+    "cache_videos_deleted": 49,
+    "old_logs_deleted": 0,
+    "duplicates_deleted": 0,
+    "tasks_archived": 0,
+    "total_freed_bytes": 2347455091,
+    "total_freed_mb": 2238.7,
+    "total_archived_mb": 0.0
+  },
+  "current_storage": {
+    "total_bytes": 45863220,
+    "total_mb": 43.7,
+    "total_files": 38
+  }
+}

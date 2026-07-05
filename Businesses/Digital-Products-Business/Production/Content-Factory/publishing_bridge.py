@@ -1,0 +1,533 @@
+"""Publishing Bridge — Multi-Platform Publishing via WoopSocial REST API.
+
+Connects the Content Factory pipeline to WoopSocial for scheduled publishing
+across TikTok, Instagram, and Pinterest. Falls back to local save for platforms
+WoopSocial doesn't support (Reddit, Quora, Bluesky, Medium).
+
+Usage:
+    from publishing_bridge import PublishingBridge
+
+    bridge = PublishingBridge()
+    result = bridge.publish(
+        video_path="renders/video.mp4",
+        content={"caption": "...", "hashtags": [...]},
+        platform="tiktok",
+        schedule="2026-07-05T10:00:00Z",
+    )
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import sys
+import time
+import uuid
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Optional
+
+import requests
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent.parent.parent))
+from config import OUTPUT_DIR, now_iso, short_id, safe
+
+# ── WoopSocial API Config ──────────────────────────────────────────────────────
+WOOP_BASE_URL = "https://api.woopsocial.com/v1"
+WOOP_MEDIA_SESSIONS_URL = f"{WOOP_BASE_URL}/media/upload-sessions"
+WOOP_MEDIA_URL = f"{WOOP_BASE_URL}/media"
+WOOP_POSTS_URL = f"{WOOP_BASE_URL}/posts"
+WOOP_SOCIAL_ACCOUNTS_URL = f"{WOOP_BASE_URL}/social-accounts"
+WOOP_PROJECTS_URL = f"{WOOP_BASE_URL}/projects"
+
+# Project and account IDs (from WoopSocial MCP discovery)
+WOOP_PROJECT_ID = "137078984872558592"
+WOOP_ACCOUNTS = {
+    "tiktok":      "137079765396850688",   # thecalmmindz
+    "instagram":   "137079692237690880",   # dcalmmind
+    "pinterest":   "137079753816461312",   # thecalmmindz
+}
+
+# Media size limits per platform
+MEDIA_MAX_SIZE = {
+    "tiktok":       500 * 1024 * 1024,  # 500 MB
+    "instagram":    250 * 1024 * 1024,  # 250 MB
+    "pinterest":    100 * 1024 * 1024,  # 100 MB
+}
+
+SUPPORTED_WOOP_PLATFORMS = {"tiktok", "instagram", "pinterest"}
+
+# ── Platform-Specific Publishing Config ────────────────────────────────────────
+
+PLATFORM_CONFIG = {
+    "tiktok": {
+        "post_type": "VIDEO",
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "allow_comment": True,
+        "allow_duet": True,
+        "allow_stitch": True,
+        "is_branded_content": False,
+        "is_your_brand": True,
+        "auto_add_music": False,
+    },
+    "instagram": {
+        "post_type": "REEL",
+    },
+    "pinterest": {
+        "board_id": "thecalmmindz/nervous-system-regulation",
+    },
+    "reddit": {
+        "subreddit": "r/AnxietyHelp",
+        "flair": "Resource",
+    },
+}
+
+
+class PublishingBridge:
+    """Publishes optimized content to social platforms via WoopSocial API.
+
+    Handles:
+      - Media upload (chunked for large files)
+      - Post creation with platform-specific payloads
+      - Scheduling
+      - Fallback save for non-WoopSocial platforms
+    """
+
+    def __init__(self, project_id: str = WOOP_PROJECT_ID):
+        self.id = short_id()
+        self.project_id = project_id
+        self.api_key = os.getenv("WOOP_API_KEY", "")
+        self.publish_log = []
+
+        if not self.api_key:
+            print("[PUBLISH] WARNING: WOOP_API_KEY not set — "
+                  "publishing will save to disk instead.")
+
+    # ── Public API ──────────────────────────────────────────────────────────────
+
+    def publish(
+        self,
+        video_path: Optional[str] = None,
+        image_path: Optional[str] = None,
+        content: Optional[dict] = None,
+        platform: str = "tiktok",
+        schedule: Optional[str] = None,
+        dry_run: bool = False,
+    ) -> dict:
+        """Publish content to a social platform.
+
+        Args:
+            video_path: Path to video file (for video platforms).
+            image_path: Path to image file (for image-only platforms).
+            content: Dict with caption, hashtags, title, link, etc.
+            platform: Target platform key.
+            schedule: ISO 8601 datetime for scheduled posting (None = publish now).
+            dry_run: If True, validate only — don't actually publish.
+
+        Returns:
+            Dict with publish result: status, post_id, platform, url, errors.
+        """
+        content = content or {}
+        payload_path = video_path or image_path or ""
+
+        print(f"\n[PUBLISH] {'='*50}")
+        print(f"[PUBLISH] Publishing to {platform.upper()}")
+        print(f"[PUBLISH] {'='*50}")
+
+        # ── WoopSocial platforms ──────────────────────────────────────────
+        if platform in SUPPORTED_WOOP_PLATFORMS and self.api_key:
+            return self._publish_via_woop(
+                file_path=payload_path,
+                content=content,
+                platform=platform,
+                schedule=schedule,
+                dry_run=dry_run,
+            )
+
+        # ── Fallback for non-WoopSocial platforms ─────────────────────────
+        return self._save_for_manual_publish(
+            file_path=payload_path,
+            content=content,
+            platform=platform,
+            dry_run=dry_run,
+        )
+
+    def publish_batch(
+        self,
+        items: list[dict],
+        dry_run: bool = False,
+    ) -> list[dict]:
+        """Publish multiple items across platforms sequentially.
+
+        Each item: {video_path, content, platform, schedule}
+        """
+        results = []
+        for item in items:
+            result = self.publish(
+                video_path=item.get("video_path"),
+                image_path=item.get("image_path"),
+                content=item.get("content"),
+                platform=item.get("platform", "tiktok"),
+                schedule=item.get("schedule"),
+                dry_run=dry_run,
+            )
+            results.append(result)
+            # Small delay between publishes to avoid rate limits
+            time.sleep(1)
+        return results
+
+    def validate(self, content: dict, platform: str) -> dict:
+        """Validate content for a platform without publishing."""
+        return self.publish(
+            content=content,
+            platform=platform,
+            dry_run=True,
+        )
+
+    # ── WoopSocial Publishing ─────────────────────────────────────────────────
+
+    def _publish_via_woop(
+        self,
+        file_path: str,
+        content: dict,
+        platform: str,
+        schedule: Optional[str] = None,
+        dry_run: bool = False,
+    ) -> dict:
+        """Publish via WoopSocial REST API."""
+        social_account_id = WOOP_ACCOUNTS.get(platform)
+        if not social_account_id:
+            return {
+                "status": "error",
+                "platform": platform,
+                "error": f"No WoopSocial account configured for {platform}",
+            }
+
+        media_id = None
+
+        # Step 1: Upload media if file exists
+        if file_path and os.path.isfile(file_path) and not dry_run:
+            media_id = self._upload_media(file_path, platform)
+            if not media_id:
+                return {
+                    "status": "error",
+                    "platform": platform,
+                    "error": f"Media upload failed for {file_path}",
+                }
+            print(f"[PUBLISH] Media uploaded: {media_id}")
+
+        # Step 2: Validate post
+        post_payload = self._build_post_payload(
+            media_id=media_id,
+            content=content,
+            platform=platform,
+            social_account_id=social_account_id,
+            schedule=schedule,
+        )
+
+        if dry_run:
+            print(f"[PUBLISH] DRY RUN — Validating post for {platform}")
+            validation = self._call_woop_api("POST", f"{WOOP_POSTS_URL}/validate",
+                                               post_payload)
+            return {
+                "status": "validated" if validation else "validation_failed",
+                "platform": platform,
+                "validation": validation,
+                "dry_run": True,
+            }
+
+        # Step 3: Create post
+        result = self._call_woop_api("POST", WOOP_POSTS_URL, post_payload)
+        if result:
+            post_id = result.get("id", "")
+            print(f"[PUBLISH] ✅ Post created: {post_id}")
+            entry = {
+                "timestamp": now_iso(),
+                "bridger_id": self.id,
+                "platform": platform,
+                "post_id": post_id,
+                "media_id": media_id,
+                "scheduled": schedule or "now",
+            }
+            self.publish_log.append(entry)
+            return {"status": "published", "post_id": post_id, **entry}
+        else:
+            return {
+                "status": "error",
+                "platform": platform,
+                "error": "WoopSocial API call failed",
+            }
+
+    def _upload_media(self, file_path: str, platform: str) -> Optional[str]:
+        """Upload a file to WoopSocial media library via chunked upload.
+
+        Returns media_id on success, None on failure.
+        """
+        max_size = MEDIA_MAX_SIZE.get(platform, 100 * 1024 * 1024)
+        file_size = os.path.getsize(file_path)
+
+        if file_size > max_size:
+            print(f"[PUBLISH] File too large for {platform}: "
+                  f"{file_size} > {max_size}")
+            return None
+
+        # Step 1: Create upload session
+        session_data = self._call_woop_api(
+            "POST", WOOP_MEDIA_SESSIONS_URL,
+            {"fileSizeInBytes": file_size, "projectId": self.project_id},
+        )
+        if not session_data:
+            return None
+
+        upload_session_id = session_data.get("uploadSessionId", "")
+        parts = session_data.get("parts", [])
+
+        if not upload_session_id or not parts:
+            print("[PUBLISH] Upload session creation returned no parts")
+            return None
+
+        # Step 2: Upload each chunk
+        with open(file_path, "rb") as f:
+            for part in parts:
+                part_number = part.get("partNumber", 0)
+                upload_url = part.get("uploadUrl", "")
+                if not upload_url:
+                    continue
+
+                # Read the chunk
+                chunk_size = part.get("sizeInBytes", 4 * 1024 * 1024)
+                chunk_data = f.read(chunk_size)
+                if not chunk_data and part_number > 0:
+                    continue
+
+                # Upload chunk
+                try:
+                    resp = requests.put(upload_url, data=chunk_data, timeout=120)
+                    if resp.status_code not in (200, 201):
+                        print(f"[PUBLISH] Chunk {part_number} upload "
+                              f"failed: {resp.status_code}")
+                        return None
+                    print(f"[PUBLISH] Chunk {part_number + 1}/{len(parts)} uploaded")
+                except requests.RequestException as e:
+                    print(f"[PUBLISH] Chunk {part_number} error: {e}")
+                    return None
+
+        # Step 3: Complete session
+        complete_data = self._call_woop_api(
+            "POST",
+            f"{WOOP_MEDIA_SESSIONS_URL}/{upload_session_id}/complete",
+            {"uploadSessionId": upload_session_id},
+        )
+        if not complete_data:
+            return None
+
+        return complete_data.get("mediaId", "")
+
+    def _build_post_payload(
+        self,
+        media_id: Optional[str],
+        content: dict,
+        platform: str,
+        social_account_id: str,
+        schedule: Optional[str] = None,
+    ) -> dict:
+        """Build the WoopSocial post creation payload."""
+        caption = content.get("formatted_caption", "") or content.get("caption", "")
+        text = content.get("hook", "") + "\n\n" + caption if content.get("hook") else caption
+
+        # Build platform-specific payload
+        if platform == "tiktok":
+            cfg = PLATFORM_CONFIG["tiktok"]
+            social_account = {
+                "platform": "TIKTOK",
+                "socialAccountId": social_account_id,
+                "postType": cfg["post_type"],
+                "privacyLevel": cfg["privacy_level"],
+                "allowComment": cfg["allow_comment"],
+                "allowDuet": cfg["allow_duet"],
+                "allowStitch": cfg["allow_stitch"],
+                "isBrandedContent": cfg["is_branded_content"],
+                "isYourBrand": cfg["is_your_brand"],
+                "autoAddMusic": cfg["auto_add_music"],
+            }
+            if media_id:
+                social_account["contentOverride"] = [
+                    {"text": text, "media": [{"type": "MEDIA_LIBRARY", "mediaId": media_id}]}
+                ]
+
+        elif platform == "instagram":
+            cfg = PLATFORM_CONFIG["instagram"]
+            social_account = {
+                "platform": "INSTAGRAM",
+                "socialAccountId": social_account_id,
+                "postType": cfg["post_type"],
+            }
+            if media_id:
+                social_account["contentOverride"] = [
+                    {"text": text, "media": [{"type": "MEDIA_LIBRARY", "mediaId": media_id}]}
+                ]
+
+        elif platform == "pinterest":
+            board_id_str = PLATFORM_CONFIG["pinterest"]["board_id"]
+            social_account = {
+                "platform": "PINTEREST",
+                "socialAccountId": social_account_id,
+                "pinterestBoardId": board_id_str,
+                "title": content.get("title", "") or content.get("hook", ""),
+            }
+            if media_id:
+                social_account["contentOverride"] = [
+                    {"text": text, "media": [{"type": "MEDIA_LIBRARY", "mediaId": media_id}]}
+                ]
+
+        else:
+            return {}
+
+        # Build the post payload
+        payload: dict = {
+            "content": [
+                {"text": text},
+            ],
+            "socialAccounts": [social_account],
+        }
+
+        # Schedule
+        if schedule:
+            payload["schedule"] = {
+                "type": "SCHEDULE_FOR_LATER",
+                "scheduledFor": schedule,
+            }
+        else:
+            payload["schedule"] = {"type": "PUBLISH_NOW"}
+
+        return payload
+
+    # ── API Helper ─────────────────────────────────────────────────────────────
+
+    def _call_woop_api(
+        self, method: str, url: str, data: Optional[dict] = None
+    ) -> Optional[dict]:
+        """Make an authenticated call to the WoopSocial API."""
+        headers = {
+            "Authorization": f"Bearer {self.api_key}",
+            "accept": "application/json",
+            "content-type": "application/json",
+        }
+
+        try:
+            if method == "POST":
+                resp = requests.post(url, headers=headers, json=data, timeout=60)
+            elif method == "GET":
+                resp = requests.get(url, headers=headers, params=data, timeout=60)
+            else:
+                return None
+
+            if resp.status_code in (200, 201):
+                return resp.json()
+            else:
+                print(f"[WOOPAPI] Error {resp.status_code}: {resp.text[:300]}")
+                return None
+
+        except requests.RequestException as e:
+            print(f"[WOOPAPI] Request failed: {e}")
+            return None
+
+    # ── Fallback Publishing (non-WoopSocial platforms) ─────────────────────────
+
+    def _save_for_manual_publish(
+        self,
+        file_path: str,
+        content: dict,
+        platform: str,
+        dry_run: bool = False,
+    ) -> dict:
+        """Save publish-ready content to disk for manual or Playwright posting."""
+        publish_dir = OUTPUT_DIR / "pending-publishes" / platform
+        publish_dir.mkdir(parents=True, exist_ok=True)
+
+        timestamp = now_iso().replace(":", "-")
+        filename = f"{platform}_{self.id}_{timestamp}"
+
+        # Save content as JSON
+        publish_data = {
+            "platform": platform,
+            "timestamp": timestamp,
+            "bridger_id": self.id,
+            "content": content,
+            "file_path": file_path,
+            "dry_run": dry_run,
+        }
+
+        json_path = publish_dir / f"{filename}.json"
+        json_path.write_text(json.dumps(publish_data, indent=2), encoding="utf-8")
+        print(f"[PUBLISH] Saved publish-ready bundle: {json_path}")
+
+        # Copy file if present
+        if file_path and os.path.isfile(file_path):
+            import shutil
+            ext = Path(file_path).suffix
+            dest = publish_dir / f"{filename}{ext}"
+            shutil.copy2(file_path, dest)
+            print(f"[PUBLISH] Copied media: {dest}")
+
+        entry = {
+            "timestamp": timestamp,
+            "platform": platform,
+            "saved_to": str(json_path),
+        }
+        self.publish_log.append(entry)
+
+        return {"status": "saved_for_manual", "path": str(json_path), **entry}
+
+    # ── Reporting ──────────────────────────────────────────────────────────────
+
+    def publish_summary(self) -> str:
+        """Return a summary of all publishes in this session."""
+        lines = ["=== Publishing Bridge Log ==="]
+        for entry in self.publish_log:
+            lines.append(
+                f"  {entry.get('timestamp', '?'):s}: "
+                f"{entry.get('platform', '?')} -> "
+                f"post_id={entry.get('post_id', 'N/A')}"
+            )
+        return "\n".join(lines) if self.publish_log else "No publishes yet."
+
+
+# ── CLI Entry Point ────────────────────────────────────────────────────────────
+
+def main():
+    """CLI entry point for testing."""
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Publishing Bridge")
+    parser.add_argument("--platform", default="tiktok",
+                        choices=list(WOOP_ACCOUNTS.keys()) + ["reddit", "quora", "bluesky", "medium"])
+    parser.add_argument("--video", help="Path to video file")
+    parser.add_argument("--caption", default="Test caption from Publishing Bridge")
+    parser.add_argument("--schedule", help="ISO 8601 schedule time")
+    parser.add_argument("--dry-run", action="store_true", help="Validate only")
+    args = parser.parse_args()
+
+    bridge = PublishingBridge()
+    content = {
+        "caption": args.caption,
+        "hook": "Try this 10-second anxiety reset.",
+        "hashtags": ["anxietyrelief", "nervoussystem"],
+    }
+
+    result = bridge.publish(
+        video_path=args.video,
+        content=content,
+        platform=args.platform,
+        schedule=args.schedule,
+        dry_run=args.dry_run,
+    )
+
+    print(f"\n{'='*60}")
+    print(f"PUBLISH RESULT — {args.platform.upper()}")
+    print(f"{'='*60}")
+    print(json.dumps(result, indent=2, default=str))
+
+
+if __name__ == "__main__":
+    main()

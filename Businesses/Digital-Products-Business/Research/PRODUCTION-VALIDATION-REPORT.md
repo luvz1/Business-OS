@@ -246,7 +246,7 @@ The full funnel exists in code but has never been connected end-to-end.
 | API keys in `.env` | ✅ | WooSocial, Gumroad, Resend, Reddit, Bluesky, Quora, KIE AI, Gemini, OpenRouter, Firecrawl, GSC |
 | Config drift | ✅ | Validated in this session — no breach found |
 
-**18 MCP servers configured**: github, playwright, firecrawl, chrome-devtools, agent-browser, computer-use, notebooklm, muapi, gse, social-analytics, remotion, kie-ai, obsidian, woopsocial, resend, claude-peers, hermes
+**17 MCP servers configured**: github, playwright, firecrawl, chrome-devtools, agent-browser, computer-use, notebooklm, muapi, gse, social-analytics, kie-ai, obsidian, woopsocial, resend, claude-peers, hermes
 
 ---
 

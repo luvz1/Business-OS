@@ -41,6 +41,8 @@ def load_env(agent_name: str) -> dict[str, str]:
     return {
         "openai": os.environ.get("OPENAI_API_KEY", ""),
         "anthropic": os.environ.get("ANTHROPIC_API_KEY", ""),
+        "nvidia": os.environ.get("NVIDIA_API_KEY", ""),
+        "openrouter": os.environ.get("OPENROUTER_API_KEY", ""),
         "gemini": os.environ.get("GEMINI_API_KEY", ""),
         "firecrawl": os.environ.get("FIRECRAWL_API_KEY", ""),
         "muapi": os.environ.get("MUAPI_API_KEY", ""),
@@ -64,6 +66,8 @@ def status_banner(keys: dict[str, str], agent_name: str) -> None:
     """Print a readiness banner for the agent."""
     openai_ok = bool(keys.get("openai"))
     anthropic_ok = bool(keys.get("anthropic"))
+    nvidia_ok = bool(keys.get("nvidia"))
+    openrouter_ok = bool(keys.get("openrouter"))
     firecrawl_ok = bool(keys.get("firecrawl"))
 
     print(f"\n{'='*60}")
@@ -71,5 +75,7 @@ def status_banner(keys: dict[str, str], agent_name: str) -> None:
     print(f"{'='*60}")
     print(f"  API Keys: OPENAI={'OK' if openai_ok else 'MISSING'}, "
           f"ANTHROPIC={'OK' if anthropic_ok else 'MISSING'}")
+    print(f"  LLM Provider: NVIDIA={'OK' if nvidia_ok else 'MISSING'}, "
+          f"OPENROUTER={'OK' if openrouter_ok else 'MISSING'}")
     print(f"  Firecrawl: {'OK' if firecrawl_ok else 'MISSING (optional)'}")
     print(f"{'='*60}\n")

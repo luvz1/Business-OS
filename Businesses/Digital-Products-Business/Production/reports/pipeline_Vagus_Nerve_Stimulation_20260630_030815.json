@@ -1,0 +1,131 @@
+{
+  "topic": "Vagus Nerve Stimulation",
+  "platforms": [
+    "tiktok",
+    "youtube_short"
+  ],
+  "steps": {
+    "hook_director": {
+      "name": "Hook Director",
+      "status": "completed",
+      "started_at": "2026-06-30T10:02:10.981972+00:00",
+      "completed_at": "2026-06-30T10:05:36.140739+00:00",
+      "duration_ms": 205158.8249206543,
+      "result": {
+        "top_hook": "Harvard research: 10-sec cold face splash activates vagus \u2744\ufe0f",
+        "score": 8.4
+      },
+      "error": null
+    },
+    "retention_tiktok": {
+      "name": "Retention Director (tiktok)",
+      "status": "completed",
+      "started_at": "2026-06-30T10:05:36.140759+00:00",
+      "completed_at": null,
+      "duration_ms": 331185.1189136505,
+      "result": {
+        "segments": 5,
+        "words": 150
+      },
+      "error": null
+    },
+    "visual_tiktok": {
+      "name": "Visual Director (tiktok)",
+      "status": "completed",
+      "started_at": "2026-06-30T10:07:42.167059+00:00",
+      "completed_at": null,
+      "duration_ms": 338333.6851596832,
+      "result": {
+        "format": "motion_graphics",
+        "confidence": "high"
+      },
+      "error": null
+    },
+    "render_tiktok": {
+      "name": "Remotion Render (tiktok)",
+      "status": "completed",
+      "started_at": "2026-06-30T10:07:49.315619+00:00",
+      "completed_at": null,
+      "duration_ms": 342967.2327041626,
+      "result": {
+        "platform": "tiktok",
+        "output_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\output\\tiktok_Harvard_research_10-sec_cold.mp4",
+        "success": true,
+        "composition": "TikTok",
+        "type": "still"
+      },
+      "error": null
+    },
+    "retention_youtube_short": {
+      "name": "Retention Director (youtube_short)",
+      "status": "completed",
+      "started_at": "2026-06-30T10:07:53.949186+00:00",
+      "completed_at": null,
+      "duration_ms": 354546.62251472473,
+      "result": {
+        "segments": 5,
+        "words": 149
+      },
+      "error": null
+    },
+    "visual_youtube_short": {
+      "name": "Visual Director (youtube_short)",
+      "status": "completed",
+      "started_at": "2026-06-30T10:08:05.528572+00:00",
+      "completed_at": null,
+      "duration_ms": 360232.2471141815,
+      "result": {
+        "format": "motion_graphics",
+        "confidence": "high"
+      },
+      "error": null
+    },
+    "render_youtube_short": {
+      "name": "Remotion Render (youtube_short)",
+      "status": "completed",
+      "started_at": "2026-06-30T10:08:11.214182+00:00",
+      "completed_at": null,
+      "duration_ms": 364689.27359580994,
+      "result": {
+        "platform": "youtube_short",
+        "output_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\output\\youtube_short_Harvard_research_10-sec_cold.mp4",
+        "success": true,
+        "composition": "YouTubeShort",
+        "type": "still"
+      },
+      "error": null
+    }
+  },
+  "started_at": "2026-06-30T10:02:10.981928+00:00",
+  "completed_at": "2026-06-30T10:08:15.671211+00:00",
+  "all_success": true,
+  "top_hook": {
+    "hook": "Harvard research: 10-sec cold face splash activates vagus \u2744\ufe0f",
+    "category": "authority",
+    "platform": "tiktok",
+    "composite_score": 8.4,
+    "scores": {
+      "curiosity_gap": 8,
+      "emotional_impact": 8,
+      "stop_scroll_potential": 9
+    },
+    "rank": 1,
+    "total_candidates": 20
+  },
+  "rendered_files": [
+    {
+      "platform": "tiktok",
+      "output_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\output\\tiktok_Harvard_research_10-sec_cold.mp4",
+      "success": true,
+      "composition": "TikTok",
+      "type": "still"
+    },
+    {
+      "platform": "youtube_short",
+      "output_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\output\\youtube_short_Harvard_research_10-sec_cold.mp4",
+      "success": true,
+      "composition": "YouTubeShort",
+      "type": "still"
+    }
+  ]
+}

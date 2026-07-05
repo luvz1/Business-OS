@@ -1,0 +1,55 @@
+
+============================================================
+CONTENT FACTORY PIPELINE - RUN b91709b9480a
+============================================================
+Topic:     The 10-second anxiety reset using the physiological sigh
+Platform:  tiktok
+Audience:  people with anxiety who want quick relief
+Duration:  30s
+Generate:  Script only
+============================================================
+
+
+[STEP 1/8] Research — enriching topic context...
+  Research complete: 4 insights
+
+[STEP 2/8] Content Strategy — defining angle and approach...
+  Core angle: Reframe the uncomfortable 'can't breathe' sensation of the physiological sigh as
+
+[STEP 3/8] Hook Director — generating scroll-stopping hooks...
+  Selected hook: That 'can't breathe' feeling? Proof the reset works.
+
+[STEP 4/8] Viral Script Writer — building high-retention script...
+[VIRAL SCRIPT WRITER] Script written to C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\Production\Content-Factory\output\scripts\script-4cf117079b48.json
+  Script saved to: C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\Production\Content-Factory\output\scripts\script-4cf117079b48.json
+
+[STEP 5/8] Offer Injection — injecting platform-appropriate CTA...
+  Injected CTA: Get science-backed calm in your inbox every week -> blueprintstudios.site/newsle
+
+[STEP 6/8] Scene Director — creating scene-by-scene video plan...
+[SCENE DIRECTOR] Plan written to C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\Production\Content-Factory\output\scenes\scene-plan-e5aa4e7e8697.json
+  Scene plan saved to: C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\Production\Content-Factory\output\scenes\scene-plan-e5aa4e7e8697.json
+  Scenes: 6
+    [0:00] curiosity: That 'can't breathe' feeling? Proof the reset works....
+    [0:05] urgency: Deep breaths fuel panic. This pattern breaks it....
+    [0:10] urgency: Woke gasping at 3am, sure I'd die. This stopped it....
+    [0:15] relief: Double nose inhale, long mouth exhale. Reopens lungs, trigge...
+    [0:20] empowerment: Ten seconds. Stanford proven. SEALs trust it. Cortisol drops...
+    [0:25] empowerment: Try now: two quick inhales, slow exhale. Follow for calm. Li...
+
+[STEP 8/8] Content Quality Gate — scoring and verifying...
+[QUALITY GATE] Attempt 1: composite=6.40/10 (FAIL (need 8.0))
+[QUALITY GATE] Rewriting... feedback: 1) Hook: Make it specific and counterintuitive - 'Why deep breaths make panic worse - and the 10-sec...
+[QUALITY GATE] Attempt 2: composite=8.90/10 (PASS)
+
+  Quality Score: 8.90/10
+  Threshold:     8.0/10
+  Verdict:       [PASS] BELOW THRESHOLD
+    hook_strength        [#########.] 9/10 (w:0.25)
+    curiosity            [#########.] 9/10 (w:0.15)
+    retention            [#########.] 9/10 (w:0.2)
+    emotional_impact     [#########.] 9/10 (w:0.15)
+    shareability         [#########.] 9/10 (w:0.15)
+    purchase_intent      [########..] 8/10 (w:0.1)
+
+Pipeline result saved to: C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\Production\Content-Factory\output\pipeline-result-b91709b9480a.json

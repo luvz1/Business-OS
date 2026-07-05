@@ -465,7 +465,7 @@ def synthesize_intelligence(posting, monitoring, queue, agents, revenue, leads, 
         "Video & Visual": {
             "agents": sorted(d.name for d in AGENTS_DIR.glob("*") if d.name in [
                 "Viral-Content-Generator-Agent", "YouTube-Script-Agent", "Video-Agent",
-                "Remotion-Agent", "KIE-Agent", "Creative-Agent", "Thumbnail-Agent",
+                "KIE-Agent", "Creative-Agent", "Thumbnail-Agent",
             ]),
             "intelligence": [],
         },

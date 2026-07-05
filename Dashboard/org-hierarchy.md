@@ -164,8 +164,8 @@ PLANNER-ANALYST-AGENT──► Content calendar, pipeline management
 ║ SEO-Agent             ║    ║ KIE-Agent                    ║
 ║ (Keyword optimization)║    ║ (AI image/video generation)  ║
 ║                       ║    ║                              ║
-║ GEO-Agent             ║    ║ Remotion-Agent               ║
-║ (AI search visibility)║    ║ (Programmatic video creation)║
+║ GEO-Agent             ║    ║ [Removed — MPT Content       ║
+║ (AI search visibility)║    ║  Factory]                    ║
 ╚═══════════════════════╝    ║ Creative-Agent               ║
                               ║ (Visual media generation)    ║
                               ╚══════════════════════════════╝
@@ -182,7 +182,7 @@ PLANNER-ANALYST-AGENT──► Content calendar, pipeline management
 | **YouTube-Script-Agent** | Long-form YouTube scripts | 🟡 Populating |
 | **Video-Agent** | Video production, scripting, frame analysis | 🟢 Ready |
 | **KIE-Agent** | 45+ image models, 70+ video models, music, speech | 🟢 Ready |
-| **Remotion-Agent** | Programmatic video with React | 🟢 Ready |
+| **Remotion-Agent** | ❌ Removed — superseded by MPT Content Factory | 🔴 Gone |
 | **Creative-Agent** | Visual media generation | 🟢 Ready |
 
 ### 3d. Content Quality (1 Agent)
@@ -345,7 +345,7 @@ CUSTOMER-SUPPORT-AGENT  ──► Etsy/Gumroad/Creative Market support
     Viral-Content-Generator ──► YouTube-Script-Agent ──► Video-Agent
          │                    │                        │
          ▼                    ▼                        ▼
-    KIE-Agent ──► Remotion-Agent ──► Creative-Agent (Visual Assets)
+    KIE-Agent ──► [Removed: Remotion-Agent] ──► Creative-Agent (Visual Assets)
                               │
     STEP 4: CONTENT AUDIT     ▼
     ──────────────────────────────────────────────────────────────────

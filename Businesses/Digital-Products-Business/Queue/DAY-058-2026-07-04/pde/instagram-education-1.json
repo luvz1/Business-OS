@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-58",
+  "decision_id": "ddc-058-instagram-561b657a",
+  "platform": "instagram",
+  "topic": "Integration & Identity",
+  "format": "instagram_carousel",
+  "content_type": "education",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Teach people managing anxiety how Integration & Identity works as a practical skill they can apply immediately for relief.",
+  "key_points": [
+    "What Integration & Identity actually does to your nervous system",
+    "Step-by-step: How to practice Integration & Identity",
+    "Real example: Integration & Identity in action for anxiety relief",
+    "Common mistakes people make with Integration & Identity",
+    "Key takeaway: making Integration & Identity a daily habit"
+  ],
+  "hook_direction": "education",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image"
+  }
+}

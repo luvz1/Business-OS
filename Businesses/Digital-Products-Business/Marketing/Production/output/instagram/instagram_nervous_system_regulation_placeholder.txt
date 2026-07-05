@@ -1,0 +1,3 @@
+Video placeholder for Nervous System Regulation on instagram
+Generated: 2026-06-29T05:53:09.292868
+Renderer not available — install Pillow + moviepy + FFmpeg

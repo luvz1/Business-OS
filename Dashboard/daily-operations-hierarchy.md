@@ -185,7 +185,7 @@
 | **Viral-Content-Generator-Agent** 🎬 | 09:00 | Generates viral short-form content | Short-form video scripts and concepts |
 | **YouTube-Script-Agent** 🎥 | 09:00 | Creates long-form YouTube scripts | YouTube script, SEO title, description |
 | **Video-Agent** 🎞️ | 10:00 | Video production, editing, frame analysis | Edited videos, storyboards |
-| **Remotion-Agent** 🎬 | 10:00 | Programmatic video creation with React | Rendered videos via Remotion |
+| **Remotion-Agent** 🎬 | ❌ | Removed — replaced by MPT Content Factory | ❌ |
 | **KIE-Agent** 🎨 | 10:00 | 45+ image models, 70+ video models, music | AI-generated assets |
 | **Creative-Agent** 🖌️ | 10:30 | Visual media generation (images, memes) | Brand visuals, social graphics |
 | **Thumbnail-Agent** 🖼️ | 15:00 | High-CTR thumbnail creation | Thumbnails for videos, A/B variants |

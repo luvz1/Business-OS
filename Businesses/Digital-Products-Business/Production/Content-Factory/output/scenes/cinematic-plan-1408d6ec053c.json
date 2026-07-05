@@ -1,0 +1,351 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "duration_s": 4,
+      "narration": "One breath drops heart rate twenty percent",
+      "camera": {
+        "movement": "dolly_in",
+        "shot_type": "extreme_close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "dramatic_shadows",
+        "key_source": "practical_fixture"
+      },
+      "location": "INT. DIM BEDROOM - NIGHT",
+      "character": {
+        "description": "Young professional, early 30s, disheveled from stress",
+        "facial_expression": "surprised_wide_eyes",
+        "body_language": "upright_confident",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "smartwatch glowing on wrist",
+          "rumpled bed sheets"
+        ]
+      },
+      "visual_action": "Character leans into frame from darkness, smartwatch illuminates showing heart rate dropping from 110 to 88 BPM in real-time, eyes widen with revelation",
+      "emotional_objective": "Curiosity",
+      "transition": {
+        "in": "fade_in",
+        "out": "smash_cut"
+      },
+      "color_palette": {
+        "primary": "#0D0D0D",
+        "secondary": "#1A1A2E",
+        "accent": "#E94560",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:04",
+      "duration_s": 4,
+      "narration": "Deep breaths spike anxiety in seconds",
+      "camera": {
+        "movement": "handheld",
+        "shot_type": "close_up",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "mixed",
+        "mood": "harsh_and_edgy",
+        "key_source": "overhead"
+      },
+      "location": "INT. OFFICE BATHROOM - DAY",
+      "character": {
+        "description": "Same professional, now in business casual, visibly panicked",
+        "facial_expression": "concerned_furrow",
+        "body_language": "slumped_defeated",
+        "wardrobe": "professional_attire",
+        "props": [
+          "sink faucet running",
+          "paper towels",
+          "phone on counter"
+        ]
+      },
+      "visual_action": "Character grips sink edges, knuckles white, takes a deep breath that makes shoulders rise sharply — then gasps worse, hand trembles visibly against porcelain",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "smash_cut",
+        "out": "smash_cut"
+      },
+      "color_palette": {
+        "primary": "#FFFFFF",
+        "secondary": "#E0E0E0",
+        "accent": "#FF1744",
+        "vibe": "cool_and_clinical"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:08",
+      "duration_s": 4,
+      "narration": "Heart pounding. Hands shaking. Mind blank.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "natural",
+        "mood": "harsh_and_edgy",
+        "key_source": "window"
+      },
+      "location": "INT. CONFERENCE ROOM - MOMENTS LATER",
+      "character": {
+        "description": "Professional at conference table, meeting about to start",
+        "facial_expression": "intense_stare",
+        "body_language": "crossed_defensive",
+        "wardrobe": "professional_attire",
+        "props": [
+          "laptop open",
+          "notebook",
+          "pen shaking in hand",
+          "water glass untouched"
+        ]
+      },
+      "visual_action": "Character stares at notebook, pen vibrating between fingers, chest visibly heaving under shirt, colleagues blurred in background waiting for them to speak",
+      "emotional_objective": "Empathy",
+      "transition": {
+        "in": "smash_cut",
+        "out": "whip_pan_out"
+      },
+      "color_palette": {
+        "primary": "#2D2D2D",
+        "secondary": "#4A4A4A",
+        "accent": "#FF5252",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:12",
+      "duration_s": 4,
+      "narration": "Ignoring this rewires brain for permanent panic",
+      "camera": {
+        "movement": "tilt_down",
+        "shot_type": "extreme_close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "silhouette",
+        "mood": "dramatic_shadows",
+        "key_source": "window"
+      },
+      "location": "INT. APARTMENT - NIGHT (FLASHBACK)",
+      "character": {
+        "description": "Same person, silhouette against window, time-lapse aging effect",
+        "facial_expression": "contemplative",
+        "body_language": "pacing_restless",
+        "wardrobe": "layered",
+        "props": [
+          "neural pathway diagram projection on wall",
+          "coffee mug"
+        ]
+      },
+      "visual_action": "Silhouette paces as projected neural pathways on wall shift from calm blue to aggressive red pulsing, character presses palm to forehead in realization",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "whip_pan_in",
+        "out": "match_cut"
+      },
+      "color_palette": {
+        "primary": "#1B0000",
+        "secondary": "#3D0000",
+        "accent": "#FF0000",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "neural pathways brain animation",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:16",
+      "duration_s": 4,
+      "narration": "Inhale twice sharp through nose. Exhale long.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "close_up",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "soft_and_diffuse",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "Calm instructor in neutral tones, demonstrating technique",
+        "facial_expression": "calm_focus",
+        "body_language": "open_receptive",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "yoga cushion",
+          "subtle breathing guide graphic overlay"
+        ]
+      },
+      "visual_action": "Character demonstrates physiological sigh: two sharp nasal inhales (shoulders lift slightly), then long controlled mouth exhale (shoulders drop, face relaxes visibly), graphic overlay counts '1-2-3'",
+      "emotional_objective": "Relief",
+      "transition": {
+        "in": "match_cut",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#E8F5E9",
+        "secondary": "#A5D6A7",
+        "accent": "#4CAF50",
+        "vibe": "pastel"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:20",
+      "duration_s": 4,
+      "narration": "Activates vagus nerve. Heart slows instantly.",
+      "camera": {
+        "movement": "dolly_out",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "warm_and_intimate",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - CONTINUOUS",
+      "character": {
+        "description": "Same instructor, now relaxed, hand on chest feeling heartbeat",
+        "facial_expression": "gentle_smile",
+        "body_language": "relaxed_soft",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "anatomical heart model on side table",
+          "tablet showing Huberman quote"
+        ]
+      },
+      "visual_action": "Character places hand over heart, visibly calmer, glances at tablet displaying 'Andrew Huberman, Stanford Neurobiology: Resets nervous system in seconds', nods knowingly",
+      "emotional_objective": "Trust",
+      "transition": {
+        "in": "dissolve",
+        "out": "zoom_out"
+      },
+      "color_palette": {
+        "primary": "#FFF3E0",
+        "secondary": "#FFE0B2",
+        "accent": "#FF9800",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 7,
+      "timestamp": "0:24",
+      "duration_s": 4,
+      "narration": "Do it now. Save this. Follow for calm.",
+      "camera": {
+        "movement": "tracking",
+        "shot_type": "medium_wide",
+        "framing": "full_body"
+      },
+      "lighting": {
+        "setup": "high_key",
+        "mood": "soft_and_diffuse",
+        "key_source": "ring_light"
+      },
+      "location": "INT. BRIGHT LIVING ROOM - DAY",
+      "character": {
+        "description": "Original professional, now transformed, confident in same space",
+        "facial_expression": "determined_set_jaw",
+        "body_language": "upright_confident",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "phone held up recording self",
+          "saved post visible on screen",
+          "plants thriving"
+        ]
+      },
+      "visual_action": "Character holds phone, taps 'Save' on the breathing technique post, then 'Follow', turns to camera with confident smile, does one quick physiological sigh demo",
+      "emotional_objective": "Empowerment",
+      "transition": {
+        "in": "zoom_in",
+        "out": "cut_to_black"
+      },
+      "color_palette": {
+        "primary": "#E3F2FD",
+        "secondary": "#BBDEFB",
+        "accent": "#2196F3",
+        "vibe": "vibrant"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 8,
+      "timestamp": "0:28",
+      "duration_s": 2,
+      "narration": "Get science-backed calm weekly. Link in bio.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "ring_light",
+        "mood": "soft_and_diffuse",
+        "key_source": "ring_light"
+      },
+      "location": "INT. STUDIO - DIRECT TO CAMERA",
+      "character": {
+        "description": "Instructor warm and direct, eye contact with lens",
+        "facial_expression": "gentle_smile",
+        "body_language": "leaning_in",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "newsletter signup graphic overlay: blueprintstudios.site/newsletter",
+          "arrow pointing down animation"
+        ]
+      },
+      "visual_action": "Instructor leans toward camera, warm direct gaze, newsletter URL animates on screen with pulsing arrow to 'link in bio', final gentle physiological sigh together with viewer",
+      "emotional_objective": "Trust",
+      "transition": {
+        "in": "fade_in",
+        "out": "fade_out"
+      },
+      "color_palette": {
+        "primary": "#FCE4EC",
+        "secondary": "#F8BBD0",
+        "accent": "#EC407A",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    }
+  ],
+  "search_terms": [
+    "neural pathways brain animation"
+  ],
+  "combined_script": "One breath drops heart rate twenty percent Deep breaths spike anxiety in seconds Heart pounding. Hands shaking. Mind blank. Ignoring this rewires brain for permanent panic Inhale twice sharp through nose. Exhale long. Activates vagus nerve. Heart slows instantly. Do it now. Save this. Follow for calm. Get science-backed calm weekly. Link in bio.",
+  "metadata": {
+    "topic": "The 3-Second Breathing Trick",
+    "platform": "tiktok",
+    "audience": "",
+    "hook": "One 3-second breath drops heart rate 20%",
+    "duration_s": 30,
+    "aspect_ratio": "9:16",
+    "director": "CinematicSceneDirector",
+    "director_id": "1408d6ec053c",
+    "generated_at": "2026-07-05T10:40:44Z"
+  }
+}

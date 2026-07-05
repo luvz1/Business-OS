@@ -1,0 +1,141 @@
+{
+  "test_id": "09eef5791d5b",
+  "topic": "Physiological Sigh: The 2-Breath Anxiety Reset",
+  "platform": "tiktok",
+  "started_at": "2026-07-01T23:45:36Z",
+  "stages": [
+    {
+      "stage": "scene_director",
+      "passed": true,
+      "detail": "Produced 8 scenes in 185.9s",
+      "data": {},
+      "timestamp": "2026-07-01T23:48:42Z"
+    },
+    {
+      "stage": "scene_structure",
+      "passed": true,
+      "detail": "All scenes have production briefs",
+      "data": {},
+      "timestamp": "2026-07-01T23:48:42Z"
+    },
+    {
+      "stage": "scene_output",
+      "passed": true,
+      "detail": "Saved to C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\scenes\\pipeline-09eef5791d5b.json",
+      "data": {},
+      "timestamp": "2026-07-01T23:48:42Z"
+    },
+    {
+      "stage": "router",
+      "passed": true,
+      "detail": "Selected: vimax, Fallback: money_printer_turbo",
+      "data": {},
+      "timestamp": "2026-07-01T23:48:56Z"
+    },
+    {
+      "stage": "rankings",
+      "passed": true,
+      "detail": "Top: vimax (3)",
+      "data": {},
+      "timestamp": "2026-07-01T23:48:56Z"
+    },
+    {
+      "stage": "quality_score",
+      "passed": true,
+      "detail": "Composite: 6.2/10 NEEDS REWRITE",
+      "data": {
+        "composite": 6.15,
+        "passed": false,
+        "dims": {
+          "hook_strength": 7,
+          "curiosity": 5,
+          "retention": 8,
+          "emotional_impact": 7,
+          "shareability": 8,
+          "purchase_intent": 4,
+          "authority": 5,
+          "product_relevance": 3,
+          "conversion_potential": 5
+        }
+      },
+      "timestamp": "2026-07-01T23:49:27Z"
+    },
+    {
+      "stage": "quality_new_dims",
+      "passed": true,
+      "detail": "New dims: 5/10 auth, 3/10 prod, 5/10 conv",
+      "data": {},
+      "timestamp": "2026-07-01T23:49:27Z"
+    },
+    {
+      "stage": "offer_tiktok",
+      "passed": true,
+      "detail": "tiktok: newsletter_cta",
+      "data": {},
+      "timestamp": "2026-07-01T23:49:27Z"
+    },
+    {
+      "stage": "offer_youtube_short",
+      "passed": true,
+      "detail": "youtube_short: newsletter_cta",
+      "data": {},
+      "timestamp": "2026-07-01T23:49:27Z"
+    },
+    {
+      "stage": "offer_instagram_reel",
+      "passed": true,
+      "detail": "instagram_reel: lead_magnet_cta",
+      "data": {},
+      "timestamp": "2026-07-01T23:49:27Z"
+    },
+    {
+      "stage": "offer_pinterest",
+      "passed": true,
+      "detail": "pinterest: lead_magnet_cta",
+      "data": {},
+      "timestamp": "2026-07-01T23:49:27Z"
+    },
+    {
+      "stage": "offer_multi",
+      "passed": true,
+      "detail": "Generated 4 versions",
+      "data": {},
+      "timestamp": "2026-07-01T23:49:27Z"
+    },
+    {
+      "stage": "offer_ebook",
+      "passed": true,
+      "detail": "ebook_cta registered",
+      "data": {},
+      "timestamp": "2026-07-01T23:49:27Z"
+    },
+    {
+      "stage": "cleanup",
+      "passed": true,
+      "detail": "Dry run completed",
+      "data": {
+        "summary": {
+          "temp_renders_deleted": 0,
+          "cache_videos_deleted": 0,
+          "old_logs_deleted": 0,
+          "duplicates_deleted": 0,
+          "tasks_archived": 0,
+          "factory_outputs_cleaned": 26,
+          "vimax_outputs_cleaned": 0,
+          "total_freed_bytes": 30538522,
+          "total_freed_mb": 29.1,
+          "total_archived_mb": 0.0
+        },
+        "storage": {
+          "total_bytes": 0,
+          "total_mb": 0.0,
+          "total_files": 0
+        }
+      },
+      "timestamp": "2026-07-01T23:49:27Z"
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "completed_at": "2026-07-01T23:49:27Z"
+}

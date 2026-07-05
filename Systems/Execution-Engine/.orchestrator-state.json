@@ -1,44 +1,44 @@
 {
-  "last_full_run": "2026-06-28",
+  "last_full_run": "2026-07-04",
   "today": {
-    "started_at": "2026-06-28T05:00:01.732555",
+    "started_at": "2026-07-04T05:36:35.174646",
     "1": {
       "status": "completed",
-      "completed_at": "2026-06-28T05:00:03.931523"
+      "completed_at": "2026-07-04T05:36:37.010929"
     },
     "4": {
       "status": "completed",
-      "completed_at": "2026-06-28T05:00:32.159841"
+      "completed_at": "2026-07-04T05:37:04.655236"
     },
     "6": {
       "status": "completed",
-      "completed_at": "2026-06-28T17:00:01.701437"
+      "completed_at": "2026-07-04T17:00:01.742060"
     },
     "2": {
       "status": "completed",
-      "completed_at": "2026-06-28T06:00:01.699091"
+      "completed_at": "2026-07-04T06:00:01.700568"
     },
     "3": {
       "status": "completed",
-      "completed_at": "2026-06-28T07:00:10.362715"
+      "completed_at": "2026-07-04T07:00:11.210779"
     },
     "5": {
       "status": "completed",
-      "completed_at": "2026-06-28T05:00:33.161848"
+      "completed_at": "2026-07-04T05:37:05.657253"
     },
     "7": {
       "status": "skipped",
-      "completed_at": "2026-06-28T05:00:35.165567"
+      "completed_at": "2026-07-04T05:37:07.660741"
     },
     "8": {
       "status": "skipped",
-      "completed_at": "2026-06-28T05:00:36.166762"
+      "completed_at": "2026-07-04T05:37:08.661730"
     },
     "9": {
       "status": "completed",
-      "completed_at": "2026-06-28T21:00:04.710412"
+      "completed_at": "2026-07-04T21:00:03.046738"
     },
-    "completed_at": "2026-06-28T05:00:40.062003",
+    "completed_at": "2026-07-04T05:37:12.384158",
     "all_completed": true
   },
   "phase_history": [
@@ -181,7 +181,91 @@
         "8": "skipped",
         "9": "completed"
       }
+    },
+    {
+      "date": "2026-06-29",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "completed",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-06-30",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "skipped",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-07-01",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "skipped",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-07-02",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "skipped",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-07-03",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "completed",
+        "8": "skipped",
+        "9": "completed"
+      }
+    },
+    {
+      "date": "2026-07-04",
+      "phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "7": "skipped",
+        "8": "skipped",
+        "9": "completed"
+      }
     }
   ],
-  "total_days_run": 10
+  "total_days_run": 16
 }

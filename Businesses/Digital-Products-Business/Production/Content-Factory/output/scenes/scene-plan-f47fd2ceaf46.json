@@ -1,0 +1,75 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "narration": "Stop calming down. Two breaths. Panic gone in 10 seconds.",
+      "visual_description": "Close-up of a person taking a deliberate breath, eyes wide with curiosity.",
+      "camera_direction": "Close-up",
+      "emotion": "curiosity",
+      "b_roll_prompt": "person breathing deeply closeup",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:05",
+      "narration": "Deep breaths alone won't stop panic attacks.",
+      "visual_description": "Wide shot of an office setting, someone hyperventilating at a desk.",
+      "camera_direction": "Wide shot",
+      "emotion": "urgency",
+      "b_roll_prompt": "anxious person hyperventilating office",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:10",
+      "narration": "I froze during a presentation, heart pounding, mind blank.",
+      "visual_description": "Static shot of a speaker frozen on stage, audience staring.",
+      "camera_direction": "Static",
+      "emotion": "urgency",
+      "b_roll_prompt": "presentation freeze audience staring",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:15",
+      "narration": "Physiological sigh: two short nasal inhales, one long exhale.",
+      "visual_description": "Slow zoom into an animated diagram showing nasal inhales and mouth exhale.",
+      "camera_direction": "Slow zoom",
+      "emotion": "relief",
+      "b_roll_prompt": "nasal inhale exhale illustration",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:20",
+      "narration": "Reopens lung sacs, activates vagus nerve, resets nervous system.",
+      "visual_description": "Pan across a calm brain graphic lighting up the vagus pathway.",
+      "camera_direction": "Pan",
+      "emotion": "relief",
+      "b_roll_prompt": "vagus nerve animation calm",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:25",
+      "narration": "Get science-backed calm weekly, link in bio.",
+      "visual_description": "Close-up of a phone screen showing newsletter signup with a calm background.",
+      "camera_direction": "Close-up",
+      "emotion": "empowerment",
+      "b_roll_prompt": "newsletter signup phone screen",
+      "duration_s": 5
+    }
+  ],
+  "search_terms": "breathing exercise, anxiety relief, physiological sigh, vagus nerve, calm newsletter, panic attack, deep breathing, mental health",
+  "combined_script": "Stop calming down. Two breaths. Panic gone in 10 seconds. Deep breaths alone won't stop panic attacks. I froze during a presentation, heart pounding, mind blank. Physiological sigh: two short nasal inhales, one long exhale. Reopens lung sacs, activates vagus nerve, resets nervous system. Get science-backed calm weekly, link in bio.",
+  "metadata": {
+    "topic": "The 10-second anxiety reset using the physiological sigh",
+    "platform": "tiktok",
+    "audience": "people with anxiety who want quick relief",
+    "hook": "Stop calming down. Two breaths. Panic gone in 10s.",
+    "duration_s": 30,
+    "generated_at": "2026-07-01T11:19:02Z",
+    "director_id": "f47fd2ceaf46"
+  }
+}

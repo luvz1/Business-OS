@@ -73,7 +73,6 @@
       "agents": [
         "Creative-Agent",
         "KIE-Agent",
-        "Remotion-Agent",
         "Thumbnail-Agent",
         "Video-Agent",
         "Viral-Content-Generator-Agent",

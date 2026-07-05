@@ -1,0 +1,82 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "narration": "That 'can't breathe' feeling? Proof the reset works.",
+      "visual_description": "Person clutching chest, looking panicked, then calm overlay appears.",
+      "camera_direction": "Close-up",
+      "emotion": "curiosity",
+      "b_roll_prompt": "person anxiety chest closeup",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:05",
+      "narration": "Deep breaths fuel panic. This pattern breaks it.",
+      "visual_description": "Animation of lungs with shallow breaths, then double inhale demonstration.",
+      "camera_direction": "Wide shot",
+      "emotion": "urgency",
+      "b_roll_prompt": "lungs breathing animation panic",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:10",
+      "narration": "Woke gasping at 3am, sure I'd die. This stopped it.",
+      "visual_description": "Dark bedroom, person waking up gasping, then performing the breathing exercise.",
+      "camera_direction": "Pan",
+      "emotion": "urgency",
+      "b_roll_prompt": "night panic attack bedroom",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:15",
+      "narration": "Double nose inhale, long mouth exhale. Reopens lungs, triggers calm.",
+      "visual_description": "Close-up of nose inhaling twice, mouth exhaling slowly with visual cues.",
+      "camera_direction": "Slow zoom",
+      "emotion": "relief",
+      "b_roll_prompt": "nose inhale mouth exhale slow",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:20",
+      "narration": "Ten seconds. Stanford proven. SEALs trust it. Cortisol drops.",
+      "visual_description": "Text overlays appear: '10 sec', 'Stanford', 'SEALs', 'Cortisol down'.",
+      "camera_direction": "Static",
+      "emotion": "empowerment",
+      "b_roll_prompt": "text overlay science proof",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:25",
+      "narration": "Try now: two quick inhales, slow exhale. Follow for calm. Link in bio.",
+      "visual_description": "Person doing the exercise, then phone screen showing newsletter link.",
+      "camera_direction": "Close-up",
+      "emotion": "empowerment",
+      "b_roll_prompt": "person breathing exercise phone link",
+      "duration_s": 5
+    }
+  ],
+  "search_terms": [
+    "anxiety chest closeup",
+    "lungs breathing animation",
+    "night panic bedroom",
+    "nose inhale mouth exhale",
+    "text overlay science",
+    "breathing exercise phone"
+  ],
+  "combined_script": "That 'can't breathe' feeling? Proof the reset works. Deep breaths fuel panic. This pattern breaks it. Woke gasping at 3am, sure I'd die. This stopped it. Double nose inhale, long mouth exhale. Reopens lungs, triggers calm. Ten seconds. Stanford proven. SEALs trust it. Cortisol drops. Try now: two quick inhales, slow exhale. Follow for calm. Link in bio.",
+  "metadata": {
+    "topic": "The 10-second anxiety reset using the physiological sigh",
+    "platform": "tiktok",
+    "audience": "people with anxiety who want quick relief",
+    "hook": "That 'can't breathe' feeling? Proof the reset works.",
+    "duration_s": 30,
+    "generated_at": "2026-07-01T11:08:50Z",
+    "director_id": "e5aa4e7e8697"
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "metadata": {
+    "agent_name": "Competitor Intelligence Agent",
+    "topic": "Nervous System Regulation",
+    "run_date": "2026-06-29",
+    "phases_completed": [
+      "competitor-discovery",
+      "swot-analysis",
+      "gap-analysis",
+      "market-positioning-brief"
+    ],
+    "phases_failed": [],
+    "rate_limit_hit": false,
+    "llm_used": "Gemini (gemini-2.5-flash)",
+    "output_files": [
+      "competitor-profiles-2026-06-29.md",
+      "swot-analysis-2026-06-29.md",
+      "gap-analysis-2026-06-29.md",
+      "positioning-brief-2026-06-29.md"
+    ],
+    "observation_count": 0,
+    "key_insights": [
+      "8 major competitors profiled: Irene Lyon, Nicole LePera, Deb Dana, Peter Levine, Calm/Headspace, breathwork apps, Gumroad creators, trauma-informed yoga teachers",
+      "19 market gaps identified across 5 categories (audience, content/format, quality, pricing, positioning)",
+      "Recommended positioning: 'The Daily Somatic Reset' — affordable, daily modular micro-interventions",
+      "Irene Lyon has depth but high price ($3000+); Nicole LePera has massive reach but less somatic depth — our sweet spot is in between"
+    ]
+  },
+  "observations_added_today": [
+    {
+      "raw_quote": "Irene Lyon: Comprehensive online courses (SmartBody Smartmind), $100-$3000+, targets chronic stress/trauma/somatic symptoms",
+      "theme": "competitor_profile",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Deep, science-backed somatic approach; comprehensive online courses",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Nicole LePera (The Holistic Psychologist): Books, app membership ($22/mo), mainstream self-healing audience",
+      "theme": "competitor_profile",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Massive mainstream reach via Instagram (6M+), affordable entry, broad holistic approach",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Deb Dana: Polyvagal Theory books and professional training, $500-$2000+, targets therapists and coaches",
+      "theme": "competitor_profile",
+      "frequency": "MEDIUM",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Bridging Polyvagal Theory science with clinical practice; limited direct-to-consumer digital products",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Peter Levine (Somatic Experiencing): Books and professional training (thousands $), gold standard for trauma therapy",
+      "theme": "competitor_profile",
+      "frequency": "MEDIUM",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Originator of SE; limited direct digital products for self-help",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Calm/Headspace: App subscriptions ~$15/mo, general public stress reduction/sleep/mindfulness",
+      "theme": "competitor_profile",
+      "frequency": "MEDIUM",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Tens of millions of downloads; breathing exercises support regulation indirectly",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Breathwork apps (Othership, Breathwrk): $10-20/mo, guided breathwork for stress/energy/focus",
+      "theme": "competitor_profile",
+      "frequency": "MEDIUM",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Niche but growing segment; appeals to younger wellness-focused demo",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Independent digital product creators (Gumroad/Etsy): Workbooks, journals, PDFs $10-100",
+      "theme": "competitor_profile",
+      "frequency": "MEDIUM",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Affordable DIY tools; highly variable reach from few to thousands of sales",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Trauma-informed yoga/movement teachers: Online classes $20-$500+, gentle embodied healing",
+      "theme": "competitor_profile",
+      "frequency": "MEDIUM",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Varies widely from local teachers to online personalities with thousands of students",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Irene Lyon SWOT: Strengths=deep expertise, comprehensive programs, effective pedagogy; Weaknesses=high price ($thousands), time commitment, no individualized therapy",
+      "theme": "competitor_swot",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "High price barrier and significant time commitment limit accessibility for many potential clients",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Peter Levine/SE SWOT: Strengths=foundational authority, rigorous training, proven efficacy; Weaknesses=limited self-help offerings, high cost, slow digital adaptation",
+      "theme": "competitor_swot",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "SE International has been slow to develop digital self-help tools for broader public consumption",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Nicole LePera SWOT: Strengths=massive social reach, affordable entry, strong community; Weaknesses=potential superficiality, no individualized intervention, reliance on social media algorithms",
+      "theme": "competitor_swot",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Excellent for general wellness but may be insufficient for severe trauma or complex mental health disorders",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 1.1: Absolute Beginners — Need for truly bite-sized, jargon-free micro-interventions (1-5 min) for skeptical newcomers",
+      "theme": "competitor_gap",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 1.2: Youth/Teens & Men — Market predominantly adult-focused, limited offerings for teens or male audiences",
+      "theme": "competitor_gap",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 1.3: High-Stress Professionals — Healthcare, first responders, military need targeted discrete regulation strategies",
+      "theme": "competitor_gap",
+      "frequency": "MEDIUM",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "MEDIUM",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 1.4: Price-Sensitive Quality-Seekers — Gap between free/cheap apps and $thousands courses; need $100-300 one-time or $20-40/mo mid-tier",
+      "theme": "competitor_gap",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 2.1: Real-time Adaptive Micro-Interventions — Lack of tools that sense rising dysregulation and offer immediate targeted practice",
+      "theme": "competitor_gap",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "MEDIUM",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 2.2: Visual & Interactive Experiential Tools — Most content is video/audio; need gamified/AR/VR experiences showing internal processes",
+      "theme": "competitor_gap",
+      "frequency": "MEDIUM",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "MEDIUM",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 2.3: Structured Integration Programs — Content that helps users integrate multiple regulation tools into coherent personal practice",
+      "theme": "competitor_gap",
+      "frequency": "MEDIUM",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "MEDIUM",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 3.1: Scientifically Rigorous yet Ultra-Accessible — Content that maintains scientific rigor without jargon or oversimplification",
+      "theme": "competitor_gap",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 3.2: AI-Powered Personalization & Adaptive Pathways — Lack of truly personalized learning journeys using AI and biofeedback",
+      "theme": "competitor_gap",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "MEDIUM",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 3.3: Transparent Progress Tracking — Users need measurable ways to track progress beyond testimonials",
+      "theme": "competitor_gap",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 4.1: Premium-Lite Comprehensive Programs — $99-299 one-time or $20-40/mo programs with substantial depth",
+      "theme": "competitor_gap",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 4.2: Tiered Product Ladder — Few competitors offer logical progression from free entry to advanced/coached options",
+      "theme": "competitor_gap",
+      "frequency": "MEDIUM",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 4.3: Strategic Bundling — Combining digital NSR programs with physical tools or live coaching",
+      "theme": "competitor_gap",
+      "frequency": "LOW",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "MEDIUM",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 5.1: 'Nervous System as Performance Engine' — Positioning regulation for peak performance, not just healing",
+      "theme": "competitor_gap",
+      "frequency": "MEDIUM",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 5.2: Proactive Prevention & Resilience Building — Products focused on building resilience before crises, not just recovery",
+      "theme": "competitor_gap",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Gap 5.3: Anti-Woo Positioning — Directly addressing skepticism with scientific backing and grounded language",
+      "theme": "competitor_gap",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "From gap analysis",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Recommended Positioning: 'The Daily Somatic Reset: Your Pocket Guide to Resilience and Calm'",
+      "theme": "competitor_positioning",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Positioning addresses affordability, short-form micro-learning, practicality, and differentiates from academic/general self-help",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Top 5 market gaps: 1) Affordable deep somatic daily practices 2) Gamified interactive learning 3) Targeted solutions for specific audiences 4) Short-form micro-learning 5) Community-driven peer-supported regulation",
+      "theme": "competitor_positioning",
+      "frequency": "HIGH",
+      "source": "competitor_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Directly actionable gaps identified for product development",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    }
+  ]
+}

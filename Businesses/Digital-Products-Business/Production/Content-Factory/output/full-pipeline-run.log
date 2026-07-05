@@ -1,0 +1,58 @@
+
+============================================================
+CONTENT FACTORY PIPELINE - RUN e88af321eca0
+============================================================
+Topic:     The 10-second anxiety reset using the physiological sigh
+Platform:  tiktok
+Audience:  people with anxiety who want quick relief
+Duration:  30s
+Generate:  Full video
+============================================================
+
+
+[STEP 1/8] Research — enriching topic context...
+  Research complete: 4 insights
+
+[STEP 2/8] Content Strategy — defining angle and approach...
+  Core angle: Stop trying to 'calm down' mentally - use a mechanical breathing hack that force
+
+[STEP 3/8] Hook Director — generating scroll-stopping hooks...
+  Selected hook: Stop calming down. Two breaths. Panic gone in 10s.
+
+[STEP 4/8] Viral Script Writer — building high-retention script...
+[VIRAL SCRIPT WRITER] Script written to C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\Production\Content-Factory\output\scripts\script-77be4e79b0a4.json
+  Script saved to: C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\Production\Content-Factory\output\scripts\script-77be4e79b0a4.json
+
+[STEP 5/8] Offer Injection — injecting platform-appropriate CTA...
+  Injected CTA: Get science-backed calm in your inbox every week -> blueprintstudios.site/newsle
+
+[STEP 6/8] Scene Director — creating scene-by-scene video plan...
+[SCENE DIRECTOR] Plan written to C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\Production\Content-Factory\output\scenes\scene-plan-f47fd2ceaf46.json
+  Scene plan saved to: C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\Production\Content-Factory\output\scenes\scene-plan-f47fd2ceaf46.json
+  Scenes: 6
+    [0:00] curiosity: Stop calming down. Two breaths. Panic gone in 10 seconds....
+    [0:05] urgency: Deep breaths alone won't stop panic attacks....
+    [0:10] urgency: I froze during a presentation, heart pounding, mind blank....
+    [0:15] relief: Physiological sigh: two short nasal inhales, one long exhale...
+    [0:20] relief: Reopens lung sacs, activates vagus nerve, resets nervous sys...
+    [0:25] empowerment: Get science-backed calm weekly, link in bio....
+
+[STEP 7/8] MoneyPrinter Turbo — generating video...
+  Running MoneyPrinterTurbo...
+  Command: python cli.py --video-subject "The 10-second anxiety reset using the physiologica..." --video-script "Stop calming down. Two breaths. Panic gone in 10s...."
+  [WARNING] MoneyPrinterTurbo timed out after 10 minutes
+
+[STEP 8/8] Content Quality Gate — scoring and verifying...
+[QUALITY GATE] Attempt 1: composite=8.40/10 (PASS)
+
+  Quality Score: 8.40/10
+  Threshold:     8.0/10
+  Verdict:       [PASS] BELOW THRESHOLD
+    hook_strength        [#########.] 9.5/10 (w:0.25)
+    curiosity            [########..] 8.5/10 (w:0.15)
+    retention            [#######...] 7.5/10 (w:0.2)
+    emotional_impact     [########..] 8.5/10 (w:0.15)
+    shareability         [########..] 8.5/10 (w:0.15)
+    purchase_intent      [#######...] 7.0/10 (w:0.1)
+
+Pipeline result saved to: C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\Production\Content-Factory\output\pipeline-result-e88af321eca0.json

@@ -37,6 +37,7 @@
 | Launch-Agent | Product and campaign launch coordination | 🟢 Active | `Agents/Launch-Agent/` |
 | Sales-Agent | Sales pipeline, affiliate management, client acquisition | 🟢 Active | `Agents/Sales-Agent/` |
 | Video-Agent | Video production, scripting, frame analysis | 🟢 Active | `Agents/Video-Agent/` |
+| ViMax-Agent | Multi-agent video generation pipeline (Script2Video) | 🟡 Idle | `Agents/ViMax-Agent/` |
 | Finance-Agent | Cost analysis, revenue tracking, budget planning | 🟢 Active | `Agents/Finance-Agent/` |
 | Analytics-Agent | Performance tracking, dashboards, data intelligence | 🟢 Active | `Agents/Analytics-Agent/` |
 | Education-Agent | Course creation, curriculum design, lesson content | 🟢 Active | `Agents/Education-Agent/` |

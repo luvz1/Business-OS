@@ -19,6 +19,7 @@
 | Launch-Agent | :rocket: | `{{agent_status.launch}}` | Product and campaign launch coordination | `{{agent_workload_summary.launch}}` | `{{agent_health.launch}}` |
 | Sales-Agent | :moneybag: | `{{agent_status.sales}}` | Sales pipeline, affiliate management, acquisition | `{{agent_workload_summary.sales}}` | `{{agent_health.sales}}` |
 | Video-Agent | :clapper: | `{{agent_status.video}}` | Video production, scripting, frame analysis | `{{agent_workload_summary.video}}` | `{{agent_health.video}}` |
+| ViMax-Agent | :film_strip: | `{{agent_status.vimax}}` | Multi-agent video generation (Script2Video pipeline) | `{{agent_workload_summary.vimax}}` | `{{agent_health.vimax}}` |
 | Finance-Agent | :bar_chart: | `{{agent_status.finance}}` | Cost analysis, revenue tracking, budget planning | `{{agent_workload_summary.finance}}` | `{{agent_health.finance}}` |
 | Analytics-Agent | :chart_with_upwards_trend: | `{{agent_status.analytics}}` | Performance tracking, dashboards, data intelligence | `{{agent_workload_summary.analytics}}` | `{{agent_health.analytics}}` |
 | Education-Agent | :graduate: | `{{agent_status.education}}` | Course creation, curriculum design, lessons | `{{agent_workload_summary.education}}` | `{{agent_health.education}}` |

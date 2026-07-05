@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-50",
+  "decision_id": "ddc-050-reddit-cb6ba7d1",
+  "platform": "reddit",
+  "topic": "Breathing Techniques",
+  "format": "reddit_post",
+  "content_type": "discovery",
+  "cta": "Drop a \ud83e\uddd8 if this resonates with you",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "educational, inspirational",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Introduce people managing anxiety to Breathing Techniques through a fresh, curiosity-driven lens that makes them want to learn more.",
+  "key_points": [
+    "The surprising truth about Breathing Techniques most people don't know",
+    "Why Breathing Techniques matters for anxiety right now",
+    "The core insight that changes how you see Breathing Techniques",
+    "A practical first step for exploring Breathing Techniques",
+    "How Breathing Techniques connects to bigger anxiety relief trends"
+  ],
+  "hook_direction": "curiosity",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 40000,
+    "media_type": "text"
+  }
+}

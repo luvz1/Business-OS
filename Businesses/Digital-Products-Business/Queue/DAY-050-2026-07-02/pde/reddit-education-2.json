@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-50",
+  "decision_id": "ddc-050-reddit-cca173ce",
+  "platform": "reddit",
+  "topic": "Breathing Techniques",
+  "format": "reddit_post",
+  "content_type": "education",
+  "cta": "Want more techniques? 10K+ readers use The Calm Mind Blueprint \u2014 get it here \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=reddit&utm_medium=social&utm_campaign=day-50&utm_content=education-2",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Teach people managing anxiety how Breathing Techniques works as a practical skill they can apply immediately for relief.",
+  "key_points": [
+    "What Breathing Techniques actually does to your nervous system",
+    "Step-by-step: How to practice Breathing Techniques",
+    "Real example: Breathing Techniques in action for anxiety relief",
+    "Common mistakes people make with Breathing Techniques",
+    "Key takeaway: making Breathing Techniques a daily habit"
+  ],
+  "hook_direction": "education",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 40000,
+    "media_type": "text"
+  }
+}

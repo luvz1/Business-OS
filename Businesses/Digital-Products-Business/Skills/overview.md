@@ -11,7 +11,7 @@
 | Skill | Domain | Status | Available Via |
 |-------|--------|--------|---------------|
 | Content Generation | Content | 🟡 Partial | Direct MCP tools |
-| Video Creation | Marketing | 🟡 Partial | Remotion MCP |
+| Video Creation | Marketing | ✅ Ready | MPT Content Factory / Kie.ai MCP |
 | Image Creation | Marketing | ✅ Ready | kie.ai MCP (Seedream/Flux) |
 | Music/Audio | Marketing | ✅ Ready | Suno MCP (kie.ai) |
 | Publishing (WoopSocial) | Marketing | ✅ Ready | WoopSocial MCP |

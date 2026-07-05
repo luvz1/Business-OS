@@ -1,0 +1,75 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "narration": "Anxiety isn’t mindset — it’s a gas problem.",
+      "visual_description": "Close-up of a puzzled face with subtle gas molecule graphics overlay",
+      "camera_direction": "Close-up",
+      "emotion": "curiosity",
+      "b_roll_prompt": "anxiety gas problem illustration",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:05",
+      "narration": "Deep breaths can’t clear excess CO2.",
+      "visual_description": "Wide shot of a person inhaling deeply, faint CO2 icons drifting away",
+      "camera_direction": "Wide shot",
+      "emotion": "urgency",
+      "b_roll_prompt": "deep breathing lungs illustration",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:10",
+      "narration": "At 3 a.m. my heart raced, thoughts looped.",
+      "visual_description": "Pan across a dim bedroom, clock reads 3:00 AM, person tossing in bed",
+      "camera_direction": "Pan",
+      "emotion": "tension",
+      "b_roll_prompt": "3am bedroom clock anxiety",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:15",
+      "narration": "Stress rewires brain, worsening anxiety.",
+      "visual_description": "Static brain graphic with glowing stress lines rewiring neural pathways",
+      "camera_direction": "Static",
+      "emotion": "anxiety",
+      "b_roll_prompt": "brain stress neural rewire",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:20",
+      "narration": "Physiological sigh: two quick inhales, long exhale.",
+      "visual_description": "Slow zoom on nose and mouth demonstrating two rapid nasal inhales then a slow exhale",
+      "camera_direction": "Slow zoom",
+      "emotion": "relief",
+      "b_roll_prompt": "physiological sigh breathing technique",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:25",
+      "narration": "Try it now, follow for calm, link in bio.",
+      "visual_description": "Close-up of phone screen showing newsletter sign‑up with “link in bio” caption",
+      "camera_direction": "Close-up",
+      "emotion": "empowerment",
+      "b_roll_prompt": "newsletter sign up calm",
+      "duration_s": 5
+    }
+  ],
+  "search_terms": "anxiety, breathing, brain, sigh, newsletter",
+  "combined_script": "Anxiety isn’t mindset — it’s a gas problem. Deep breaths can’t clear excess CO2. At 3 a.m. my heart raced, thoughts looped. Stress rewires brain, worsening anxiety. Physiological sigh: two quick inhales, long exhale. Try it now, follow for calm, link in bio.",
+  "metadata": {
+    "topic": "The 10-second anxiety reset using the physiological sigh",
+    "platform": "tiktok",
+    "audience": "people with anxiety who want quick relief",
+    "hook": "Anxiety isn't mindset — it's a gas problem",
+    "duration_s": 30,
+    "generated_at": "2026-07-01T09:04:05Z",
+    "director_id": "23d0acff57cc"
+  }
+}

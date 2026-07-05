@@ -3,19 +3,25 @@
     "github": {
       "type": "stdio",
       "command": "npx",
-      "args": ["@modelcontextprotocol/server-github"],
+      "args": [
+        "@modelcontextprotocol/server-github"
+      ],
       "env": {}
     },
     "playwright": {
       "type": "stdio",
       "command": "npx",
-      "args": ["@playwright/mcp"],
+      "args": [
+        "@playwright/mcp"
+      ],
       "env": {}
     },
     "firecrawl": {
       "type": "stdio",
       "command": "npx",
-      "args": ["firecrawl-mcp"],
+      "args": [
+        "firecrawl-mcp"
+      ],
       "env": {
         "FIRECRAWL_API_KEY": "fc-a2191323afe04ef1b45e394030162fe7"
       }
@@ -23,28 +29,30 @@
     "chrome-devtools": {
       "type": "stdio",
       "command": "npx",
-      "args": ["chrome-devtools-mcp"],
+      "args": [
+        "chrome-devtools-mcp"
+      ],
       "env": {}
     },
     "notebooklm": {
       "type": "stdio",
       "command": "npx",
-      "args": ["notebooklm-mcp"],
+      "args": [
+        "notebooklm-mcp"
+      ],
       "env": {}
     },
     "muapi": {
       "type": "stdio",
       "command": "npx",
-      "args": ["muapi-cli", "mcp", "serve"],
+      "args": [
+        "muapi-cli",
+        "mcp",
+        "serve"
+      ],
       "env": {
         "MUAPI_API_KEY": "0c2fc3a7154c7b6a14eb538944ee4c543198d89bca1669964966a3b1f6338fa8"
       }
-    },
-    "claude-peers": {
-      "type": "stdio",
-      "command": "npx",
-      "args": ["claude-peers", "mcp"],
-      "env": {}
     },
     "woopsocial": {
       "type": "http",
@@ -56,7 +64,9 @@
     "gsc": {
       "type": "stdio",
       "command": "npx",
-      "args": ["suganthan-gsc-mcp"],
+      "args": [
+        "suganthan-gsc-mcp"
+      ],
       "env": {
         "GSC_SITE_URL": "SET_YOUR_GSC_SITE_URL_HERE",
         "GSC_AUTH_MODE": "oauth",
@@ -66,8 +76,12 @@
     "buffer": {
       "type": "stdio",
       "command": "npx",
-      "args": ["@damusix/buffer-mcp"],
-      "env": {}
+      "args": [
+        "@damusix/buffer-mcp"
+      ],
+      "env": {
+        "BUFFER_ACCESS_TOKEN": "${BUFFER_ACCESS_TOKEN}"
+      }
     }
   }
 }

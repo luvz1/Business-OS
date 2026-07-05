@@ -1,0 +1,377 @@
+{
+  "phase": "PHASE_1_5",
+  "report_type": "OWNERSHIP_VALIDATION",
+  "generated": "2026-07-04",
+  "scope": "Businesses/Digital-Products-Business",
+  "methodology": "Filesystem survey, git history analysis, architecture document cross-reference (Phase-1-Restructure deliverables 01-20)",
+  "architecture_base": "15-department model from Phase 1 Restructure",
+
+  "departments": {
+    "CEO": {
+      "has_directory": false,
+      "must_create": true,
+      "agents": {
+        "CEO-Agent": { "status": "PARTIAL", "has_dir": true, "location": "Agents/CEO-Agent/", "has_memory_md": true, "has_code": false, "needs": "Approval workflow implementation" }
+      }
+    },
+    "Research": {
+      "has_directory": true,
+      "location": "Research/",
+      "notes": "Also has Intelligence/ at business root — needs consolidation",
+      "agents": {
+        "Research-Agent": { "status": "PARTIAL", "has_dir": true, "location": "Agents/Research-Agent/", "has_memory_md": true, "has_code": false },
+        "Comment-Mining-Agent": { "status": "COMPLETE", "location": "Research/comment-mining-agent/", "has_code": true },
+        "Competitor-Intelligence-Agent": { "status": "COMPLETE", "location": "Research/competitor-intelligence-agent/", "has_code": true },
+        "Deep-Research-Agent": { "status": "COMPLETE", "location": "Research/deep-research-agent/", "has_code": true },
+        "Social-Intelligence-Agent": { "status": "COMPLETE", "location": "Research/social-intelligence-agent/", "has_code": true },
+        "Voice-of-Customer-Agent": { "status": "COMPLETE", "location": "Research/voice-of-customer-agent/", "has_code": true }
+      }
+    },
+    "Strategy": {
+      "has_directory": false,
+      "must_create": true,
+      "notes": "Business-Strategy/ exists at root-level but not in the 15-dept structure under the business",
+      "agents": {
+        "Strategy-Agent": { "status": "PARTIAL", "has_dir": true, "location": "../../../Agents/Strategy-Agent/", "has_memory_md": true, "has_code": false },
+        "Content-Strategy-Agent": { "status": "PARTIAL", "location": "../../../Agents/Content-Strategy-Agent/", "has_memory_md": true, "has_code": false }
+      }
+    },
+    "Product": {
+      "has_directory": true,
+      "location": "Products/",
+      "agents": {
+        "Product-Agent": { "status": "PARTIAL", "has_dir": true, "location": "Agents/Product-Agent/", "has_memory_md": true, "has_code": false, "notes": "Located at root Business-OS Agents/ dir" },
+        "Product-Builder-Agent": { "status": "PARTIAL", "has_dir": true, "location": "Agents/Product-Builder-Agent/", "has_memory_md": true, "has_code": false, "notes": "Located at root Business-OS Agents/ dir" }
+      }
+    },
+    "Design": {
+      "has_directory": false,
+      "must_create": true,
+      "agents": {
+        "Design-Agent": { "status": "MISSING", "notes": "No Design agent exists anywhere in the codebase" }
+      }
+    },
+    "Marketing": {
+      "has_directory": true,
+      "location": "Marketing/",
+      "notes": "12 platform subdirectories with heavy empty scaffolding (Analytics, Audience, Content, Hooks, Media, Memory, Publisher, Research, Scripts, SOPs per platform). Also has Marketing-Agent at Agents/Marketing-Agent/",
+      "empty_scaffolds": 120,
+      "agents": {
+        "Marketing-Agent": { "status": "PARTIAL", "has_dir": true, "location": "Agents/Marketing-Agent/", "has_memory_md": true, "has_code": false },
+        "Content-Agent": { "status": "COMPLETE", "has_dir": true, "location": "Agents/Content-Agent/", "has_code": true, "notes": "Has generator.py module with Gemini 2.5 Flash integration" }
+      }
+    },
+    "Creative": {
+      "has_directory": true,
+      "location": "Creative/",
+      "files": 16,
+      "notes": "Well-featured. 16 .py files, active codebase. Has phantom pipeline.py/bridge.py references in docs",
+      "agents": {
+        "Content-Writing-Agent": { "status": "PARTIAL", "location": "../../../Agents/Content-Writing-Agent/", "has_memory_md": true, "has_code": false },
+        "Revenue-Agent": { "status": "PARTIAL", "location": "../../../Agents/Revenue-Agent/", "has_memory_md": true, "has_code": false }
+      }
+    },
+    "Production": {
+      "has_directory": true,
+      "location": "Production/",
+      "notes": "3 sub-systems: Content-Factory (canonical pipeline, 13 files), MoneyPrinterTurbo (external), ViMax (external). 2 legacy codebases also exist: content_package/ (21 files) and content_pipeline/ (8 files)",
+      "legacy_codebases": ["content_package/", "content_pipeline/", "content_pool/"],
+      "agents": {
+        "Content-Agent": { "status": "COMPLETE", "has_code": true, "notes": "Shared with Marketing. Has generator.py, Gemini integration" }
+      }
+    },
+    "Publishing": {
+      "has_directory": true,
+      "location": "Publishing/",
+      "has_playwright": true,
+      "has_woopsocial": true,
+      "agents": {
+        "Multi-Platform-Publishing-Agent": { "status": "PARTIAL", "location": "../../../Agents/Multi-Platform-Publishing-Agent/", "has_memory_md": true, "has_code": false }
+      }
+    },
+    "Sales": {
+      "has_directory": true,
+      "location": "Sales/",
+      "notes": "Revenue/ and Offer/ exist as separate business-root directories. Should be merged into Sales/. Gumroad product page live ($19) but no API integration. $0 revenue.",
+      "agents": {
+        "Sales-Agent": { "status": "PARTIAL", "has_dir": true, "location": "Agents/Sales-Agent/", "has_memory_md": true, "has_code": false },
+        "Revenue-Agent": { "status": "PARTIAL", "location": "../../../Agents/Revenue-Agent/", "has_memory_md": true, "has_code": false }
+      }
+    },
+    "Customer": {
+      "has_directory": false,
+      "must_create": true,
+      "notes": "Support/ exists instead. Should be renamed/merged to Customer/",
+      "agents": {
+        "Support-Agent": { "status": "EMPTY", "has_dir": true, "location": "Agents/Support-Agent/", "has_memory_md": false, "has_code": false }
+      }
+    },
+    "Analytics": {
+      "has_directory": true,
+      "location": "Analytics/",
+      "notes": "Has GSC, Gumroad, social, revenue, feedback, reports subdirectories. GSC is broken (401 auth error).",
+      "agents": {
+        "Analytics-Agent": { "status": "EMPTY", "has_dir": true, "location": "Agents/Analytics-Agent/", "has_memory_md": false, "has_code": false }
+      }
+    },
+    "Reporting": {
+      "has_directory": true,
+      "location": "Reports/",
+      "notes": "Has 7 report subdirectories, including live-posting-screenshots. Well-populated.",
+      "agents": {
+        "Daily-Report-Agent": { "status": "PARTIAL", "location": "../../../Agents/Daily-Report-Agent/", "has_memory_md": true, "has_code": false },
+        "Finance-Agent": { "status": "PARTIAL", "location": "../../../Agents/Finance-Agent/", "has_memory_md": true, "has_code": false }
+      }
+    },
+    "Operations": {
+      "has_directory": true,
+      "location": "Operations/",
+      "notes": "Has Backups, Integrations, Monitoring, Security subdirs. Also Operations-Agent at Agents/Operations-Agent/.",
+      "agents": {
+        "Operations-Agent": { "status": "PARTIAL", "has_dir": true, "location": "Agents/Operations-Agent/", "has_memory_md": true, "has_code": false }
+      }
+    },
+    "Maintenance": {
+      "has_directory": false,
+      "must_create": true,
+      "agents": {
+        "Maintenance-Agent": { "status": "MISSING", "notes": "No Maintenance agent exists anywhere" }
+      }
+    }
+  },
+
+  "pipelines": {
+    "Content-Factory-2.0": {
+      "status": "ACTIVE",
+      "owner": "Production",
+      "location": "Production/Content-Factory/pipeline.py",
+      "quality_score_verified": 8.60,
+      "steps": 12,
+      "files": [
+        "Production/Content-Factory/pipeline.py",
+        "Production/Content-Factory/scene_director.py",
+        "Production/Content-Factory/viral_script_writer.py",
+        "Production/Content-Factory/renderer_router.py",
+        "Production/Content-Factory/magichour_renderer.py",
+        "Production/Content-Factory/quality_gate.py",
+        "Production/Content-Factory/platform_optimizer.py",
+        "Production/Content-Factory/publishing_bridge.py",
+        "Production/Content-Factory/offer_injection.py",
+        "Production/Content-Factory/analytics_consumer.py",
+        "Production/Content-Factory/cleanup_agent.py",
+        "Production/Content-Factory/config.py"
+      ],
+      "needs": "None — active and verified"
+    },
+    "content_package": {
+      "status": "STALE_LEGACY",
+      "owner": "Production (legacy)",
+      "location": "content_package/",
+      "files": 21,
+      "action": "Archive into Production/Content-Factory/archived/ then deduplicate schemas and generators"
+    },
+    "content_pipeline": {
+      "status": "STALE_LEGACY",
+      "owner": "Production (legacy)",
+      "location": "content_pipeline/",
+      "files": 8,
+      "action": "Archive into Production/Content-Factory/archived/"
+    },
+    "Creative-phantom": {
+      "status": "PHANTOM",
+      "owner": "Creative",
+      "notes": "Documentation references pipeline.py and bridge.py that don't exist. Creative has 16 actual .py files but no pipeline orchestrator.",
+      "action": "Fix phantom doc references in Creative/README.md and Creative/ARCHITECTURE.md"
+    }
+  },
+
+  "queues": {
+    "naming_conventions_found": 3,
+    "total_queue_dirs": 57,
+    "conventions": {
+      "day-NNN-YYYY-MM-DD": {
+        "examples": ["day-001-2026-06-12", "day-002-2026-06-13"],
+        "count": 6,
+        "has_subdirs": true,
+        "subdirs": "assets, bluesky, instagram, medium, pinterest, quora, reddit, tiktok (plus some with pde, research)"
+      },
+      "DAY-NNN-YYYY-MM-DD": {
+        "examples": ["DAY-001-2026-06-27", "DAY-007-2026-06-19"],
+        "count": 31,
+        "has_subdirs": true,
+        "subdirs": "bluesky, instagram, medium, pde, pinterest, quora, reddit, research, tiktok"
+      },
+      "day-YYYY-MM-DD": {
+        "examples": ["day-2026-06-20", "day-2026-07-04"],
+        "count": 15,
+        "has_subdirs": false,
+        "notes": "Unnumbered queue dirs"
+      },
+      "DAY-CONTENT-YYYY-MM-DD": {
+        "examples": ["DAY-CONTENT-2026-06-24"],
+        "count": 1,
+        "has_subdirs": true,
+        "subdirs": "email, instagram_carousel, instagram_reel, pinterest, tiktok, youtube_longform, youtube_short"
+      }
+    },
+    "needs_standardization": true,
+    "department_queues_missing": "8 departments missing queue subdirs (CEO, Strategy, Design, Customer, Production, Sales, Analytics, Maintenance)"
+  },
+
+  "reports": {
+    "existing_reports": [
+      "Analytics/ (GSC, Gumroad, social, revenue, feedback, reports)",
+      "Reports/ (Analytics, Content, Finance, Marketing, Platform, Sales)",
+      "Archive/old-reports/"
+    ],
+    "structured_json_reports_needed": [
+      "research_package.json",
+      "strategy_decision.json",
+      "approved_strategy.json",
+      "campaign_brief.json",
+      "creative_assets.json",
+      "production_output.json",
+      "publish_result.json",
+      "sales_report.json",
+      "feedback.json",
+      "analytics_report.json",
+      "executive_report.json",
+      "execution_log.json",
+      "queue_status.json",
+      "maintenance_report.json"
+    ],
+    "currently_zero_structured_json_outputs": true
+  },
+
+  "relocation_plan": {
+    "scope_note": "Phase 1 documents described moves at root Business-OS level. Current state shows some already done, some pending. Phase 1.5 operates on Businesses/Digital-Products-Business/ plus moves from root OS into business.",
+    "moves_from_root_into_business": [
+      { "from": "Offer/", "to": "Sales/Offer/", "rollback": "git mv Sales/Offer/ Offer/" },
+      { "from": "Content/", "to": "Marketing/Content/", "rollback": "git mv Marketing/Content/ Content/" },
+      { "from": "Scripts/*.py", "to": "Operations/Scripts/", "rollback": "git mv Operations/Scripts/*.py Scripts/" },
+      { "from": "screenshots/", "to": "Archive/screenshots/", "rollback": "git mv Archive/screenshots/ screenshots/" },
+      { "from": "deploy/", "to": "Operations/Deploy/", "rollback": "git mv Operations/Deploy/ deploy/" }
+    ],
+    "moves_inside_business": [
+      { "from": "content_package/", "to": "Production/Content-Factory/archived/content_package/", "action": "archive_legacy" },
+      { "from": "content_pipeline/", "to": "Production/Content-Factory/archived/content_pipeline/", "action": "archive_legacy" },
+      { "from": "content_pool/", "to": "Production/Content-Factory/archived/content_pool/", "action": "archive_legacy" },
+      { "from": "Revenue/", "to": "Sales/Revenue/", "rollback": "git mv Sales/Revenue/ Revenue/" },
+      { "from": "Intelligence/", "to": "Research/Intelligence/", "rollback": "git mv Research/Intelligence/ Intelligence/" },
+      { "from": "Support/", "to": "Customer/", "action": "rename" },
+      { "from": "Businesses/ (nested duplicate)", "to": "(delete after verification)", "action": "remove_duplicate" },
+      { "from": "root scripts (activate_sequences.py, automation-content-publisher.py, automation-playwright.py, daily_automation.py, daily_content.py, daily-report.py, make_quote_image.py)", "to": "Operations/Scripts/", "action": "move" }
+    ],
+    "departments_to_create": [
+      { "name": "Strategy", "location": "Strategy/" },
+      { "name": "Design", "location": "Design/" },
+      { "name": "Customer", "location": "Customer/", "merge_from": "Support/" },
+      { "name": "Maintenance", "location": "Maintenance/" }
+    ]
+  },
+
+  "security_issues": [
+    {
+      "id": "R01",
+      "severity": "CRITICAL",
+      "finding": "Hardcoded Resend API key in capture-email.js",
+      "key": "re_CiLNADJu_4UJNS8UG2hBnLxJrWVFcLCxP",
+      "location": "deploy/netlify/functions/capture-email.js (at root Business-OS level)",
+      "risk": "Anyone with repo access can use key to send emails"
+    },
+    {
+      "id": "R07",
+      "severity": "MEDIUM",
+      "finding": "Fabricated social proof on landing page",
+      "location": "Netlify site blueprintstudios.site",
+      "claim": "\"1,200+ guides downloaded this month\"",
+      "reality": "Zero actual downloads"
+    }
+  ],
+
+  "storage_analysis": {
+    "total_size_mb": null,
+    "screenshots_at_root_os": 10,
+    "screenshots_in_business": 0,
+    "nested_duplicate": {
+      "path": "Businesses/Digital-Products-Business/Businesses/",
+      "contents": "Businesses/Digital-Products-Business/Businesses/Digital-Products-Business/Analytics/ and /Marketing/",
+      "size": "Small — partial duplicate of business structure",
+      "action": "DELETE"
+    },
+    "browser_session_data": {
+      "path": "sessions/",
+      "profiles": ["medium_profile", "quora_profile"],
+      "size": "Potentially large (browser profiles with cached data)"
+    },
+    "temp_renders": [
+      "Marketing/Production/output/tiktok_video_render.mp4"
+    ]
+  },
+
+  "api_health": {
+    "WoopSocial": { "status": "CONFIGURED", "mcp": true, "notes": "MCP available for publishing" },
+    "Playwright": { "status": "CONFIGURED", "mcp": true, "notes": "MCP available for browser automation" },
+    "Firecrawl": { "status": "CONFIGURED", "mcp": true, "notes": "MCP available for web data" },
+    "Google-Search-Console": { "status": "BROKEN", "issue": "401 authentication error", "mcp": true, "needs": "OAuth re-authentication" },
+    "Gumroad": { "status": "MISSING", "issue": "No API integration exists", "needs": "Full integration from scratch" },
+    "Resend": { "status": "HARDCODED", "issue": "API key hardcoded in deploy/, not using env var", "needs": "Move to environment variable, rotate key" },
+    "NotebookLM": { "status": "CONFIGURED", "mcp": true },
+    "Chrome-DevTools": { "status": "CONFIGURED", "mcp": true },
+    "GitHub": { "status": "CONFIGURED", "mcp": true }
+  },
+
+  "agent_codebase_status": {
+    "agents_with_code": 6,
+    "agents_partial_memory_only": 12,
+    "agents_empty_scaffold": 4,
+    "agents_missing": 2,
+    "agents_deleted": 1,
+    "total_agents_business": "8 agent dirs inside business, remaining 19 agents at root OS Agents/ level or deleted"
+  },
+
+  "immediate_action_items": [
+    { "priority": "P0", "action": "DELETE nested duplicate: Businesses/Digital-Products-Business/Businesses/", "department": "Maintenance" },
+    { "priority": "P0", "action": "DELETE 10 screenshots from root Business-OS level", "department": "Maintenance" },
+    { "priority": "P0", "action": "Fix phantom doc references in Creative/", "department": "Creative" },
+    { "priority": "P1", "action": "Move Offer/ → Sales/Offer/", "department": "Sales" },
+    { "priority": "P1", "action": "Move Content/ → Marketing/Content/", "department": "Marketing" },
+    { "priority": "P1", "action": "Move root scripts → Operations/Scripts/", "department": "Operations" },
+    { "priority": "P1", "action": "Move deploy/ → Operations/Deploy/", "department": "Operations" },
+    { "priority": "P1", "action": "Archive content_package/ → Production/archived", "department": "Production" },
+    { "priority": "P1", "action": "Archive content_pipeline/ → Production/archived", "department": "Production" },
+    { "priority": "P1", "action": "Archive content_pool/ → Production/archived", "department": "Production" },
+    { "priority": "P2", "action": "Create Strategy/ directory", "department": "Strategy" },
+    { "priority": "P2", "action": "Create Design/ directory and move brand_style.json", "department": "Design" },
+    { "priority": "P2", "action": "Create Customer/ directory (merge from Support/)", "department": "Customer" },
+    { "priority": "P3", "action": "Move root .py scripts into Operations/Scripts/", "department": "Operations" },
+    { "priority": "P3", "action": "Fix hardcoded Resend API key", "department": "Operations" },
+    { "priority": "P3", "action": "Remove fabricated social proof from landing page", "department": "Marketing" },
+    { "priority": "P4", "action": "Standardize all queue naming to day-NNN-YYYY-MM-DD", "department": "Operations" },
+    { "priority": "P4", "action": "Implement 14 structured JSON report schemas", "department": "All" }
+  ],
+
+  "validation_summary": {
+    "total_departments_documented": 15,
+    "directories_existing": 11,
+    "directories_missing": 4,
+    "total_agents_mapped": 27,
+    "agents_with_code": 6,
+    "agents_partial": 12,
+    "agents_empty": 4,
+    "agents_missing": 2,
+    "pipelines_active": 1,
+    "pipelines_stale_legacy": 2,
+    "pipelines_phantom": 1,
+    "queue_count": 57,
+    "naming_conventions": 3,
+    "structured_json_reports": 0,
+    "missing_department_dirs": ["Strategy", "Design", "Customer", "Maintenance"],
+    "security_critical_issues": 1,
+    "security_medium_issues": 1,
+    "api_integrations_working": 6,
+    "api_integrations_broken": 1,
+    "api_integrations_missing": 1,
+    "api_integrations_hardcoded": 1
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "narration": "Stop calming down. Purge CO2 in 10 seconds.",
+      "visual_description": "A stressed office worker stares at a screen, then a bold text overlay reads \"10‑sec reset\".",
+      "camera_direction": "Close-up",
+      "emotion": "curiosity",
+      "b_roll_prompt": "stressed office worker close up",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:05",
+      "narration": "Deep breaths trap CO2, spike panic.",
+      "visual_description": "Animated lungs fill with dark CO2 clouds, pulsing red to show rising panic.",
+      "camera_direction": "Wide shot",
+      "emotion": "urgency",
+      "b_roll_prompt": "lungs animation CO2 buildup",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:10",
+      "narration": "Panic attacks at work, couldn't breathe.",
+      "visual_description": "Employee clutches chest at desk, coworkers blurred in background, sense of confinement.",
+      "camera_direction": "Slow zoom",
+      "emotion": "urgency",
+      "b_roll_prompt": "office panic attack chest clutch",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:15",
+      "narration": "Physiological sigh: double nose inhale, long mouth exhale.",
+      "visual_description": "Split‑screen demonstration: two quick nasal inhales followed by a slow oral exhale, arrows guide the flow.",
+      "camera_direction": "Static",
+      "emotion": "relief",
+      "b_roll_prompt": "breathing exercise double inhale exhale",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:20",
+      "narration": "Reopens alveoli, signals vagus nerve, resets fast.",
+      "visual_description": "Microscopic view of alveoli opening, then a glowing vagus nerve pathway lighting up.",
+      "camera_direction": "Pan",
+      "emotion": "relief",
+      "b_roll_prompt": "alveoli opening vagus nerve animation",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:25",
+      "narration": "Stanford neuroscience, Navy SEALs use it. Try now. Follow for more.",
+      "visual_description": "Phone screen shows newsletter sign‑up page with link in bio, text \"Get science‑backed calm\".",
+      "camera_direction": "Low angle",
+      "emotion": "empowerment",
+      "b_roll_prompt": "newsletter sign up phone screen",
+      "duration_s": 5
+    }
+  ],
+  "search_terms": "stressed office worker, lungs animation, panic attack, breathing exercise, alveoli diagram, newsletter signup",
+  "combined_script": "Stop calming down. Purge CO2 in 10 seconds. Deep breaths trap CO2, spike panic. Panic attacks at work, couldn't breathe. Physiological sigh: double nose inhale, long mouth exhale. Reopens alveoli, signals vagus nerve, resets fast. Stanford neuroscience, Navy SEALs use it. Try now. Follow for more.",
+  "metadata": {
+    "topic": "The 10-second anxiety reset using the physiological sigh",
+    "platform": "tiktok",
+    "audience": "people with anxiety who want quick relief",
+    "hook": "Stop calming down. Purge CO2 in 10 seconds.",
+    "duration_s": 30,
+    "generated_at": "2026-07-01T09:27:24Z",
+    "director_id": "6fd2ac3bfa6d"
+  }
+}

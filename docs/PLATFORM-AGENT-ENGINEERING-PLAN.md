@@ -118,7 +118,7 @@ Every platform division runs the same 6-stage pipeline:
 |-------|---------------|
 | **Input** | content.md (shot list, thumbnail prompt, visual specs) |
 | **Execution trigger** | After Create Agent completes |
-| **Tools** | KIE-AI (images for Instagram/Pinterest/TikTok), Remotion (video), Playwright (screenshots) |
+| **Tools** | KIE-AI (images/video for Instagram/Pinterest/TikTok), Playwright (screenshots) |
 | **Output** | Media files + WoopSocial media library upload |
 | **Storage** | `Assets/Generated/<platform>/<DAY>/` + mediaId in WoopSocial |
 | **Next consumer** | Publish Agent |
@@ -155,7 +155,7 @@ Every platform division runs the same 6-stage pipeline:
 Research(Trending audio, hashtags, challenges)
   → Strategy(Which angle? Music? Format: talking head vs demo vs stitch)
   → Create(9 posts: 3 education, 3 discovery, 3 trust — hook/body/CTA per metadata)
-  → Media(Video generation via KIE-AI Kling/Veo3 OR Remotion template)
+  → Media(Video generation via KIE-AI Kling/Veo3 or MPT Content Factory)
   → Publish(WoopSocial TIKTOK, VIDEO postType, DIRECT_POST mode, autoAddMusic=true)
   → Analyse(Delivery status, engagement)
 ```
@@ -259,7 +259,7 @@ Research(Trending topics, publication opportunities, SEO keywords)
 Research(Trending topics, keyword competition, thumbnail analysis)
   → Strategy(Content format: Short vs Long-form, series planning)
   → Create(Script with timestamps, hook, body segments, CTA)
-  → Media(Shorts via KIE-AI Kling/Veo3; Long-form via Remotion or screen recording)
+  → Media(Shorts via KIE-AI Kling/Veo3 or MPT Content Factory; Long-form via screen recording or MPT)
   → Publish(NEW: WoopSocial YOUTUBE integration OR Playwright)
   → Analyse(Views, watch time, CTR, subscriber growth)
 ```
@@ -555,7 +555,7 @@ music_vibe: calming background, low volume
 | TikTok Media | **KIE-AI:** kling_video, veo3_generate_video, wan_video, hailo_video | ✅ **Full coverage** | 1 Media-Agent/agent.py |
 | Instagram Media | **KIE-AI:** flux_kontext_image, nano_banana_image, flux2_image | ✅ **Full coverage** | Same agent |
 | Pinterest Media | **KIE-AI:** z_image, flux_kontext_image, qwen_image | ✅ **Full coverage** | Same agent |
-| YouTube Media | **KIE-AI:** kling_video, veo3, Remotion | ✅ **Full coverage** | Same agent |
+| YouTube Media | **KIE-AI:** kling_video, veo3, MPT Content Factory | ✅ **Full coverage** | Same agent |
 | X/Twitter Media | **KIE-AI:** flux_kontext_image, z_image | ✅ **Full coverage** | Same agent |
 
 **Pattern:** Single `Media-Agent/agent.py` with KIE-AI MCP integration. Determines which generation tool to use based on platform + format:
@@ -717,7 +717,7 @@ P4 (Week 6):   Media & Intelligence — Media Agents + Research Agents
 | Each reads manifest, runs research for the platform's topics, writes `research/<platform>-trends.json`. | | | |
 | **4.7 Feedback loop integration** | Research Agent reads Analyse Agent output | 2h | 3.2, 4.6 |
 | Research Agent incorporates `Analytics/performance/*.json` recommendations into trend analysis. | | | |
-| **4.8 YouTube Shorts generation** | Media Agent → Remotion OR `veo3_generate_video` | 3h | 4.1 |
+| **4.8 YouTube Shorts generation** | Media Agent → MPT Content Factory OR `veo3_generate_video` | 3h | 4.1 |
 | Short-form YouTube content from script agent output. | | | |
 
 **Sprint 4 Deliverable:** Full auto-pilot mode — research feeds strategy, strategy feeds creation, creation feeds media, media feeds publishing, publishing feeds analytics, analytics feeds research.

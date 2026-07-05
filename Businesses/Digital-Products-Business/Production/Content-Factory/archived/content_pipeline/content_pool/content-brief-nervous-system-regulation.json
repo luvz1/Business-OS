@@ -1,0 +1,92 @@
+{
+  "topic": "Nervous System Regulation",
+  "core_message": "Regulate your nervous system to break the cycle of nighttime anxiety and rumination.",
+  "target_audience": "People struggling with nighttime anxiety and rumination, seeking evidence-based and actionable solutions.",
+  "target_emotion": "Empowerment and hope",
+  "core_angle": "Science-backed nervous system regulation techniques for anxiety relief",
+  "hook_direction": "curiosity",
+  "cta_strategy": "middle_of_funnel",
+  "platform_plans": [
+    {
+      "platform": "tiktok",
+      "content_type": "video",
+      "hook_direction": "curiosity",
+      "tone": "direct and urgent",
+      "cta_strategy": "middle_of_funnel",
+      "angle": "60-second nervous system regulation technique for nighttime anxiety",
+      "key_points": [
+        "Nervous system regulation is scientifically valid for anxiety relief",
+        "Try the 10-second breathing pattern for immediate relaxation",
+        "Practice daily for long-term results"
+      ],
+      "character_limit": null,
+      "media_type": "video"
+    },
+    {
+      "platform": "pinterest",
+      "content_type": "pin",
+      "hook_direction": "problem",
+      "tone": "aspirational and problem-solution",
+      "cta_strategy": "top_of_funnel",
+      "angle": "Nervous system regulation for nighttime anxiety relief",
+      "key_points": [
+        "My brain won't shut up at night? Try nervous system regulation",
+        "Rewire your brain for relaxation and calm",
+        "Get started with science-backed techniques"
+      ],
+      "character_limit": null,
+      "media_type": "image"
+    },
+    {
+      "platform": "youtube_short",
+      "content_type": "video",
+      "hook_direction": "authority",
+      "tone": "educational and high-energy",
+      "cta_strategy": "bottom_of_funnel",
+      "angle": "The science behind nervous system regulation for anxiety relief",
+      "key_points": [
+        "Stanford researchers found this 10-second breathing pattern is the fastest known nervous system reset",
+        "Nervous system regulation is not pseudoscience, it's backed by science",
+        "Get the full blueprint for anxiety relief"
+      ],
+      "character_limit": null,
+      "media_type": "video"
+    },
+    {
+      "platform": "bluesky",
+      "content_type": "post",
+      "hook_direction": "relatability",
+      "tone": "direct and quotable",
+      "cta_strategy": "engagement",
+      "angle": "Nervous system regulation for anxiety relief, in 3 simple steps",
+      "key_points": [
+        "Your brain at 3am is like a toddler who's had too much sugar. Here's how to get it to sleep",
+        "Try this 10-second technique to regulate your nervous system",
+        "What's your favorite nervous system regulation technique? Share with me"
+      ],
+      "character_limit": null,
+      "media_type": "text"
+    }
+  ],
+  "brand_voice_refs": {},
+  "brand_values": [],
+  "evidence_to_use": [
+    "Stanford researchers found this 10-second breathing pattern is the fastest known nervous system reset",
+    "Nervous system regulation is scientifically valid for anxiety relief",
+    "HRV biofeedback has been shown to reduce anxiety symptoms in clinical trials"
+  ],
+  "keyword_targets": [
+    "nervous system regulation",
+    "anxiety relief",
+    "nighttime anxiety",
+    "rumination",
+    "science-backed techniques",
+    "10-second breathing pattern",
+    "HRV biofeedback"
+  ],
+  "references": [],
+  "source_research_brief": null,
+  "generated_at": "2026-06-29T12:56:32Z",
+  "llm_used": true,
+  "_schema": "ContentBrief-v1"
+}

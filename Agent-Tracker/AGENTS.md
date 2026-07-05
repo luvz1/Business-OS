@@ -35,7 +35,7 @@
 | Content-Auditor | Quality review, compliance |
 | Creative-Agent | Visual media generation |
 | Video-Agent | Video production |
-| Remotion-Agent | Programmatic video creation |
+| Remotion-Agent | ❌ Removed (replaced by MPT Content Factory) |
 | KIE-Agent | Multi-model AI generation |
 
 ## 📣 Marketing & Sales

@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-06-28T20:50:01.627361",
+  "last_update": "2026-07-05T04:53:26.101543",
   "mcp_status": {},
   "post_counts": {},
   "last_metrics": {
@@ -15,7 +15,7 @@
         "bluesky": 18,
         "assets": 18
       },
-      "days": 15
+      "days": 21
     },
     "posts": {
       "today": 0,
@@ -23,8 +23,8 @@
       "by_platform": {}
     },
     "orchestrator": {
-      "days_run": 10,
-      "last_run": "2026-06-28",
+      "days_run": 16,
+      "last_run": "2026-07-04",
       "today_status": "7/9 phases completed",
       "today_completed": 7
     },
@@ -37,10 +37,10 @@
       }
     },
     "disk": {
-      "queue": "3337 KB",
-      "agents": "3217 KB",
+      "queue": "7782 KB",
+      "agents": "6006 KB",
       "content": "144 KB",
-      "engine": "213 KB"
+      "engine": "215 KB"
     }
   }
 }

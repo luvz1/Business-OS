@@ -67,7 +67,9 @@
       "type": "stdio",
       "command": "npx",
       "args": ["@damusix/buffer-mcp"],
-      "env": {}
+      "env": {
+        "BUFFER_ACCESS_TOKEN": "${BUFFER_ACCESS_TOKEN}"
+      }
     }
   }
 }

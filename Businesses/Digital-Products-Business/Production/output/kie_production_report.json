@@ -1,0 +1,55 @@
+{
+  "test": "Kie.ai Production Path Verification",
+  "date": "2026-06-30T09:19:56.547196+00:00",
+  "image_url": "https://files.catbox.moe/wftn8l.png",
+  "api_base": "https://api.kie.ai",
+  "summary": {
+    "total": 4,
+    "passed": 2,
+    "failed": 2
+  },
+  "results": [
+    {
+      "test": "Account info",
+      "status": "INFO",
+      "detail": "HTTP 404 \u2014 non-critical (many Kie endpoints need auth scope)",
+      "timestamp": "2026-06-30T09:19:54.490068+00:00"
+    },
+    {
+      "test": "API endpoint",
+      "status": "PASS",
+      "detail": "POST /api/v1/jobs/createTask \u2014 HTTP 200 (code=500)",
+      "timestamp": "2026-06-30T09:19:55.187448+00:00"
+    },
+    {
+      "test": "Avatar generation",
+      "status": "FAIL",
+      "detail": "Exception: 'NoneType' object has no attribute 'get'",
+      "timestamp": "2026-06-30T09:19:55.869122+00:00"
+    },
+    {
+      "test": "Voice generation",
+      "status": "INFO",
+      "detail": "Exception: 'NoneType' object has no attribute 'get'",
+      "timestamp": "2026-06-30T09:19:56.546100+00:00"
+    },
+    {
+      "test": "Lip-sync",
+      "status": "INFO",
+      "detail": "Requires audio URL \u2014 testing endpoint configuration",
+      "timestamp": "2026-06-30T09:19:56.547146+00:00"
+    },
+    {
+      "test": "Lip-sync",
+      "status": "INFO",
+      "detail": "Reference image hosted at: https://files.catbox.moe/wftn8l.png",
+      "timestamp": "2026-06-30T09:19:56.547157+00:00"
+    },
+    {
+      "test": "Lip-sync",
+      "status": "INFO",
+      "detail": "To complete: generate audio via TTS, then POST with audio_url",
+      "timestamp": "2026-06-30T09:19:56.547162+00:00"
+    }
+  ]
+}

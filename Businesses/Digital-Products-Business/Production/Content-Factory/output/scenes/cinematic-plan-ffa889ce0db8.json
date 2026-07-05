@@ -1,0 +1,288 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "duration_s": 4,
+      "narration": "Stop breathing exercises. Your body has a 3-second reset button.",
+      "camera": {
+        "movement": "dolly_in",
+        "shot_type": "close_up",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "dramatic_shadows",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "The presenter, a calm and credible expert",
+        "facial_expression": "concerned_furrow",
+        "body_language": "leaning_in",
+        "wardrobe": "casual_neutral_tone",
+        "props": []
+      },
+      "visual_action": "Faces camera, speaks directly with intent",
+      "emotional_objective": "Curiosity",
+      "transition": {
+        "in": "cut_from_black",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#2C3E50",
+        "secondary": "#3498DB",
+        "accent": "#E74C3C",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "brain neuron firing closeup abstract",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:04",
+      "duration_s": 4,
+      "narration": "Here's what's actually happening inside your body.",
+      "camera": {
+        "movement": "handheld",
+        "shot_type": "medium",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "low_key",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "The presenter, a calm and credible expert",
+        "facial_expression": "intense_stare",
+        "body_language": "animated_gesturing",
+        "wardrobe": "casual_neutral_tone",
+        "props": []
+      },
+      "visual_action": "Faces camera, speaks directly with intent",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "dissolve",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#2C3E50",
+        "secondary": "#3498DB",
+        "accent": "#E74C3C",
+        "vibe": "vibrant"
+      },
+      "b_roll_prompt": "clock ticking stress anxiety visual",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:08",
+      "duration_s": 4,
+      "narration": "And here's why most solutions fail completely.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "medium_wide",
+        "framing": "full_body"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "soft_and_diffuse",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "The presenter, a calm and credible expert",
+        "facial_expression": "gentle_smile",
+        "body_language": "open_receptive",
+        "wardrobe": "casual_neutral_tone",
+        "props": []
+      },
+      "visual_action": "Faces camera, speaks directly with intent",
+      "emotional_objective": "Relief",
+      "transition": {
+        "in": "dissolve",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#2C3E50",
+        "secondary": "#3498DB",
+        "accent": "#E74C3C",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "calm ocean waves breathing nature",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:12",
+      "duration_s": 4,
+      "narration": "This is the technique that changes everything.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "wide",
+        "framing": "full_body"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "three_point",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "The presenter, a calm and credible expert",
+        "facial_expression": "determined_set_jaw",
+        "body_language": "upright_confident",
+        "wardrobe": "casual_neutral_tone",
+        "props": []
+      },
+      "visual_action": "Faces camera, speaks directly with intent",
+      "emotional_objective": "Empowerment",
+      "transition": {
+        "in": "dissolve",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#2C3E50",
+        "secondary": "#3498DB",
+        "accent": "#E74C3C",
+        "vibe": "neutral"
+      },
+      "b_roll_prompt": "person meditating focused breathing calm",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:16",
+      "duration_s": 4,
+      "narration": "It works because it targets the root cause directly.",
+      "camera": {
+        "movement": "dolly_in",
+        "shot_type": "close_up",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "dramatic_shadows",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "The presenter, a calm and credible expert",
+        "facial_expression": "concerned_furrow",
+        "body_language": "leaning_in",
+        "wardrobe": "casual_neutral_tone",
+        "props": []
+      },
+      "visual_action": "Faces camera, speaks directly with intent",
+      "emotional_objective": "Curiosity",
+      "transition": {
+        "in": "dissolve",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#2C3E50",
+        "secondary": "#3498DB",
+        "accent": "#E74C3C",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "brain neuron firing closeup abstract",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:20",
+      "duration_s": 4,
+      "narration": "Backed by neuroscience. Used by top performers.",
+      "camera": {
+        "movement": "handheld",
+        "shot_type": "medium",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "low_key",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "The presenter, a calm and credible expert",
+        "facial_expression": "intense_stare",
+        "body_language": "animated_gesturing",
+        "wardrobe": "casual_neutral_tone",
+        "props": []
+      },
+      "visual_action": "Faces camera, speaks directly with intent",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "dissolve",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#2C3E50",
+        "secondary": "#3498DB",
+        "accent": "#E74C3C",
+        "vibe": "vibrant"
+      },
+      "b_roll_prompt": "clock ticking stress anxiety visual",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 7,
+      "timestamp": "0:24",
+      "duration_s": 4,
+      "narration": "Try it right now. You'll feel the difference immediately.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "medium_wide",
+        "framing": "full_body"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "soft_and_diffuse",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "The presenter, a calm and credible expert",
+        "facial_expression": "gentle_smile",
+        "body_language": "open_receptive",
+        "wardrobe": "casual_neutral_tone",
+        "props": []
+      },
+      "visual_action": "Faces camera, speaks directly with intent",
+      "emotional_objective": "Relief",
+      "transition": {
+        "in": "dissolve",
+        "out": "fade_out"
+      },
+      "color_palette": {
+        "primary": "#2C3E50",
+        "secondary": "#3498DB",
+        "accent": "#E74C3C",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "calm ocean waves breathing nature",
+      "b_roll_purpose": "visual_metaphor"
+    }
+  ],
+  "search_terms": [
+    "brain neuron firing closeup abstract",
+    "clock ticking stress anxiety visual",
+    "calm ocean waves breathing nature",
+    "person meditating focused breathing calm"
+  ],
+  "combined_script": "Stop breathing exercises. Your body has a 3-second reset button. Here's what's actually happening inside your body. And here's why most solutions fail completely. This is the technique that changes everything. It works because it targets the root cause directly. Backed by neuroscience. Used by top performers. Try it right now. You'll feel the difference immediately.",
+  "metadata": {
+    "topic": "The 3-Second Breathing Trick That Calms Your Nervous System Instantly",
+    "platform": "tiktok",
+    "audience": "busy professionals with anxiety",
+    "hook": "Stop breathing exercises. Your body has a 3-second reset button.",
+    "duration_s": 30,
+    "aspect_ratio": "9:16",
+    "director": "CinematicSceneDirector",
+    "director_id": "ffa889ce0db8",
+    "generated_at": "2026-07-05T10:22:56Z"
+  }
+}

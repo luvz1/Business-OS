@@ -215,7 +215,7 @@ The system is 90% planned, 60% built, 30% running, and 0% revenue-generating.
 | 8 | **Claude Peers** | ❌ Removed | Peer sessions | — | ❌ No |
 | 9 | **WoopSocial** | ✅ Ready | Social media publishing | Publishing pipeline | ✅ **Critical** |
 | 10 | **Social Analytics** | 🔴 Disabled | Social metrics | Analytics agents | 🟡 Medium |
-| 11 | **Remotion** | ✅ Ready | Programmatic video | Video agents | 🟡 Medium |
+| 11 | ~~**Remotion**~~ | ❌ **REMOVED** | ~~Programmatic video~~ | Replaced by MPT Content Factory | ❌ Removed |
 | 12 | **kie.ai** | ✅ Ready | AI image/video generation | Creative agents | 🟡 Medium |
 | 13 | **Obsidian** | ✅ Ready | Knowledge vault | Research agents | ❌ No |
 | 14 | **GSE (Custom Search)** | ✅ Ready | Google Custom Search | SEO agents | 🟡 Medium |

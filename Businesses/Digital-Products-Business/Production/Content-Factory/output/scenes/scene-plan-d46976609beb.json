@@ -1,0 +1,82 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "narration": "Anxiety isn't mindset — it's CO2, reset in 10 seconds",
+      "visual_description": "Text appears over a pulsing brain scan, then cuts to a person inhaling sharply",
+      "camera_direction": "Close-up",
+      "emotion": "curiosity",
+      "b_roll_prompt": "brain scan anxiety breathing",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:05",
+      "narration": "Deep breathing backfires — you need double inhales instead",
+      "visual_description": "Split screen: regular deep breath vs. double inhale technique with arrows",
+      "camera_direction": "Wide shot",
+      "emotion": "urgency",
+      "b_roll_prompt": "breathing technique comparison diagram",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:10",
+      "narration": "I panicked before meetings, chest tight, mind racing",
+      "visual_description": "First-person view of hands trembling over a laptop, heart rate monitor spiking",
+      "camera_direction": "Pan",
+      "emotion": "urgency",
+      "b_roll_prompt": "nervous hands laptop meeting anxiety",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:15",
+      "narration": "Two short nasal inhales, one long exhale calms you",
+      "visual_description": "Animated lungs inflate twice then deflate slowly, vagus nerve lights up",
+      "camera_direction": "Slow zoom",
+      "emotion": "relief",
+      "b_roll_prompt": "lungs breathing animation vagus nerve",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:20",
+      "narration": "Stanford proven, Navy SEALs use it, works in seconds",
+      "visual_description": "Badges appear: Stanford logo, Navy SEAL trident, stopwatch at 10 seconds",
+      "camera_direction": "Static",
+      "emotion": "empowerment",
+      "b_roll_prompt": "Stanford research Navy SEALs timer",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:25",
+      "narration": "Try now, follow for more hacks, link in bio",
+      "visual_description": "Person does the sigh, smiles, phone screen shows newsletter signup page",
+      "camera_direction": "Close-up",
+      "emotion": "empowerment",
+      "b_roll_prompt": "person breathing relief smartphone newsletter",
+      "duration_s": 5
+    }
+  ],
+  "search_terms": [
+    "anxiety breathing technique",
+    "physiological sigh demonstration",
+    "vagus nerve stimulation",
+    "stress relief exercises",
+    "nervous system regulation",
+    "mental health tips"
+  ],
+  "combined_script": "Anxiety isn't mindset — it's CO2, reset in 10 seconds Deep breathing backfires — you need double inhales instead I panicked before meetings, chest tight, mind racing Two short nasal inhales, one long exhale calms you Stanford proven, Navy SEALs use it, works in seconds Try now, follow for more hacks, link in bio",
+  "metadata": {
+    "topic": "The 10-second anxiety reset using the physiological sigh",
+    "platform": "tiktok",
+    "audience": "people with anxiety who want quick relief",
+    "hook": "Anxiety isn't mindset — it's CO2, reset in 10 seconds",
+    "duration_s": 30,
+    "generated_at": "2026-07-01T11:37:56Z",
+    "director_id": "d46976609beb"
+  }
+}

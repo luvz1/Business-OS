@@ -1,0 +1,38 @@
+{
+  "pinterest": [
+    {
+      "asset_type": "image",
+      "platform": "pinterest",
+      "purpose": "A calming, dark-blue background with a subtle brain wave pattern and a few sleeping stars twinkling above.",
+      "woopsocial_media_id": null,
+      "local_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\media\\pinterest_ea76ccff.png",
+      "url": null,
+      "success": false,
+      "error": null
+    }
+  ],
+  "tiktok": [
+    {
+      "asset_type": "video",
+      "platform": "tiktok",
+      "purpose": "A calming, dark-blue background with a subtle brain wave pattern. A gentle, pulsing animation of a breath cycle (inhale, hold, exhale) appears on screen as the narrator describes the Physiological Sig",
+      "woopsocial_media_id": null,
+      "local_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\media\\tiktok_253ae894.mp4",
+      "url": null,
+      "success": false,
+      "error": null
+    }
+  ],
+  "youtube_short": [
+    {
+      "asset_type": "video",
+      "platform": "youtube_short",
+      "purpose": "A calming visual of a person practicing the physiological sigh, with a peaceful background and a subtle animation of the vagus nerve",
+      "woopsocial_media_id": null,
+      "local_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pool\\media\\youtube_short_f15e0e5a.mp4",
+      "url": null,
+      "success": false,
+      "error": null
+    }
+  ]
+}

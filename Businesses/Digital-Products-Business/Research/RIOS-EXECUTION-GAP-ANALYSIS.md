@@ -271,7 +271,7 @@ Based on current state ($0 revenue, pre-product-market fit), the following shoul
 | **Competitor intelligence systems** | Without product-market fit, who you "compete with" is unknowable | Manual competitive research only |
 | **Full dashboard system** | What would it show that isn't obvious? | Current dashboard.html + CSV is sufficient |
 | **Posting to 7 platforms** | 0 posts published. Start with 1. | Pick TikTok or Instagram. Master it. |
-| **Remotion video rendering** | Far too early for programmatic video | Defer until $5K/mo |
+| ~~**Remotion video rendering**~~ | ~~Far too early for programmatic video~~ | ~~Defer until $5K/mo~~ ❌ REMOVED — Replaced by MPT Content Factory |
 | **CRM / full sales pipeline** | No customers to track | Spreadsheet + Resend contacts |
 | **Blockchain / NFT / web3** | Irrelevant | Never |
 | **AI training data pipelines** | Irrelevant at this scale | Never |

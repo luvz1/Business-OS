@@ -126,7 +126,7 @@
 │ • Competitor  │        │ • Copywriting │              │ • Ads         │
 │ • Trend       │        │ • Video       │              │ • Email       │
 │ • Deep-Research│       │ • Creative    │              │               │
-│ • Internet    │        │ • Remotion    │              │               │
+│ • Internet    │        │ • [Removed]   │              │               │
 │   Prospect    │        │               │              │               │
 │ • Social-Intel│        └───────────────┘              └───────────────┘
 │ • Social-Audit│                │                               │

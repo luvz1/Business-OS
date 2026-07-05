@@ -1,0 +1,633 @@
+{
+  "audit_type": "Content Quality Audit \u2014 First 10 Pieces",
+  "generated": "2026-06-30T10:56:46.105981+00:00",
+  "total_items": 10,
+  "elapsed_seconds": 1765,
+  "summary": {
+    "average_score": 6.21,
+    "highest_score": 7.15,
+    "lowest_score": 4.85,
+    "publish_ready": 0,
+    "needs_revision": 10,
+    "discard": 0
+  },
+  "ranked_items": [
+    {
+      "rank": 1,
+      "topic": "Physiological Sigh",
+      "platform": "youtube_short",
+      "hook": "This 2-breath pattern resets anxiety faster than meditation",
+      "hook_category": "curiosity",
+      "script_words": 150,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 7.15,
+      "confidence": 0.65,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 9.0,
+          "rationale": "The hook makes a specific, counterintuitive claim with a quantifiable benefit th"
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "Creates a strong information gap by naming a '2-breath pattern' without revealin"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Leverages the visceral urgency of anxiety and the desire for immediate relief, t"
+        },
+        "retention": {
+          "score": 6.0,
+          "rationale": "The promise is strong but without seeing the body, retention depends entirely on"
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "Anxiety hacks are highly shareable in wellness communities, especially when fram"
+        },
+        "purchase_intent": {
+          "score": 4.0,
+          "rationale": "No product, course, or offer is referenced; the content stands alone as a tactic"
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "topic": "Breathwork for Anxiety Relief",
+      "platform": "youtube_short",
+      "hook": "Why your 'deep breaths' are making anxiety worse",
+      "hook_category": "problem_solution",
+      "script_words": 139,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 6.8,
+      "confidence": 0.6,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 8.0,
+          "rationale": "The contrarian hook directly challenges conventional wisdom about deep breathing"
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "Creates a strong information gap by claiming a standard anxiety remedy backfires"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Triggers relief and validation in viewers who've felt frustrated when deep breat"
+        },
+        "retention": {
+          "score": 6.0,
+          "rationale": "Hook promises high payoff but missing body content makes sustained engagement un"
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "Myth-busting health content performs well socially as viewers share counterintui"
+        },
+        "purchase_intent": {
+          "score": 3.0,
+          "rationale": "No product, service, or CTA is present to convert educational interest into comm"
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "topic": "Breathwork for Anxiety Relief",
+      "platform": "tiktok",
+      "hook": "Your anxiety isn't in your head \u2014 it's in your nervous system \ud83e\udde0",
+      "hook_category": "curiosity",
+      "script_words": 156,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 6.75,
+      "confidence": 0.6,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 9.0,
+          "rationale": "The hook reframes anxiety as physiological, creating immediate relevance and pat"
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "The statement creates a gap between the problem's location and the implied breat"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Validates suffering while shifting blame from mind to biology, reducing shame."
+        },
+        "retention": {
+          "score": 5.0,
+          "rationale": "Strong hook promises value, but missing body content makes retention unpredictab"
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "The reframe is quotable and validates a common struggle, encouraging shares for "
+        },
+        "purchase_intent": {
+          "score": 2.0,
+          "rationale": "No call-to-action or product reference; purely educational hook."
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "topic": "Physiological Sigh",
+      "platform": "pinterest",
+      "hook": "The 3-Second Breath Navy SEALs Use to Stay Calm",
+      "hook_category": "authority",
+      "script_words": 154,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 6.7,
+      "confidence": 0.6,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 9.0,
+          "rationale": "Specific timeframe (3-second), elite authority (Navy SEALs), and clear benefit ("
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "The hook implies a secret technique used by elite operators, creating a strong i"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Evokes desire for calm under pressure and aspiration to elite performance, tappi"
+        },
+        "retention": {
+          "score": 6.0,
+          "rationale": "Hook promises a quick, actionable technique, but without body content visible, a"
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "Actionable wellness tip with credible authority backing makes it highly saveable"
+        },
+        "purchase_intent": {
+          "score": 2.0,
+          "rationale": "No product, service, or CTA present; purely informational hook with no commercia"
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "Vagus Nerve Stimulation",
+      "platform": "youtube_short",
+      "hook": "Your body has a hidden 'calm switch' \u2014 90% never activate it",
+      "hook_category": "curiosity",
+      "script_words": 150,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 6.55,
+      "confidence": 0.6,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 9.0,
+          "rationale": "The hook uses a compelling 'hidden switch' metaphor with a striking 90% statisti"
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "Creates a strong information gap by implying a specific, accessible mechanism ('"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Evokes hope for easy stress relief and fear of missing out on a natural biologic"
+        },
+        "retention": {
+          "score": 4.0,
+          "rationale": "No body content is provided to deliver on the hook's promise, making it impossib"
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "The 'hidden switch' concept with a surprising statistic is highly shareable as a"
+        },
+        "purchase_intent": {
+          "score": 2.0,
+          "rationale": "No product, service, or call-to-action is mentioned, providing zero pathway towa"
+        }
+      }
+    },
+    {
+      "rank": 6,
+      "topic": "Physiological Sigh",
+      "platform": "tiktok",
+      "hook": "Your body has a built-in 'calm button' \u2014 here's how to press it",
+      "hook_category": "curiosity",
+      "script_words": 148,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 6.5,
+      "confidence": 0.6,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 8.0,
+          "rationale": "The metaphor of a built-in 'calm button' instantly grabs attention by promising "
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "The hook creates a strong information gap by implying an unknown, innate mechani"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "It evokes a desire for relief and control by framing a physiological response as"
+        },
+        "retention": {
+          "score": 5.0,
+          "rationale": "Retention potential is moderate because the hook promises a quick tutorial, but "
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "Science-backed, zero-cost stress relief techniques are highly shareable among au"
+        },
+        "purchase_intent": {
+          "score": 2.0,
+          "rationale": "No product, service, or commercial call-to-action is present, so purchase intent"
+        }
+      }
+    },
+    {
+      "rank": 7,
+      "topic": "Physiological Sigh",
+      "platform": "instagram",
+      "hook": "The 5-second hack Navy SEALs use to calm down",
+      "hook_category": "authority",
+      "script_words": 150,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 6.05,
+      "confidence": 0.6,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 9.0,
+          "rationale": "The hook leverages authority (Navy SEALs), specificity (5-second), and a high-va"
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "It creates a strong information gap by naming a specific technique used by elite"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "It taps into the universal desire for quick stress relief, evoking hope and curi"
+        },
+        "retention": {
+          "score": 3.0,
+          "rationale": "Without a body or demonstration, viewers have no content to retain, making drop-"
+        },
+        "shareability": {
+          "score": 5.0,
+          "rationale": "The promise of a simple, authoritative stress hack has inherent share potential,"
+        },
+        "purchase_intent": {
+          "score": 2.0,
+          "rationale": "No product, service, or call-to-action is present, so there is no pathway to pur"
+        }
+      }
+    },
+    {
+      "rank": 8,
+      "topic": "Vagus Nerve Stimulation",
+      "platform": "pinterest",
+      "hook": "The Hidden Nerve That Calms Anxiety in Seconds",
+      "hook_category": "curiosity",
+      "script_words": 133,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 5.9,
+      "confidence": 0.7,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 8.0,
+          "rationale": "The hook promises a fast, secret solution to high-prevalence anxiety, using 'hid"
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "It creates a strong information gap by naming a specific nerve without revealing"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Targets anxiety sufferers with hope for immediate relief, evoking relief and cur"
+        },
+        "retention": {
+          "score": 2.0,
+          "rationale": "No body content is provided, so viewers have no reason to stay beyond the hook."
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "Anxiety relief tips perform well on Pinterest's wellness audience, making the ho"
+        },
+        "purchase_intent": {
+          "score": 2.0,
+          "rationale": "No product, service, or CTA is mentioned, leaving zero commercial direction."
+        }
+      }
+    },
+    {
+      "rank": 9,
+      "topic": "Vagus Nerve Stimulation",
+      "platform": "instagram",
+      "hook": "Your vagus nerve is the brake pedal you're not using",
+      "hook_category": "curiosity",
+      "script_words": 150,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 4.9,
+      "confidence": 0.7,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 8.0,
+          "rationale": "The brake pedal metaphor is vivid, relatable, and instantly frames the vagus ner"
+        },
+        "curiosity": {
+          "score": 7.0,
+          "rationale": "Creates a clear information gap: how exactly does one 'use' this brake pedal, an"
+        },
+        "emotional_impact": {
+          "score": 6.0,
+          "rationale": "Evokes mild FOMO and hope for self-regulation, but lacks deeper emotional resona"
+        },
+        "retention": {
+          "score": 2.0,
+          "rationale": "Zero body content means viewers have nothing to retain; the hook alone cannot su"
+        },
+        "shareability": {
+          "score": 3.0,
+          "rationale": "The metaphor is share-worthy in isolation, but absence of substance makes sharin"
+        },
+        "purchase_intent": {
+          "score": 1.0,
+          "rationale": "No CTA, product mention, or value proposition exists to drive any commercial act"
+        }
+      }
+    },
+    {
+      "rank": 10,
+      "topic": "Vagus Nerve Stimulation",
+      "platform": "tiktok",
+      "hook": "Your vagus nerve is the 'brake pedal' for stress \ud83d\uded1",
+      "hook_category": "curiosity",
+      "script_words": 140,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 4.85,
+      "confidence": 0.9,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 8.0,
+          "rationale": "The brake pedal metaphor instantly communicates function and benefit, stopping s"
+        },
+        "curiosity": {
+          "score": 7.0,
+          "rationale": "The metaphor implies a mechanism people can control, creating curiosity about ho"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Targets universal stress anxiety while offering empowering agency through a simp"
+        },
+        "retention": {
+          "score": 1.0,
+          "rationale": "No body content exists to sustain attention beyond the hook, guaranteeing immedi"
+        },
+        "shareability": {
+          "score": 3.0,
+          "rationale": "Hook alone is share-worthy conceptually, but missing execution prevents actual s"
+        },
+        "purchase_intent": {
+          "score": 1.0,
+          "rationale": "Absent CTA and body content provide zero pathway to purchase or conversion."
+        }
+      }
+    }
+  ],
+  "top_5_recommendations": [
+    {
+      "rank": 1,
+      "topic": "Physiological Sigh",
+      "platform": "youtube_short",
+      "hook": "This 2-breath pattern resets anxiety faster than meditation",
+      "hook_category": "curiosity",
+      "script_words": 150,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 7.15,
+      "confidence": 0.65,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 9.0,
+          "rationale": "The hook makes a specific, counterintuitive claim with a quantifiable benefit th"
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "Creates a strong information gap by naming a '2-breath pattern' without revealin"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Leverages the visceral urgency of anxiety and the desire for immediate relief, t"
+        },
+        "retention": {
+          "score": 6.0,
+          "rationale": "The promise is strong but without seeing the body, retention depends entirely on"
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "Anxiety hacks are highly shareable in wellness communities, especially when fram"
+        },
+        "purchase_intent": {
+          "score": 4.0,
+          "rationale": "No product, course, or offer is referenced; the content stands alone as a tactic"
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "topic": "Breathwork for Anxiety Relief",
+      "platform": "youtube_short",
+      "hook": "Why your 'deep breaths' are making anxiety worse",
+      "hook_category": "problem_solution",
+      "script_words": 139,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 6.8,
+      "confidence": 0.6,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 8.0,
+          "rationale": "The contrarian hook directly challenges conventional wisdom about deep breathing"
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "Creates a strong information gap by claiming a standard anxiety remedy backfires"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Triggers relief and validation in viewers who've felt frustrated when deep breat"
+        },
+        "retention": {
+          "score": 6.0,
+          "rationale": "Hook promises high payoff but missing body content makes sustained engagement un"
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "Myth-busting health content performs well socially as viewers share counterintui"
+        },
+        "purchase_intent": {
+          "score": 3.0,
+          "rationale": "No product, service, or CTA is present to convert educational interest into comm"
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "topic": "Breathwork for Anxiety Relief",
+      "platform": "tiktok",
+      "hook": "Your anxiety isn't in your head \u2014 it's in your nervous system \ud83e\udde0",
+      "hook_category": "curiosity",
+      "script_words": 156,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 6.75,
+      "confidence": 0.6,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 9.0,
+          "rationale": "The hook reframes anxiety as physiological, creating immediate relevance and pat"
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "The statement creates a gap between the problem's location and the implied breat"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Validates suffering while shifting blame from mind to biology, reducing shame."
+        },
+        "retention": {
+          "score": 5.0,
+          "rationale": "Strong hook promises value, but missing body content makes retention unpredictab"
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "The reframe is quotable and validates a common struggle, encouraging shares for "
+        },
+        "purchase_intent": {
+          "score": 2.0,
+          "rationale": "No call-to-action or product reference; purely educational hook."
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "topic": "Physiological Sigh",
+      "platform": "pinterest",
+      "hook": "The 3-Second Breath Navy SEALs Use to Stay Calm",
+      "hook_category": "authority",
+      "script_words": 154,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 6.7,
+      "confidence": 0.6,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 9.0,
+          "rationale": "Specific timeframe (3-second), elite authority (Navy SEALs), and clear benefit ("
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "The hook implies a secret technique used by elite operators, creating a strong i"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Evokes desire for calm under pressure and aspiration to elite performance, tappi"
+        },
+        "retention": {
+          "score": 6.0,
+          "rationale": "Hook promises a quick, actionable technique, but without body content visible, a"
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "Actionable wellness tip with credible authority backing makes it highly saveable"
+        },
+        "purchase_intent": {
+          "score": 2.0,
+          "rationale": "No product, service, or CTA present; purely informational hook with no commercia"
+        }
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "Vagus Nerve Stimulation",
+      "platform": "youtube_short",
+      "hook": "Your body has a hidden 'calm switch' \u2014 90% never activate it",
+      "hook_category": "curiosity",
+      "script_words": 150,
+      "script_segments": 5,
+      "visual_format": "motion_graphics",
+      "visual_confidence": "high",
+      "production_format": "text_motion",
+      "composite_score": 6.55,
+      "confidence": 0.6,
+      "recommendation": "revise",
+      "dimensions": {
+        "hook_strength": {
+          "score": 9.0,
+          "rationale": "The hook uses a compelling 'hidden switch' metaphor with a striking 90% statisti"
+        },
+        "curiosity": {
+          "score": 8.0,
+          "rationale": "Creates a strong information gap by implying a specific, accessible mechanism ('"
+        },
+        "emotional_impact": {
+          "score": 7.0,
+          "rationale": "Evokes hope for easy stress relief and fear of missing out on a natural biologic"
+        },
+        "retention": {
+          "score": 4.0,
+          "rationale": "No body content is provided to deliver on the hook's promise, making it impossib"
+        },
+        "shareability": {
+          "score": 7.0,
+          "rationale": "The 'hidden switch' concept with a surprising statistic is highly shareable as a"
+        },
+        "purchase_intent": {
+          "score": 2.0,
+          "rationale": "No product, service, or call-to-action is mentioned, providing zero pathway towa"
+        }
+      }
+    }
+  ]
+}

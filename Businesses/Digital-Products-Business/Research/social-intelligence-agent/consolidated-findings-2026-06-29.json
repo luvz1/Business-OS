@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "agent_name": "Social Intelligence Agent",
+    "topic": "Nervous System Regulation",
+    "run_date": "2026-06-29",
+    "phases_completed": [
+      "trend-discovery"
+    ],
+    "phases_failed": [
+      "sentiment-analysis"
+    ],
+    "rate_limit_hit": true,
+    "llm_used": "Gemini (gemini-2.5-flash) → Gemini 2.0 Flash → OpenRouter rate limited",
+    "output_files": [
+      "social-trends-2026-06-29.md"
+    ],
+    "observation_count": 0,
+    "key_insights": [
+      "6 platforms analyzed: TikTok (viral somatic hacks), Reddit (trauma-informed discussions), YouTube (guided practices), Instagram (aesthetic education), X (critical debates), LinkedIn (workplace wellness)",
+      "5 emerging themes: Demystification, somatic practices as core, trauma-informed approach, systemic critique, mind-body integration",
+      "5 predictions: scenario-specific content, wearable tech integration, corporate/educational adoption, ethical debates, collective regulation",
+      "TikTok trend 'Instant Calm' somatic hacks is the highest-velocity trend with millions of views"
+    ]
+  },
+  "observations_added_today": [
+    {
+      "raw_quote": "TikTok: 'Instant Calm' somatic hacks & simplified Polyvagal Theory — viral trend, millions of views",
+      "theme": "social_trend",
+      "frequency": "HIGH",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Gen Z/younger Millennials seeking accessible actionable stress/anxiety management tips",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Reddit: Personal breakthroughs, shared struggles, trauma-informed discussions in r/CPTSD, r/Anxiety",
+      "theme": "social_trend",
+      "frequency": "HIGH",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Vulnerable/hopeful tone; strong community validation; deep dives into specific dysregulation symptoms",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "YouTube: Guided practices (meditation, TRE, breathwork) + in-depth expert interviews — demand for credible comprehensive content",
+      "theme": "social_trend",
+      "frequency": "HIGH",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Calming/informative tone; longer retention; older demographics seeking structured practice",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Instagram: Aesthetic education carousels, therapist-led tips, motivational infographics on NSR",
+      "theme": "social_trend",
+      "frequency": "HIGH",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Inspirational/practical tone; high shareability; wellness enthusiasts and therapists as audience",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "X (Twitter): Critical discussion — systemic stress vs individual responsibility; professional debates on NSR",
+      "theme": "social_trend",
+      "frequency": "MEDIUM",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Analytical/frustrated tone; debates on whether focus should be individual practices or addressing systemic sources",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "LinkedIn: Workplace well-being, burnout prevention, leadership strategies for resilience — professional discourse",
+      "theme": "social_trend",
+      "frequency": "MEDIUM",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Strategic/concerned tone; HR/business leaders discussing NSR implementation in corporate settings",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Theme 1: Demystification & Accessibility — Strong push to break down complex concepts (Polyvagal Theory) into digestible insights",
+      "theme": "social_emerging_theme",
+      "frequency": "HIGH",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Democratizing knowledge previously confined to clinical settings; happening across TikTok/IG/YouTube",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Theme 2: Somatic Practices as Core Tool — Breathwork, cold exposure, humming, shaking, grounding as primary regulation methods",
+      "theme": "social_emerging_theme",
+      "frequency": "HIGH",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Seen as complementary or foundational to traditional talk therapy",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Theme 3: Trauma-Informed Approach — Strong connection between NSR and trauma recovery (especially CPTSD)",
+      "theme": "social_emerging_theme",
+      "frequency": "HIGH",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Reddit and YouTube host deep discussions on how dysregulation is a common trauma response",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Theme 4: Beyond Individual Responsibility — Critical dialogue questioning sole focus on self-care vs systemic factors",
+      "theme": "social_emerging_theme",
+      "frequency": "MEDIUM",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Prominent on X and LinkedIn; highlights systemic contributors to chronic stress",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Theme 5: Integration of Body and Mind — Recognition that mental well-being is deeply intertwined with physiological states",
+      "theme": "social_emerging_theme",
+      "frequency": "HIGH",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Language emphasizes 'healing the body to heal the mind' moving beyond purely cognitive approach",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Prediction 1: Content will evolve to offer more nuanced explanations and personalized approaches for specific scenarios",
+      "theme": "social_prediction",
+      "frequency": "HIGH",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Expect 'NSR for [Specific Scenario]' content (chronic illness, parenting, public speaking)",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Prediction 2: Wearable tech integration — discussions linking NSR practices with HRV/sleep biometrics for AI-driven personalized recommendations",
+      "theme": "social_prediction",
+      "frequency": "MEDIUM",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Growing intersection of biofeedback data and regulation practices",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Prediction 3: Corporate & Educational Integration — NSR moving into corporate wellness, leadership training, and school curricula",
+      "theme": "social_prediction",
+      "frequency": "MEDIUM",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Recognizing impact on performance, resilience, and burnout prevention",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Prediction 4: Ethical debates about qualifications and potential misinformation in online NSR coaching",
+      "theme": "social_prediction",
+      "frequency": "MEDIUM",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Expect more critical discussion on X and Reddit about standards and ethical guidelines",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Prediction 5: Focus on community and collective regulation — groups, families, communities co-regulating together",
+      "theme": "social_prediction",
+      "frequency": "MEDIUM",
+      "source": "social_intelligence_agent",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Drawing from indigenous wisdom and communal practices for collective nervous system health",
+      "date_collected": "2026-06-29",
+      "status": "HYPOTHESIS"
+    }
+  ]
+}

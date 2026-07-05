@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-53",
+  "decision_id": "ddc-053-instagram-22e3e6af",
+  "platform": "instagram",
+  "topic": "Emotional Processing",
+  "format": "instagram_carousel",
+  "content_type": "education",
+  "cta": "Want more techniques? 10K+ readers use The Calm Mind Blueprint \u2014 get it here \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=instagram&utm_medium=social&utm_campaign=day-53&utm_content=education-2",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Teach people managing anxiety how Emotional Processing works as a practical skill they can apply immediately for relief.",
+  "key_points": [
+    "What Emotional Processing actually does to your nervous system",
+    "Step-by-step: How to practice Emotional Processing",
+    "Real example: Emotional Processing in action for anxiety relief",
+    "Common mistakes people make with Emotional Processing",
+    "Key takeaway: making Emotional Processing a daily habit"
+  ],
+  "hook_direction": "education",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image"
+  }
+}

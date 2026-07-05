@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-43",
+  "decision_id": "ddc-043-quora-ba214ab5",
+  "platform": "quora",
+  "topic": "Support Systems",
+  "format": "quora_answer",
+  "content_type": "education",
+  "cta": "Want more techniques? 10K+ readers use The Calm Mind Blueprint \u00e2\u20ac\u201d get it here \u00e2\u2020\u2019 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=quora&utm_medium=social&utm_campaign=day-43&utm_content=education-2",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Teach people managing anxiety how Support Systems works as a practical skill they can apply immediately for relief.",
+  "key_points": [
+    "What Support Systems actually does to your nervous system",
+    "Step-by-step: How to practice Support Systems",
+    "Real example: Support Systems in action for anxiety relief",
+    "Common mistakes people make with Support Systems",
+    "Key takeaway: making Support Systems a daily habit"
+  ],
+  "hook_direction": "education",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 15000,
+    "media_type": "text"
+  }
+}

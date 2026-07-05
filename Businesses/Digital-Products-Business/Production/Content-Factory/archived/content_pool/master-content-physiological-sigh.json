@@ -1,0 +1,73 @@
+{
+  "topic": "Physiological Sigh",
+  "core_message": "Physiological Sigh \u2014 Audience: People struggling with nighttime anxiety and rumination. They describe their experience as",
+  "core_angle": "Science-backed quick techniques (30-60 seconds)",
+  "target_audience": "Audience: People struggling with nighttime anxiety and rumination. They describe their experience as: My brain won't shut up at night; I replay conversations in my head for hours; I can't stop thinking about what I said 5 years ago. They want solutions that are evidence-based, actionable, and don't require major life changes.",
+  "generated_at": "2026-06-30T08:07:12Z",
+  "platforms": {
+    "pinterest": {
+      "platform": "pinterest",
+      "hook": "Can't sleep because your brain won't shut up?",
+      "body": "You're not alone. Nighttime anxiety and rumination can be debilitating. But what if you could calm your nervous system in just 10 seconds? Enter the Physiological Sigh. This simple technique, backed by science, can help regulate your nervous system and calm your mind. Try it: inhale for 5 seconds, hold for 4 seconds, and exhale for 6 seconds. Repeat as needed.",
+      "cta": "Save this for later and follow for more science-backed anxiety tips!",
+      "hashtags": [
+        "anxietyrelief",
+        "nervoussystemregulation",
+        "sleeptips",
+        "mindfulness"
+      ],
+      "media_prompt": "A calming, dark-blue background with a subtle brain wave pattern and a few sleeping stars twinkling above.",
+      "notes": "This pin aims to provide a quick, actionable solution for nighttime anxiety and rumination, while also introducing the concept of nervous system regulation. The Physiological Sigh technique is a simple, science-backed method that can be done in just 10 seconds.",
+      "seo_title": "",
+      "_llm_generated": true
+    },
+    "tiktok": {
+      "platform": "tiktok",
+      "hook": "The simple truth about nighttime anxiety most people miss: your brain isn't wired to shut off at night, but you can rewire it in 10 seconds.",
+      "body": "If you're like millions of people, nighttime anxiety and rumination can be debilitating. But what if you could calm your nervous system and quiet your mind in just 10 seconds? Enter the Physiological Sigh: a science-backed technique that's been shown to reduce stress and anxiety by activating your parasympathetic nervous system. Here's how it works: inhale for 5 seconds, hold for 2 seconds, and exhale for 3 seconds. Repeat this cycle 2-3 times. By doing so, you're sending a signal to your brain that it's time to relax and unwind.",
+      "cta": "Save this for later and follow for more science-backed anxiety tips!",
+      "hashtags": [
+        "#AnxietyRelief",
+        "#CalmMind",
+        "#NervousSystemRegulation",
+        "#BreathingExercise"
+      ],
+      "media_prompt": "A calming, dark-blue background with a subtle brain wave pattern. A gentle, pulsing animation of a breath cycle (inhale, hold, exhale) appears on screen as the narrator describes the Physiological Sigh technique.",
+      "notes": "Deliver the script in a calm, gentle tone. Emphasize the 10-second time frame and the simplicity of the technique. Encourage viewers to try it out immediately.",
+      "seo_title": "",
+      "_llm_generated": true
+    },
+    "youtube_short": {
+      "platform": "youtube_short",
+      "hook": "Stop overthinking at night with a 10-second physiological sigh",
+      "body": "You know the feeling - brain racing, replaying conversations, and stressing about what you said years ago. It's nighttime anxiety and rumination. But what if you could calm your nervous system in just 10 seconds? The physiological sigh is a science-backed technique that can help. By stimulating your vagus nerve, you can slow down your heart rate and calm your mind. Try it now: inhale for 5 seconds, hold for 5 seconds, and exhale for 5 seconds. Repeat as needed.",
+      "cta": "Save this for later. Follow for more science-backed anxiety tips.",
+      "hashtags": [
+        "#CalmMind",
+        "#AnxietyRelief",
+        "#NervousSystemRegulation",
+        "#BreathingExercise"
+      ],
+      "media_prompt": "A calming visual of a person practicing the physiological sigh, with a peaceful background and a subtle animation of the vagus nerve",
+      "notes": "Deliver in a calm and gentle tone, with a slight smile. Encourage viewers to try the technique and share their experience in the comments.",
+      "seo_title": "",
+      "_llm_generated": true
+    },
+    "bluesky": {
+      "platform": "bluesky",
+      "hook": "Your brain won't shut up at night? Try the Physiological Sigh, a 10-second technique to calm your nervous system.",
+      "body": "You know the feeling: replaying conversations in your head for hours, ruminating on what you said 5 years ago. It's not just you. Nighttime anxiety is real. But here's the thing: your nervous system can be rewired. The Physiological Sigh is a science-backed technique that can help. By consciously sighing, you stimulate your vagus nerve, slowing down your heart rate and calming your nervous system.",
+      "cta": "Save this for later. Follow for more science-backed anxiety tips.",
+      "hashtags": [
+        "anxietyrelief",
+        "nervoussystemregulation",
+        "physiologicalsigh"
+      ],
+      "media_prompt": "A calming visual of a person sighing, with a subtle background of a brain's neural activity slowing down.",
+      "notes": "Use a gentle, soothing tone in the audio. The visual should be minimalistic and calming, with a subtle animation of the brain's neural activity slowing down.",
+      "seo_title": "",
+      "_llm_generated": true
+    }
+  },
+  "llm_used": true
+}

@@ -1,0 +1,83 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "narration": "Calming down fails. This 10-second breath hacks panic.",
+      "visual_description": "Person looking contemplative, soft lighting",
+      "camera_direction": "Close-up on face",
+      "emotion": "Curiosity",
+      "b_roll_prompt": "anxious person thinking",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:05",
+      "narration": "Here's what's happening in your body when the 10-second anxiety reset using the physiological sigh kicks in.",
+      "visual_description": "Abstract visualization of nervous system",
+      "camera_direction": "Slow zoom in",
+      "emotion": "Awareness",
+      "b_roll_prompt": "nervous system animation brain",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:10",
+      "narration": "Most people try the wrong fix. They breathe shallow. They miss the key step.",
+      "visual_description": "Someone trying to breathe but struggling",
+      "camera_direction": "Medium shot",
+      "emotion": "Tension",
+      "b_roll_prompt": "person breathing stressed",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:15",
+      "narration": "Here's the technique that actually works. It takes 10 seconds.",
+      "visual_description": "Calm person demonstrating the technique",
+      "camera_direction": "Wide shot, peaceful setting",
+      "emotion": "Hope",
+      "b_roll_prompt": "calm breathing meditation nature",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:20",
+      "narration": "Try it right now. Deep breath in. Hold. Slow exhale.",
+      "visual_description": "Breathing visualization with expanding lungs",
+      "camera_direction": "Graphic overlay on calming background",
+      "emotion": "Relief",
+      "b_roll_prompt": "deep breath lungs animation",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:25",
+      "narration": "Your nervous system just reset. You're now in control.",
+      "visual_description": "Person smiling, relaxed, in control",
+      "camera_direction": "Close-up, warm lighting",
+      "emotion": "Empowerment",
+      "b_roll_prompt": "calm happy person nature",
+      "duration_s": 5
+    }
+  ],
+  "search_terms": [
+    "peaceful nature",
+    "calm breathing",
+    "wellness",
+    "relaxation meditation",
+    "the 10-second anxiety",
+    "calm person",
+    "stress relief"
+  ],
+  "combined_script": "Calming down fails. This 10-second breath hacks panic. Here's what's happening in your body when the 10-second anxiety reset using the physiological sigh kicks in. Most people try the wrong fix. They breathe shallow. They miss the key step. Here's the technique that actually works. It takes 10 seconds. Try it right now. Deep breath in. Hold. Slow exhale. Your nervous system just reset. You're now in control.",
+  "metadata": {
+    "topic": "The 10-second anxiety reset using the physiological sigh",
+    "platform": "tiktok",
+    "audience": "people with anxiety who want quick relief",
+    "hook": "Calming down fails. This 10-second breath hacks panic.",
+    "duration_s": 30,
+    "generated_at": "2026-07-01T11:50:27Z",
+    "director_id": "767283bd59ac"
+  }
+}

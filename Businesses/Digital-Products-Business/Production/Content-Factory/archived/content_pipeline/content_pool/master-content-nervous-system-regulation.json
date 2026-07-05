@@ -1,0 +1,76 @@
+{
+  "topic": "Nervous System Regulation",
+  "core_message": "Regulate your nervous system to break the cycle of nighttime anxiety and rumination.",
+  "core_angle": "Science-backed nervous system regulation techniques for anxiety relief",
+  "target_audience": "People struggling with nighttime anxiety and rumination, seeking evidence-based and actionable solutions.",
+  "generated_at": "2026-06-29T12:59:48Z",
+  "platforms": {
+    "tiktok": {
+      "platform": "tiktok",
+      "hook": "Your nervous system is wired to respond to threats. Here's how to rewire it for sleep.",
+      "body": "Nighttime anxiety and rumination got you stuck? You're not alone. But here's the thing: your nervous system is scientifically valid for anxiety relief. Try this 10-second breathing pattern: inhale for 5, hold for 3, exhale for 2. This is the fastest known nervous system reset, backed by Stanford researchers. Practice daily for long-term results.",
+      "cta": "Link in bio for the free guide with all 21 nervous system regulation techniques.",
+      "hashtags": [
+        "#CalmMind",
+        "#NervousSystemRegulation",
+        "#AnxietyRelief",
+        "#BreathingExercise",
+        "#SleepAnxiety"
+      ],
+      "media_prompt": "A calming, dimly-lit bedroom with a person practicing the 10-second breathing pattern, with a subtle animation of brain waves or a nervous system graphic overlay.",
+      "notes": "Speak directly to the camera, with a warm and empathetic tone. Use a mix of gentle and urgent pacing to convey the importance of regulating the nervous system for sleep. End with a clear call-to-action and a reassuring smile.",
+      "seo_title": "",
+      "_llm_generated": true
+    },
+    "pinterest": {
+      "platform": "pinterest",
+      "hook": "Tired of lying awake at night with a racing mind? It's not your thoughts that are the problem, it's your nervous system.",
+      "body": "Stanford researchers found that a 10-second breathing pattern can reset your nervous system and calm your mind. This is just one of the 21 science-backed techniques to rewire your brain for relaxation and calm. By practicing nervous system regulation, you can break the cycle of nighttime anxiety and rumination.",
+      "cta": "Save this pin for your anxiety toolkit. Follow for more science-backed anxiety tips and techniques to regulate your nervous system.",
+      "hashtags": [
+        "nervoussystemregulation",
+        "anxietyrelief",
+        "nighttimeanxiety",
+        "sciencebacked",
+        "rewireyourbrain"
+      ],
+      "media_prompt": "A serene and peaceful visual of a person lying in bed with a calm expression, surrounded by gentle colors and soft lighting.",
+      "notes": "Use a warm and empathetic tone, with a touch of authority and science-literacy. Keep the language simple and accessible, with short sentences and concrete numbers.",
+      "seo_title": "",
+      "_llm_generated": true
+    },
+    "youtube_short": {
+      "platform": "youtube_short",
+      "hook": "Your nervous system is hijacking your sleep. Here's why.",
+      "body": "Nighttime anxiety and rumination got you down? Stanford researchers found a 10-second breathing pattern that's the fastest known nervous system reset. It's not pseudoscience - nervous system regulation is scientifically valid for anxiety relief. By rewiring your nervous system, you can break the cycle of anxiety and sleeplessness. Ready to start your journey to anxiety relief?",
+      "cta": "Ready to break the anxiety cycle? The full blueprint is at the link in bio \u2014 325 pages, 21 techniques, lifetime access.",
+      "hashtags": [
+        "#AnxietyRelief",
+        "#NervousSystemRegulation",
+        "#CalmMind",
+        "#SleepAnxiety",
+        "#BreathingExercise"
+      ],
+      "media_prompt": "A calming animation of brain waves or a person practicing deep breathing exercises, with a subtle background texture that evokes a sense of nighttime.",
+      "notes": "Deliver the hook with a sense of empathy and concern, then transition to a high-energy and educational tone. Emphasize the science-backed nature of nervous system regulation and the benefits of the full blueprint.",
+      "seo_title": "",
+      "_llm_generated": true
+    },
+    "bluesky": {
+      "platform": "bluesky",
+      "hook": "Your brain at 3am is like a toddler who's had too much sugar. Here's how to get it to sleep",
+      "body": "Nighttime anxiety and rumination got you down? Regulate your nervous system to break the cycle. Try this 10-second technique: breathe in for 4 seconds, hold for 4 seconds, and out for 2 seconds. Stanford researchers found this pattern is the fastest known nervous system reset.",
+      "cta": "Tag someone who needs to hear this. Which technique works for you? Ready to break the anxiety cycle? The full blueprint is at the link in bio \u2014 325 pages, 21 techniques, lifetime access.",
+      "hashtags": [
+        "nervoussystemregulation",
+        "anxietyrelief",
+        "sleepbetter"
+      ],
+      "media_prompt": "A soothing, dark blue background with a simple, white brain illustration and a few, subtle, animated sleep bubbles rising up.",
+      "notes": "Deliver in a calm, gentle tone, with a hint of empathy and authority. Emphasize the '10-second technique' and 'Stanford researchers' to convey science-backed credibility.",
+      "seo_title": "",
+      "_llm_generated": true
+    }
+  },
+  "llm_used": true
+}

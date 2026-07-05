@@ -46,7 +46,7 @@
 │   3. EXECUTE MEDIA GENERATION (separate, parallel)     │
 │                                                       │
 │   MediaAssetPrompt → Higgsfield MCP                   │
-│   MediaAssetPrompt → Remotion MCP                     │
+│   MediaAssetPrompt → MPT Content Factory / Kie.ai MCP  │
 │   MediaAssetPrompt → Manual creation                  │
 └──────────────────────┬───────────────────────────────┘
                        │
@@ -241,7 +241,7 @@ Weekly Total: ~120 pieces of content from ~10 MasterContent objects
 
 4. MEDIA GENERATION (separate, parallel)
    ├── Read MediaAssetPrompt specs
-   ├── Generate via Higgsfield, Remotion, or manual
+   ├── Generate via MPT Content Factory, Kie.ai, or manual
    └── Attach to packages
 
 5. PUBLISHING (separate layer)

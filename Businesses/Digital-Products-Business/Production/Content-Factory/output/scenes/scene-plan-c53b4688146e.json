@@ -1,0 +1,84 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "narration": "You sigh every five minutes — here's the hack",
+      "visual_description": "Close-up of a person exhaling loudly, text overlay 'Hook'",
+      "camera_direction": "Close-up",
+      "emotion": "Curiosity",
+      "b_roll_prompt": "person sighing close up",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:05",
+      "narration": "Deep breathing alone can spike anxiety instead",
+      "visual_description": "Split screen: calm breathing vs anxious chest tightness",
+      "camera_direction": "Static",
+      "emotion": "Urgency",
+      "b_roll_prompt": "breathing exercise anxiety",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:10",
+      "narration": "I froze before talks, heart racing, mind blank",
+      "visual_description": "Speaker on stage, freeze frame, heartbeat graphic",
+      "camera_direction": "Slow zoom",
+      "emotion": "Anxiety",
+      "b_roll_prompt": "public speaking fear",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:15",
+      "narration": "Crushing chest, spinning thoughts, losing control completely",
+      "visual_description": "Dark room, chest clutching, swirling thought bubbles",
+      "camera_direction": "Pan",
+      "emotion": "Panic",
+      "b_roll_prompt": "panic attack chest pain",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:20",
+      "narration": "Double nasal inhale, long exhale — reopens lungs, triggers vagus, calm fast",
+      "visual_description": "Animation of lungs expanding, vagus nerve lighting up",
+      "camera_direction": "Wide shot",
+      "emotion": "Relief",
+      "b_roll_prompt": "physiological sigh animation",
+      "duration_s": 5
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:25",
+      "narration": "Stanford tested, SEALs approved. Ten seconds works. Do it now, follow for relief, join newsletter",
+      "visual_description": "Text bullet points, logo, newsletter sign-up screen",
+      "camera_direction": "Close-up",
+      "emotion": "Empowerment",
+      "b_roll_prompt": "newsletter signup phone",
+      "duration_s": 5
+    }
+  ],
+  "search_terms": [
+    "sighing person",
+    "breathing exercise",
+    "public speaking anxiety",
+    "panic attack",
+    "lung animation",
+    "vagus nerve",
+    "newsletter signup",
+    "calm relief"
+  ],
+  "combined_script": "You sigh every five minutes — here's the hack Deep breathing alone can spike anxiety instead I froze before talks, heart racing, mind blank Crushing chest, spinning thoughts, losing control completely Double nasal inhale, long exhale — reopens lungs, triggers vagus, calm fast Stanford tested, SEALs approved. Ten seconds works. Do it now, follow for relief, join newsletter",
+  "metadata": {
+    "topic": "The 10-second anxiety reset using the physiological sigh",
+    "platform": "tiktok",
+    "audience": "people with anxiety who want quick relief",
+    "hook": "You sigh every 5 minutes — here's the hack",
+    "duration_s": 30,
+    "generated_at": "2026-07-01T11:00:47Z",
+    "director_id": "c53b4688146e"
+  }
+}

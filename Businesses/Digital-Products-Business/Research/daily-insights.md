@@ -1,9 +1,9 @@
-# Daily Research Insights — 2026-06-28
+# Daily Research Insights — 2026-07-05
 
 **Product:** The Calm Mind Blueprint ($19)
 **Audience:** Global - people with chronic anxiety, overthinking, sleep anxiety
 **Status:** Building content queue — nothing published yet
-**Evidence Store:** 233 observations | 20 competitors tracked
+**Evidence Store:** 327 observations | 20 competitors tracked
 
 ---
 
@@ -12,7 +12,7 @@
 **Status:** [READY] observations
 **Offer Gate:** [INCOMPLETE]
 
-### Themes Covered (37)
+### Themes Covered (54)
 
 ### Audience Language & Keywords
 - 9 observations
@@ -42,6 +42,22 @@
 - 9 observations
 - Sample: "My nervous system just feels constantly 'on' – I'm always on edge, can't relax, even when there's nothing specific to wo"
 
+### Comment_Burning_Question
+- 4 observations
+- Sample: "A: 'I've been feeling constantly on edge for months, even small things trigger me. What's the one thing that actually he"
+
+### Comment_Debate
+- 3 observations
+- Sample: "E: 'These hacks are dangerous without understanding neurobiology. People self-diagnosing may do more harm.' — TikTok, 80"
+
+### Comment_Desire
+- 3 observations
+- Sample: "D: 'I wish there was an affordable interactive course breaking down polyvagal theory into daily actionable steps.' — Ins"
+
+### Comment_Objection
+- 3 observations
+- Sample: "B: 'Tried all these simple fixes for years and nothing truly touches my anxiety. What about real therapy?' — YouTube, 40"
+
 ### Comment_Objection_Comment Categories
 - 1 observations
 - Sample: "| C | TikTok | Hack video comment | “I was skeptical but the 5‑minute diaphragmatic breathing routine stopped my night‑t"
@@ -70,13 +86,53 @@
 - 5 observations
 - Sample: "How do I stop panicking during anxiety attacks?"
 
+### Comment_Seed_Discussion
+- 5 observations
+- Sample: "Reddit: 'Does anyone else constantly feel dysregulated? What helps?' — heavily commented thread, help-seeking/sharing/ad"
+
+### Comment_Success_Story
+- 3 observations
+- Sample: "C: 'After years in freeze mode, somatic experiencing changed everything. It's slow but first time I've felt real calm.' "
+
+### Comment_Support
+- 3 observations
+- Sample: "F: 'You are not alone! Nicole LePera's self-healing work helped me. Lots of free resources.' — Reddit, 40+ replies"
+
+### Competitor_Analysis
+- 21 observations
+- Sample: "Rewire your nervous system to resolve trauma, heal chronic symptoms, and live with more capacity and ease."
+
 ### Competitor_Detailed Competitor Profiles
 - 2 observations
 - Sample: "Mindfulness for everything,"
 
+### Competitor_Gap
+- 16 observations
+- Sample: "Gap 1.1: Absolute Beginners — Need for truly bite-sized, jargon-free micro-interventions (1-5 min) for skeptical newcome"
+
+### Competitor_Market Gap Analysis: Nervous S
+- 2 observations
+- Sample: "Nervous System as a Performance Engine"
+
+### Competitor_Positioning
+- 2 observations
+- Sample: "Recommended Positioning: 'The Daily Somatic Reset: Your Pocket Guide to Resilience and Calm'"
+
+### Competitor_Profile
+- 8 observations
+- Sample: "Irene Lyon: Comprehensive online courses (SmartBody Smartmind), $100-$3000+, targets chronic stress/trauma/somatic sympt"
+
 ### Competitor_Summary: Competitive Positioni
 - 1 observations
 - Sample: "2-minute nervous system reset"
+
+### Competitor_Swot
+- 3 observations
+- Sample: "Irene Lyon SWOT: Strengths=deep expertise, comprehensive programs, effective pedagogy; Weaknesses=high price ($thousands"
+
+### Competitor_Swot Results
+- 2 observations
+- Sample: "Deep Dive into Attachment Styles,"
 
 ### Overthinking
 - 25 observations
@@ -110,6 +166,10 @@
 - 6 observations
 - Sample: "How do I start regulating my nervous system if I'm a complete beginner and feel overwhelmed?**"
 
+### Social_Emerging_Theme
+- 5 observations
+- Sample: "Theme 1: Demystification & Accessibility — Strong push to break down complex concepts (Polyvagal Theory) into digestible"
+
 ### Social_Nervous System Regulation: Soc
 - 9 observations
 - Sample: "Feeling completely overwhelmed and shut down after a stressful week. My chest feels tight and I can't focus. Has anyone "
@@ -118,9 +178,17 @@
 - 5 observations
 - Sample: "Signal (Representative Example):** "Feeling completely overwhelmed and shut down after a stressful week. My chest feels "
 
+### Social_Prediction
+- 5 observations
+- Sample: "Prediction 1: Content will evolve to offer more nuanced explanations and personalized approaches for specific scenarios"
+
 ### Social_Sentiment Results
 - 22 observations
 - Sample: "Feeling completely overwhelmed and shut down... Has anyone had success...? Just need something to ground me."
+
+### Social_Trend
+- 6 observations
+- Sample: "TikTok: 'Instant Calm' somatic hacks & simplified Polyvagal Theory — viral trend, millions of views"
 
 ### Social_Trend Summary Table
 - 2 observations
@@ -190,26 +258,26 @@
 
 | # | Source | Theme | Confidence | Date |
 |---|---|---|---|---|
-| 214 | deep-research-agent web research | Top 5 Pain Points | MEDIUM | ? |
-| 215 | deep-research-agent web research | Top 5 Pain Points | MEDIUM | ? |
-| 216 | deep-research-agent web research | Audience Language & Keywords | MEDIUM | ? |
-| 217 | deep-research-agent web research | Audience Language & Keywords | MEDIUM | ? |
-| 218 | deep-research-agent web research | Audience Language & Keywords | MEDIUM | ? |
-| 219 | deep-research-agent web research | Audience Language & Keywords | MEDIUM | ? |
-| 220 | deep-research-agent web research | Audience Language & Keywords | MEDIUM | ? |
-| 221 | deep-research-agent web research | Audience Language & Keywords | MEDIUM | ? |
-| 222 | deep-research-agent web research | Audience Language & Keywords | MEDIUM | ? |
-| 223 | deep-research-agent web research | Competitor Landscape | LOW | ? |
-| 224 | deep-research-agent web research | Competitor Landscape | LOW | ? |
-| 225 | deep-research-agent web research | Competitor Landscape | LOW | ? |
-| 226 | deep-research-agent web research | Competitor Landscape | LOW | ? |
-| 227 | deep-research-agent web research | Competitor Landscape | LOW | ? |
-| 228 | deep-research-agent web research | Competitor Landscape | LOW | ? |
-| 229 | deep-research-agent web research | Competitor Landscape | LOW | ? |
-| 230 | deep-research-agent web research | Competitor Landscape | LOW | ? |
-| 231 | deep-research-agent web research | Competitor Landscape | LOW | ? |
-| 232 | deep-research-agent web research | Competitor Landscape | LOW | ? |
-| 233 | deep-research-agent web research | Competitor Landscape | LOW | ? |
+| 308 | comment_mining_agent | comment_debate | HIGH | ? |
+| 309 | comment_mining_agent | comment_support | HIGH | ? |
+| 310 | comment_mining_agent | comment_support | HIGH | ? |
+| 311 | comment_mining_agent | comment_support | HIGH | ? |
+| 312 | social_intelligence_agent | social_trend | HIGH | ? |
+| 313 | social_intelligence_agent | social_trend | HIGH | ? |
+| 314 | social_intelligence_agent | social_trend | HIGH | ? |
+| 315 | social_intelligence_agent | social_trend | HIGH | ? |
+| 316 | social_intelligence_agent | social_trend | HIGH | ? |
+| 317 | social_intelligence_agent | social_trend | HIGH | ? |
+| 318 | social_intelligence_agent | social_emerging_theme | HIGH | ? |
+| 319 | social_intelligence_agent | social_emerging_theme | HIGH | ? |
+| 320 | social_intelligence_agent | social_emerging_theme | HIGH | ? |
+| 321 | social_intelligence_agent | social_emerging_theme | HIGH | ? |
+| 322 | social_intelligence_agent | social_emerging_theme | HIGH | ? |
+| 323 | social_intelligence_agent | social_prediction | HIGH | ? |
+| 324 | social_intelligence_agent | social_prediction | HIGH | ? |
+| 325 | social_intelligence_agent | social_prediction | HIGH | ? |
+| 326 | social_intelligence_agent | social_prediction | HIGH | ? |
+| 327 | social_intelligence_agent | social_prediction | HIGH | ? |
 
 ## 3. Next Actions
 
@@ -219,5 +287,5 @@
 
 ---
 
-*Generated by Business-OS Research Engine — 2026-06-28*
+*Generated by Business-OS Research Engine — 2026-07-05*
 *All data from evidence store. No fabricated metrics.*

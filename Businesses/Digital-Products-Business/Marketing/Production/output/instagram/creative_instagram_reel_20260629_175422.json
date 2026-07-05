@@ -1,0 +1,15 @@
+{
+  "topic": "Nervous System Regulation",
+  "platform": "instagram_reel",
+  "category": "hook",
+  "style": "split_screen",
+  "production_method": "pillow+moviepy split-frame with text left and visual right",
+  "palette": "brand",
+  "hook_seconds": 3,
+  "max_duration": 30,
+  "audience": "new",
+  "is_ai_generated": false,
+  "output_path": "Businesses\\Digital-Products-Business\\Marketing\\Production\\output\\instagram\\creative_instagram_reel_20260629_175422.mp4",
+  "shot_count": 4,
+  "total_duration": 24.866666666666667
+}

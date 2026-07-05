@@ -1,0 +1,225 @@
+{
+  "date": "2026-06-29",
+  "topic": "Nervous System Regulation",
+  "started_at": "2026-06-29T12:55:45.755129Z",
+  "completed_at": "2026-06-29T15:24:02.481426Z",
+  "all_completed": true,
+  "stages": {
+    "research": {
+      "status": "completed",
+      "started_at": "2026-06-29T12:55:45.755173Z",
+      "completed_at": "2026-06-29T12:55:45.799922Z",
+      "output": {
+        "status": "completed",
+        "output_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pipeline\\content_pool\\research-brief-nervous-system-regulation.json",
+        "research_count": 0,
+        "theme_count": 0
+      }
+    },
+    "content": {
+      "status": "completed",
+      "started_at": "2026-06-29T12:55:45.800593Z",
+      "completed_at": "2026-06-29T12:59:48.049558Z",
+      "output": {
+        "status": "completed",
+        "output_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pipeline\\content_pool\\master-content-nervous-system-regulation.json",
+        "platform_count": 4,
+        "platforms": [
+          "tiktok",
+          "pinterest",
+          "youtube_short",
+          "bluesky"
+        ]
+      }
+    },
+    "video": {
+      "status": "completed",
+      "started_at": "2026-06-29T14:59:00.588287Z",
+      "error": "name 'logger' is not defined",
+      "completed_at": "2026-06-29T15:05:00.167993Z",
+      "output": {
+        "status": "completed",
+        "video_results": {
+          "tiktok": {
+            "status": "generated",
+            "path": "Businesses\\Digital-Products-Business\\Marketing\\Production\\output\\tiktok\\tiktok_nervous_system_regulation_1782745141.mp4",
+            "url": "https://cdn.woopsocial.com/VIDEO/145182040222859264/original",
+            "error": null
+          },
+          "instagram": {
+            "status": "generated",
+            "path": "Businesses\\Digital-Products-Business\\Marketing\\Production\\output\\instagram\\instagram_nervous_system_regulation_1782745297.mp4",
+            "url": "https://cdn.woopsocial.com/VIDEO/145182482772262912/original",
+            "error": null
+          },
+          "youtube": {
+            "status": "generated",
+            "path": "Businesses\\Digital-Products-Business\\Marketing\\Production\\output\\youtube\\youtube_nervous_system_regulation_1782745402.mp4",
+            "url": "https://cdn.woopsocial.com/VIDEO/145182891230363648/original",
+            "error": null
+          }
+        },
+        "platforms_attempted": [
+          "tiktok",
+          "instagram",
+          "youtube"
+        ]
+      }
+    },
+    "publishing": {
+      "status": "completed",
+      "started_at": "2026-06-29T15:05:00.169082Z",
+      "error": "'PublishResult' object has no attribute 'url'",
+      "completed_at": "2026-06-29T15:24:02.480423Z",
+      "output": {
+        "status": "completed",
+        "total_packages": 10,
+        "published": 4,
+        "failed": 4,
+        "results": [
+          {
+            "platform": "tiktok",
+            "status": "success",
+            "error": null,
+            "url": null
+          },
+          {
+            "platform": "instagram",
+            "status": "success",
+            "error": null,
+            "url": null
+          },
+          {
+            "platform": "facebook",
+            "status": "failed",
+            "error": "No WoopSocial account configured for facebook",
+            "url": null
+          },
+          {
+            "platform": "reddit",
+            "status": "success",
+            "error": null,
+            "url": "https://reddit.com/r/Anxiety/"
+          },
+          {
+            "platform": "quora",
+            "status": "failed",
+            "error": "No answerable question found for topic: Nervous System Regulation",
+            "url": null
+          },
+          {
+            "platform": "medium",
+            "status": "mock",
+            "error": "MEDIUM_EMAIL or MEDIUM_PASSWORD not set",
+            "url": null
+          },
+          {
+            "platform": "bluesky",
+            "status": "failed",
+            "error": "Buffer API: Invalid post: Whoops, it looks like you've already got this one scheduled or posted around the same time. We're not able to post the same thing twice so close together.",
+            "url": null
+          },
+          {
+            "platform": "pinterest",
+            "status": "failed",
+            "error": "WoopSocial API returned error for pinterest",
+            "url": null
+          },
+          {
+            "platform": "youtube_short",
+            "status": "pending",
+            "error": "YouTube requires a generated video. No video asset URL available \u2014 run Phase 3 (video generation) first.",
+            "url": null
+          },
+          {
+            "platform": "youtube_longform",
+            "status": "pending",
+            "error": "YouTube requires a generated video. No video asset URL available \u2014 run Phase 3 (video generation) first.",
+            "url": null
+          }
+        ]
+      }
+    },
+    "analytics": {
+      "status": "completed",
+      "started_at": "2026-06-29T14:36:26.916170Z",
+      "completed_at": "2026-06-29T14:36:26.925329Z",
+      "output": {
+        "status": "completed",
+        "evidence": {
+          "total_observations": 0,
+          "research_agents": 3,
+          "agent_reports": [
+            {
+              "agent": "competitor-intelligence-agent",
+              "files": [
+                "agent.py",
+                "competitor-profiles-2026-06-28.md",
+                "competitor-profiles-2026-06-29.md",
+                "consolidated-findings-2026-06-29.json",
+                "gap-analysis-2026-06-28.md",
+                "gap-analysis-2026-06-29.md",
+                "positioning-brief-2026-06-28.md",
+                "positioning-brief-2026-06-29.md",
+                "swot-analysis-2026-06-28.md",
+                "swot-analysis-2026-06-29.md"
+              ]
+            },
+            {
+              "agent": "comment-mining-agent",
+              "files": [
+                "agent.py",
+                "comment-categories-2026-06-28.md",
+                "comment-categories-2026-06-29.md",
+                "comment-opportunity-brief-2026-06-28.md",
+                "consolidated-findings-2026-06-29.json",
+                "README.md",
+                "seed-discussions-2026-06-28.md",
+                "seed-discussions-2026-06-29.md"
+              ]
+            },
+            {
+              "agent": "social-intelligence-agent",
+              "files": [
+                "agent.py",
+                "consolidated-findings-2026-06-29.json",
+                "content-opportunity-brief-2026-06-28.md",
+                "questions-pain-points-2026-06-28.md",
+                "sentiment-analysis-2026-06-28.md",
+                "social-trends-2026-06-28.md",
+                "social-trends-2026-06-29.md"
+              ]
+            }
+          ]
+        },
+        "output_files": {
+          "content_pool": {
+            "count": 6,
+            "size_kb": 33.060546875
+          },
+          "Marketing/Production/output": {
+            "count": 20,
+            "size_kb": 3573.548828125
+          }
+        },
+        "report_dir": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\content_pipeline\\content_pool\\daily-run-2026-06-29"
+      }
+    },
+    "offer": {
+      "status": "completed",
+      "started_at": "2026-06-29T14:36:26.926206Z",
+      "completed_at": "2026-06-29T14:36:27.057290Z",
+      "output": {
+        "status": "completed",
+        "stdout": "============================================================\n  OFFER ENGINE \u2014 Market-First Growth System\n  Product: The Calm Mind Blueprint ($19)\n============================================================\n  [GATE PASSED] 327 audience observations (>= 50 minimum)\n\n[OFFER] Building offer structure...\n  Saved: C:\\Users\\tnduk\\Business-OS\\Offer\\offer.md\n[OBJECTIONS] Compiling objection handlers...\n  Saved: C:\\Users\\tnduk\\Business-OS\\Offer\\objections.md\n[MESSAGING] Building messaging guide...\n  Saved: C:\\Users\\tnduk\\Business-OS\\Offer\\messaging.md\n[HOOKS] Building hook library...\n  Saved: C:\\Users\\tnduk\\Business-OS\\Offer\\hooks.md\n\n  DONE. Offer files saved to Offer/\n  No urgency. No scarcity. No fake claims.",
+        "offer_files": [
+          "Offer\\hooks.json",
+          "Offer\\hooks.md",
+          "Offer\\messaging.md",
+          "Offer\\objections.md",
+          "Offer\\offer.md"
+        ]
+      }
+    }
+  }
+}
