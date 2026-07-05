@@ -58,8 +58,10 @@ The Creative Director selects visual style automatically based on:
 | `script.py` | Script Writer | Shot-by-shot script generation with visual direction |
 | `storyboard.py` | Storyboard Creator | Shot → RenderSpec translation with exact colors |
 | `renderer.py` | Creative Renderer | MP4 production with 5 visual styles + brand colors |
-| `pipeline.py` | Orchestrator | End-to-end: director → script → storyboard → render |
-| `bridge.py` | Integration | Connects Creative Dept to existing content_package pipeline |
+| `retention_director.py` | Retention Director | Hook scoring and retention optimization |
+| `hook_director.py` | Hook Director | Hook generation and selection per platform |
+| `video_director.py` | Video Director | Video production pipeline for platform-native output |
+| `visual_director.py` | Visual Director | Platform-specific visual adaptation engine |
 | `README.md` | — | This file |
 
 ---

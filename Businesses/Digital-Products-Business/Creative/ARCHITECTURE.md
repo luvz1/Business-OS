@@ -54,7 +54,7 @@ Research ──► Strategy ──► Content ──► Video Director ──►
 │                                         │                            │               │
 │                                         ▼                            ▼               │
 │                              ┌────────────────────────────────────────────────────┐  │
-│                              │            Production Router (pipeline.py)         │  │
+│                              │            Production Router (Production/Content-Factory/pipeline.py)         │  │
 │                              │                                                    │  │
 │                              │  Kie.ai path ──► AI Actor / Talking Head / UGC    │  │
 │                              │  MPT path ────► Stock footage / TTS / Subtitles   │  │
@@ -74,7 +74,7 @@ Research ──► Strategy ──► Content ──► Video Director ──►
 │                                                     │                                │
 │                                                     ▼                                │
 │                              ┌────────────────────────────────────────────────────┐  │
-│                              │               Publisher (bridge.py)                │  │
+│                              │               Publisher (Production/Content-Factory/publishing_bridge.py)  │  │
 │                              │                                                    │  │
 │                              │  WoopSocial MCP ──► TikTok / Instagram / YouTube  │  │
 │                              │  Buffer GraphQL ──► Bluesky / YouTube             │  │
@@ -147,8 +147,8 @@ Research ──► Strategy ──► Content ──► Video Director ──►
 | `kie_integration.py` | **Kie.ai Bridge** | AI actor / talking head integration |
 | `renderer.py` | Creative Renderer | MP4 production (all styles) |
 | `pinterest_renderer.py` | **Pinterest** | Infographic-style image + video renderer |
-| `pipeline.py` | Orchestrator | Production router, end-to-end pipeline |
-| `bridge.py` | Integration | Connects to content_package pipeline |
+| ~~`pipeline.py`~~ | ~~**Orchestrator**~~ | ~~Production router~~ ❌ MOVED to `Production/Content-Factory/pipeline.py` |
+| ~~`bridge.py`~~ | ~~**Integration**~~ | ~~Connected to legacy content_package~~ ❌ DELETED — replaced by publishing_bridge.py |
 | `test_production.py` | **Tests** | End-to-end production tests |
 
 **Bold** = new in v2.0.0
@@ -218,14 +218,13 @@ Topic + Platform → VideoDirector (selects format)
 ## Integration Points
 
 ### Inbound (from Content Pipeline)
-- `content_package.engine.ContentEngine.derive()` → topic, platform, content text
-- `creative_daily_run.py` → scheduled production pipeline
-- `bridge.py` → monkey-patch `MediaExecutor.generate()`
+- `Content-Factory/pipeline.py` → topic, platform, content text (canonical Content-Factory pipeline)
+- `Creative/script.py`, `Creative/storyboard.py` → local creative pipeline modules
 
 ### Outbound (to Publishing)
-- `bridge.creative_render_from_package()` → formatted PlatformPackage
+- `Production/Content-Factory/publishing_bridge.py` → WoopSocial publishing integration
 - WoopSocial MCP → social media publishing
-- Buffer GraphQL → alternative publishing path
+- Playwright MCP → alternative publishing path (for unsupported platforms)
 
 ---
 
