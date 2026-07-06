@@ -43,9 +43,9 @@ WOOP_PROJECTS_URL = f"{WOOP_BASE_URL}/projects"
 # Project and account IDs (from WoopSocial MCP discovery)
 WOOP_PROJECT_ID = "137078984872558592"
 WOOP_ACCOUNTS = {
-    "tiktok":      "137079765396850688",   # thecalmmindz
-    "instagram":   "137079692237690880",   # dcalmmind
-    "pinterest":   "137079753816461312",   # thecalmmindz
+    "tiktok":      "141093572425285632",   # thecalmmindz (verified live 2026-07-06)
+    "instagram":   "141831129308069888",   # dcalmmind (verified live 2026-07-06)
+    "pinterest":   "141088766566596608",   # thecalmmindz (verified live 2026-07-06)
 }
 
 # Media size limits per platform

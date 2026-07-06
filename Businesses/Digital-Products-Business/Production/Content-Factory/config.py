@@ -26,9 +26,14 @@ SCENES_DIR = OUTPUT_DIR / "scenes"
 SCRIPTS_DIR = OUTPUT_DIR / "scripts"
 VIDEOS_DIR = OUTPUT_DIR / "videos"
 REPORTS_DIR = OUTPUT_DIR / "reports"
+LOGS_DIR = OUTPUT_DIR / "logs"
 
-for d in [OUTPUT_DIR, SCENES_DIR, SCRIPTS_DIR, VIDEOS_DIR, REPORTS_DIR]:
+for d in [OUTPUT_DIR, SCENES_DIR, SCRIPTS_DIR, VIDEOS_DIR, REPORTS_DIR, LOGS_DIR]:
     d.mkdir(parents=True, exist_ok=True)
+
+# Initialise structured logging
+from log import init_logging
+init_logging(LOGS_DIR)
 
 # ── LLM Bridge ─────────────────────────────────────────────────────────────
 _llm_module = None
@@ -212,9 +217,9 @@ MONETIZATION = {
 
 WOOP_PROJECT_ID = "137078984872558592"
 WOOP_ACCOUNTS = {
-    "tiktok":    "137079765396850688",   # thecalmmindz
-    "instagram": "137079692237690880",   # dcalmmind
-    "pinterest": "137079753816461312",   # thecalmmindz
+    "tiktok":    "141093572425285632",   # thecalmmindz (verified live 2026-07-06)
+    "instagram": "141831129308069888",   # dcalmmind (verified live 2026-07-06)
+    "pinterest": "141088766566596608",   # thecalmmindz (verified live 2026-07-06)
 }
 
 # ── MagicHour ─────────────────────────────────────────────────────────────────
