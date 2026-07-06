@@ -145,7 +145,8 @@ class RendererRouter:
 
     def route(self, topic: str, platform: str, content_type: str = "",
               scene_plan: Optional[dict] = None,
-              hook: str = "", audience: str = "") -> dict:
+              hook: str = "", audience: str = "",
+              renderer_summary: Optional[dict] = None) -> dict:
         """Determine the best renderer for this content.
 
         Args:
@@ -155,6 +156,7 @@ class RendererRouter:
             scene_plan: Optional scene plan from CinematicSceneDirector.
             hook: The content hook.
             audience: Target audience.
+            renderer_summary: Optional summary from SceneDirector for routing hints.
 
         Returns:
             dict with selected_renderer, reason, fallback_renderer, and metadata.

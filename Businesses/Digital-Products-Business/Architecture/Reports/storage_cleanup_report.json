@@ -1,0 +1,110 @@
+{
+  "$schema": "business://schemas/report-schema-v1.json",
+  "report_type": "execution_log",
+  "report_version": "1.0.0",
+  "report_id": "STORVAL-2026-07-05-001",
+  "generated_at": "2026-07-05T22:35:00Z",
+  "generated_by": "Claude Code (Independent Auditor)",
+  "department": "Operations",
+  "status": "completed",
+
+  "title": "Phase 1.5 Part 15 — Storage Cleanup Report",
+  "purpose": "Analyze disk usage across all departments, identify storage waste, and recommend cleanup priorities.",
+
+  "storage_overview": {
+    "total_business_size": "777 MB (1,434 files, excl .venv/node_modules)",
+    "largest_consumers": [
+      {"department": "Production", "size": "2.1 GB", "note": "Includes MoneyPrinterTurbo (1.5 GB) and ViMax (590 MB) external codebases"},
+      {"department": "Archive", "size": "15 MB", "note": "screenshots/ — historical browser screenshots"},
+      {"department": "Marketing", "size": "7.9 MB", "note": "Production/ — creative assets and videos"},
+      {"department": "Reports", "size": "7.8 MB", "note": "Mostly Verification-Reports screenshots (7.3 MB)"},
+      {"department": "Content-Factory", "size": "30 MB", "note": "Pipeline code + archived codebases (568 KB archived)"},
+      {"department": "Research", "size": "2.4 MB", "note": "Intelligence directory, 255 files"}
+    ]
+  },
+
+  "storage_waste_analysis": [
+    {
+      "id": "STORE-001",
+      "severity": "HIGH",
+      "title": "MoneyPrinterTurbo external codebase (1.5 GB)",
+      "location": "Production/MoneyPrinterTurbo/",
+      "issue": "This is a third-party codebase (GitHub repo) embedded in the business directory. It was NOT part of Phase 1.5 archived items.",
+      "recommendation": "Move to an external reference: either (a) delete and reference as git submodule, or (b) move to Archive/external-codebases/",
+      "breakdown": {"total": "1.5 GB", "excl_venv": "539 MB", "venv": "~1 GB"}
+    },
+    {
+      "id": "STORE-002",
+      "severity": "HIGH",
+      "title": "ViMax external codebase (590 MB)",
+      "location": "Production/ViMax/",
+      "issue": "Another third-party codebase (GitHub repo) embedded in the business directory. Not archived in Phase 1.5.",
+      "recommendation": "Same as STORE-001: delete or archive with submodule reference.",
+      "breakdown": {"total": "590 MB", "excl_venv": "190 MB", "venv": "~400 MB"}
+    },
+    {
+      "id": "STORE-003",
+      "severity": "LOW",
+      "title": "Duplicate screenshots in Archive and Reports",
+      "location": "Archive/screenshots/ (15 MB) + Reports/Verification-Reports/ (7.3 MB)",
+      "issue": "22 MB of browser screenshots stored across 2 locations. Some may be duplicates.",
+      "recommendation": "Deduplicate and keep only in Archive/screenshots/"
+    },
+    {
+      "id": "STORE-004",
+      "severity": "LOW",
+      "title": "Archived legacy pipelines still in Content-Factory",
+      "location": "Production/Content-Factory/archived/ (568 KB, 54 files)",
+      "issue": "3 legacy codebases (content_package, content_pipeline, content_pool) marked archived but still in repo. Not in Archive/ directory.",
+      "recommendation": "Move to Archive/ to keep Production/ lean. Or delete if truly dead."
+    }
+  ],
+
+  "empty_directories": {
+    "total_empty": 16,
+    "list": [
+      "Production/Docs/", "Production/Logs/", "Production/output/", "Production/reports/",
+      "Production/Schemas/", "Production/Tests/",
+      "Content/Docs/", "Content/Logs/", "Content/Output/", "Content/Reports/", "Content/Schemas/",
+      "Marketing/Output/", "Marketing/Reports/",
+      "Reports/Analytics-Reports/", "Reports/Content-Reports/", "Reports/Platform-Reports/"
+    ],
+    "impact": "16 empty directories from department structure standardization. Minimal waste (< 1 KB) but adds clutter.",
+    "note": "All 16 are standard subdirectories per CLAUDE.md convention (Docs, Logs, Reports, Schemas, Tests, Output per department). These are expected and should be populated as the business grows."
+  },
+
+  "cleanup_actions_applied": {
+    "description": "Phase 1.5 cleanup pass removed 11 truly pointless directories that were NOT standard subdirectories",
+    "removed_directories": [
+      "CEO/Agents/", "CEO/Docs/", "CEO/Reports/",
+      "Research/Agents/",
+      "Maintenance/Docs/", "Maintenance/Logs/", "Maintenance/Reports/",
+      "Memory/Decisions/", "Memory/Platform-Memory/", "Memory/Sessions/", "Memory/State/"
+    ],
+    "rationale": "CEO department had no content — its agents live in Agents/ dir. Research agents live in Research/<agent-name>/, not a separate Agents/ subdir. Maintenance had no operational content. Memory subdirs are not part of the department standard and were empty."
+  },
+
+  "storage_health_score": {
+    "score": 4.5,
+    "out_of": 10,
+    "reason": "2+ GB of third-party codebases embedded in the repo. 22 MB of duplicate screenshots. 16 standard empty directories retained intentionally. 11 pointless directories removed (+0.5 improvement)."
+  },
+
+  "priority_recommendations": [
+    {
+      "priority": "P1",
+      "action": "Remove or externalize MoneyPrinterTurbo and ViMax",
+      "detail": "These are third-party repos embedded in the business. Use git submodules or reference from a separate external directory. Would reclaim 2+ GB."
+    },
+    {
+      "priority": "P2",
+      "action": "Deduplicate and compress screenshots",
+      "detail": "22 MB of browser screenshots across Archive/ and Reports/. Move to one location."
+    },
+    {
+      "priority": "P3",
+      "action": "Move 3 archived pipelines to canonical Archive/",
+      "detail": "archived/ under Content-Factory should move to Archive/codebases/"
+    }
+  ]
+}

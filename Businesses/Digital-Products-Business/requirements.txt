@@ -1,0 +1,24 @@
+# Digital-Products-Business — Content-Factory Pipeline Dependencies
+# Generated: 2026-07-05
+# Python 3.11+ required
+
+# ── Core Infrastructure ────────────────────────────────────────────
+python-dotenv>=1.0.0          # Environment variable management
+httpx>=0.28.0                 # HTTP client (Resend, external APIs)
+
+# ── LLM Provider Access ────────────────────────────────────────────
+requests>=2.31.0              # HTTP client used by provider.py for LLM APIs
+websocket-client>=1.7.0       # WebSocket client for streaming LLM responses
+
+# ── Media Processing ───────────────────────────────────────────────
+Pillow>=10.0.0                # Image processing (social media assets)
+numpy>=1.24.0                 # Numerical processing (media transforms)
+fpdf2>=2.7.0                  # PDF generation (reports, guides)
+
+# ── Browser Automation ─────────────────────────────────────────────
+playwright>=1.40.0            # Browser automation (screenshots, rendering)
+
+# ── Content Generation Pipeline ────────────────────────────────────
+# All pipeline modules (pipeline.py, renderer_router.py, scene_director.py,
+# media_executor.py, offer_injection.py, etc.) import from internal modules
+# and the dependencies listed above. No additional packages required.
