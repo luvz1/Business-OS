@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Brand Audit Report",
+  "description": "Results of a brand consistency audit across platforms and assets",
+  "type": "object",
+  "required": ["audit_id", "date", "items_audited", "findings", "overall_score"],
+  "properties": {
+    "audit_id": {
+      "type": "string",
+      "description": "Unique audit identifier (AUDIT-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Audit date"
+    },
+    "items_audited": {
+      "type": "array",
+      "description": "List of assets/platforms audited",
+      "items": { "type": "string" }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item": { "type": "string" },
+          "issue": { "type": "string" },
+          "severity": { "type": "string", "enum": ["critical", "high", "medium", "low"] },
+          "current_value": { "type": "string" },
+          "expected_value": { "type": "string" },
+          "fix_recommendation": { "type": "string" }
+        }
+      }
+    },
+    "overall_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Overall brand consistency score (0-100)"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Executive summary of audit findings"
+    }
+  }
+}

@@ -7,40 +7,58 @@
 
 ## Installed Tools
 
-### 1. Motion (motiondivision/motion)
+### 1. Open Design (nexu-io/open-design)
 
 | Field | Value |
 |-------|-------|
-| **Type** | Animation library for React |
+| **Type** | Open-source Claude Design alternative (desktop app) |
+| **Source** | https://github.com/nexu-io/open-design |
+| **Purpose** | Native desktop design app with agent-native design system, skills, and plugins |
+| **Status** | 📖 Reference — 13 craft guides, 11 design systems, 6 templates copied to `Design/References/` |
+
+**Integrated References:**
+- **Craft Guides:** Color, typography, animation, accessibility, UX laws, form validation, RTL/BiDi, state coverage (see `Design/References/craft/`)
+- **Design Systems:** Apple, Airbnb, Bento, Claude, Canva, Notion, shadcn, Shopify, Stripe, Vercel, Minimal (see `Design/References/design-systems/`)
+- **Templates:** Dashboard, blog post, email marketing, docs page, contact widget, gamified app (see `Design/References/templates/`)
+- **Workflow Rules:** Design process and agent-native workflow (see `Design/References/design-workflow-rules.md`)
+
+### 2. Motion (motiondivision/motion)
+
+| Field | Value |
+|-------|-------|
+| **Type** | Animation library for JavaScript, React, and Vue |
 | **Source** | https://github.com/motiondivision/motion |
 | **Purpose** | Professional web animations, micro-interactions, scroll animations, conversion-focused UI |
 | **Use Cases** | Landing page animations, product reveals, CTA animations, scroll-triggered reveals |
-| **Status** | 📦 Available for landing page implementation |
+| **Status** | ✅ Installed (via npm `motion` / `framer-motion`) |
 
 **Usage Guidelines:**
 - Use for fade-in animations on scroll (replacing current `IntersectionObserver` fade-in)
 - Product feature reveals with staggered entrance
 - CTA button micro-interactions (hover, pulse, attention)
 - Trust badge and testimonial card entrance animations
+- Scroll-linked effects and layout transitions
 
-### 2. UI-UX-Pro-Max-Skill
+### 3. UI-UX-Pro-Max-Skill
 
 | Field | Value |
 |-------|-------|
-| **Type** | Design skill framework |
+| **Type** | Design intelligence toolkit |
 | **Source** | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill |
-| **Purpose** | Landing page optimization, Gumroad optimization, product presentation, brand consistency |
-| **Scope** | Design Department only (not installed globally) |
-| **Status** | 📦 Available for design workflow |
+| **Purpose** | 161 reasoning rules, 67 UI styles, color palettes, font pairings, chart types |
+| **Scope** | Installed in `.claude/skills/ui-ux-pro-max/` |
+| **Status** | ✅ Installed (`.claude/skills/`) |
 
-**Application Areas:**
-- Landing page visual hierarchy optimization
-- Gumroad product page styling improvements
-- Product presentation and cover design guidance
-- Conversion-focused layout recommendations
-- Brand consistency enforcement across platforms
+**Available Skills:**
+- `banner-design` — 22 banner styles for social/ads/web/print
+- `brand` — Brand voice, visual identity, messaging, asset management
+- `design` — Logo generation (55 styles), CIP (50 deliverables), HTML presentations, icons
+- `design-system` — Token architecture, component specs, slide generation
+- `slides` — HTML presentations with Chart.js and design tokens
+- `ui-styling` — shadcn/ui + Tailwind CSS interface styling
+- `ui-ux-pro-max` — Full design intelligence (50+ styles, 161 color palettes, 57 font pairings)
 
-### 3. Brand Style Guide
+### 4. Brand Style Guide
 
 | Field | Value |
 |-------|-------|
@@ -49,11 +67,38 @@
 | **Status** | ✅ Active |
 | **Reference** | Single source of truth for all visual decisions |
 
-## Design Assets Directory
+### 5. Brand-Building-Skills (arnabbagxd)
+
+| Field | Value |
+|-------|-------|
+| **Type** | 29 brand strategy skill markdown files |
+| **Source** | https://github.com/arnabbagxd/Brand-building-skills |
+| **Purpose** | Brand strategy, naming, identity, voice, positioning, messaging, launch, packaging |
+| **Status** | ✅ Installed (`.claude/skills/`) |
+
+**Available Skills:** brand-audit, brand-messaging, brand-naming, brand-positioning, brand-strategy, brand-voice, brand-identity, brand-guidelines, brand-context, brand-story, brand-manifesto, brand-packaging, brand-partnerships, brand-launch, brand-measurement, brand-architecture, rebranding, personal-brand, competitor-branding, and more
+
+### 6. Claude SEO (AgriciDaniel/claude-seo)
+
+| Field | Value |
+|-------|-------|
+| **Type** | SEO analysis plugin for Claude Code |
+| **Source** | https://github.com/AgriciDaniel/claude-seo |
+| **Purpose** | SEO audits, schema markup, content quality, AI search optimization, backlink analysis |
+| **Status** | ✅ Installed (`.claude/skills/seo/` + `.claude/agents/`) |
+
+**Available Sub-Skills (25):** seo-audit, seo-page, seo-technical, seo-content, seo-schema, seo-sitemap, seo-geo, seo-local, seo-maps, seo-backlinks, seo-cluster, seo-drift, seo-ecommerce, seo-hreflang, and more
+
+## Design References Directory
 
 | Path | Purpose |
 |------|---------|
 | `Design/brand_style.json` | Brand identity (colors, typography, voice, platforms) |
+| `Design/References/craft/` | Open Design craft guides (13 files: color, typography, animation, UX laws, accessibility) |
+| `Design/References/design-systems/` | Open Design reference design systems (11 curated) |
+| `Design/References/templates/` | Open Design templates (6 curated) |
+| `Design/References/context.md` | Open Design workflow context from CONTEXT.md |
+| `Design/References/design-workflow-rules.md` | Open Design CLAUDE.md workflow rules |
 | `Design/Department/` | Department structure and workflows |
 | `Assets/Creatives/` | Generated creative assets (organized by platform) |
 | `Products/Assets/` | Product-specific design files (covers, thumbnails) |

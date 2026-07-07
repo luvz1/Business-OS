@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Design Request",
+  "description": "Standard request from any department to the Design Department for design work",
+  "type": "object",
+  "required": ["request_id", "date", "requester", "asset_type", "description", "deadline"],
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "description": "Unique request identifier (DSN-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Request date"
+    },
+    "requester": {
+      "type": "string",
+      "description": "Department making the request"
+    },
+    "asset_type": {
+      "type": "string",
+      "enum": ["product_cover", "social_graphic", "landing_page", "email_template", "brand_asset", "icon", "illustration", "other"]
+    },
+    "description": {
+      "type": "string",
+      "description": "What needs to be designed"
+    },
+    "specifications": {
+      "type": "object",
+      "properties": {
+        "platform": { "type": "string" },
+        "format": { "type": "string" },
+        "dimensions": { "type": "string" },
+        "brand_reference": { "type": "string", "default": "brand_style.json" },
+        "reference_urls": { "type": "array", "items": { "type": "string", "format": "uri" } }
+      }
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date",
+      "description": "Required completion date"
+    },
+    "priority": {
+      "type": "string",
+      "enum": ["critical", "high", "medium", "low"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["pending", "in_progress", "review", "approved", "delivered", "cancelled"]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Landing Page Intelligence Report",
+  "description": "Weekly performance report for landing pages with SEO, conversion, and competitive intelligence",
+  "type": "object",
+  "required": ["report_id", "date", "pages", "seo_summary", "quick_wins", "content_gaps", "alerts"],
+  "properties": {
+    "report_id": {
+      "type": "string",
+      "description": "Unique report identifier (LP-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Report date"
+    },
+    "period": {
+      "type": "object",
+      "properties": {
+        "start": { "type": "string", "format": "date" },
+        "end": { "type": "string", "format": "date" }
+      }
+    },
+    "pages": {
+      "type": "array",
+      "description": "Per-page SEO metrics",
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": { "type": "string" },
+          "clicks": { "type": "number" },
+          "impressions": { "type": "number" },
+          "ctr": { "type": "number" },
+          "avg_position": { "type": "number" },
+          "is_indexed": { "type": "boolean" }
+        }
+      }
+    },
+    "seo_summary": {
+      "type": "object",
+      "properties": {
+        "total_clicks": { "type": "number" },
+        "total_impressions": { "type": "number" },
+        "avg_ctr": { "type": "number" },
+        "avg_position": { "type": "number" },
+        "clicks_change_pct": { "type": "number" },
+        "impressions_change_pct": { "type": "number" }
+      }
+    },
+    "quick_wins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string" },
+          "current_position": { "type": "number" },
+          "impressions": { "type": "number" },
+          "recommendation": { "type": "string" },
+          "estimated_impact": { "type": "string" }
+        }
+      }
+    },
+    "content_gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string" },
+          "impressions": { "type": "number" },
+          "current_best_position": { "type": "number" },
+          "recommended_action": { "type": "string" }
+        }
+      }
+    },
+    "alerts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": { "type": "string", "enum": ["position_drop", "ctr_drop", "impression_drop", "index_issue", "competitor_move"] },
+          "severity": { "type": "string", "enum": ["critical", "high", "medium", "low"] },
+          "page": { "type": "string" },
+          "detail": { "type": "string" }
+        }
+      }
+    }
+  }
+}
