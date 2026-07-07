@@ -1,0 +1,36 @@
+/* ═══════════════════════════════════════════════
+   Responsive Breakpoints
+   Design: Mobile-first with progressive enhancement
+   ═══════════════════════════════════════════════ */
+
+/* Base: Mobile (< 768px) */
+/* Everything stacks, single column, reduced padding */
+
+/* Tablet (768px - 1023px) */
+@media (min-width: 768px) {
+  section { padding: 56px 0; }
+  .pain-grid { grid-template-columns: repeat(2, 1fr); }
+  .testimonial-grid { grid-template-columns: repeat(2, 1fr); }
+  .proof-grid { grid-template-columns: repeat(3, 1fr); }
+  .inside-grid { grid-template-columns: repeat(2, 1fr); }
+  .cred-grid { grid-template-columns: repeat(2, 1fr); }
+  .case-card { display: block; }
+  .email-form { flex-direction: row; }
+}
+
+/* Desktop (1024px+) */
+@media (min-width: 1024px) {
+  .pain-grid { grid-template-columns: repeat(3, 1fr); }
+  .testimonial-grid { grid-template-columns: repeat(3, 1fr); }
+  .proof-grid { grid-template-columns: repeat(6, 1fr); }
+  .inside-grid { grid-template-columns: repeat(3, 1fr); }
+  .cred-grid { grid-template-columns: repeat(4, 1fr); }
+  .hero { padding: 100px 0 80px; }
+  .hero-stats { gap: 60px; }
+  .email-form { max-width: 480px; }
+}
+
+/* Large Desktop (1440px+) */
+@media (min-width: 1440px) {
+  .container { max-width: 1200px; }
+}

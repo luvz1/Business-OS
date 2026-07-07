@@ -1,0 +1,71 @@
+<!-- Email Capture Section — Lead Magnet Signup -->
+<!-- Purpose: Convert visitors into email subscribers via free lead magnet -->
+
+<section class="email-capture" id="free-guide">
+  <div class="container">
+    <h2>Not Ready Yet? Start Here.</h2>
+    <p>Get a free chapter + 3 powerful anxiety-relief techniques you can use immediately — no credit card required.</p>
+
+    <!-- Trust indicators -->
+    <div class="email-trust">
+      <span>✅ No spam</span>
+      <span>✅ Unsubscribe anytime</span>
+      <span>✅ 1 email per day max</span>
+    </div>
+
+    <!-- Signup Form -->
+    <form class="email-form" id="lead-form" action="#" method="post" data-netlify="true" name="lead-capture">
+      <input type="hidden" name="form-name" value="lead-capture">
+      <input type="hidden" name="utm_source" id="form-utm_source" value="">
+      <input type="hidden" name="utm_medium" id="form-utm_medium" value="">
+      <input type="hidden" name="utm_campaign" id="form-utm_campaign" value="">
+      <input type="hidden" name="utm_content" id="form-utm_content" value="">
+      <input type="hidden" name="ref" id="form-ref" value="">
+      <input type="email" name="email" id="email-input" placeholder="Enter your email address" required>
+      <button type="submit">Send Me The Free Guide →</button>
+    </form>
+    <p class="email-note">🔒 Your data stays private. Read our privacy policy.</p>
+
+    <!-- Success state -->
+    <div id="email-success" style="display:none;">
+      <p>✅ Check your inbox!</p>
+      <p>Your free chapter + techniques are on the way.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Script (inline for lead gen) -->
+<script>
+document.getElementById('lead-form')?.addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const email = document.getElementById('email-input').value;
+  const btn = this.querySelector('button');
+  const originalText = btn.textContent;
+  btn.textContent = 'Sending...'; btn.disabled = true;
+  try {
+    const utm = Object.fromEntries(new URLSearchParams(window.location.search));
+    const r = await fetch('/.netlify/functions/capture-email', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email, source: 'landing-page',
+        product: 'calm-mind-blueprint',
+        ref: utm.ref || utm.r || '',
+        utm_source: utm.utm_source || '',
+        utm_medium: utm.utm_medium || '',
+        utm_campaign: utm.utm_campaign || '',
+        utm_content: utm.utm_content || ''
+      })
+    });
+    if (r.ok) {
+      document.getElementById('lead-form').style.display = 'none';
+      document.getElementById('email-success').style.display = 'block';
+      // Track conversion
+      if (typeof gtag === 'function') gtag('event', 'lead_capture', { method: 'landing_page' });
+    } else throw new Error('API error');
+  } catch(e) {
+    btn.textContent = originalText; btn.disabled = false;
+    alert('Please try again.');
+  }
+});
+</script>
