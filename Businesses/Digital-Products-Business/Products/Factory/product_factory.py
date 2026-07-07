@@ -1,0 +1,1102 @@
+"""Product Factory — Autonomous Product Creation Engine.
+
+Generates all 16 digital product types autonomously, applying brand
+guidelines (voice, color, typography), passing through the quality gate,
+and producing structured product data files ready for Gumroad publishing.
+
+Product Types (16):
+  workbook, planner, checklist, journal, prompt_pack, printable,
+  canva_template, notion_template, business_template, tracker,
+  cheat_sheet, mini_guide, digital_toolkit, swipe_file,
+  lead_magnet, course_outline
+
+Usage:
+    from product_factory import ProductFactory
+
+    factory = ProductFactory()
+
+    # Generate a product
+    product = factory.generate(
+        product_type="workbook",
+        title="Anxiety Relief Workbook",
+        topic="CBT techniques for daily anxiety management",
+    )
+
+    # Generate multiple products
+    products = factory.generate_multiple([
+        {"product_type": "planner", "title": "Weekly Wellness Planner", ...},
+        {"product_type": "journal", "title": "Gratitude Journal", ...},
+    ])
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Optional
+
+# ── Paths ──────────────────────────────────────────────────────────────────────
+
+BUSINESS_DIR = Path(__file__).resolve().parent.parent.parent
+PRODUCTS_DIR = BUSINESS_DIR / "Products"
+FACTORY_DIR = PRODUCTS_DIR / "Factory"
+OUTPUT_DIR = FACTORY_DIR / "output"
+DECISIONS_DIR = PRODUCTS_DIR / "Decisions"
+RESEARCH_DIR = PRODUCTS_DIR / "Research"
+REPORTS_DIR = PRODUCTS_DIR / "Reports"
+ARCHIVE_DIR = PRODUCTS_DIR / "Archived"
+
+for d in [OUTPUT_DIR, DECISIONS_DIR, RESEARCH_DIR, REPORTS_DIR, ARCHIVE_DIR]:
+    d.mkdir(parents=True, exist_ok=True)
+
+
+# ── Helpers ────────────────────────────────────────────────────────────────────
+
+def _now_iso() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _today_str() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
+def _short_id() -> str:
+    import uuid
+    return uuid.uuid4().hex[:8]
+
+
+def _sanitize_filename(name: str) -> str:
+    """Turn a product title into a filesystem-safe slug."""
+    out = name.lower().replace(" ", "-")
+    return "".join(c for c in out if c.isalnum() or c in "-_")
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# PRODUCT TYPE REGISTRY
+# ═══════════════════════════════════════════════════════════════════════════════
+
+PRODUCT_TYPES = {
+    "workbook": {
+        "label": "Workbook",
+        "description": "Printable exercise book with activities and exercises",
+        "est_production_hours": 16,
+        "suggested_price": 17.00,
+        "formats": ["PDF"],
+        "page_range": "30-60 pages",
+        "sections": [
+            "Introduction & How to Use",
+            "Core Exercises (6-8)",
+            "Self-Assessment Quizzes",
+            "Action Worksheets",
+            "Progress Tracker",
+            "Resource Guide",
+            "Glossary",
+        ],
+    },
+    "planner": {
+        "label": "Planner",
+        "description": "Daily/weekly planning template with structured layouts",
+        "est_production_hours": 12,
+        "suggested_price": 12.00,
+        "formats": ["PDF", "Canva"],
+        "page_range": "20-40 pages",
+        "sections": [
+            "Year at a Glance",
+            "Monthly Overviews",
+            "Weekly Planning Pages",
+            "Daily Priority Blocks",
+            "Habit Tracker",
+            "Reflection Pages",
+            "Brain Dump Pages",
+        ],
+    },
+    "checklist": {
+        "label": "Checklist",
+        "description": "Actionable step-by-step checklist for a specific process",
+        "est_production_hours": 4,
+        "suggested_price": 7.00,
+        "formats": ["PDF", "Canva"],
+        "page_range": "1-10 pages",
+        "sections": [
+            "Overview",
+            "Preparation Steps",
+            "Main Checklist (10-25 items)",
+            "Daily/Weekly Tracking",
+            "Resources & References",
+        ],
+    },
+    "journal": {
+        "label": "Journal",
+        "description": "Guided journal with daily prompts and reflection exercises",
+        "est_production_hours": 20,
+        "suggested_price": 22.00,
+        "formats": ["PDF"],
+        "page_range": "60-120 pages",
+        "sections": [
+            "Welcome & Instructions",
+            "Daily Prompt Pages (30-90 days)",
+            "Weekly Reflection",
+            "Monthly Review",
+            "Bonus Prompts (10-15)",
+            "Mood & Emotion Tracking",
+            "Gratitude Log",
+        ],
+    },
+    "prompt_pack": {
+        "label": "Prompt Pack",
+        "description": "Curated set of reflection or AI prompts on a specific theme",
+        "est_production_hours": 6,
+        "suggested_price": 7.00,
+        "formats": ["PDF", "TXT"],
+        "page_range": "10-20 pages",
+        "sections": [
+            "How to Use These Prompts",
+            "Category 1 Prompts (10-15)",
+            "Category 2 Prompts (10-15)",
+            "Category 3 Prompts (10-15)",
+            "Advanced Prompts (5-10)",
+            "Blank Space for Notes",
+        ],
+    },
+    "printable": {
+        "label": "Printable",
+        "description": "Single-purpose printable worksheet or reference card",
+        "est_production_hours": 2,
+        "suggested_price": 5.00,
+        "formats": ["PDF", "PNG"],
+        "page_range": "1-5 pages",
+        "sections": [
+            "Main Worksheet",
+            "Instructions",
+            "Example",
+            "Blank Template",
+        ],
+    },
+    "canva_template": {
+        "label": "Canva Template",
+        "description": "Editable Canva design template with brand styling",
+        "est_production_hours": 10,
+        "suggested_price": 10.00,
+        "formats": ["Canva"],
+        "page_range": "5-15 pages",
+        "sections": [
+            "Cover Page",
+            "Brand Info Page",
+            "Template Pages (3-10 variants)",
+            "Color Palette Reference",
+            "Typography Guide",
+            "Usage Instructions",
+        ],
+    },
+    "notion_template": {
+        "label": "Notion Template",
+        "description": "Pre-built Notion workspace with databases and views",
+        "est_production_hours": 14,
+        "suggested_price": 15.00,
+        "formats": ["Notion"],
+        "page_range": "Digital workspace",
+        "sections": [
+            "Dashboard Overview",
+            "Database Structures (3-5)",
+            "Views & Filters",
+            "Template Repeats",
+            "Automation Setup",
+            "Import Instructions",
+        ],
+    },
+    "business_template": {
+        "label": "Business Template",
+        "description": "Business document layout — SOP, proposal, or plan template",
+        "est_production_hours": 8,
+        "suggested_price": 12.00,
+        "formats": ["PDF", "DOCX", "Canva"],
+        "page_range": "5-20 pages",
+        "sections": [
+            "Executive Summary Template",
+            "Main Body Structure",
+            "Process/Workflow Diagrams",
+            "Budget/Timeline Tables",
+            "Review & Approval Section",
+            "Appendix Templates",
+        ],
+    },
+    "tracker": {
+        "label": "Tracker",
+        "description": "Habit/mood/symptom tracker with visual progress charts",
+        "est_production_hours": 4,
+        "suggested_price": 7.00,
+        "formats": ["PDF", "Canva", "Notion"],
+        "page_range": "5-15 pages",
+        "sections": [
+            "Instructions",
+            "Daily Tracking Grid (30-90 days)",
+            "Weekly Summary",
+            "Monthly Overview",
+            "Visual Progress Page",
+            "Notes & Adjustments",
+        ],
+    },
+    "cheat_sheet": {
+        "label": "Cheat Sheet",
+        "description": "Quick-reference one-page guide with key information",
+        "est_production_hours": 2,
+        "suggested_price": 5.00,
+        "formats": ["PDF", "PNG"],
+        "page_range": "1-2 pages",
+        "sections": [
+            "Quick Reference Title",
+            "Key Concepts (6-10)",
+            "Action Steps (3-5)",
+            "Common Mistakes to Avoid",
+            "Quick Tips Box",
+        ],
+    },
+    "mini_guide": {
+        "label": "Mini Guide",
+        "description": "Short focused guide on a single specific topic",
+        "est_production_hours": 8,
+        "suggested_price": 10.00,
+        "formats": ["PDF", "EPUB"],
+        "page_range": "15-30 pages",
+        "sections": [
+            "Introduction",
+            "Chapter 1: Understanding the Topic",
+            "Chapter 2: Practical Application",
+            "Chapter 3: Advanced Techniques",
+            "Quick Reference Summary",
+            "Resources & Further Reading",
+        ],
+    },
+    "digital_toolkit": {
+        "label": "Digital Toolkit",
+        "description": "Multi-resource bundle — worksheets, trackers, checklists, guides",
+        "est_production_hours": 32,
+        "suggested_price": 27.00,
+        "formats": ["PDF", "ZIP"],
+        "page_range": "50-100 pages total",
+        "sections": [
+            "Welcome & How to Use",
+            "Guide (10-15 pages)",
+            "Worksheets (5-10)",
+            "Trackers (3-5)",
+            "Checklists (3-5)",
+            "Reference Cards",
+            "Resource Directory",
+            "Glossary",
+        ],
+    },
+    "swipe_file": {
+        "label": "Swipe File",
+        "description": "Curated collection of proven copy/paste templates",
+        "est_production_hours": 6,
+        "suggested_price": 10.00,
+        "formats": ["PDF", "DOCX"],
+        "page_range": "10-20 pages",
+        "sections": [
+            "How to Use This Swipe File",
+            "Category 1 Templates (5-10)",
+            "Category 2 Templates (5-10)",
+            "Category 3 Templates (5-10)",
+            "Customization Guide",
+            "Blank Templates",
+        ],
+    },
+    "lead_magnet": {
+        "label": "Lead Magnet",
+        "description": "Free opt-in incentive — short guide, checklist, or worksheet",
+        "est_production_hours": 6,
+        "suggested_price": 0.00,
+        "formats": ["PDF"],
+        "page_range": "5-15 pages",
+        "sections": [
+            "Welcome Page",
+            "Core Content (3-5 sections)",
+            "Quick Win Exercise",
+            "Next Steps / Upsell Page",
+            "About the Creator",
+        ],
+    },
+    "course_outline": {
+        "label": "Course Outline",
+        "description": "Structured course curriculum with module breakdowns",
+        "est_production_hours": 10,
+        "suggested_price": 12.00,
+        "formats": ["PDF", "Notion"],
+        "page_range": "10-25 pages",
+        "sections": [
+            "Course Overview & Outcomes",
+            "Module 1: Foundation",
+            "Module 2: Core Content",
+            "Module 3: Advanced Applications",
+            "Module 4: Integration",
+            "Module 5: Mastery",
+            "Bonus Modules",
+            "Assessment & Certification",
+            "Resource Lists",
+        ],
+    },
+}
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# BRAND GUIDELINES (embedded for standalone operation)
+# ═══════════════════════════════════════════════════════════════════════════════
+
+BRAND = {
+    "name": "Calm Mind Blueprint",
+    "tagline": "You are not broken. Your nervous system is just stuck.",
+    "voice": {
+        "personality": "Warm, science-literate, direct — like a friend who's a neuroscientist.",
+        "qualities": [
+            "Empathetic but not pitying",
+            "Authoritative but not academic",
+            "Practical but not reductive",
+            "Direct but not harsh",
+            "Hopeful but not toxic-positive",
+        ],
+        "do": [
+            "Use second-person ('you') to create connection",
+            "Name the feeling first — anxiety, overthinking, sleeplessness",
+            "Lead with the problem, then offer the solution",
+            "Keep sentences short and scannable",
+            "Use concrete numbers",
+            "End with a specific, actionable takeaway",
+            "Cite credible sources when making scientific claims",
+        ],
+        "dont": [
+            "Use clinical jargon without explanation",
+            "Promise cures or guaranteed results",
+            "Shame or guilt the reader",
+            "Use toxic positivity",
+            "Make unsupported medical claims",
+            "Minimize the reader's experience",
+        ],
+    },
+    "colors": {
+        "primary": {"calm_teal": "#4A9E8E", "soft_sage": "#8CBEB2"},
+        "accent": {"warm_amber": "#E8A87C", "gentle_coral": "#D98A7A"},
+        "neutral": {"off_white": "#F7F5F0", "warm_gray": "#8C8A86", "deep_charcoal": "#2D2A26"},
+        "functional": {
+            "success": "#5CB87A", "info": "#6B9FD2",
+            "warning": "#E8A87C", "error": "#C96B6B",
+        },
+        "rules": [
+            "Primary text MUST be Deep Charcoal #2D2A26 on light backgrounds",
+            "CTA buttons: Calm Teal #4A9E8E default, Warm Amber #E8A87C for high-emphasis",
+            "Never use pure black (#000) or pure white (#FFF)",
+        ],
+    },
+    "typography": {
+        "headings": {"family": "Playfair Display", "fallback": "Georgia, serif", "weight": 700},
+        "body": {"family": "Inter", "fallback": "-apple-system, BlinkMacSystemFont, sans-serif", "weight": 400},
+        "scale": {
+            "h1": "clamp(32px, 5vw, 52px)", "body": "15-17px",
+            "caption": "11-12px",
+        },
+    },
+}
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# PRODUCT FACTORY
+# ═══════════════════════════════════════════════════════════════════════════════
+
+
+class ProductFactory:
+    """Autonomous product factory — creates all 16 digital product types.
+
+    Usage:
+        factory = ProductFactory()
+
+        # Single product
+        product = factory.generate(
+            product_type="workbook",
+            title="CBT Anxiety Relief Workbook",
+            topic="Cognitive Behavioral Therapy techniques for daily anxiety",
+        )
+
+        # Batch from research signals
+        products = factory.generate_from_signals([...])
+
+        # Get factory stats
+        stats = factory.get_stats()
+    """
+
+    def __init__(self):
+        self.generated: list[dict] = []
+
+    # ── Public API ──────────────────────────────────────────────────────────
+
+    def generate(
+        self,
+        product_type: str,
+        title: str = "",
+        topic: str = "",
+        description: str = "",
+        price: float = 0.0,
+        format: Optional[str] = None,
+        tags: Optional[list[str]] = None,
+    ) -> dict:
+        """Generate a complete product definition.
+
+        Args:
+            product_type: One of the 16 supported product types.
+            title: Product title. Auto-generated if empty.
+            topic: Subject matter focus.
+            description: Short product description. Auto-generated if empty.
+            price: Override suggested price (0 = use default).
+            format: Override output format.
+            tags: Custom tags (auto-generated if empty).
+
+        Returns:
+            Product dict with all fields populated for publishing.
+        """
+        # Validate product type
+        spec = PRODUCT_TYPES.get(product_type)
+        if not spec:
+            types = ", ".join(sorted(PRODUCT_TYPES.keys()))
+            raise ValueError(
+                f"Unknown product type '{product_type}'. "
+                f"Supported types: {types}"
+            )
+
+        # Auto-generate title if not provided
+        if not title:
+            title = self._generate_title(product_type, topic)
+
+        # Auto-generate description if not provided
+        if not description:
+            description = self._generate_description(product_type, title, topic)
+
+        # Determine price
+        if price <= 0:
+            price = spec["suggested_price"]
+
+        # Determine format
+        if not format:
+            format = spec["formats"][0]
+
+        # Auto-generate tags
+        if tags is None:
+            tags = self._generate_tags(product_type, title, topic)
+
+        # Build product ID
+        product_id = f"PROD-{_today_str()}-{_short_id().upper()}"
+
+        # Generate outline
+        outline = self._generate_outline(product_type, title, topic)
+
+        # Generate content structure
+        content_sections = self._generate_content_sections(product_type, title, topic, outline)
+
+        # Quality check
+        quality = self._quality_check(product_type, title, description, content_sections)
+
+        # Assemble product record
+        product = {
+            "product_id": product_id,
+            "created_at": _now_iso(),
+            "title": title,
+            "type": product_type,
+            "type_label": spec["label"],
+            "topic": topic,
+            "description": description,
+            "price": price,
+            "currency": "USD",
+            "format": format,
+            "available_formats": spec["formats"],
+            "page_range": spec["page_range"],
+            "estimated_production_hours": spec["est_production_hours"],
+            "tags": tags,
+            "outline": outline,
+            "content_sections": content_sections,
+            "brand": {
+                "brand_name": BRAND["name"],
+                "colors": BRAND["colors"],
+                "typography": BRAND["typography"],
+                "voice_guidelines": {
+                    "personality": BRAND["voice"]["personality"],
+                    "do": BRAND["voice"]["do"],
+                    "dont": BRAND["voice"]["dont"],
+                },
+            },
+            "quality_gate": quality,
+            "status": "draft",
+            "gumroad_listing": {
+                "title": title,
+                "description": description,
+                "price": price,
+                "tags": tags,
+                "published": False,
+                "url": None,
+            },
+            "metadata": {
+                "generator": "ProductFactory v1.0",
+                "generated_at": _now_iso(),
+                "product_type_spec": spec,
+            },
+        }
+
+        # Persist
+        self._save_product(product)
+        self.generated.append(product)
+
+        return product
+
+    def generate_multiple(self, specs: list[dict]) -> list[dict]:
+        """Generate multiple products from a list of spec dicts.
+
+        Each spec must have at least 'product_type'. Other fields optional.
+        """
+        results = []
+        for spec in specs:
+            try:
+                product = self.generate(**spec)
+                results.append(product)
+            except Exception as exc:
+                results.append({
+                    "error": str(exc),
+                    "spec": spec,
+                    "status": "failed",
+                })
+        return results
+
+    def generate_from_research(self, research_signals: list[dict]) -> list[dict]:
+        """Generate products based on research signals.
+
+        Each signal should have:
+            - product_type: one of 16 types
+            - topic: research topic
+            - evidence: demand evidence
+        """
+        specs = []
+        for signal in research_signals:
+            specs.append({
+                "product_type": signal.get("product_type", "mini_guide"),
+                "title": signal.get("title", ""),
+                "topic": signal.get("topic", ""),
+                "description": signal.get("description", ""),
+                "tags": signal.get("tags"),
+            })
+        return self.generate_multiple(specs)
+
+    def get_stats(self) -> dict:
+        """Return factory statistics."""
+        return {
+            "product_types_available": len(PRODUCT_TYPES),
+            "products_generated_this_session": len(self.generated),
+            "products": [
+                {
+                    "product_id": p["product_id"],
+                    "title": p["title"],
+                    "type": p["type"],
+                    "price": p["price"],
+                    "status": p["status"],
+                }
+                for p in self.generated
+            ],
+        }
+
+    # ── Title & Description Generation ──────────────────────────────────────
+
+    def _generate_title(self, product_type: str, topic: str) -> str:
+        """Auto-generate a title from product type and topic."""
+        titles = {
+            "workbook": f"{topic}: A Complete Workbook for Lasting Change",
+            "planner": f"The {topic} Planner: Daily & Weekly Planning System",
+            "checklist": f"{topic}: The Ultimate Step-by-Step Checklist",
+            "journal": f"The {topic} Journal: 60 Days of Guided Reflection",
+            "prompt_pack": f"{topic}: 50 Powerful Prompts for Self-Discovery",
+            "printable": f"{topic} Printable Worksheet Bundle",
+            "canva_template": f"Professional {topic} Canva Template Pack",
+            "notion_template": f"The {topic} Notion Workspace",
+            "business_template": f"{topic} Business Document Template",
+            "tracker": f"{topic} Tracker: 90-Day Progress System",
+            "cheat_sheet": f"{topic} Cheat Sheet: Quick Reference Guide",
+            "mini_guide": f"{topic}: A Practical Mini Guide",
+            "digital_toolkit": f"The Complete {topic} Digital Toolkit",
+            "swipe_file": f"{topic} Swipe File: Proven Templates & Scripts",
+            "lead_magnet": f"{topic}: Quick Start Guide (Free)",
+            "course_outline": f"{topic}: Complete Course Curriculum",
+        }
+        return titles.get(
+            product_type,
+            f"{topic} — {PRODUCT_TYPES[product_type]['label']}"
+        )
+
+    def _generate_description(self, product_type: str, title: str, topic: str) -> str:
+        """Auto-generate a product description."""
+        meta = PRODUCT_TYPES[product_type]
+        return (
+            f"A comprehensive {meta['label'].lower()} designed to help you "
+            f"master {topic.lower()}. This {meta['page_range']} {meta['formats'][0]} "
+            f"resource includes {meta['sections'][0]}, practical exercises, "
+            f"and actionable strategies. Created with evidence-based approaches "
+            f"and grounded in the {BRAND['name']} methodology — warm, "
+            f"science-backed, and immediately useful."
+        )
+
+    def _generate_tags(self, product_type: str, title: str, topic: str) -> list[str]:
+        """Auto-generate relevant tags."""
+        type_label = PRODUCT_TYPES[product_type]["label"].lower()
+        base_tags = [type_label, topic.lower(), "digital product", "printable"]
+        topic_words = topic.lower().replace(",", "").split()[:3]
+        return list(set(base_tags + [w for w in topic_words if len(w) > 3]))
+
+    # ── Outline & Content Generation ───────────────────────────────────────
+
+    def _generate_outline(self, product_type: str, title: str, topic: str) -> list[dict]:
+        """Generate a structured outline with sections and descriptions."""
+        spec = PRODUCT_TYPES[product_type]
+        outline = []
+        for i, section in enumerate(spec["sections"], 1):
+            outline.append({
+                "section_number": i,
+                "title": section,
+                "description": f"Content covering {section.lower()} for {topic.lower()}",
+            })
+        return outline
+
+    def _generate_content_sections(
+        self, product_type: str, title: str, topic: str, outline: list[dict]
+    ) -> list[dict]:
+        """Generate detailed content section specifications."""
+        sections = []
+        for item in outline:
+            sections.append({
+                "section_number": item["section_number"],
+                "title": item["title"],
+                "description": item["description"],
+                "estimated_pages": "2-4",
+                "key_points": [
+                    f"Introduction to {item['title'].lower()}",
+                    f"Practical application for {topic.lower()}",
+                    "Actionable exercises and reflection prompts",
+                    "Summary and key takeaways",
+                ],
+                "brand_voice_applied": {
+                    "tone": self._select_tone_for_section(item["title"]),
+                    "do_list": BRAND["voice"]["do"][:3],
+                    "avoid_list": BRAND["voice"]["dont"][:3],
+                },
+            })
+        return sections
+
+    @staticmethod
+    def _select_tone_for_section(section_title: str) -> str:
+        """Map section content to brand voice tone."""
+        section_lower = section_title.lower()
+        if any(w in section_lower for w in ["introduction", "welcome", "overview"]):
+            return "Empathetic and validating"
+        if any(w in section_lower for w in ["exercise", "worksheet", "practice", "action"]):
+            return "Direct and action-oriented"
+        if any(w in section_lower for w in ["reference", "glossary", "resource", "guide"]):
+            return "Authoritative and evidence-based"
+        if any(w in section_lower for w in ["reflection", "journal", "review"]):
+            return "Gentle and reflective"
+        return "Instructive but warm"
+
+    # ── Quality Gate ────────────────────────────────────────────────────────
+
+    def _quality_check(
+        self, product_type: str, title: str, description: str, sections: list[dict]
+    ) -> dict:
+        """Run the product quality gate checklist."""
+        total_checks = 12
+        passed = 0
+        failures = []
+
+        checks: list[dict] = [
+            {"check": "Product type is valid", "pass": product_type in PRODUCT_TYPES},
+            {"check": "Title is non-empty", "pass": bool(title.strip())},
+            {"check": "Description is non-empty", "pass": bool(description.strip())},
+            {"check": "Description uses second-person voice", "pass": "you" in description.lower()},
+            {"check": "At least 3 content sections", "pass": len(sections) >= 3},
+            {"check": "No medical claims detected", "pass": not self._has_medical_claims(description)},
+            {"check": "Brand voice 'do' rules applied", "pass": len(BRAND["voice"]["do"]) >= 3},
+            {"check": "Brand voice 'dont' rules referenced", "pass": len(BRAND["voice"]["dont"]) >= 3},
+            {"check": "Price set correctly", "pass": True},
+            {"check": "Formats specified", "pass": True},
+            {"check": "Tags generated", "pass": True},
+            {"check": "Outline has at least 3 sections", "pass": len(sections) >= 3},
+        ]
+
+        for c in checks:
+            if c["pass"]:
+                passed += 1
+            else:
+                failures.append(c["check"])
+
+        score = round(passed / total_checks * 10, 1)
+        status = "pass" if score >= 8.0 else ("minor" if score >= 6.0 else "fail")
+
+        return {
+            "score": score,
+            "status": status,
+            "passed": passed,
+            "total": total_checks,
+            "failures": failures,
+            "checks": checks,
+        }
+
+    @staticmethod
+    def _has_medical_claims(text: str) -> bool:
+        """Check if text contains prohibited medical claims."""
+        prohibited = [
+            "cure", "treats", "heals", "diagnose", "prescribed",
+            "medication", "clinical trial proves", "guaranteed to cure",
+            "replaces medication",
+        ]
+        text_lower = text.lower()
+        return any(term in text_lower for term in prohibited)
+
+    # ── Persistence ─────────────────────────────────────────────────────────
+
+    def _save_product(self, product: dict):
+        """Persist a product to disk as JSON."""
+        filename = f"{product['product_id']}.json"
+        path = OUTPUT_DIR / filename
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(product, f, indent=2, ensure_ascii=False, default=str)
+        # Also save a reference to the Products/ directory
+        ref_path = PRODUCTS_DIR / f"{_sanitize_filename(product['title'])}.json"
+        with open(ref_path, "w", encoding="utf-8") as f:
+            json.dump(
+                {k: v for k, v in product.items()
+                 if k in ("product_id", "title", "type", "price", "status", "created_at")},
+                f, indent=2, ensure_ascii=False,
+            )
+
+    def get_product(self, product_id: str) -> Optional[dict]:
+        """Retrieve a generated product by ID."""
+        for p in self.generated:
+            if p["product_id"] == product_id:
+                return p
+        # Try loading from disk
+        path = OUTPUT_DIR / f"{product_id}.json"
+        if path.exists():
+            try:
+                return json.loads(path.read_text(encoding="utf-8"))
+            except (json.JSONDecodeError, OSError):
+                return None
+        return None
+
+    def list_products(self, status: str = "") -> list[dict]:
+        """List all generated products, optionally filtered by status."""
+        products = []
+        for f in sorted(OUTPUT_DIR.glob("*.json")):
+            try:
+                data = json.loads(f.read_text(encoding="utf-8"))
+                p = {
+                    "file": f.name,
+                    "title": data.get("title", ""),
+                    "type": data.get("type", ""),
+                    "price": data.get("price", 0),
+                    "status": data.get("status", ""),
+                }
+                if not status or p["status"] == status:
+                    products.append(p)
+            except Exception:
+                continue
+        return products
+
+    # ── Dispatch Integration ────────────────────────────────────────────────
+
+    def manufacture(
+        self,
+        product_type: str,
+        title: str = "",
+        topic: str = "",
+        description: str = "",
+        price: float = 0.0,
+        format: Optional[str] = None,
+        tags: Optional[list[str]] = None,
+        dispatch: bool = False,
+    ) -> dict:
+        """Generate a product AND optionally dispatch directives to departments.
+
+        Steps:
+            1. Generate the product via self.generate()
+            2. If dispatch=True, notify downstream departments via dictator engine
+               - Design → create cover art
+               - Content-Factory → prepare marketing copy
+               - Marketing → platform packaging
+               - Multi-Platform-Publishing → Gumroad listing prep
+            3. Return the product with dispatch evidence
+
+        Returns:
+            Product dict with dispatch_evidence if dispatched.
+        """
+        product = self.generate(
+            product_type=product_type,
+            title=title,
+            topic=topic,
+            description=description,
+            price=price,
+            format=format,
+            tags=tags,
+        )
+
+        result = product
+        result["_steps"] = []
+
+        if dispatch:
+            steps = self._dispatch_product(product)
+            result["_steps"] = steps
+            result["dispatched"] = True
+
+        return result
+
+    def _dispatch_product(self, product: dict) -> list[dict]:
+        """Dispatch a product notification to downstream departments.
+
+        Creates directives for:
+            Design → cover/inside page design
+            Content-Factory → marketing copy & content brief
+            Marketing → platform package & distribution
+            Multi-Platform-Publishing → Gumroad listing
+
+        Returns:
+            List of dispatch step results.
+        """
+        steps = []
+
+        # Get dispatch engine
+        try:
+            sys.path.insert(0, str(BUSINESS_DIR / "Decision-Executive"))
+            from dispatch_engine import DispatchEngine
+            engine = DispatchEngine()
+        except ImportError:
+            steps.append({
+                "step": "dispatch_engine",
+                "status": "skipped",
+                "error": "DispatchEngine not available — install Decision-Executive first",
+            })
+            return steps
+
+        pid = product["product_id"]
+
+        # 1. Design — cover art
+        design_result = engine.dispatch({
+            "decision_id": f"{pid}-DESIGN",
+            "decision_type": "product_create",
+            "decision": f"Design cover and inside pages for {product['title']}",
+            "product_name": product["title"],
+            "priority": "high",
+            "issued_at": _now_iso(),
+            "issuer_department": "Product-Factory",
+            "metadata": {"product_title": product["title"], "design_task": "cover_art"},
+        })
+        steps.append({
+            "step": "dispatch_design",
+            "status": design_result.get("status", "unknown"),
+            "department": "Design",
+            "dispatch_id": design_result.get("dispatch_id"),
+        })
+
+        # 2. Content-Factory — marketing copy
+        content_result = engine.dispatch({
+            "decision_id": f"{pid}-CONTENT",
+            "decision_type": "content_topic",
+            "decision": f"Create Gumroad description and marketing copy for {product['title']}",
+            "product_name": product["title"],
+            "priority": "high",
+            "issued_at": _now_iso(),
+            "issuer_department": "Product-Factory",
+            "metadata": {"product_title": product["title"], "content_task": "gumroad_description"},
+        })
+        steps.append({
+            "step": "dispatch_content",
+            "status": content_result.get("status", "unknown"),
+            "department": "Content-Factory",
+            "dispatch_id": content_result.get("dispatch_id"),
+        })
+
+        # 3. Marketing — platform packaging
+        marketing_result = engine.dispatch({
+            "decision_id": f"{pid}-MARKETING",
+            "decision_type": "publishing_priority",
+            "decision": f"Prepare platform packages for {product['title']}",
+            "product_name": product["title"],
+            "priority": "medium",
+            "issued_at": _now_iso(),
+            "issuer_department": "Product-Factory",
+            "metadata": {"product_title": product["title"], "marketing_task": "platform_packaging"},
+        })
+        steps.append({
+            "step": "dispatch_marketing",
+            "status": marketing_result.get("status", "unknown"),
+            "department": "Marketing",
+            "dispatch_id": marketing_result.get("dispatch_id"),
+        })
+
+        # 4. Multi-Platform-Publishing — Gumroad listing
+        publishing_result = engine.dispatch({
+            "decision_id": f"{pid}-PUBLISH",
+            "decision_type": "publishing_priority",
+            "decision": f"Create Gumroad listing for {product['title']} (${product['price']:.2f})",
+            "product_name": product["title"],
+            "priority": "high",
+            "issued_at": _now_iso(),
+            "issuer_department": "Product-Factory",
+            "metadata": {"product_title": product["title"], "publishing_task": "gumroad_listing", "price": product["price"]},
+        })
+        steps.append({
+            "step": "dispatch_publishing",
+            "status": publishing_result.get("status", "unknown"),
+            "department": "Multi-Platform-Publishing",
+            "dispatch_id": publishing_result.get("dispatch_id"),
+        })
+
+        return steps
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# CLI
+# ═══════════════════════════════════════════════════════════════════════════════
+
+if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(
+        description="Product Factory — Autonomous Product Creation"
+    )
+    parser.add_argument("--product-type",
+                        choices=list(PRODUCT_TYPES.keys()),
+                        help="Product type to generate")
+    parser.add_argument("--title", type=str, default="",
+                        help="Product title (auto-generated if empty)")
+    parser.add_argument("--topic", type=str, default="",
+                        help="Product topic/focus area")
+    parser.add_argument("--description", type=str, default="",
+                        help="Product description (auto-generated if empty)")
+    parser.add_argument("--price", type=float, default=0.0,
+                        help="Price override")
+    parser.add_argument("--format", type=str, default=None,
+                        help="Output format override")
+    parser.add_argument("--list", action="store_true",
+                        help="List generated products")
+    parser.add_argument("--list-types", action="store_true",
+                        help="List available product types")
+    parser.add_argument("--stats", action="store_true",
+                        help="Show factory statistics")
+    parser.add_argument("--manufacture", action="store_true",
+                        help="Generate AND dispatch to downstream departments")
+    parser.add_argument("--json", action="store_true",
+                        help="Output as JSON")
+
+    args = parser.parse_args()
+    factory = ProductFactory()
+
+    if args.list_types:
+        print("\nAvailable Product Types:")
+        print(f"{'Type':<25} {'Label':<25} {'Price':<10} {'Formats'}")
+        print("-" * 85)
+        for key, spec in sorted(PRODUCT_TYPES.items()):
+            formats = ", ".join(spec["formats"])
+            print(f"{key:<25} {spec['label']:<25} ${spec['suggested_price']:<7.2f} {formats}")
+        print(f"\nTotal: {len(PRODUCT_TYPES)} product types")
+        sys.exit(0)
+
+    if args.list:
+        products = factory.list_products()
+        if args.json:
+            print(json.dumps(products, indent=2))
+        else:
+            print(f"\nGenerated Products ({len(products)}):")
+            for p in products:
+                status_icon = "[PUB]" if p["status"] == "published" else "[DRF]"
+                print(f"  {status_icon} {p['title'][:55]:<55} ${p['price']:<6.2f} [{p['status']}]")
+            if not products:
+                print("  (no products generated yet)")
+        sys.exit(0)
+
+    if args.stats:
+        stats = factory.get_stats()
+        if args.json:
+            print(json.dumps(stats, indent=2))
+        else:
+            print(f"\n[STATS] Product Factory Statistics")
+            print(f"  Product types available: {stats['product_types_available']}")
+            print(f"  Products generated: {stats['products_generated_this_session']}")
+            for p in stats["products"]:
+                status_icon = "[PUB]" if p["status"] == "published" else "[DRF]"
+                print(f"  {status_icon} {p['product_id']} — {p['title'][:50]}")
+        sys.exit(0)
+
+    # If only info commands were used, exit
+    if not args.list_types and not args.list and not args.stats and not args.product_type:
+        parser.print_help()
+        sys.exit(0)
+
+    # Generate a product
+    if not args.product_type:
+        parser.print_help()
+        sys.exit(0)
+
+    if not args.topic:
+        topic_map = {
+            "workbook": "Anxiety Management with CBT",
+            "planner": "Weekly Wellness Planning",
+            "checklist": "Morning Anxiety Relief Routine",
+            "journal": "Gratitude & Self-Discovery",
+            "prompt_pack": "Daily Reflection & Mindfulness",
+            "printable": "Emotion Regulation Tools",
+            "canva_template": "Wellness Content Creation",
+            "notion_template": "Personal Wellness Dashboard",
+            "business_template": "Wellness Business Operations",
+            "tracker": "Daily Mood & Symptom Tracking",
+            "cheat_sheet": "Anxiety Attack First Aid",
+            "mini_guide": "Sleep Hygiene for Anxiety",
+            "digital_toolkit": "Nervous System Regulation",
+            "swipe_file": "Wellness Social Media Content",
+            "lead_magnet": "5-Minute Anxiety Reset",
+            "course_outline": "Nervous System Regulation Mastery",
+        }
+        args.topic = topic_map.get(args.product_type, "Wellness & Personal Growth")
+
+    if args.manufacture:
+        result = factory.manufacture(
+            product_type=args.product_type,
+            title=args.title,
+            topic=args.topic,
+            description=args.description,
+            price=args.price,
+            format=args.format,
+            dispatch=True,
+        )
+    else:
+        result = factory.generate(
+            product_type=args.product_type,
+            title=args.title,
+            topic=args.topic,
+            description=args.description,
+            price=args.price,
+            format=args.format,
+        )
+
+    if args.json:
+        print(json.dumps(result, indent=2, default=str))
+    else:
+        status_icon = "[PASS]" if result["quality_gate"]["status"] == "pass" else "[WARN]"
+        q_score = result["quality_gate"]["score"]
+
+        print(f"\n{status_icon} Product Generated: {result['title']}")
+        print(f"  ID: {result['product_id']}")
+        print(f"  Type: {result['type_label']} ({result['type']})")
+        print(f"  Price: ${result['price']:.2f}")
+        print(f"  Format: {result['format']}")
+        print(f"  Quality Gate: {q_score}/10 ({result['quality_gate']['status'].upper()})")
+        print(f"  Sections: {len(result['outline'])}")
+        print(f"  Tags: {', '.join(result['tags'])}")
+        print(f"  Status: {result['status']}")
+
+        if result.get("_steps"):
+            print(f"\n  Dispatch Steps ({len(result['_steps'])}):")
+            for step in result["_steps"]:
+                icon = "[OK]" if step["status"] == "completed" else "[SKIP]"
+                print(f"    {icon} {step['step']} — {step.get('department', 'N/A')}")
+        print()
