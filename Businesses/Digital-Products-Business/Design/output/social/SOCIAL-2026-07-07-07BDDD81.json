@@ -1,0 +1,52 @@
+{
+  "brief_id": "SOCIAL-2026-07-07-07BDDD81",
+  "brief_type": "social_graphic",
+  "created_at": "2026-07-07T08:05:37Z",
+  "topic": "Daily Calm Routine: The Ultimate Step-by-Step Checklist",
+  "platform": "instagram",
+  "post_type": "feed",
+  "headline": "",
+  "body_text": "",
+  "cta": "",
+  "dimensions": {
+    "width": 1080,
+    "height": 1080,
+    "ratio": "1:1",
+    "dpi": 72,
+    "safe_zone": 50
+  },
+  "colors": {
+    "background": "#F7F5F0",
+    "primary_text": "#2D2A26",
+    "accent": "#4A9E8E",
+    "cta_highlight": "#E8A87C",
+    "gradient": "linear-gradient(135deg, #4A9E8E 0%, #2D2A26 100%)"
+  },
+  "typography": {
+    "headings": {
+      "family": "Playfair Display",
+      "weight": 700,
+      "size": "h2"
+    },
+    "body": {
+      "family": "Inter",
+      "weight": 400,
+      "size": "body"
+    },
+    "cta": {
+      "family": "Inter",
+      "weight": 600,
+      "size": "body"
+    }
+  },
+  "layout": {
+    "heading_position": "center-middle",
+    "subtitle_position": "center-lower",
+    "background_style": "gradient_accent or solid",
+    "accent_element": "thin-line-separator",
+    "text_alignment": "center",
+    "max_text_width_pct": 85
+  },
+  "canva_instructions": "Canva Design Brief — Daily Calm Routine: The Ultimate Step-by-Step Checklist\n  Canvas: 1080×1080px (ratio 1:1)\n  Safe Zone: 50px from all edges\n  DPI: 72 (print) / 72 (digital)\n  Keep all critical content within the 50px safe zone.\n  Export as PNG at full resolution.",
+  "status": "brief_generated"
+}
