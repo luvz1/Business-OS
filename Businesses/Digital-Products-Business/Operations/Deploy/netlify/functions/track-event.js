@@ -119,15 +119,17 @@ async function handleUnsubscribe(email) {
 <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Unsubscribed — Calm Mind Blueprint</title>
 <style>
-  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:#f8fafc; display:flex; align-items:center; justify-content:center; min-height:100vh; margin:0; }
-  .card { background:#fff; border-radius:12px; padding:40px; max-width:480px; text-align:center; box-shadow:0 2px 12px rgba(0,0,0,.06); }
-  h1 { font-size:22px; color:#1e293b; margin:0 0 8px; }
-  p { font-size:15px; color:#64748b; line-height:1.5; margin:8px 0; }
+  body { font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:#F7F5F0; display:flex; align-items:center; justify-content:center; min-height:100vh; margin:0; }
+  .card { background:#fff; border-radius:12px; padding:40px; max-width:480px; text-align:center; box-shadow:0 2px 12px rgba(45,42,38,.08); }
+  h1 { font-size:22px; color:#2D2A26; margin:0 0 8px; }
+  p { font-size:15px; color:#4a4a4a; line-height:1.6; margin:8px 0; }
+  .logo { margin-bottom:16px; }
+  .logo-symbol { width:48px; height:48px; }
 </style></head><body>
 <div class="card">
   <h1>✅ You've been unsubscribed</h1>
   <p>You won't receive any more emails from Calm Mind Blueprint.</p>
-  <p>If you changed your mind, you can always <a href="${gumroadUrl}" style="color:#6366f1;">check out the full program</a>.</p>
+  <p>If you changed your mind, you can always <a href="${gumroadUrl}" style="color:#4A9E8E;font-weight:600;">check out the full program</a>.</p>
 </div>
 </body></html>`);
 }

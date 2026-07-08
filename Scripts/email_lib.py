@@ -52,7 +52,7 @@ def load_env():
 
 load_env()
 
-RESEND_API_KEY = os.environ.get("RESEND_API_KEY", "re_CiLNADJu_4UJNS8UG2hBnLxJrWVFcLCxP")
+RESEND_API_KEY = os.environ.get("RESEND_API_KEY", "re_TuSYcn62_7Fn9jW5FQ2bDuUYVMaRgW2oM")
 SENDER_FROM = os.environ.get("SENDER_EMAIL_ADDRESS", "hello@blueprintstudios.site")
 SENDER_NAME = os.environ.get("SENDER_NAME", "Calm Mind Blueprint")
 SITE_URL = os.environ.get("SITE_URL", "https://blueprintstudios.site")
@@ -353,13 +353,13 @@ def _wrap_template(email: str, first_name: str, body_html: str, subject: str = "
     return f"""<!DOCTYPE html>
 <html>
 <head><meta charset="utf-8"></head>
-<body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f8fafc;padding:24px;margin:0;">
+<body style="font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#F7F5F0;padding:24px;margin:0;">
 <table width="100%" cellpadding="0" cellspacing="0"><tr><td align="center">
-<table width="560" cellpadding="0" cellspacing="0" style="background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.06);">
+<table width="560" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(45,42,38,.08);">
 {body_html}
-<tr><td style="background:#f1f5f9;padding:16px 24px;text-align:center;font-size:12px;color:#94a3b8;">
-Calm Mind Blueprint &bull; blueprintstudios.gumroad.com<br>
-<a href="{unsub_url}" style="color:#94a3b8;text-decoration:underline;">Unsubscribe</a>
+<tr><td style="background:#e8e4de;padding:16px 24px;text-align:center;font-size:12px;color:#8CBEB2;">
+Blueprint Studios &bull; blueprintstudios.gumroad.com<br>
+<a href="{unsub_url}" style="color:#4A9E8E;text-decoration:underline;">Unsubscribe</a>
 </td></tr></table>
 <img src="{tracking_pixel}" width="1" height="1" alt="" style="display:none;">
 </td></tr></table>
@@ -371,20 +371,20 @@ def build_lead_magnet_email(email: str, first_name: str) -> tuple:
     """Build lead magnet delivery email. Returns (subject, html)."""
     unsub_url = _unsubscribe_url(email)
     body = f"""
-<tr><td style="background:linear-gradient(135deg,#0f172a,#1e40af,#6366f1);padding:32px 24px;text-align:center;">
+<tr><td style="background:linear-gradient(135deg,#2D2A26,#4A9E8E);padding:32px 24px;text-align:center;">
 <h1 style="color:#fff;font-size:22px;margin:0;font-weight:700;">Your 7-Day Anxiety Relief Guide</h1>
-<p style="color:rgba(255,255,255,.8);font-size:14px;margin:8px 0 0;">Is on its way!</p>
+<p style="color:rgba(255,255,255,.85);font-size:14px;margin:8px 0 0;">Is on its way!</p>
 </td></tr>
 <tr><td style="padding:32px 24px;">
-<p style="font-size:16px;color:#1e293b;line-height:1.5;">Hi {first_name},</p>
-<p style="font-size:15px;color:#475569;line-height:1.6;">Here's your <strong>instant download link</strong> for the <strong>7-Day Anxiety Relief Quick-Start Guide</strong>:</p>
+<p style="font-size:16px;color:#2D2A26;line-height:1.6;">Hi {first_name},</p>
+<p style="font-size:15px;color:#4a4a4a;line-height:1.7;">Here's your <strong>instant download link</strong> for the <strong>7-Day Anxiety Relief Quick-Start Guide</strong>:</p>
 <table cellpadding="0" cellspacing="0" style="margin:24px auto;">
-<tr><td style="background:linear-gradient(135deg,#6366f1,#4f46e5);border-radius:8px;">
+<tr><td style="background:linear-gradient(135deg,#E8A87C,#D98A7A);border-radius:8px;">
 <a href="{PDF_URL}" style="display:block;padding:14px 32px;color:#fff;text-decoration:none;font-size:16px;font-weight:600;">📥 Download Your Free Guide (PDF)</a>
 </td></tr></table>
-<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
-<p style="font-size:14px;color:#475569;"><strong>What's inside:</strong></p>
-<ul style="font-size:14px;color:#475569;line-height:1.6;padding-left:20px;">
+<hr style="border:none;border-top:1px solid #e8e4de;margin:24px 0;">
+<p style="font-size:14px;color:#4a4a4a;"><strong>What's inside:</strong></p>
+<ul style="font-size:14px;color:#4a4a4a;line-height:1.7;padding-left:20px;">
 <li>Day 1: 5-4-3-2-1 Grounding — 2-minute panic reset</li>
 <li>Day 2: Physiological Sigh — 10-second nervous system reset</li>
 <li>Day 3: The Thought Record — CBT for racing thoughts</li>
@@ -393,12 +393,9 @@ def build_lead_magnet_email(email: str, first_name: str) -> tuple:
 <li>Day 6: 7-Part Sleep Protocol — finally quiet your mind at night</li>
 <li>Day 7: Review & Next Steps — build your personalized toolkit</li>
 </ul>
-<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
-<p style="font-size:14px;color:#94a3b8;text-align:center;">Want the full 21-step system?<br>
-<a href="{GUMROAD_URL}" style="color:#6366f1;font-weight:600;">The Calm Mind Blueprint →</a></p>
-<p style="font-size:12px;color:#94a3b8;text-align:center;margin-top:16px;">
-<a href="{unsub_url}" style="color:#94a3b8;">Unsubscribe</a>
-</p>
+<hr style="border:none;border-top:1px solid #e8e4de;margin:24px 0;">
+<p style="font-size:14px;color:#8CBEB2;text-align:center;">Want the full 21-step system?<br>
+<a href="{GUMROAD_URL}" style="color:#4A9E8E;font-weight:600;">The Calm Mind Blueprint →</a></p>
 </td></tr>"""
     subject = "Your 7-Day Anxiety Relief Guide — Download Now"
     return subject, _wrap_template(email, first_name, body, subject)
@@ -408,16 +405,16 @@ def build_welcome_email(email: str, first_name: str) -> tuple:
     """Build welcome email. Returns (subject, html)."""
     body = f"""
 <tr><td style="padding:32px 24px;">
-<p style="font-size:16px;color:#1e293b;line-height:1.5;">Welcome back, {first_name}!</p>
-<p style="font-size:15px;color:#475569;line-height:1.6;">How's the first week going? Here's a quick tip to make the most of your guide:</p>
-<div style="background:#f8fafc;border-left:3px solid #6366f1;padding:16px;margin:16px 0;">
-<p style="font-size:14px;color:#475569;margin:0;"><strong>Don't try to master every technique.</strong><br>
+<p style="font-size:16px;color:#2D2A26;line-height:1.6;">Welcome back, {first_name}!</p>
+<p style="font-size:15px;color:#4a4a4a;line-height:1.7;">How's the first week going? Here's a quick tip to make the most of your guide:</p>
+<div style="background:#F7F5F0;border-left:3px solid #4A9E8E;padding:16px;margin:16px 0;border-radius:4px;">
+<p style="font-size:14px;color:#2D2A26;margin:0;"><strong>Don't try to master every technique.</strong><br>
 Pick ONE technique from the guide. Practice it for 3 days straight. Then add another. Consistency beats intensity.</p>
 </div>
-<p style="font-size:15px;color:#475569;line-height:1.6;">Over the next week, I'll send you more tips to help you build your calm practice. By the end, you'll have a personalized system that works for <em>you</em>.</p>
-<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
-<p style="font-size:14px;color:#94a3b8;text-align:center;">If you want to jump ahead, here's the full program:<br>
-<a href="{GUMROAD_URL}" style="color:#6366f1;font-weight:600;">The Calm Mind Blueprint ($19) →</a></p>
+<p style="font-size:15px;color:#4a4a4a;line-height:1.7;">Over the next week, I'll send you more tips to help you build your calm practice. By the end, you'll have a personalized system that works for <em>you</em>.</p>
+<hr style="border:none;border-top:1px solid #e8e4de;margin:24px 0;">
+<p style="font-size:14px;color:#8CBEB2;text-align:center;">If you want to jump ahead, here's the full program:<br>
+<a href="{GUMROAD_URL}" style="color:#E8A87C;font-weight:600;">The Calm Mind Blueprint →</a></p>
 </td></tr>"""
     subject = "Quick tip — make your first week count"
     return subject, _wrap_template(email, first_name, body, subject)
@@ -427,14 +424,14 @@ def build_nurture_email(email: str, first_name: str) -> tuple:
     """Build nurture email (Day 3). Returns (subject, html)."""
     body = f"""
 <tr><td style="padding:32px 24px;">
-<p style="font-size:16px;color:#1e293b;line-height:1.5;">Hi {first_name},</p>
-<p style="font-size:15px;color:#475569;line-height:1.6;">By now you've probably noticed something: the techniques work <em>in the moment</em>, but the real change happens between practices.</p>
-<p style="font-size:15px;color:#475569;line-height:1.6;">Here's a powerful insight from neuroscience: <strong>every time you interrupt an anxiety spiral with a grounding technique, you weaken that neural pathway</strong>. Over time, the anxious response gets quieter and quieter.</p>
-<p style="font-size:15px;color:#475569;line-height:1.6;">This is called <em>neuroplasticity</em>, and it's the science behind why The Calm Mind Blueprint works.</p>
-<hr style="border:none;border-top:1px solid #e2e8f0;margin:24px 0;">
-<p style="font-size:15px;color:#475569;line-height:1.6;">The full blueprint contains 21 techniques — including 14 more advanced ones not in the free guide — plus a 21-day action plan that builds these skills progressively.</p>
+<p style="font-size:16px;color:#2D2A26;line-height:1.6;">Hi {first_name},</p>
+<p style="font-size:15px;color:#4a4a4a;line-height:1.7;">By now you've probably noticed something: the techniques work <em>in the moment</em>, but the real change happens between practices.</p>
+<p style="font-size:15px;color:#4a4a4a;line-height:1.7;">Here's a powerful insight from neuroscience: <strong>every time you interrupt an anxiety spiral with a grounding technique, you weaken that neural pathway</strong>. Over time, the anxious response gets quieter and quieter.</p>
+<p style="font-size:15px;color:#4a4a4a;line-height:1.7;">This is called <em>neuroplasticity</em>, and it's the science behind why The Calm Mind Blueprint works.</p>
+<hr style="border:none;border-top:1px solid #e8e4de;margin:24px 0;">
+<p style="font-size:15px;color:#4a4a4a;line-height:1.7;">The full blueprint contains 21 techniques — including 14 more advanced ones not in the free guide — plus a 21-day action plan that builds these skills progressively.</p>
 <table cellpadding="0" cellspacing="0" style="margin:24px auto;">
-<tr><td style="background:linear-gradient(135deg,#0f172a,#1e293b);border-radius:8px;">
+<tr><td style="background:linear-gradient(135deg,#2D2A26,#4A9E8E);border-radius:8px;">
 <a href="{GUMROAD_URL}" style="display:block;padding:14px 32px;color:#fff;text-decoration:none;font-size:16px;font-weight:600;">👉 Get The Calm Mind Blueprint</a>
 </td></tr></table>
 </td></tr>"""
@@ -445,17 +442,17 @@ def build_nurture_email(email: str, first_name: str) -> tuple:
 def build_sales_email(email: str, first_name: str) -> tuple:
     """Build sales email (Day 7). Returns (subject, html)."""
     body = f"""
-<tr><td style="background:linear-gradient(135deg,#0f172a,#1e293b);padding:32px 24px;text-align:center;">
+<tr><td style="background:linear-gradient(135deg,#2D2A26,#4A9E8E);padding:32px 24px;text-align:center;">
 <h1 style="color:#fff;font-size:20px;margin:0;font-weight:700;">One Week of Calm 🎉</h1>
 </td></tr>
 <tr><td style="padding:32px 24px;">
-<p style="font-size:16px;color:#1e293b;line-height:1.5;">Hi {first_name},</p>
-<p style="font-size:15px;color:#475569;line-height:1.6;">You've had the free guide for a week now. How's it going?</p>
-<p style="font-size:15px;color:#475569;line-height:1.6;">If you've been practicing even a few of the techniques, you've already experienced the core idea: <strong>anxiety is a pattern, and patterns can be rewired.</strong></p>
-<p style="font-size:15px;color:#475569;line-height:1.6;">The free guide gives you 7 techniques. The Calm Mind Blueprint gives you the complete system — 21 techniques, a 21-day action plan, printable worksheets, and a personalized approach based on <em>your</em> anxiety type.</p>
-<div style="background:#f1f5f9;border-radius:8px;padding:20px;margin:20px 0;">
-<p style="font-size:14px;color:#475569;margin:0 0 8px;font-weight:600;">What you get:</p>
-<ul style="font-size:14px;color:#475569;line-height:1.6;padding-left:20px;margin:0;">
+<p style="font-size:16px;color:#2D2A26;line-height:1.6;">Hi {first_name},</p>
+<p style="font-size:15px;color:#4a4a4a;line-height:1.7;">You've had the free guide for a week now. How's it going?</p>
+<p style="font-size:15px;color:#4a4a4a;line-height:1.7;">If you've been practicing even a few of the techniques, you've already experienced the core idea: <strong>anxiety is a pattern, and patterns can be rewired.</strong></p>
+<p style="font-size:15px;color:#4a4a4a;line-height:1.7;">The free guide gives you 7 techniques. The Calm Mind Blueprint gives you the complete system — 21 techniques, a 21-day action plan, printable worksheets, and a personalized approach based on <em>your</em> anxiety type.</p>
+<div style="background:#F7F5F0;border-radius:8px;padding:20px;margin:20px 0;">
+<p style="font-size:14px;color:#2D2A26;margin:0 0 8px;font-weight:600;">What you get:</p>
+<ul style="font-size:14px;color:#4a4a4a;line-height:1.7;padding-left:20px;margin:0;">
 <li>325+ page PDF — phone, tablet, desktop ready</li>
 <li>21 evidence-based techniques with full instructions</li>
 <li>Printable worksheets & anxiety trackers</li>
@@ -463,12 +460,12 @@ def build_sales_email(email: str, first_name: str) -> tuple:
 <li>Lifetime access + free updates</li>
 </ul>
 </div>
-<p style="font-size:15px;color:#475569;line-height:1.6;text-align:center;">All for <strong>$19</strong> — less than the cost of takeout.</p>
+<p style="font-size:15px;color:#4a4a4a;line-height:1.7;text-align:center;">All for <strong>$25</strong> — less than the cost of takeout.</p>
 <table cellpadding="0" cellspacing="0" style="margin:24px auto;">
-<tr><td style="background:linear-gradient(135deg,#6366f1,#4f46e5);border-radius:8px;">
-<a href="{GUMROAD_URL}" style="display:block;padding:14px 32px;color:#fff;text-decoration:none;font-size:16px;font-weight:600;">👉 Get The Calm Mind Blueprint for $19</a>
+<tr><td style="background:linear-gradient(135deg,#E8A87C,#D98A7A);border-radius:8px;">
+<a href="{GUMROAD_URL}" style="display:block;padding:14px 32px;color:#fff;text-decoration:none;font-size:16px;font-weight:600;">👉 Get The Calm Mind Blueprint for $25</a>
 </td></tr></table>
-<p style="font-size:13px;color:#94a3b8;text-align:center;">30-day money-back guarantee. No questions asked.</p>
+<p style="font-size:13px;color:#8CBEB2;text-align:center;">30-day money-back guarantee. No questions asked.</p>
 </td></tr>"""
     subject = "One week of calm — what's next?"
     return subject, _wrap_template(email, first_name, body, subject)
