@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Customer Journey Report",
+  "description": "Monthly analysis of customer funnel performance with conversion rates, drop-offs, and optimization opportunities",
+  "type": "object",
+  "required": ["report_date", "period", "funnel_stages", "summary"],
+  "properties": {
+    "report_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "period": {
+      "type": "object",
+      "required": ["start", "end"],
+      "properties": {
+        "start": { "type": "string", "format": "date" },
+        "end": { "type": "string", "format": "date" }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "total_visitors": { "type": "integer" },
+        "total_conversions": { "type": "integer" },
+        "overall_conversion_rate": { "type": "number" },
+        "avg_order_value": { "type": "number" },
+        "estimated_ltv": { "type": "number" },
+        "repeat_purchase_rate": { "type": "number" },
+        "key_insight": { "type": "string" }
+      }
+    },
+    "funnel_stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["stage_name", "entrants", "exits", "conversion_rate", "drop_off_rate"],
+        "properties": {
+          "stage_name": { "type": "string", "enum": ["awareness", "consideration", "purchase", "onboarding", "retention", "advocacy"] },
+          "entrants": { "type": "integer", "description": "People who entered this stage" },
+          "exits": { "type": "integer", "description": "People who progressed to next stage" },
+          "conversion_rate": { "type": "number", "description": "Percentage who moved to next stage (0-100)" },
+          "drop_off_rate": { "type": "number", "description": "Percentage who left at this stage (0-100)" },
+          "drop_off_count": { "type": "integer" },
+          "primary_channels": { "type": "array", "items": { "type": "string" } },
+          "avg_time_in_stage": { "type": "string", "description": "e.g., '2 days', '5 minutes'" }
+        }
+      }
+    },
+    "drop_off_analysis": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stage": { "type": "string" },
+          "drop_off_rate": { "type": "number" },
+          "significance": { "type": "string", "enum": ["critical", "high", "moderate", "low"] },
+          "possible_causes": { "type": "array", "items": { "type": "string" } },
+          "recommended_action": { "type": "string" }
+        }
+      }
+    },
+    "channel_attribution": {
+      "type": "object",
+      "patternProperties": {
+        "^.*$": {
+          "type": "object",
+          "properties": {
+            "visitors": { "type": "integer" },
+            "conversions": { "type": "integer" },
+            "conversion_rate": { "type": "number" },
+            "revenue": { "type": "number" },
+            "avg_order_value": { "type": "number" }
+          }
+        }
+      }
+    },
+    "retention_data": {
+      "type": "object",
+      "properties": {
+        "total_customers": { "type": "integer" },
+        "repeat_customers": { "type": "integer" },
+        "repeat_purchase_rate": { "type": "number" },
+        "avg_days_between_purchases": { "type": "number" },
+        "estimated_ltv": { "type": "number" },
+        "churn_rate": { "type": "number" }
+      }
+    },
+    "optimization_opportunities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stage": { "type": "string" },
+          "opportunity": { "type": "string" },
+          "projected_impact": { "type": "string", "enum": ["high", "medium", "low"] },
+          "effort": { "type": "string", "enum": ["high", "medium", "low"] },
+          "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+          "recommended_experiment": { "type": "boolean" }
+        }
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

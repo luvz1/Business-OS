@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Maintenance Log",
+  "description": "Record of a maintenance action taken on the system infrastructure",
+  "type": "object",
+  "required": ["action_id", "date", "action_type", "description", "performed_by"],
+  "properties": {
+    "action_id": {
+      "type": "string",
+      "description": "Unique maintenance action identifier (MNT-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "action_type": {
+      "type": "string",
+      "enum": ["health_check", "config_validation", "archive", "cleanup", "update", "repair", "rotation", "upgrade", "migration", "other"]
+    },
+    "description": {
+      "type": "string",
+      "description": "What was done"
+    },
+    "performed_by": {
+      "type": "string"
+    },
+    "duration_minutes": {
+      "type": "integer"
+    },
+    "systems_affected": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "before_state": {
+      "type": "string",
+      "description": "Summary of state before the action"
+    },
+    "after_state": {
+      "type": "string",
+      "description": "Summary of state after the action"
+    },
+    "issues_found": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "severity": { "type": "string", "enum": ["critical", "major", "minor", "info"] },
+          "description": { "type": "string" },
+          "resolved": { "type": "boolean" },
+          "resolution": { "type": "string" }
+        }
+      }
+    },
+    "items_archived": {
+      "type": "integer",
+      "description": "Number of items archived (if archive action)"
+    },
+    "space_recovered_bytes": {
+      "type": "integer",
+      "description": "Storage space recovered (if cleanup action)"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

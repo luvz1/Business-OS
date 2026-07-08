@@ -1,0 +1,83 @@
+{
+  "snapshot_id": "CAT-2026-07-07-B7483A09",
+  "synced_at": "2026-07-07T08:21:49Z",
+  "product_count": 4,
+  "products": [
+    {
+      "id": "pYr9LP63QE_CoBbqCvVjVg==",
+      "name": "Professional Wellness Report Canva Template",
+      "price_cents": 1000,
+      "price_dollars": 10.0,
+      "permalink": "wellness-report-template",
+      "url": "https://blueprintstudios.gumroad.com/l/wellness-report-template",
+      "sales_count": 0,
+      "sales_revenue_cents": 0.0,
+      "published": true,
+      "tags": [
+        "wellness",
+        "canva-template",
+        "health-coach",
+        "client-report",
+        "professional"
+      ],
+      "thumbnail": "https://public-files.gumroad.com/hc4487tneza8s99dt878uup9jvpb",
+      "synced_at": "2026-07-07T08:21:49Z"
+    },
+    {
+      "id": "9yDsOJ2lqxjED9A8Ckv_6w==",
+      "name": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+      "price_cents": 1700,
+      "price_dollars": 17.0,
+      "permalink": "tookit",
+      "url": "https://blueprintstudios.gumroad.com/l/tookit",
+      "sales_count": 0,
+      "sales_revenue_cents": 0.0,
+      "published": true,
+      "tags": [
+        "anxiety",
+        "workbook",
+        "self-help",
+        "mental-health",
+        "journal"
+      ],
+      "thumbnail": "https://public-files.gumroad.com/06k544q196uzjuip3rjkefjswt54",
+      "synced_at": "2026-07-07T08:21:49Z"
+    },
+    {
+      "id": "bCmzbdWNTVTwJeTFHYExvA==",
+      "name": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+      "price_cents": 2500,
+      "price_dollars": 25.0,
+      "permalink": "the-calm-mind-blueprint",
+      "url": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+      "sales_count": 0,
+      "sales_revenue_cents": 0.0,
+      "published": true,
+      "tags": [
+        "anxiety",
+        "cbt",
+        "self-help",
+        "overthinking",
+        "mental-health"
+      ],
+      "thumbnail": "https://public-files.gumroad.com/wbp5t7oltjgpoj6oafgf6t0gb021",
+      "synced_at": "2026-07-07T08:21:49Z"
+    },
+    {
+      "id": "8tzTkFso9gz_7RBSp-DCzA==",
+      "name": "pic",
+      "price_cents": 1500,
+      "price_dollars": 15.0,
+      "permalink": null,
+      "url": "https://blueprintstudios.gumroad.com/l/lbigmv",
+      "sales_count": 0,
+      "sales_revenue_cents": 0.0,
+      "published": false,
+      "tags": [],
+      "thumbnail": null,
+      "synced_at": "2026-07-07T08:21:49Z"
+    }
+  ],
+  "total_sales": 0,
+  "total_revenue_cents": 0
+}

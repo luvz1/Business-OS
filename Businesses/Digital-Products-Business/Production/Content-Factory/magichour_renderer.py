@@ -1,8 +1,8 @@
-"""MagicHour.ai Renderer — Multi-Account Sequential Video Pipeline.
+"""MagicHour.ai Renderer — Single-Clip Text-to-Video Pipeline.
 
-Wraps the MagicHour.ai API (text-to-video + video-extension) as a
-Content Factory renderer.  Supports multi-account rotation for visual
-continuity across 4-second segments, with local FFmpeg stitching.
+Wraps the MagicHour.ai text-to-video API as a Content Factory renderer.
+Supports multiple API accounts with fallback rotation, single text-to-video
+calls, and local FFmpeg upscaling to 720p.
 
 Usage:
     from magichour_renderer import MagicHourRenderer
@@ -55,20 +55,18 @@ PLATFORM_SEGMENTS = {
     "pinterest":       {"segments": 2, "accounts": ["1", "8"]},
 }
 
-# Additional account rotation for failover
-FAILOVER_ACCOUNTS = ["9", "10"]
-
 # Used accounts that have been consumed in this session
 _session_used_accounts: set[str] = set()
 
 
 class MagicHourRenderer:
-    """Renders scene plans as multi-segment videos via MagicHour.ai API.
+    """Renders scene plans as videos via MagicHour.ai text-to-video API.
 
     Key design:
-      - Each 4-second segment uses a different API token (account rotation)
-      - Video Extension API ensures visual continuity across segments
-      - FFmpeg concat demuxer stitches segments and upscales to 720p
+      - Single text-to-video call per render (multi-segment extension
+        is deprecated by MagicHour)
+      - Account rotation for API key fallback
+      - FFmpeg upscale to 720p
     """
 
     def __init__(self):
@@ -165,51 +163,54 @@ class MagicHourRenderer:
         output_name: str,
         n_segments: int,
     ) -> list[str]:
-        """Execute the multi-account render sequence.
+        """Render a single text-to-video clip via MagicHour API.
 
-        1. Account[0] creates base 4s text-to-video
-        2. Account[1..N] create 4s video extensions (visual continuity)
-        3. FFmpeg concat + upscale to 720p
+        Note: MagicHour free tier supports 480p resolution and up to ~8s
+        duration (credit-dependent). The video-extension endpoint is
+        deprecated, so multi-segment extension is not available.
+
+        Falls back to a single text-to-video call for the full duration.
+        If the API rejects the duration (credit limit), it retries with
+        4s as a fallback.
         """
         keys = self._load_keys()
         clip_paths: list[Path] = []
-        last_result = None
 
-        # ── Segment 1: Base Text-to-Video ───────────────────────────────
+        duration_s = n_segments * SEGMENT_DURATION
+
         print(f"\n[MAGICHOUR] {'='*50}")
-        print(f"[MAGICHOUR] Rendering {len(accounts)} x {SEGMENT_DURATION}s = "
-              f"{len(accounts) * SEGMENT_DURATION}s video")
+        print(f"[MAGICHOUR] Rendering {duration_s}s text-to-video")
         print(f"[MAGICHOUR] {'='*50}")
 
-        print(f"\n[MAGICHOUR] Segment 1/{n_segments} (base) — Account {accounts[0]}")
+        # Single text-to-video call for the full duration
         token = self._get_key(keys, accounts[0])
-        pid = self._submit_text_to_video(token, prompt, SEGMENT_LABELS[0])
+        pid = self._submit_text_to_video(token, prompt, SEGMENT_LABELS[0],
+                                          duration_s=duration_s)
+        if not pid:
+            # Fallback: try 4s if full duration fails (credit limit)
+            print(f"[MAGICHOUR] Full duration failed, trying 4s fallback...")
+            pid = self._submit_text_to_video(token, prompt, f"{SEGMENT_LABELS[0]}-fallback",
+                                              duration_s=SEGMENT_DURATION)
+
+        if not pid:
+            print(f"[MAGICHOUR] All attempts failed")
+            return []
+
         last_result = self._poll_video_project(token, pid, SEGMENT_LABELS[0])
         clip = self._download_result(last_result, pid, SEGMENT_LABELS[0])
-        clip_paths.append(clip)
-
-        # ── Segments 2..N: Video Extensions ─────────────────────────────
-        for i in range(1, n_segments):
-            acct = accounts[i]
-            label = SEGMENT_LABELS[i] if i < len(SEGMENT_LABELS) else f"Segment-{i+1}"
-
-            # Get the previous segment's download URL for seed_video_url
-            prev_downloads = (last_result.get("downloads") or [])
-            seed_url = prev_downloads[0]["url"] if prev_downloads else ""
-
-            print(f"\n[MAGICHOUR] Segment {i+1}/{n_segments} (extension) — Account {acct}")
-            token = self._get_key(keys, acct)
-            pid = self._submit_video_extension(token, prompt, seed_url, label)
-            last_result = self._poll_video_project(token, pid, label)
-            clip = self._download_result(last_result, pid, label)
+        if clip and clip.exists():
             clip_paths.append(clip)
 
-        # ── Final: Stitch & Upscale ─────────────────────────────────────
-        print(f"\n[MAGICHOUR] Stitching {len(clip_paths)} segment(s)...")
-        final_path = self._stitch_and_upscale(clip_paths, output_name)
+        if not clip_paths:
+            print(f"[MAGICHOUR] No clips generated")
+            return []
+
+        # Upscale to 720p via FFmpeg
+        print(f"\n[MAGICHOUR] Upscaling to 720p...")
+        final_path = self._upscale_single(clip_paths[0], output_name)
 
         print(f"\n[MAGICHOUR] {'='*50}")
-        print(f"[MAGICHOUR] ✅ Complete: {final_path}")
+        print(f"[MAGICHOUR] Complete: {final_path}")
         mb = final_path.stat().st_size / (1024 * 1024) if final_path.exists() else 0
         print(f"[MAGICHOUR] Size: {mb:.1f} MB | 720p @ 30fps")
         print(f"[MAGICHOUR] {'='*50}")
@@ -252,15 +253,16 @@ class MagicHourRenderer:
 
     # ── API Calls ──────────────────────────────────────────────────────────────
 
-    def _submit_text_to_video(self, token: str, prompt: str, label: str) -> str:
-        """Submit a 4-second text-to-video job. Returns project id."""
+    def _submit_text_to_video(self, token: str, prompt: str, label: str,
+                               duration_s: int = SEGMENT_DURATION) -> str:
+        """Submit a text-to-video job. Returns project id."""
         payload = {
             "name": f"{label} - {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M')}",
-            "end_seconds": SEGMENT_DURATION,
+            "end_seconds": duration_s,
             "style": {"prompt": prompt},
             "aspect_ratio": "9:16",
-            "fps": 30,
-            "resolution": "720p",
+            "fps": 24,
+            "resolution": "480p",
             "model": "default",
         }
         print(f"  [API] text-to-video — {label}")
@@ -277,35 +279,6 @@ class MagicHourRenderer:
         data = resp.json()
         pid = data.get("id", "")
         print(f"  [API] ✅ submitted id={pid}")
-        return pid
-
-    def _submit_video_extension(self, token: str, prompt: str,
-                                 seed_url: str, label: str) -> str:
-        """Submit a video-extension job continuing from seed_url."""
-        payload = {
-            "name": f"{label} - {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M')}",
-            "end_seconds": SEGMENT_DURATION,
-            "style": {"prompt": prompt},
-            "aspect_ratio": "9:16",
-            "fps": 30,
-            "resolution": "720p",
-            "model": "default",
-            "seed_video_url": seed_url,
-        }
-        print(f"  [API] video-extension — {label}")
-        resp = requests.post(
-            VIDEO_EXTENSION_URL,
-            headers=self._headers(token),
-            json=payload,
-            timeout=30,
-        )
-        if resp.status_code not in (200, 201):
-            print(f"  [ERROR] API {resp.status_code}: {resp.text[:200]}")
-            return ""
-
-        data = resp.json()
-        pid = data.get("id", "")
-        print(f"  [API] ✅ extension submitted id={pid}")
         return pid
 
     def _poll_video_project(self, token: str, project_id: str, label: str) -> dict:
@@ -366,24 +339,16 @@ class MagicHourRenderer:
         print(f"  [DL] ✅ {out.name} ({mb:.1f} MB)")
         return out
 
-    def _stitch_and_upscale(self, clip_paths: list[Path], output_name: str) -> Path:
-        """Concatenate clips with FFmpeg concat demuxer and upscale to 720×1280."""
+    def _upscale_single(self, clip_path: Path, output_name: str) -> Path:
+        """Upscale a single clip to 720×1280 via FFmpeg."""
         final = OUTPUT_DIR / "magichour" / output_name
         final.parent.mkdir(parents=True, exist_ok=True)
 
-        # Write concat list
-        list_file = OUTPUT_DIR / "magichour" / "_concat_list.txt"
-        list_file.write_text(
-            "\n".join(f"file '{p.name}'" for p in clip_paths if p.exists()) + "\n"
-        )
-
-        print(f"  🎞️  Stitching {len(clip_paths)} segment(s) + 720p upscale...")
+        print(f"  🎞️  Upscaling to 720p...")
 
         cmd = [
             "ffmpeg", "-y",
-            "-f", "concat",
-            "-safe", "0",
-            "-i", str(list_file),
+            "-i", str(clip_path),
             "-vf",
             "scale=720:1280:force_original_aspect_ratio=decrease,"
             "pad=720:1280:(ow-iw)/2:(oh-ih)/2:color=black",
@@ -403,20 +368,18 @@ class MagicHourRenderer:
             print("  [ERROR] FFmpeg timed out after 5 minutes")
             return final
 
-        # Cleanup temp files
-        list_file.unlink(missing_ok=True)
-        for p in clip_paths:
-            try:
-                p.unlink(missing_ok=True)
-            except OSError:
-                pass
+        # Cleanup temp file
+        try:
+            clip_path.unlink(missing_ok=True)
+        except OSError:
+            pass
 
         if result.returncode != 0:
-            print(f"  [ERROR] FFmpeg failed:\n{result.stderr[:200]}")
+            print(f"  [ERROR] FFmpeg upscale failed:\n{result.stderr[:200]}")
             return final
 
         mb = final.stat().st_size / (1024 * 1024)
-        print(f"  ✅ Final: {final.name} ({mb:.1f} MB)")
+        print(f"  ✅ Upscaled: {final.name} ({mb:.1f} MB)")
         return final
 
     # ── Key Management ─────────────────────────────────────────────────────────

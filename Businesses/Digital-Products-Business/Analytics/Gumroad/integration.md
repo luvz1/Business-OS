@@ -11,25 +11,26 @@
 | Capability | Status | Notes |
 |------------|--------|-------|
 | API key | ✅ Configured | GUMROAD_API_KEY in .env |
-| Revenue auto-pull | 🔴 Not integrated | No sales ingestion script yet |
-| Sales tracking | 🔴 Not integrated | No sales to track |
-| Customer data | 🔴 Not integrated | No customers yet |
+| Revenue auto-pull | 🟢 Operational | Products/Gumroad/gumroad_manager.py sync |
+| Sales tracking | 🟢 Operational | Reports in Analytics/revenue/gumroad-*.json |
+| Customer data | 🟢 Operational | Via sales API |
 
 ## Gumroad Account
 
 - **Store URL:** https://blueprintstudios.gumroad.com
 - **Product:** The Calm Mind Blueprint
-- **Product URL:** https://blueprintstudios.gumroad.com/l/calm-mind-blueprint
+- **Product URL:** https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint
 - **API Key:** ✅ Available in `.env`
 
-## Integration Blockers
+## Integration Status
 
-1. No sales ingestion script exists (Phase 2 scope)
-2. Zero sales to track
-3. Product not yet launched
+**Gumroad Manager V2** (`Products/Gumroad/`) is now fully operational:
+- `gumroad_client.py` — Core REST API client with auth, CRUD, pagination
+- `gumroad_manager.py` — Product management, daily reports, dispatch integration
+- Daily report output → `Analytics/revenue/gumroad-YYYY-MM-DD.json`
 
-## Next Steps (Phase 2)
+## Next Steps
 
-1. Create `Sales/Gumroad/gumroad_client.py` with product listing, sales fetch, license verification
-2. Create `Sales/Gumroad/sales_sync.py` to periodically sync sales into `Analytics/revenue/`
-3. Connect sales sync to `sales_report.json` output via schema
+1. Automate daily sync via cron/scheduled workflow
+2. Connect sync output to Executive Decision / Finance agent reports
+3. Add product update operations (pricing, tags, descriptions) via API

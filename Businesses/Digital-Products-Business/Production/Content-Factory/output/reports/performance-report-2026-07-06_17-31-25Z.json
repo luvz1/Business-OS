@@ -1,0 +1,6 @@
+{
+  "report_type": "performance",
+  "timestamp": "2026-07-06T17:31:25Z",
+  "status": "no_data",
+  "message": "No data available for performance report. Pass data to generate_all() to populate."
+}

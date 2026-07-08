@@ -1,8 +1,8 @@
 # The Calm Mind Blueprint
 
-> **Purpose:** Product definition and launch configuration for the flagship digital product.
+> **Purpose:** Product definition for the flagship digital product — anxiety relief ebook.
 > **Owner:** Product Agent
-> **Status:** 🟡 Pre-Launch
+> **Status:** ✅ Published (LIVE)
 
 ---
 
@@ -10,40 +10,52 @@
 
 | Field | Value |
 |-------|-------|
-| **Name** | The Calm Mind Blueprint |
-| **Type** | Digital PDF Guide |
-| **Price** | $19.00 USD |
+| **Name** | The Calm Mind Blueprint — 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace |
+| **Type** | Digital PDF Guide (329 pages) |
+| **Price** | $25.00+ USD (pay-what-you-want, minimum $25) |
 | **Platform** | Gumroad |
-| **Store URL** | https://blueprintstudios.gumroad.com/l/calm-mind-blueprint |
-| **Launch Date** | TBD |
+| **Store URL** | https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint |
+| **Landing Page** | https://blueprintstudios.site |
+| **Launch Date** | 2026-07-06 |
 | **Total Sales** | 0 |
 | **Revenue** | $0.00 |
 
 ## Positioning
 
-**Tagline:** *Your practical guide to anxiety management and mental clarity.*
+**Tagline:** *You are not broken. Your nervous system is just stuck.*
 
 **Target Audience:** Adults (25-45) experiencing mild-to-moderate anxiety who want practical, science-backed techniques without medication.
 
 **Key Benefits:**
-- Actionable techniques, not theory
-- Science-backed methodology
-- Designed for daily practice
+- 21 evidence-based steps across CBT, ACT, and nervous system regulation
+- 329 pages of science-backed content
+- 50+ printable worksheets and exercises
+- 12 evidence-based techniques
+- Sleep recovery protocol, crisis plan builder, 21-day action plan
 - Instant digital delivery
 
 ## Pricing Rationale
 
-- $19 is the standard price point for premium PDF guides on Gumroad
-- Low enough for impulse purchase, high enough to signal quality
-- Room for upsell to a premium bundle ($29-$47) post-launch
+- $25+ pay-what-you-want — standard premium price for comprehensive digital guides
+- Pay-what-you-want reduces barrier while maintaining perceived value
+- Room for bundle pricing with Toolkit ($29 combined, save $13)
+- The Toolkit exists as a separate $17 product for cross-sell
 
-## Launch Checklist
+## Gumroad Page Status
 
-- [ ] Final PDF content reviewed and formatted
-- [ ] Gumroad product page optimized (description, preview, testimonials)
-- [ ] Email sequence created for post-purchase follow-up
-- [ ] Social content pipeline active (TikTok, Instagram, Pinterest, Reddit)
-- [ ] Pricing and license configured on Gumroad
-- [ ] Analytics tracking verified (Gumroad dashboard access)
-- [ ] Support channel configured (email/Social)
-- [ ] Sales page copy tested
+| Element | Status | Notes |
+|---------|--------|-------|
+| Description | ✅ Set | Well-formatted with emoji headers, clinical science |
+| Tags | ✅ Set | anxiety, cbt, self-help, overthinking, mental-health |
+| SEO Summary | ✅ Set | Conversion-optimized, keyword-rich |
+| Preview Images | ✅ Set | 6 images including cover (992x1586) |
+| Customizable Price | ✅ Enabled | Pay-what-you-want |
+| Product Published | ✅ Live | Accessible and purchasable |
+
+## Known Gaps
+
+- No pricing variants (bundle/ebook-only/toolkit-only tiers)
+- No post-purchase email sequence configured
+- No affiliate program enabled
+- Profile uses default Gumroad avatar (unbranded)
+- Lead magnet not uploaded as free download

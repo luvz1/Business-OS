@@ -1,0 +1,333 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "duration_s": 4,
+      "narration": "Stanford: 90% anxiety lives in body, not mind.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "natural",
+        "mood": "warm_and_intimate",
+        "key_source": "window"
+      },
+      "location": "INT. BEDROOM - MORNING",
+      "character": {
+        "description": "Relatable creator in early 30s, natural look",
+        "facial_expression": "surprised_wide_eyes",
+        "body_language": "slumped_defeated",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "phone",
+          "notebook"
+        ]
+      },
+      "visual_action": "Scrolls phone, stops abruptly, eyes widen, turns directly to camera with phone visible showing study graphic",
+      "emotional_objective": "Curiosity",
+      "transition": {
+        "in": "fade_in",
+        "out": "smash_cut"
+      },
+      "color_palette": {
+        "primary": "#F5E6D3",
+        "secondary": "#D4A373",
+        "accent": "#E07A5F",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:04",
+      "duration_s": 4,
+      "narration": "Thinking fixes nothing. Your body runs the show.",
+      "camera": {
+        "movement": "handheld",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "mixed",
+        "mood": "cool_and_clinical",
+        "key_source": "overhead"
+      },
+      "location": "INT. BEDROOM - MORNING",
+      "character": {
+        "description": "Same creator, increasing tension",
+        "facial_expression": "concerned_furrow",
+        "body_language": "pacing_restless",
+        "wardrobe": "casual_home_wear",
+        "props": []
+      },
+      "visual_action": "Paces small bedroom, gestures sharply to head then chest, stops to stare down lens",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "smash_cut",
+        "out": "smash_cut"
+      },
+      "color_palette": {
+        "primary": "#4A4E69",
+        "secondary": "#22223B",
+        "accent": "#9A8C98",
+        "vibe": "cool"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:08",
+      "duration_s": 4,
+      "narration": "I overthought everything. Therapy helped, panic attacked physically.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "medium_wide",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "dramatic_shadows",
+        "key_source": "lamp"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Creator in vulnerable nighttime state",
+        "facial_expression": "slumped_defeated",
+        "body_language": "slumped_defeated",
+        "wardrobe": "layered",
+        "props": [
+          "pillow",
+          "therapy notebook"
+        ]
+      },
+      "visual_action": "Sits on bed edge, hugs pillow, flips notebook shut with frustration, looks up with raw vulnerability",
+      "emotional_objective": "Intrigue",
+      "transition": {
+        "in": "smash_cut",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#1A1A2E",
+        "secondary": "#16213E",
+        "accent": "#E94560",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:12",
+      "duration_s": 4,
+      "narration": "My nervous system ignored logic. Chest tight, breath shallow.",
+      "camera": {
+        "movement": "handheld",
+        "shot_type": "extreme_close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "harsh_and_edgy",
+        "key_source": "practical_fixture"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Creator in acute panic moment",
+        "facial_expression": "surprised_wide_eyes",
+        "body_language": "still_listening",
+        "wardrobe": "layered",
+        "props": []
+      },
+      "visual_action": "Rapid shallow breaths, hand presses hard on chest, eyes dart wildly, visible swallow",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "dissolve",
+        "out": "smash_cut"
+      },
+      "color_palette": {
+        "primary": "#0F0F0F",
+        "secondary": "#1B1B1B",
+        "accent": "#FF0000",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:16",
+      "duration_s": 4,
+      "narration": "Mind races. Safe but feels like dying. Brain wires for high alert.",
+      "camera": {
+        "movement": "dolly_in",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "dramatic_shadows",
+        "key_source": "window"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Creator realizing the stakes",
+        "facial_expression": "determined_set_jaw",
+        "body_language": "upright_confident",
+        "wardrobe": "layered",
+        "props": [
+          "phone"
+        ]
+      },
+      "visual_action": "Lies back in bed, then snaps upright, grabs phone showing brain graphic, locks eyes with camera",
+      "emotional_objective": "Intrigue",
+      "transition": {
+        "in": "smash_cut",
+        "out": "match_cut"
+      },
+      "color_palette": {
+        "primary": "#2D2D2D",
+        "secondary": "#3D3D3D",
+        "accent": "#FFA500",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:20",
+      "duration_s": 4,
+      "narration": "Physiological sigh: two quick nose inhales, long mouth exhale.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "close_up",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "high_key",
+        "mood": "soft_and_diffuse",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "Creator calm, demonstrating technique",
+        "facial_expression": "calm_focus",
+        "body_language": "open_receptive",
+        "wardrobe": "minimalist_neutral",
+        "props": []
+      },
+      "visual_action": "Performs physiological sigh: two sharp nasal inhales, one extended oral exhale, repeats twice, shoulders visibly drop",
+      "emotional_objective": "Relief",
+      "transition": {
+        "in": "match_cut",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#FFF8E7",
+        "secondary": "#FFD6A5",
+        "accent": "#FDFFB6",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 7,
+      "timestamp": "0:24",
+      "duration_s": 4,
+      "narration": "Offloads CO2, activates vagus nerve, forces safety in seconds.",
+      "camera": {
+        "movement": "pan_left",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "high_key",
+        "mood": "soft_and_diffuse",
+        "key_source": "window"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "Creator experiencing physiological shift",
+        "facial_expression": "gentle_smile",
+        "body_language": "relaxed_soft",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "plant"
+        ]
+      },
+      "visual_action": "Continues breathing, hand moves to heart, posture opens fully, genuine smile emerges, glances at thriving plant",
+      "emotional_objective": "Hope",
+      "transition": {
+        "in": "dissolve",
+        "out": "whip_pan_out"
+      },
+      "color_palette": {
+        "primary": "#E8F5E9",
+        "secondary": "#C8E6C9",
+        "accent": "#81C784",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 8,
+      "timestamp": "0:28",
+      "duration_s": 2,
+      "narration": "Navy SEALs trust it. Huberman proves it. Breathe now. Three cycles. Follow for mastery. Get calm weekly: link in bio.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "warm_and_intimate",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "Creator empowered, direct to audience",
+        "facial_expression": "gentle_smile",
+        "body_language": "upright_confident",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "phone showing newsletter signup"
+        ]
+      },
+      "visual_action": "Holds up phone with newsletter page, taps screen, points to camera, forms heart hands, warm direct gaze",
+      "emotional_objective": "Empowerment",
+      "transition": {
+        "in": "whip_pan_out",
+        "out": "fade_out"
+      },
+      "color_palette": {
+        "primary": "#FFF8E7",
+        "secondary": "#FFD6A5",
+        "accent": "#4CAF50",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    }
+  ],
+  "search_terms": [],
+  "combined_script": "Stanford: 90% anxiety lives in body, not mind. Thinking fixes nothing. Your body runs the show. I overthought everything. Therapy helped, panic attacked physically. My nervous system ignored logic. Chest tight, breath shallow. Mind races. Safe but feels like dying. Brain wires for high alert. Physiological sigh: two quick nose inhales, long mouth exhale. Offloads CO2, activates vagus nerve, forces safety in seconds. Navy SEALs trust it. Huberman proves it. Breathe now. Three cycles. Follow for mastery. Get calm weekly: link in bio.",
+  "metadata": {
+    "topic": "Nervous System Regulation",
+    "platform": "tiktok",
+    "audience": "people with chronic anxiety",
+    "hook": "Stanford study: 90% of anxiety is stored in your body, not your mind 🧠💡",
+    "duration_s": 30,
+    "aspect_ratio": "9:16",
+    "director": "CinematicSceneDirector",
+    "director_id": "35db41af0bed",
+    "generated_at": "2026-07-06T18:47:04Z"
+  }
+}

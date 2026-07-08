@@ -56,3 +56,6 @@ magichour_keys.json
 *.report.md
 *.trace.json
 *.heapsnapshot
+
+# Local Netlify folder
+.netlify

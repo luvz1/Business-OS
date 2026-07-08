@@ -1,0 +1,15 @@
+{
+  "directive_id": "DIR-DSP-2026-07-07-4EF304CD-PUBLISHI",
+  "issued_at": "2026-07-07T07:53:59Z",
+  "priority": "high",
+  "action": "Create Gumroad listing for Daily Calm Routine: The Ultimate Step-by-Step Checklist ($7.00)",
+  "recipient_department": "Publishing",
+  "department_label": "Multi-Platform Publishing",
+  "reasoning": "",
+  "evidence_sources": [],
+  "source_decision_id": "PROD-2026-07-07-812B148E-PUBLISH",
+  "dispatch_id": "DSP-2026-07-07-4EF304CD",
+  "due_by": "",
+  "step_index": 0,
+  "outbox_timestamp": "2026-07-07T07:53:59Z"
+}

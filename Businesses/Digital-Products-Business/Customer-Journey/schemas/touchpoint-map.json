@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Touchpoint Map",
+  "description": "Inventory of all customer touchpoints across the journey with effectiveness scoring",
+  "type": "object",
+  "required": ["report_date", "touchpoints", "gaps", "summary"],
+  "properties": {
+    "report_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "total_touchpoints": { "type": "integer" },
+        "active_touchpoints": { "type": "integer" },
+        "needs_improvement": { "type": "integer" },
+        "gaps_identified": { "type": "integer" }
+      }
+    },
+    "touchpoints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "channel", "stage", "status"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string", "description": "e.g., 'TikTok video impression'" },
+          "channel": { "type": "string", "enum": ["tiktok", "instagram", "pinterest", "website", "gumroad", "email", "search", "direct", "referral", "other"] },
+          "stage": { "type": "string", "enum": ["awareness", "consideration", "purchase", "onboarding", "retention", "advocacy"] },
+          "status": { "type": "string", "enum": ["active", "inactive", "needs_improvement", "proposed"] },
+          "effectiveness_score": { "type": "number", "description": "0-100 rating" },
+          "engagement_rate": { "type": "number" },
+          "conversion_rate": { "type": "number" },
+          "notes": { "type": "string" },
+          "friction_points": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stage": { "type": "string" },
+          "gap_description": { "type": "string" },
+          "impact": { "type": "string", "enum": ["high", "medium", "low"] },
+          "suggested_touchpoint": { "type": "string" },
+          "implementation_effort": { "type": "string", "enum": ["high", "medium", "low"] }
+        }
+      }
+    },
+    "journey_stage_summary": {
+      "type": "object",
+      "patternProperties": {
+        "^.*$": {
+          "type": "object",
+          "properties": {
+            "touchpoint_count": { "type": "integer" },
+            "active_count": { "type": "integer" },
+            "avg_effectiveness": { "type": "number" },
+            "primary_channels": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

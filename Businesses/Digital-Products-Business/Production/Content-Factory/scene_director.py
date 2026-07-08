@@ -1,3 +1,18 @@
+"""DEPRECATED — Cinematic Scene Director (Phase 1.8).
+
+Phase 1.8: ViMax has been rebranded as the Creative Director.
+This module is DEPRECATED in favor of creative_director.py (ViMaxCreativeDirector).
+
+Changes:
+  - CinematicSceneDirector is kept for backward compatibility but will be removed.
+  - ViMaxCreativeDirector extends scene planning with renderer prompt generation.
+  - ViMaxCreativeDirector is the MANDATORY entry point for ALL content rendering.
+  - Use ViMaxCreativeDirector for all new development.
+
+Import the new module:
+    from creative_director import ViMaxCreativeDirector
+
+Original docstring:
 """Cinematic Scene Director — Production-Grade Scene Planning.
 
 Generates full cinematic production briefs consumable by:

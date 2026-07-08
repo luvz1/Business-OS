@@ -1,0 +1,550 @@
+<!-- ════════════════════════════════════════════════
+     Woven Hero — Three.js Particle System
+     Converted from React WovenLightHero → Vanilla JS
+     Brand: Blueprint Studios · Calm Mind Blueprint
+     ════════════════════════════════════════════════ -->
+<section id="woven-hero" class="hero woven-hero">
+  <div id="woven-canvas-container" class="woven-canvas-container"></div>
+  <nav class="woven-nav" id="woven-nav">
+    <div class="woven-nav-inner">
+      <div class="woven-nav-brand">
+        <svg width="24" height="24" viewBox="0 0 36 36" fill="none" style="vertical-align:middle"><circle cx="18" cy="18" r="16" stroke="url(#hbg)" stroke-width="2" fill="rgba(255,255,255,0.05)"/><path d="M12 20c0-4 4-8 6-10 2 2 6 6 6 10s-2 6-6 6-6-2-6-6z" stroke="url(#hbs)" stroke-width="1.5" fill="none"/><path d="M14 20c0-2 2-4 4-6 2 2 4 4 4 6s-1.5 4-4 4-4-1.5-4-4z" stroke="url(#hbs2)" stroke-width="1.5" fill="none"/><defs><linearGradient id="hbg" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#E8A87C"/><stop offset="1" stop-color="#8CBEB2"/></linearGradient><linearGradient id="hbs" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#E8A87C"/><stop offset="1" stop-color="#4A9E8E"/></linearGradient><linearGradient id="hbs2" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#4A9E8E"/><stop offset="1" stop-color="#8CBEB2"/></linearGradient></defs></svg>
+        <span class="woven-nav-text">BLUEPRINT STUDIOS</span>
+      </div>
+    </div>
+  </nav>
+  <div class="hero-content" id="hero-content">
+    <div class="hero-badge" id="hero-badge">329 Pages · Evidence-Based · Instant Download</div>
+    <h1 class="woven-headline" id="woven-headline"><!-- filled by JS --></h1>
+    <p class="hero-sub woven-sub" id="hero-sub">21 evidence-based steps to calm chronic anxiety, stop overthinking, regulate your nervous system, and reclaim the peace you thought you'd lost forever.</p>
+    <div class="hero-stats woven-stats" id="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-num">21</div><div class="hero-stat-label">Proven Steps</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">329</div><div class="hero-stat-label">Pages</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">100%</div><div class="hero-stat-label">Science-Based</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">NEW</div><div class="hero-stat-label">Just Launched</div></div>
+    </div>
+    <a href="https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=landing-page&utm_medium=web&utm_campaign=hero-cta&utm_content=main" class="hero-cta woven-cta" id="hero-cta">Get The Blueprint →</a>
+    <p class="hero-note woven-note" id="hero-note">⚡ Instant PDF download · Read on any device · 30-day satisfaction guarantee</p>
+  </div>
+</section>
+
+<style>
+/* ── Woven Hero Styles ── */
+.woven-hero {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  max-height: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #2D2A26;
+  padding: 0 !important;
+  text-align: center;
+  color: #fff;
+}
+
+.woven-canvas-container {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.woven-nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  padding: 20px 24px;
+  opacity: 0;
+  animation: navFadeIn 1s ease 1s forwards;
+}
+
+.woven-nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.woven-nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.woven-nav-text {
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  background: linear-gradient(135deg, #E8A87C, #D4946A);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@keyframes navFadeIn {
+  to { opacity: 1; }
+}
+
+/* Hero content overlaid on canvas */
+.woven-hero .hero-content {
+  position: relative;
+  z-index: 10;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Headline with character animation */
+.woven-headline {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-size: clamp(36px, 6vw, 64px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.woven-headline .char-span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.woven-headline .char-span.revealed {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.woven-headline .word-space {
+  display: inline-block;
+  width: 0.3em;
+}
+
+/* Animated gradient text for headline accent */
+.woven-headline .accent-text {
+  background: linear-gradient(135deg, #E8A87C, #D4946A);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Subtitle */
+.woven-sub {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+.woven-sub.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stats */
+.woven-stats {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease 0.3s, transform 1s ease 0.3s;
+}
+.woven-stats.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* CTA button */
+.woven-cta {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease 0.6s, transform 1s ease 0.6s;
+}
+.woven-cta.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Note */
+.woven-note {
+  opacity: 0;
+  transition: opacity 1s ease 0.8s;
+}
+.woven-note.visible {
+  opacity: 1;
+}
+
+/* Badge */
+#hero-badge {
+  opacity: 0;
+  transition: opacity 1s ease 0.5s;
+}
+#hero-badge.visible {
+  opacity: 1;
+}
+
+/* Override section.css hero defaults for the woven hero */
+.woven-hero .hero-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 20px;
+  padding: 6px 18px !important;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  color: #E8E4DF;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+/* Override section.css hero stat colors for dark bg */
+.woven-hero .hero-stat-num {
+  color: #E8A87C;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.woven-hero .hero-stat-label {
+  color: #9A9590;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+.woven-hero .hero-cta {
+  display: inline-block;
+  background: linear-gradient(135deg, #E8A87C, #D4946A);
+  color: #2D2A26;
+  font-weight: 700;
+  font-size: 18px;
+  padding: 16px 48px;
+  border-radius: 50px;
+  text-decoration: none;
+  box-shadow: 0 4px 20px rgba(232,168,124,0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.woven-hero .hero-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(232,168,124,0.55);
+}
+
+.woven-hero .hero-note {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #9A9590;
+}
+
+.woven-hero .hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.woven-hero .hero-stat {
+  text-align: center;
+}
+
+.woven-hero .hero-content p {
+  font-size: clamp(16px, 2vw, 22px);
+  color: #E8E4DF;
+  max-width: 700px;
+  margin: 0 auto 32px;
+  font-weight: 400;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .woven-headline .char-span,
+  .woven-sub, .woven-stats, .woven-cta, .woven-note, #hero-badge,
+  .woven-nav {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+  .woven-headline .char-span {
+    transition: none !important;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .woven-hero {
+    min-height: 100vh;
+    max-height: none;
+  }
+  .woven-hero .hero-stats {
+    gap: 20px;
+  }
+  .woven-hero .hero-cta {
+    font-size: 16px;
+    padding: 14px 36px;
+  }
+}
+</style>
+
+<script>
+(function() {
+  'use strict';
+
+  var canvasContainer = document.getElementById('woven-canvas-container');
+  if (!canvasContainer) return;
+
+  var scene, camera, renderer, points, clock;
+  var mouse = { x: 0, y: 0 };
+  var particleCount = 50000;
+  var positions, originalPositions, particleColors, velocities;
+  var animationId = null;
+  var isReady = false;
+
+  /* ── Load Three.js from CDN ── */
+  function loadThree(callback) {
+    if (typeof THREE !== 'undefined' && THREE.Scene) {
+      callback();
+      return;
+    }
+    var s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+    s.onload = callback;
+    s.onerror = function() {
+      console.warn('[Woven Hero] Three.js failed to load — running without 3D.');
+      canvasContainer.style.display = 'none';
+    };
+    document.head.appendChild(s);
+  }
+
+  /* ── Three.js Particle System ── */
+  function initParticles() {
+    if (typeof THREE === 'undefined') return;
+
+    scene = new THREE.Scene();
+    camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+    camera.position.z = 5;
+
+    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    canvasContainer.appendChild(renderer.domElement);
+
+    clock = new THREE.Clock();
+
+    /* ── Brand Color Palette ── */
+    var brandColors = [
+      new THREE.Color('#E8A87C'), /* Warm Amber */
+      new THREE.Color('#D4946A'), /* Amber variant */
+      new THREE.Color('#4A9E8C'), /* Calm Teal */
+      new THREE.Color('#8CBEB2'), /* Soft Sage */
+      new THREE.Color('#C4A882'), /* Warm neutral */
+      new THREE.Color('#A89080'), /* Warm brown */
+    ];
+
+    /* ── Build particles from TorusKnot ── */
+    var positionsArr = new Float32Array(particleCount * 3);
+    originalPositions = new Float32Array(particleCount * 3);
+    particleColors = new Float32Array(particleCount * 3);
+    velocities = new Float32Array(particleCount * 3);
+
+    var geometry = new THREE.BufferGeometry();
+    var torusKnot = new THREE.TorusKnotGeometry(1.5, 0.5, 200, 32);
+    var knotPos = torusKnot.attributes.position;
+
+    for (var i = 0; i < particleCount; i++) {
+      var idx = i % knotPos.count;
+      var x = knotPos.getX(idx);
+      var y = knotPos.getY(idx);
+      var z = knotPos.getZ(idx);
+
+      var i3 = i * 3;
+      positionsArr[i3]     = x;
+      positionsArr[i3 + 1] = y;
+      positionsArr[i3 + 2] = z;
+      originalPositions[i3]     = x;
+      originalPositions[i3 + 1] = y;
+      originalPositions[i3 + 2] = z;
+
+      /* Assign brand color with slight variation */
+      var baseColor = brandColors[Math.floor(Math.random() * brandColors.length)].clone();
+      baseColor.offsetHSL((Math.random() - 0.5) * 0.03, (Math.random() - 0.5) * 0.1, (Math.random() - 0.3) * 0.15);
+      particleColors[i3]     = baseColor.r;
+      particleColors[i3 + 1] = baseColor.g;
+      particleColors[i3 + 2] = baseColor.b;
+
+      velocities[i3]     = 0;
+      velocities[i3 + 1] = 0;
+      velocities[i3 + 2] = 0;
+    }
+
+    geometry.setAttribute('position', new THREE.BufferAttribute(positionsArr, 3));
+    geometry.setAttribute('color', new THREE.BufferAttribute(particleColors, 3));
+
+    var material = new THREE.PointsMaterial({
+      size: 0.025,
+      vertexColors: true,
+      blending: THREE.AdditiveBlending,
+      transparent: true,
+      opacity: 0.9,
+      depthWrite: false,
+    });
+
+    points = new THREE.Points(geometry, material);
+    scene.add(points);
+
+    positions = geometry.attributes.position.array;
+    /* originalPositions is already a separate copy — don't reassign */
+
+    /* ── Mouse Handler ── */
+    function onMouseMove(e) {
+      mouse.x = (e.clientX / window.innerWidth) * 2 - 1;
+      mouse.y = -(e.clientY / window.innerHeight) * 2 + 1;
+    }
+    window.addEventListener('mousemove', onMouseMove);
+
+    var resizeHandler = function() {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    };
+    window.addEventListener('resize', resizeHandler);
+
+    /* ── Animation Loop ── */
+    var posAttr = geometry.attributes.position;
+    var posArray = posAttr.array;
+    var origArray = originalPositions;
+    var velArray = velocities;
+
+    function animate() {
+      if (!isReady) { animationId = requestAnimationFrame(animate); return; }
+      animationId = requestAnimationFrame(animate);
+
+      var elapsed = clock.getElapsedTime();
+      var mouseWorld = new THREE.Vector3(mouse.x * 3, mouse.y * 3, 0);
+
+      /* Per-particle physics: mouse repulsion + return force + damping */
+      for (var i = 0; i < particleCount; i++) {
+        var ix = i * 3;
+        var iy = i * 3 + 1;
+        var iz = i * 3 + 2;
+
+        var dx = posArray[ix] - mouseWorld.x;
+        var dy = posArray[iy] - mouseWorld.y;
+        var dz = posArray[iz] - mouseWorld.z;
+        var dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
+
+        if (dist < 1.5 && dist > 0.001) {
+          var force = (1.5 - dist) * 0.008;
+          var invDist = 1 / dist;
+          velArray[ix] += dx * invDist * force;
+          velArray[iy] += dy * invDist * force;
+          velArray[iz] += dz * invDist * force;
+        }
+
+        /* Return to original position */
+        velArray[ix] += (origArray[ix] - posArray[ix]) * 0.001;
+        velArray[iy] += (origArray[iy] - posArray[iy]) * 0.001;
+        velArray[iz] += (origArray[iz] - posArray[iz]) * 0.001;
+
+        /* Damping */
+        velArray[ix] *= 0.95;
+        velArray[iy] *= 0.95;
+        velArray[iz] *= 0.95;
+
+        posArray[ix] += velArray[ix];
+        posArray[iy] += velArray[iy];
+        posArray[iz] += velArray[iz];
+      }
+
+      posAttr.needsUpdate = true;
+      points.rotation.y = elapsed * 0.03;
+      renderer.render(scene, camera);
+    }
+
+    isReady = true;
+    animate();
+
+    /* Cleanup on page unload */
+    window.addEventListener('beforeunload', function() {
+      if (animationId) cancelAnimationFrame(animationId);
+      window.removeEventListener('mousemove', onMouseMove);
+      window.removeEventListener('resize', resizeHandler);
+      if (renderer && renderer.domElement && renderer.domElement.parentNode) {
+        renderer.domElement.parentNode.removeChild(renderer.domElement);
+      }
+      renderer && renderer.dispose();
+    });
+  }
+
+  /* ── Character-by-Character Headline Animation ── */
+  function initHeadline() {
+    var headlineEl = document.getElementById('woven-headline');
+    if (!headlineEl) return;
+
+    var text = 'You Are Not Broken. Your Nervous System Is Just Stuck.';
+    var html = '';
+    var words = text.split(' ');
+    var charIndex = 0;
+
+    words.forEach(function(word, wi) {
+      if (wi > 0) html += '<span class="word-space"></span>';
+      html += '<span class="word-group">';
+      for (var c = 0; c < word.length; c++) {
+        var ch = word.charAt(c);
+        var isAccent = (ch === 'B' && text.indexOf('Broken') !== -1) ? false : false;
+        html += '<span class="char-span" data-char="' + charIndex + '">' + ch + '</span>';
+        charIndex++;
+      }
+      html += '</span>';
+    });
+
+    /* Make "Not Broken" the gradient accent */
+    headlineEl.innerHTML = html;
+
+    /* Reveal characters with staggered delay */
+    var chars = headlineEl.querySelectorAll('.char-span');
+    var totalChars = chars.length;
+
+    chars.forEach(function(span) {
+      var idx = parseInt(span.getAttribute('data-char')) || 0;
+      var delay = idx * 30 + 800; /* 30ms per char, 800ms initial delay */
+      setTimeout(function() {
+        span.classList.add('revealed');
+      }, delay);
+    });
+  }
+
+  /* ── Fade-in Elements ── */
+  function fadeInElements() {
+    var els = [
+      { id: 'hero-badge', delay: 2500 },
+      { id: 'hero-sub', delay: 2800 },
+      { id: 'hero-stats', delay: 3100 },
+      { id: 'hero-cta', delay: 3400 },
+      { id: 'hero-note', delay: 3700 },
+    ];
+
+    els.forEach(function(item) {
+      var el = document.getElementById(item.id);
+      if (!el) return;
+      setTimeout(function() {
+        el.classList.add('visible');
+      }, item.delay);
+    });
+  }
+
+  /* ── Init ── */
+  loadThree(function() {
+    initParticles();
+  });
+
+  initHeadline();
+  fadeInElements();
+})();
+</script>

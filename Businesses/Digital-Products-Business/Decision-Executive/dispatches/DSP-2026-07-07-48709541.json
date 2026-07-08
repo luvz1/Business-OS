@@ -1,0 +1,157 @@
+{
+  "dispatch_id": "DSP-2026-07-07-48709541",
+  "status": "completed",
+  "decision_type": "product_create",
+  "decision": "Create Calm Mind Bundle",
+  "decision_id": "DEC-2026-07-07-BECC",
+  "source": "DispatchEngine CLI",
+  "chain": [
+    "Product-Factory-Decision-Engine",
+    "Design",
+    "Content-Factory",
+    "Quality-Gate",
+    "Sales",
+    "Publishing",
+    "Analytics",
+    "Reports"
+  ],
+  "chain_length": 8,
+  "failed_at": null,
+  "directives": [
+    {
+      "department": "Product-Factory-Decision-Engine",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-PRODUCT-",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Product-Factory-Decision-Engine\\DIR-DSP-2026-07-07-48709541-PRODUCT-.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-07-48709541-PRODUCT-.json",
+      "dispatched_at": "2026-07-07T07:44:18Z"
+    },
+    {
+      "department": "Design",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-DESIGN",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Design\\DIR-DSP-2026-07-07-48709541-DESIGN.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-07-48709541-DESIGN.json",
+      "dispatched_at": "2026-07-07T07:44:18Z"
+    },
+    {
+      "department": "Content-Factory",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-CONTENT-",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Content-Factory\\DIR-DSP-2026-07-07-48709541-CONTENT-.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-07-48709541-CONTENT-.json",
+      "dispatched_at": "2026-07-07T07:44:18Z"
+    },
+    {
+      "department": "Quality-Gate",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-QUALITY-",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Quality-Gate\\DIR-DSP-2026-07-07-48709541-QUALITY-.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-07-48709541-QUALITY-.json",
+      "dispatched_at": "2026-07-07T07:44:18Z"
+    },
+    {
+      "department": "Sales",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-SALES",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Sales\\DIR-DSP-2026-07-07-48709541-SALES.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-07-48709541-SALES.json",
+      "dispatched_at": "2026-07-07T07:44:18Z"
+    },
+    {
+      "department": "Publishing",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-PUBLISHI",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Publishing\\DIR-DSP-2026-07-07-48709541-PUBLISHI.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-07-48709541-PUBLISHI.json",
+      "dispatched_at": "2026-07-07T07:44:18Z"
+    },
+    {
+      "department": "Analytics",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-ANALYTIC",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Analytics\\DIR-DSP-2026-07-07-48709541-ANALYTIC.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-07-48709541-ANALYTIC.json",
+      "dispatched_at": "2026-07-07T07:44:18Z"
+    },
+    {
+      "department": "Reports",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-REPORTS",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Reports\\DIR-DSP-2026-07-07-48709541-REPORTS.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-07-48709541-REPORTS.json",
+      "dispatched_at": "2026-07-07T07:44:18Z"
+    }
+  ],
+  "evidence": [
+    {
+      "step": "Product-Factory-Decision-Engine",
+      "step_index": 0,
+      "status": "dispatched",
+      "timestamp": "2026-07-07T07:44:18Z",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-PRODUCT-",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Product-Factory-Decision-Engine\\DIR-DSP-2026-07-07-48709541-PRODUCT-.json"
+    },
+    {
+      "step": "Design",
+      "step_index": 1,
+      "status": "dispatched",
+      "timestamp": "2026-07-07T07:44:18Z",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-DESIGN",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Design\\DIR-DSP-2026-07-07-48709541-DESIGN.json"
+    },
+    {
+      "step": "Content-Factory",
+      "step_index": 2,
+      "status": "dispatched",
+      "timestamp": "2026-07-07T07:44:18Z",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-CONTENT-",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Content-Factory\\DIR-DSP-2026-07-07-48709541-CONTENT-.json"
+    },
+    {
+      "step": "Quality-Gate",
+      "step_index": 3,
+      "status": "dispatched",
+      "timestamp": "2026-07-07T07:44:18Z",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-QUALITY-",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Quality-Gate\\DIR-DSP-2026-07-07-48709541-QUALITY-.json"
+    },
+    {
+      "step": "Sales",
+      "step_index": 4,
+      "status": "dispatched",
+      "timestamp": "2026-07-07T07:44:18Z",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-SALES",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Sales\\DIR-DSP-2026-07-07-48709541-SALES.json"
+    },
+    {
+      "step": "Publishing",
+      "step_index": 5,
+      "status": "dispatched",
+      "timestamp": "2026-07-07T07:44:18Z",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-PUBLISHI",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Publishing\\DIR-DSP-2026-07-07-48709541-PUBLISHI.json"
+    },
+    {
+      "step": "Analytics",
+      "step_index": 6,
+      "status": "dispatched",
+      "timestamp": "2026-07-07T07:44:18Z",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-ANALYTIC",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Analytics\\DIR-DSP-2026-07-07-48709541-ANALYTIC.json"
+    },
+    {
+      "step": "Reports",
+      "step_index": 7,
+      "status": "dispatched",
+      "timestamp": "2026-07-07T07:44:18Z",
+      "directive_id": "DIR-DSP-2026-07-07-48709541-REPORTS",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Reports\\DIR-DSP-2026-07-07-48709541-REPORTS.json"
+    }
+  ],
+  "n_evidence": 8,
+  "started_at": "2026-07-07T07:44:18Z",
+  "completed_at": "2026-07-07T07:44:18Z",
+  "dry_run": false,
+  "engine_id": "48709541dec1"
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dashboard State",
+  "description": "Structured snapshot of the current business state for dashboard display",
+  "type": "object",
+  "required": ["snapshot_date", "system_health", "business_metrics", "departments", "alerts"],
+  "properties": {
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "system_health": {
+      "type": "object",
+      "properties": {
+        "overall_status": { "type": "string", "enum": ["healthy", "degraded", "critical"] },
+        "departments_active": { "type": "integer" },
+        "departments_total": { "type": "integer" },
+        "mcp_servers_healthy": { "type": "integer" },
+        "mcp_servers_total": { "type": "integer" },
+        "last_maintenance_check": { "type": "string", "format": "date" }
+      }
+    },
+    "business_metrics": {
+      "type": "object",
+      "properties": {
+        "total_revenue": { "type": "number" },
+        "products_live": { "type": "integer" },
+        "active_bundles": { "type": "integer" },
+        "total_customers": { "type": "integer" },
+        "landing_pages_active": { "type": "integer" },
+        "social_accounts_connected": { "type": "integer" },
+        "active_experiments": { "type": "integer" },
+        "automations_active": { "type": "integer" }
+      }
+    },
+    "departments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "status"],
+        "properties": {
+          "name": { "type": "string" },
+          "status": { "type": "string", "enum": ["active", "degraded", "inactive", "uncreated"] },
+          "last_report_date": { "type": "string", "format": "date" },
+          "next_report_due": { "type": "string", "format": "date" },
+          "pending_actions": { "type": "integer" },
+          "alerts": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "active_decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "decision_id": { "type": "string" },
+          "type": { "type": "string" },
+          "status": { "type": "string", "enum": ["pending", "approved", "rejected", "in_progress", "completed"] },
+          "summary": { "type": "string" },
+          "date": { "type": "string", "format": "date" }
+        }
+      }
+    },
+    "alerts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "severity": { "type": "string", "enum": ["critical", "warning", "info", "opportunity"] },
+          "source": { "type": "string" },
+          "message": { "type": "string" },
+          "date": { "type": "string", "format": "date" },
+          "action_needed": { "type": "boolean" }
+        }
+      }
+    },
+    "recent_communications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "message_id": { "type": "string" },
+          "from": { "type": "string" },
+          "to": { "type": "array", "items": { "type": "string" } },
+          "type": { "type": "string" },
+          "status": { "type": "string" },
+          "date": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "next_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "priority": { "type": "string", "enum": ["critical", "high", "medium", "low"] },
+          "action": { "type": "string" },
+          "owner": { "type": "string" },
+          "timeline": { "type": "string" }
+        }
+      }
+    }
+  }
+}

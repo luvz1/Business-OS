@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "report_title": "Digital-Products-Business File Migration Report",
+    "generated": "2026-07-05",
+    "business": "Digital-Products-Business",
+    "base_path": "C:/Users/tnduk/Business-OS/Businesses/Digital-Products-Business"
+  },
+  "findings": [
+    {
+      "finding": 1,
+      "description": "Agents/ has 8 empty subdirectories — agent code lives in Research/ and Production/",
+      "entries": [
+        {"file": "Agents/Analytics-Agent", "move_to": null, "reason": "Empty directory stub — no actual agent code", "action": "delete"},
+        {"file": "Agents/CEO-Agent", "move_to": null, "reason": "Empty directory stub — no actual agent code", "action": "delete"},
+        {"file": "Agents/Content-Agent", "move_to": null, "reason": "Empty directory stub — no actual agent code", "action": "delete"},
+        {"file": "Agents/Marketing-Agent", "move_to": null, "reason": "Empty directory stub — no actual agent code", "action": "delete"},
+        {"file": "Agents/Operations-Agent", "move_to": null, "reason": "Empty directory stub — no actual agent code", "action": "delete"},
+        {"file": "Agents/Research-Agent", "move_to": null, "reason": "Empty directory stub — no actual agent code", "action": "delete"},
+        {"file": "Agents/Sales-Agent", "move_to": null, "reason": "Empty directory stub — no actual agent code", "action": "delete"},
+        {"file": "Agents/Support-Agent", "move_to": null, "reason": "Empty directory stub — no actual agent code", "action": "delete"}
+      ]
+    },
+    {
+      "finding": 2,
+      "description": "Creative/ has stale __pycache__/ — regenerate when needed",
+      "entries": [
+        {"file": "Creative/__pycache__", "move_to": null, "reason": "Stale Python bytecode cache — source files unchanged", "action": "delete"}
+      ]
+    },
+    {
+      "finding": 3,
+      "description": "Queue/ has flat markdown report files that belong in Reports/",
+      "entries": [
+        {"file": "Queue/customer-success-*.md", "pattern": true, "move_to": "Reports/Sales-Reports/", "reason": "Customer success reports belong in Sales reporting", "action": "move"},
+        {"file": "Queue/daily-report-*.md", "pattern": true, "move_to": "Reports/Business-Reports/", "reason": "Daily business reports belong in Business reporting", "action": "move"},
+        {"file": "Queue/finance-report-*.md", "pattern": true, "move_to": "Reports/Finance-Reports/", "reason": "Finance reports belong in Finance reporting", "action": "move"},
+        {"file": "Queue/performance-review-*.md", "pattern": true, "move_to": "Reports/Business-Reports/", "reason": "Performance reviews belong in Business reporting", "action": "move"},
+        {"file": "Queue/product-review-*.md", "pattern": true, "move_to": "Reports/Business-Reports/", "reason": "Product reviews belong in Business reporting", "action": "move"},
+        {"file": "Queue/research-brief-*.md", "pattern": true, "move_to": "Reports/Strategy-Reports/", "reason": "Research briefs belong in Strategy reporting", "action": "move"},
+        {"file": "Queue/sales-report-*.md", "pattern": true, "move_to": "Reports/Sales-Reports/", "reason": "Sales reports belong in Sales reporting", "action": "move"},
+        {"file": "Queue/strategy-brief-*.md", "pattern": true, "move_to": "Reports/Strategy-Reports/", "reason": "Strategy briefs belong in Strategy reporting", "action": "move"},
+        {"file": "Queue/posting-times-every-platform-every-day.md", "move_to": "Reports/Marketing-Reports/", "reason": "Posting schedule reference belongs in Marketing reports", "action": "move"},
+        {"file": "Queue/ready-to-post-manually.md", "move_to": "Reports/Marketing-Reports/", "reason": "Manual posting guide belongs in Marketing reports", "action": "move"},
+        {"file": "Queue/nsr-topics.json", "move_to": "Queue/schemas/", "reason": "Queue topic configuration — keep in Queue but organize into schemas/", "action": "move"},
+        {"file": "Queue/quick_render_items.json", "move_to": "Queue/schemas/", "reason": "Queue render configuration — keep in Queue but organize into schemas/", "action": "move"},
+        {"file": "Queue/render_queue.json", "move_to": "Queue/schemas/", "reason": "Queue render configuration — keep in Queue but organize into schemas/", "action": "move"}
+      ]
+    },
+    {
+      "finding": 4,
+      "description": "Queue/ naming inconsistency: DAY-007-2026-07-05 should be lowercase day-",
+      "entries": [
+        {"file": "Queue/DAY-007-2026-07-05", "move_to": "Queue/day-007-2026-07-05", "reason": "Naming consistency — all other queue dirs use day-NNN format lowercase", "action": "rename"}
+      ]
+    },
+    {
+      "finding": 5,
+      "description": "Reports/ has flat HTML email reports that should be organized into a subdirectory",
+      "entries": [
+        {"file": "Reports/email-report-*.html", "pattern": true, "move_to": "Reports/Marketing-Reports/Email-Reports/", "reason": "Daily email marketing reports belong in a dedicated subdirectory", "action": "move"}
+      ]
+    },
+    {
+      "finding": 6,
+      "description": "Scripts/ has flat .py files that should be organized into existing subdirectories",
+      "entries": [
+        {"file": "Scripts/bluesky_poster_test.py", "move_to": "Scripts/posting/", "reason": "Posting-related script belongs in Scripts/posting/", "action": "move"},
+        {"file": "Scripts/browser_session.py", "move_to": "Scripts/posting/", "reason": "Browser session management for posting belongs in Scripts/posting/", "action": "move"},
+        {"file": "Scripts/live_posting_test.py", "move_to": "Scripts/posting/", "reason": "Live posting test belongs in Scripts/posting/", "action": "move"},
+        {"file": "Scripts/login_all_platforms.py", "move_to": "Scripts/posting/", "reason": "Login automation for posting belongs in Scripts/posting/", "action": "move"},
+        {"file": "Scripts/validate_schemas.py", "move_to": "Scripts/analytics/", "reason": "Schema validation belongs in Scripts/analytics/", "action": "move"}
+      ]
+    },
+    {
+      "finding": 7,
+      "description": "Archive/sessions/ contains browser profiles — they are correctly archived",
+      "entries": [
+        {"file": "Archive/sessions/", "move_to": null, "reason": "Browser session profiles are correctly placed in Archive for historical reference", "action": "keep"}
+      ]
+    },
+    {
+      "finding": 8,
+      "description": "Production/Content-Factory/output/ has old pipeline results to archive",
+      "entries": [
+        {"file": "Production/Content-Factory/output/pipeline-result-*.json", "pattern": true, "move_to": "Production/Content-Factory/archived/", "reason": "Old pipeline run results — archive for historical reference", "action": "move"},
+        {"file": "Production/Content-Factory/output/full-pipeline-run.log", "move_to": "Production/Content-Factory/archived/", "reason": "Old pipeline log — archive for historical reference", "action": "move"},
+        {"file": "Production/Content-Factory/output/full-pipeline-run2.log", "move_to": "Production/Content-Factory/archived/", "reason": "Old pipeline log — archive for historical reference", "action": "move"},
+        {"file": "Production/Content-Factory/output/last-run.log", "move_to": "Production/Content-Factory/archived/", "reason": "Last-run log — archive for historical reference", "action": "move"},
+        {"file": "Production/__pycache__", "move_to": null, "reason": "Stale Python bytecode cache", "action": "delete"},
+        {"file": "Production/Content-Factory/__pycache__", "move_to": null, "reason": "Stale Python bytecode cache", "action": "delete"},
+        {"file": "Production/Content-Factory/archived/content_package/__pycache__", "move_to": null, "reason": "Stale Python bytecode cache in archived code", "action": "delete"},
+        {"file": "Production/Content-Factory/archived/content_package/generators/__pycache__", "move_to": null, "reason": "Stale Python bytecode cache in archived code", "action": "delete"},
+        {"file": "Production/Content-Factory/archived/content_pipeline/__pycache__", "move_to": null, "reason": "Stale Python bytecode cache in archived code", "action": "delete"}
+      ]
+    },
+    {
+      "finding": 9,
+      "description": "Content/ duplication investigation — no root-level Content/ directory exists",
+      "entries": [
+        {"file": "Content/", "move_to": null, "reason": "No root-level Content/ found to duplicate against — business Content/ is valid", "action": "keep"}
+      ]
+    }
+  ],
+  "summary": {
+    "total_moves": 116,
+    "total_deletes": 14,
+    "total_renames": 1,
+    "total_keeps": 3,
+    "note": "116 individual report files matched by pattern (daily-report:17, customer-success:17, finance-report:2, performance-review:16, product-review:3, research-brief:17, sales-report:17, strategy-brief:17, email-report:16, posting-times:1, ready-to-post:1, pipeline-result:7, pipeline-logs:3)"
+  }
+}

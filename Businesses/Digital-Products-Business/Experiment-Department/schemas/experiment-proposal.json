@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Experiment Proposal",
+  "description": "Formal proposal for a business experiment to be authorized by the Executive Decision Department",
+  "type": "object",
+  "required": ["experiment_id", "date", "hypothesis", "success_criteria", "method", "duration_days", "requesting_department"],
+  "properties": {
+    "experiment_id": {
+      "type": "string",
+      "description": "Unique experiment identifier (EXP-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Proposal date"
+    },
+    "hypothesis": {
+      "type": "object",
+      "description": "The hypothesis being tested",
+      "required": ["statement", "if_change", "expected_outcome", "reason"],
+      "properties": {
+        "statement": { "type": "string", "description": "Full hypothesis statement" },
+        "if_change": { "type": "string", "description": "What we will change" },
+        "expected_outcome": { "type": "string", "description": "Expected result" },
+        "reason": { "type": "string", "description": "Why we expect this outcome" }
+      }
+    },
+    "experiment_type": {
+      "type": "string",
+      "enum": ["a_b_test", "price_test", "content_test", "publishing_test", "product_test", "other"]
+    },
+    "variables": {
+      "type": "object",
+      "properties": {
+        "control": { "type": "string", "description": "Current state (baseline)" },
+        "variant": { "type": "string", "description": "Changed state" }
+      }
+    },
+    "success_criteria": {
+      "type": "object",
+      "properties": {
+        "primary_metric": { "type": "string" },
+        "primary_target": { "type": "number" },
+        "secondary_metrics": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "method": {
+      "type": "object",
+      "properties": {
+        "type": { "type": "string", "enum": ["a_b", "pre_post", "multivariate", "sequential"] },
+        "significance_threshold": { "type": "number", "description": "e.g., 0.05 for 95% confidence" },
+        "minimum_sample_size": { "type": ["integer", "null"] }
+      }
+    },
+    "duration_days": {
+      "type": "integer",
+      "description": "How many days the experiment runs"
+    },
+    "requesting_department": {
+      "type": "string",
+      "description": "Department requesting the experiment"
+    },
+    "resources_needed": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": ["low", "medium", "high"],
+      "description": "Risk of running this experiment"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "pending_approval", "approved", "rejected", "running", "completed", "cancelled"]
+    }
+  }
+}

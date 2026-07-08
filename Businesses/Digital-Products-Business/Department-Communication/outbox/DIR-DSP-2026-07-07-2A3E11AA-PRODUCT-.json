@@ -1,0 +1,15 @@
+{
+  "directive_id": "DIR-DSP-2026-07-07-2A3E11AA-PRODUCT-",
+  "issued_at": "2026-07-07T08:12:06Z",
+  "priority": "medium",
+  "action": "Evaluate and validate product opportunity: The 90-Day Anxiety Journal v2. Run 13 decision questions, score, and return evaluation.",
+  "recipient_department": "Product-Factory-Decision-Engine",
+  "department_label": "Product Factory Decision Engine",
+  "reasoning": "",
+  "evidence_sources": [],
+  "source_decision_id": "PIPE-PROD-2026-07-07-5C1131EA",
+  "dispatch_id": "DSP-2026-07-07-2A3E11AA",
+  "due_by": "",
+  "step_index": 0,
+  "outbox_timestamp": "2026-07-07T08:12:06Z"
+}

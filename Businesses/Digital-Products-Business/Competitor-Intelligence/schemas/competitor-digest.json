@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Weekly Competitor Digest",
+  "description": "Weekly summary of competitor movements and intelligence",
+  "type": "object",
+  "required": ["digest_id", "date", "period", "competitors_scanned", "summary"],
+  "properties": {
+    "digest_id": {
+      "type": "string",
+      "description": "Unique digest identifier (DIGEST-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Digest publication date"
+    },
+    "period": {
+      "type": "object",
+      "properties": {
+        "start": { "type": "string", "format": "date" },
+        "end": { "type": "string", "format": "date" }
+      }
+    },
+    "competitors_scanned": {
+      "type": "integer",
+      "description": "Number of competitors checked this week"
+    },
+    "new_competitors_found": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "significant_moves": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "competitor": { "type": "string" },
+          "move": { "type": "string" },
+          "impact": { "type": "string" },
+          "severity": { "type": "string", "enum": ["critical", "high", "medium", "low"] }
+        }
+      }
+    },
+    "alerts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "competitor": { "type": "string" },
+          "issue": { "type": "string" },
+          "recommended_action": { "type": "string" }
+        }
+      }
+    },
+    "summary": {
+      "type": "string",
+      "description": "Executive summary of this week's competitive landscape"
+    }
+  }
+}

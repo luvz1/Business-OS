@@ -1,14 +1,16 @@
-functionsDirectory = "C:\\Users\\tnduk\\Business-OS\\deploy\\netlify\\functions"
+functionsDirectory = "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Operations\\Deploy\\netlify\\functions"
 functionsDirectoryOrigin = "config-v1"
 redirectsOrigin = "config"
 plugins = []
 headers = []
 
 [build]
-publish = "C:\\Users\\tnduk\\Business-OS\\deploy"
+publish = "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Operations\\Deploy"
 publishOrigin = "config"
-base = "C:\\Users\\tnduk\\Business-OS\\deploy"
-functions = "C:\\Users\\tnduk\\Business-OS\\deploy\\netlify\\functions"
+commandOrigin = "config"
+base = "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Operations\\Deploy"
+command = "python build.py"
+functions = "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Operations\\Deploy\\netlify\\functions"
 
 [build.environment]
 NODE_VERSION = "18"

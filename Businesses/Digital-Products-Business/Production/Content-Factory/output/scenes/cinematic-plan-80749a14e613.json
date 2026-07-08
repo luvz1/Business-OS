@@ -1,0 +1,228 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "duration_s": 4,
+      "narration": "What if 30 seconds stops panic?",
+      "camera": {
+        "movement": "handheld",
+        "shot_type": "extreme_close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "dramatic_shadows",
+        "key_source": "practical_fixture"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Young adult, 20s, wide-eyed in dim room",
+        "facial_expression": "surprised_wide_eyes",
+        "body_language": "slumped_defeated",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "phone glowing in dark",
+          "rumpled sheets"
+        ]
+      },
+      "visual_action": "Character jolts upright in bed, phone light illuminates face, eyes dart to camera as if asking viewer directly",
+      "emotional_objective": "Curiosity",
+      "transition": {
+        "in": "fade_in",
+        "out": "smash_cut"
+      },
+      "color_palette": {
+        "primary": "#0D1B2A",
+        "secondary": "#1B263B",
+        "accent": "#E0E1DD",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "anxious young adult bed night phone light",
+      "b_roll_purpose": "establishing_shot"
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:04",
+      "duration_s": 4,
+      "narration": "Deep breathing fails. 3am spirals. Chest tight.",
+      "camera": {
+        "movement": "tracking",
+        "shot_type": "close_up",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "harsh_and_edgy",
+        "mood": "cool_and_clinical",
+        "key_source": "overhead"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Same character, hands clutching chest, hyperventilating",
+        "facial_expression": "concerned_furrow",
+        "body_language": "crossed_defensive",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "pillow clutched to chest",
+          "scattered journal pages"
+        ]
+      },
+      "visual_action": "Character presses hand to chest, gasps shallowly, journal pages show frantic scribbles 'CAN'T BREATHE' - camera circles slowly",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "smash_cut",
+        "out": "match_cut"
+      },
+      "color_palette": {
+        "primary": "#1D3557",
+        "secondary": "#457B9D",
+        "accent": "#E63946",
+        "vibe": "cool"
+      },
+      "b_roll_prompt": "panic attack chest clutching hyperventilating night",
+      "b_roll_purpose": "atmosphere"
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:08",
+      "duration_s": 4,
+      "narration": "Physiological sigh: two inhales, long exhale.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "natural",
+        "mood": "soft_and_diffuse",
+        "key_source": "window"
+      },
+      "location": "INT. BEDROOM - MORNING",
+      "character": {
+        "description": "Character calmer, sitting on bed edge, learning technique",
+        "facial_expression": "contemplative",
+        "body_language": "open_receptive",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "phone showing diagram",
+          "notebook with 'PHYSIOLOGICAL SIGH' written"
+        ]
+      },
+      "visual_action": "Character watches phone screen demonstrating breath pattern, mimics two sharp nasal inhales + long mouth exhale, shoulders drop visibly",
+      "emotional_objective": "Hope",
+      "transition": {
+        "in": "match_cut",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#F1FAEE",
+        "secondary": "#A8DADC",
+        "accent": "#457B9D",
+        "vibe": "pastel"
+      },
+      "b_roll_prompt": "breathing technique diagram nasal inhale exhale",
+      "b_roll_purpose": "technique_demo"
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:12",
+      "duration_s": 4,
+      "narration": "Reopens lungs. Triggers vagus. Navy SEALs use it.",
+      "camera": {
+        "movement": "dolly_in",
+        "shot_type": "close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "rim",
+        "mood": "warm_and_intimate",
+        "key_source": "window"
+      },
+      "location": "INT. BEDROOM - MORNING",
+      "character": {
+        "description": "Character practicing confidently, eyes closed in mastery",
+        "facial_expression": "relaxed_soft",
+        "body_language": "upright_confident",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "hand on belly",
+          "hand on chest"
+        ]
+      },
+      "visual_action": "Character places hands on belly/chest, performs perfect physiological sigh - camera pushes in as breath releases, golden light hits face",
+      "emotional_objective": "Empowerment",
+      "transition": {
+        "in": "dissolve",
+        "out": "fade_out"
+      },
+      "color_palette": {
+        "primary": "#FFF3E0",
+        "secondary": "#FFE0B2",
+        "accent": "#FFB74D",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "calm breathing hand on belly chest morning light",
+      "b_roll_purpose": "technique_demo"
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:16",
+      "duration_s": 4,
+      "narration": "Follow for calm. Link in bio. Newsletter weekly.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "high_key",
+        "mood": "soft_and_diffuse",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "Character centered, grounded, direct to camera",
+        "facial_expression": "gentle_smile",
+        "body_language": "open_receptive",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "phone held up showing newsletter signup",
+          "subtle logo mug"
+        ]
+      },
+      "visual_action": "Character holds phone toward camera displaying 'blueprintstudios.site/newsletter', taps screen, gives reassuring nod - text overlay appears with CTA",
+      "emotional_objective": "Trust",
+      "transition": {
+        "in": "fade_in",
+        "out": "cut_to_black"
+      },
+      "color_palette": {
+        "primary": "#FFFFFF",
+        "secondary": "#E8F5E9",
+        "accent": "#4CAF50",
+        "vibe": "neutral"
+      },
+      "b_roll_prompt": "newsletter signup phone screen calm morning",
+      "b_roll_purpose": "transition_filler"
+    }
+  ],
+  "search_terms": [
+    "anxious young adult bed night phone light",
+    "panic attack chest clutching hyperventilating night",
+    "breathing technique diagram nasal inhale exhale",
+    "calm breathing hand on belly chest morning light",
+    "newsletter signup phone screen calm morning"
+  ],
+  "combined_script": "What if 30 seconds stops panic? Deep breathing fails. 3am spirals. Chest tight. Physiological sigh: two inhales, long exhale. Reopens lungs. Triggers vagus. Navy SEALs use it. Follow for calm. Link in bio. Newsletter weekly.",
+  "metadata": {
+    "topic": "The 30-Second Breathing Trick to Calm Anxiety",
+    "platform": "tiktok",
+    "audience": "Young adults with anxiety",
+    "hook": "What if 30 seconds of breathing could stop your panic attack? 🤯",
+    "duration_s": 20,
+    "aspect_ratio": "9:16",
+    "director": "CinematicSceneDirector",
+    "director_id": "80749a14e613",
+    "generated_at": "2026-07-06T12:45:20Z"
+  }
+}

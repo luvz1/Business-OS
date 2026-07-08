@@ -1,0 +1,19 @@
+{
+  "directive_id": "DIR-COVER-2026-07-07-6655905E-PRODUCT",
+  "issued_at": "2026-07-07T08:10:05Z",
+  "priority": "normal",
+  "action": "Design brief 'COVER-2026-07-07-6655905E' for 'The CBT Anxiety Relief Workbook' is complete. Specifications: 850x1100px, ratio 8.5:11, safe zone 40px. Ready for product integration.",
+  "recipient_department": "Product",
+  "department_label": "Product",
+  "reasoning": "Design pipeline completed brief 'COVER-2026-07-07-6655905E' for 'The CBT Anxiety Relief Workbook'",
+  "evidence_sources": [],
+  "source_decision_id": "COVER-2026-07-07-6655905E",
+  "dispatch_id": "DSN-CAED4EB0",
+  "due_by": "",
+  "metadata": {
+    "brief_id": "COVER-2026-07-07-6655905E",
+    "brief_type": "product_cover",
+    "product_title": "The CBT Anxiety Relief Workbook",
+    "dimensions": "850x1100px"
+  }
+}

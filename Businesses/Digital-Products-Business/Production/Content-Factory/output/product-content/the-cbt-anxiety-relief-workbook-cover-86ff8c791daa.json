@@ -1,0 +1,62 @@
+{
+  "directive_id": "DIR-COVER-2026-07-07-6655905E-CF-CONTENT-",
+  "product_title": "The CBT Anxiety Relief Workbook",
+  "brief_type": "product_cover",
+  "design_dimensions": "850x1100px",
+  "marketing_content": {
+    "tiktok": {
+      "hook": "Stop anxiety spirals in 5 minutes",
+      "caption": "Science‑backed CBT exercises you can do anywhere. Calm your mind, reclaim control. 🌿 #MentalWellness",
+      "hashtags": [
+        "#CBT",
+        "#AnxietyRelief",
+        "#MentalWellness",
+        "#BlueprintStudios"
+      ],
+      "visual_direction": "Show a hand opening the workbook, flipping to a worksheet, then a calm breathing animation overlay.",
+      "call_to_action": "Tap the link in bio to grab your copy and start today!"
+    },
+    "instagram": {
+      "hook": "Anxiety lying to you again?",
+      "caption": "Science-backed CBT tools to quiet the noise. 30+ exercises, real relief. 🧠💙",
+      "hashtags": [
+        "#CBTTools",
+        "#AnxietyRelief",
+        "#MentalWellness"
+      ],
+      "visual_direction": "Close-up of workbook opening to a clean worksheet page, soft natural light, calm aesthetic. Hand writes a thought, then reframes it. Text overlay: 'Thought → Evidence → Balance'",
+      "call_to_action": "Tap link in bio to start your relief journey"
+    },
+    "pinterest": {
+      "hook": "Stop anxiety spirals with proven CBT tools",
+      "caption": "Science-backed exercises to calm your mind, build resilience, and reclaim peace. Download now!",
+      "hashtags": [
+        "#CBT",
+        "#AnxietyRelief",
+        "#MentalWellness",
+        "#BlueprintStudios",
+        "#ScienceBacked"
+      ],
+      "visual_direction": "Show a calm workspace with the workbook open, soft lighting, a person breathing deeply, overlay of CBT thought record pages.",
+      "call_to_action": "Tap to get your free sample chapter."
+    }
+  },
+  "graphics_brief": {
+    "instagram_story": {
+      "layout": "Place the 850x1100px cover art centered vertically on a 1080x1920px canvas. Scale proportionally to 85% width (approx 918px wide) maintaining aspect ratio. Fill top/bottom gaps with brand color gradient (#2E5E8E to #1A3C5E) or subtle paper texture. Add 120px safe zone buffer at top for profile pic/username and 250px at bottom for CTA buttons.",
+      "text_overlay": "Top safe zone: 'New Release' badge in white semi-bold 36pt. Bottom safe zone: 'Tap for Free Chapter →' in white 28pt with arrow icon. Overlay on cover: 'The CBT Anxiety Relief Workbook' in brand serif 42pt if title not prominent on cover.",
+      "notes": "Export as MP4 (5s loop) with subtle parallax zoom (100% to 103%) for engagement. Keep all critical elements within center 1080x1420px safe area. Use brand font: Merriweather for headers, Inter for body."
+    },
+    "social_post": {
+      "layout": "For square (1080x1080): Center cover art scaled to 90% height (972px), add 54px top/bottom brand color bars with logo/top tagline and bottom CTA. For landscape (1200x630): Place cover art left-aligned at 630px height (full bleed), right 570px for headline + bullet benefits + 'Link in Bio' CTA on brand background. For TikTok/Reels cover thumbnail (1080x1920): Same as Story layout but ensure title readable at 1080x1920 and 16:9 crop (1080x608) for feed preview.",
+      "text_overlay": "Square: Top bar 'Mental Health Tools' • Bottom 'Download Free Chapter 👇 Link in Bio'. Landscape: Headline 'Break the Anxiety Cycle with CBT' • 3 bullets: '✓ Evidence-based exercises', '✓ 30+ printable worksheets', '✓ Therapist-approved' • Button 'Get Free Sample'.",
+      "notes": "Landscape version: Keep cover art uncropped on left. Right panel background #F8F9FA with #1A3C5E text. Square version: Add subtle drop shadow to cover art for depth. All formats: Include small 'Ad' disclosure if boosted."
+    },
+    "pinterest_pin": {
+      "design": "Canvas 1000x1500px. Scale cover art to full width (1000px), height becomes ~1294px. Extend canvas downward 206px with brand color (#2E5E8E) for text overlay. Add thin white keyline (2px) between cover and text block. Place logo top-right of cover (40px margin).",
+      "title": "The CBT Anxiety Relief Workbook | Free Chapter Download",
+      "description": "Struggling with anxiety? This therapist-created workbook uses proven CBT techniques to help you challenge anxious thoughts, build coping skills, and reclaim calm. 30+ printable worksheets, thought records, exposure hierarchies, and mindfulness exercises. 📥 Tap to download your free chapter and start your relief journey today. #CBT #AnxietyRelief #MentalHealthTools #Workbook #SelfHelp"
+    }
+  },
+  "generated_at": "2026-07-07T11:52:48Z"
+}

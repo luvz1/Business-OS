@@ -1,0 +1,18 @@
+{
+  "directive_id": "DIR-DSP-2026-07-07-48709541-DESIGN",
+  "issued_at": "2026-07-07T07:44:18Z",
+  "priority": "medium",
+  "action": "Create brand-aligned design assets for new product: Calm Mind Bundle. Include cover art, preview graphics, and brand-compliant formatting.",
+  "recipient_department": "Design",
+  "department_label": "Design Department",
+  "reasoning": "CLI dispatch",
+  "evidence_sources": [
+    {
+      "source": "CLI",
+      "finding": "Manual dispatch via dispatch_engine.py"
+    }
+  ],
+  "source_decision_id": "DEC-2026-07-07-BECC",
+  "dispatch_id": "DSP-2026-07-07-48709541",
+  "due_by": ""
+}

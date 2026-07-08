@@ -1,21 +1,20 @@
 {
-  "last_update": "2026-07-05T05:38:27.531103",
+  "last_update": "2026-07-07T18:06:41.160006",
   "mcp_status": {},
   "post_counts": {},
   "last_metrics": {
     "queue": {
-      "total": 270,
+      "total": 38,
       "by_platform": {
-        "tiktok": 54,
-        "instagram": 54,
-        "pinterest": 18,
-        "reddit": 36,
-        "quora": 54,
-        "medium": 18,
-        "bluesky": 18,
-        "assets": 18
+        "bluesky": 6,
+        "instagram": 6,
+        "medium": 3,
+        "pinterest": 6,
+        "quora": 5,
+        "reddit": 6,
+        "tiktok": 6
       },
-      "days": 6
+      "days": 3
     },
     "posts": {
       "today": 0,
@@ -23,8 +22,8 @@
       "by_platform": {}
     },
     "orchestrator": {
-      "days_run": 17,
-      "last_run": "2026-07-05",
+      "days_run": 19,
+      "last_run": "2026-07-07",
       "today_status": "7/9 phases completed",
       "today_completed": 7
     },
@@ -37,8 +36,8 @@
       }
     },
     "disk": {
-      "queue": "516 KB",
-      "agents": "6233 KB",
+      "queue": "1776 KB",
+      "agents": "7394 KB",
       "engine": "216 KB"
     }
   }

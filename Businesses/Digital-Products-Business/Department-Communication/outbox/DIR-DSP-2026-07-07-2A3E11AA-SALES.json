@@ -1,0 +1,15 @@
+{
+  "directive_id": "DIR-DSP-2026-07-07-2A3E11AA-SALES",
+  "issued_at": "2026-07-07T08:12:06Z",
+  "priority": "medium",
+  "action": "Prepare sales listing for: The 90-Day Anxiety Journal v2. Price optimization, listing copy, and conversion optimization.",
+  "recipient_department": "Sales",
+  "department_label": "Sales Department",
+  "reasoning": "",
+  "evidence_sources": [],
+  "source_decision_id": "PIPE-PROD-2026-07-07-5C1131EA",
+  "dispatch_id": "DSP-2026-07-07-2A3E11AA",
+  "due_by": "",
+  "step_index": 4,
+  "outbox_timestamp": "2026-07-07T08:12:06Z"
+}

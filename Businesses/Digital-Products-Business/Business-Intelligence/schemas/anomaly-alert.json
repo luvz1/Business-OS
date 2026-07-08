@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Anomaly Alert",
+  "description": "Alert generated when a metric deviates beyond its configured threshold",
+  "type": "object",
+  "required": ["alert_id", "date", "metric", "current_value", "expected_range", "severity", "description"],
+  "properties": {
+    "alert_id": {
+      "type": "string",
+      "description": "Unique alert identifier (ALT-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the anomaly was detected"
+    },
+    "metric": {
+      "type": "string",
+      "description": "Name of the affected metric"
+    },
+    "source": {
+      "type": "string",
+      "description": "Data source where anomaly was detected"
+    },
+    "current_value": {
+      "type": ["number", "string"],
+      "description": "Current value of the metric"
+    },
+    "expected_range": {
+      "type": "object",
+      "properties": {
+        "min": { "type": ["number", "null"] },
+        "max": { "type": ["number", "null"] },
+        "mean": { "type": ["number", "null"] }
+      }
+    },
+    "deviation_pct": {
+      "type": "number",
+      "description": "Percentage deviation from expected"
+    },
+    "severity": {
+      "type": "string",
+      "enum": ["critical", "high", "medium", "low"]
+    },
+    "description": {
+      "type": "string",
+      "description": "Human-readable description of the anomaly"
+    },
+    "possible_causes": {
+      "type": "array",
+      "description": "Potential causes for the anomaly",
+      "items": { "type": "string" }
+    },
+    "recommended_action": {
+      "type": "string",
+      "description": "Suggested action to investigate or address"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["new", "investigating", "resolved", "dismissed"]
+    }
+  }
+}

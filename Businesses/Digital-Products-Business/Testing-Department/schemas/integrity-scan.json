@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Integrity Scan Report",
+  "description": "Results from weekly scan of all customer-facing pages for technical integrity",
+  "type": "object",
+  "required": ["scan_date", "pages_scanned", "overall_status", "results"],
+  "properties": {
+    "scan_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "pages_scanned": {
+      "type": "integer"
+    },
+    "overall_status": {
+      "type": "string",
+      "enum": ["healthy", "warnings", "critical"]
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "status", "checks"],
+        "properties": {
+          "url": { "type": "string", "format": "uri" },
+          "page_title": { "type": "string" },
+          "status": { "type": "string", "enum": ["ok", "warnings", "failing"] },
+          "http_status": { "type": "integer" },
+          "load_time_ms": { "type": "integer" },
+          "checks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "check": { "type": "string" },
+                "result": { "type": "string", "enum": ["pass", "fail", "warning"] },
+                "details": { "type": "string" }
+              }
+            }
+          },
+          "issues_found": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string", "enum": ["broken_link", "missing_element", "form_error", "slow_load", "rendering_issue", "other"] },
+                "severity": { "type": "string", "enum": ["critical", "major", "minor"] },
+                "description": { "type": "string" },
+                "location": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "pages_ok": { "type": "integer" },
+        "pages_with_warnings": { "type": "integer" },
+        "pages_failing": { "type": "integer" },
+        "total_issues": { "type": "integer" },
+        "critical_issues": { "type": "integer" },
+        "broken_links_total": { "type": "integer" }
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

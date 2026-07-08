@@ -1,0 +1,6 @@
+{
+  "report_type": "quality_gate",
+  "timestamp": "2026-07-06T17:32:21Z",
+  "status": "no_data",
+  "message": "No data available for quality_gate report. Pass data to generate_all() to populate."
+}

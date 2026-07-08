@@ -1,0 +1,171 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Phase 1.5 Part 8 — Schema Validation Report",
+  "purpose": "Comprehensive validation of all JSON schemas in the Digital-Products-Business against their data instances.",
+  "generated_at": "2026-07-05T22:00:00Z",
+  "generated_by": "Claude Code (Independent Auditor)",
+  "status": "COMPLETED",
+
+  "schema_inventory": {
+    "total_schema_files_found": 6,
+    "located_in": ["Queue/schemas/", "Marketing/schemas/", "Reports/schemas/"],
+    "misplaced_data_files_in_schema_dirs": [
+      {
+        "file": "Queue/schemas/quick_render_items.json",
+        "issue": "This is a DATA array (3 items), not a schema. Misplaced in the schema directory.",
+        "recommendation": "Move to a data directory or rename to indicate it's sample/reference data."
+      },
+      {
+        "file": "Queue/schemas/render_queue.json",
+        "issue": "This is a DATA array (3 items), not a schema. Misplaced in the schema directory.",
+        "recommendation": "Move to a data directory or rename to indicate it's sample/reference data."
+      },
+      {
+        "file": "Queue/schemas/nsr-topics.json",
+        "issue": "This is GENERATED DATA (niche, topics, generator fields), not a schema. Created by the NSR topic generator.",
+        "recommendation": "Move to Content/generated/ or Archive/ — it is an output artifact, not a schema definition."
+      }
+    ]
+  },
+
+  "valid_schemas": {
+    "total": 6,
+    "by_location": {
+      "Queue/schemas/": [
+        {
+          "file": "Queue/schemas/master-content.json",
+          "type": "JSON Schema draft-07",
+          "required_fields": ["content_idea", "technique", "primary_hook", "value_proposition", "story_arc", "key_points", "emotional_triggers", "target_audience", "brand_ref"],
+          "validation_against_instances": {
+            "total_instances_found": 7,
+            "pass": 0,
+            "fail": 7,
+            "failure_detail": "All 7 master-content.json instances in Content/generated/ and Content/from-root-os/ share a different structure from the schema. They contain fields like 'uuid', 'timestamp', 'niche', 'content_type', 'platform_focus' instead of the schema's required 'content_idea', 'technique', etc.",
+            "root_cause": "The schema defines what master-content SHOULD look like, but the actual generator produces a different format. Either the generator needs updating or the schema was aspirational."
+          }
+        },
+        {
+          "file": "Queue/schemas/platform-package.json",
+          "type": "JSON Schema draft-07",
+          "title": "Platform Package Schema",
+          "required_fields": ["platform", "content_id", "headline", "body", "cta"],
+          "validation_against_instances": {
+            "total_instances_found": 0,
+            "note": "No platform-package instances found in the business — this schema is defined but unused."
+          }
+        }
+      ],
+      "Marketing/schemas/": [
+        {
+          "file": "Marketing/schemas/platform_decision.schema.json",
+          "type": "JSON Schema draft-07",
+          "status": "VALID",
+          "note": "Defines platform decision format. No data instances found to validate against."
+        },
+        {
+          "file": "Marketing/schemas/platform_package.schema.json",
+          "type": "JSON Schema draft-07",
+          "status": "VALID",
+          "assumed_purpose": "Defines the format for platform-specific content packages",
+          "note": "No data instances found to validate against."
+        },
+        {
+          "file": "Marketing/schemas/production_requirements.schema.json",
+          "type": "JSON Schema draft-07",
+          "status": "VALID",
+          "assumed_purpose": "Defines requirements format for content production",
+          "note": "No data instances found to validate against."
+        }
+      ],
+      "Reports/schemas/": [
+        {
+          "file": "Reports/schemas/report_schema_v1.json",
+          "type": "JSON Schema draft-07 (complex oneOf discriminator)",
+          "title": "Digital-Products-Business Unified Report Schema",
+          "version": "1.0.0",
+          "defined_types": 14,
+          "defined_departments": 15,
+          "validation_status": "VALID JSON Schema, but has DESIGN FLAWS",
+          "design_flaws": [
+            {
+              "severity": "medium",
+              "issue": "No type discrimination via const",
+              "detail": "Each oneOf entry extends base_report with type-specific required fields but does NOT constrain report_type to a specific const value. This means validation will accept any report type for any oneOf entry as long as the type-specific fields are present.",
+              "fix": "Add 'report_type': { 'const': '<specific-type>' } to each oneOf entry's type-specific properties."
+            },
+            {
+              "severity": "low",
+              "issue": "Schema gaps: missing departments",
+              "missing_departments": ["Business", "Finance", "Platform"],
+              "missing_report_types": ["daily_report", "performance_review", "research_brief", "strategy_brief", "customer_success", "finance_report", "email_report"]
+            }
+          ],
+          "report_type_coverage": {
+            "defined": ["research_package", "strategy_decision", "approved_strategy", "campaign_brief", "creative_assets", "production_output", "publish_result", "sales_report", "feedback", "analytics_report", "executive_report", "execution_log", "queue_status", "maintenance_report"],
+            "with_matching_instances": 0,
+            "finding": "0 structured reports produced yet — schema framework laid but no department has implemented it. Expected for Phase 1.5 boundary."
+          }
+        }
+      ]
+    }
+  },
+
+  "instance_validation_summary": {
+    "total_schema_instance_matches_found": 0,
+    "total_data_files_surveyed": 299,
+    "reports_following_report_schema": 0,
+    "legacy_reports_not_following_schema": 136,
+    "note": "Current reports are all Markdown files (136 of them) — none use the structured JSON schema yet. Schema adoption is Phase 2+ work."
+  },
+
+  "schema_health_scores": {
+    "schema_coverage": {
+      "score": 6,
+      "out_of": 10,
+      "reason": "6 valid schemas exist but only 1 (report_schema_v1) is integrated into the pipeline. The rest are orphaned definitions."
+    },
+    "instance_compliance": {
+      "score": 0,
+      "out_of": 10,
+      "reason": "7/7 master-content instances FAIL validation against their schema. 0 platform-package instances found. 0 structured reports produced."
+    },
+    "schema_directory_hygiene": {
+      "score": 5,
+      "out_of": 10,
+      "reason": "6 valid schemas present but 3 data files mislocated in schema directories (nsr-topics, quick_render_items, render_queue)."
+    },
+    "overall_schema_health": {
+      "score": 3.7,
+      "out_of": 10,
+      "reason": "Foundation laid but no instances comply, type discrimination flawed, missing departments/types, and schema dirs contain data files."
+    }
+  },
+
+  "priority_recommendations": [
+    {
+      "priority": "P1",
+      "action": "Fix master-content schema OR update generator to match",
+      "detail": "7/7 instances fail validation. Either update the schema to match what the generator actually produces, or update the generator to conform to the required schema."
+    },
+    {
+      "priority": "P1",
+      "action": "Add type discrimination (const) to report_schema_v1.json",
+      "detail": "Each oneOf entry needs 'report_type': { 'const': '<type>' } to properly validate reports by type."
+    },
+    {
+      "priority": "P2",
+      "action": "Move 3 data files out of schema directories",
+      "detail": "nsr-topics.json → Content/generated/; quick_render_items.json → Content/samples/; render_queue.json → Queue/samples/"
+    },
+    {
+      "priority": "P2",
+      "action": "Expand schema to cover missing departments and types",
+      "detail": "Add Business, Finance, Platform departments. Add daily_report, customer_success, finance_report, etc."
+    },
+    {
+      "priority": "P3",
+      "action": "Begin structured report production per department",
+      "detail": "Phase 2 should implement at least 1 structured JSON report per department following the schema."
+    }
+  ]
+}

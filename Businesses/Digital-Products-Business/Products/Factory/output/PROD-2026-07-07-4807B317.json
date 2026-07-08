@@ -1,0 +1,343 @@
+{
+  "product_id": "PROD-2026-07-07-4807B317",
+  "created_at": "2026-07-07T08:13:06Z",
+  "title": "Daily Calm Routine: The Ultimate Step-by-Step Checklist",
+  "type": "checklist",
+  "type_label": "Checklist",
+  "topic": "Daily Calm Routine",
+  "description": "A comprehensive checklist designed to help you master daily calm routine. This 1-10 pages PDF resource includes Overview, practical exercises, and actionable strategies. Created with evidence-based approaches and grounded in the Calm Mind Blueprint methodology — warm, science-backed, and immediately useful.",
+  "price": 7.0,
+  "currency": "USD",
+  "format": "PDF",
+  "available_formats": [
+    "PDF",
+    "Canva"
+  ],
+  "page_range": "1-10 pages",
+  "estimated_production_hours": 4,
+  "tags": [
+    "checklist",
+    "daily calm routine",
+    "digital product",
+    "routine",
+    "daily",
+    "printable",
+    "calm"
+  ],
+  "outline": [
+    {
+      "section_number": 1,
+      "title": "Overview",
+      "description": "Content covering overview for daily calm routine"
+    },
+    {
+      "section_number": 2,
+      "title": "Preparation Steps",
+      "description": "Content covering preparation steps for daily calm routine"
+    },
+    {
+      "section_number": 3,
+      "title": "Main Checklist (10-25 items)",
+      "description": "Content covering main checklist (10-25 items) for daily calm routine"
+    },
+    {
+      "section_number": 4,
+      "title": "Daily/Weekly Tracking",
+      "description": "Content covering daily/weekly tracking for daily calm routine"
+    },
+    {
+      "section_number": 5,
+      "title": "Resources & References",
+      "description": "Content covering resources & references for daily calm routine"
+    }
+  ],
+  "content_sections": [
+    {
+      "section_number": 1,
+      "title": "Overview",
+      "description": "Content covering overview for daily calm routine",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to overview",
+        "Practical application for daily calm routine",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Empathetic and validating",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    },
+    {
+      "section_number": 2,
+      "title": "Preparation Steps",
+      "description": "Content covering preparation steps for daily calm routine",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to preparation steps",
+        "Practical application for daily calm routine",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    },
+    {
+      "section_number": 3,
+      "title": "Main Checklist (10-25 items)",
+      "description": "Content covering main checklist (10-25 items) for daily calm routine",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to main checklist (10-25 items)",
+        "Practical application for daily calm routine",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    },
+    {
+      "section_number": 4,
+      "title": "Daily/Weekly Tracking",
+      "description": "Content covering daily/weekly tracking for daily calm routine",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to daily/weekly tracking",
+        "Practical application for daily calm routine",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    },
+    {
+      "section_number": 5,
+      "title": "Resources & References",
+      "description": "Content covering resources & references for daily calm routine",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to resources & references",
+        "Practical application for daily calm routine",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Authoritative and evidence-based",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    }
+  ],
+  "brand": {
+    "brand_name": "Calm Mind Blueprint",
+    "colors": {
+      "primary": {
+        "calm_teal": "#4A9E8E",
+        "soft_sage": "#8CBEB2"
+      },
+      "accent": {
+        "warm_amber": "#E8A87C",
+        "gentle_coral": "#D98A7A"
+      },
+      "neutral": {
+        "off_white": "#F7F5F0",
+        "warm_gray": "#8C8A86",
+        "deep_charcoal": "#2D2A26"
+      },
+      "functional": {
+        "success": "#5CB87A",
+        "info": "#6B9FD2",
+        "warning": "#E8A87C",
+        "error": "#C96B6B"
+      },
+      "rules": [
+        "Primary text MUST be Deep Charcoal #2D2A26 on light backgrounds",
+        "CTA buttons: Calm Teal #4A9E8E default, Warm Amber #E8A87C for high-emphasis",
+        "Never use pure black (#000) or pure white (#FFF)"
+      ]
+    },
+    "typography": {
+      "headings": {
+        "family": "Playfair Display",
+        "fallback": "Georgia, serif",
+        "weight": 700
+      },
+      "body": {
+        "family": "Inter",
+        "fallback": "-apple-system, BlinkMacSystemFont, sans-serif",
+        "weight": 400
+      },
+      "scale": {
+        "h1": "clamp(32px, 5vw, 52px)",
+        "body": "15-17px",
+        "caption": "11-12px"
+      }
+    },
+    "voice_guidelines": {
+      "personality": "Warm, science-literate, direct — like a friend who's a neuroscientist.",
+      "do": [
+        "Use second-person ('you') to create connection",
+        "Name the feeling first — anxiety, overthinking, sleeplessness",
+        "Lead with the problem, then offer the solution",
+        "Keep sentences short and scannable",
+        "Use concrete numbers",
+        "End with a specific, actionable takeaway",
+        "Cite credible sources when making scientific claims"
+      ],
+      "dont": [
+        "Use clinical jargon without explanation",
+        "Promise cures or guaranteed results",
+        "Shame or guilt the reader",
+        "Use toxic positivity",
+        "Make unsupported medical claims",
+        "Minimize the reader's experience"
+      ]
+    }
+  },
+  "quality_gate": {
+    "score": 10.0,
+    "status": "pass",
+    "passed": 12,
+    "total": 12,
+    "failures": [],
+    "checks": [
+      {
+        "check": "Product type is valid",
+        "pass": true
+      },
+      {
+        "check": "Title is non-empty",
+        "pass": true
+      },
+      {
+        "check": "Description is non-empty",
+        "pass": true
+      },
+      {
+        "check": "Description uses second-person voice",
+        "pass": true
+      },
+      {
+        "check": "At least 3 content sections",
+        "pass": true
+      },
+      {
+        "check": "No medical claims detected",
+        "pass": true
+      },
+      {
+        "check": "Brand voice 'do' rules applied",
+        "pass": true
+      },
+      {
+        "check": "Brand voice 'dont' rules referenced",
+        "pass": true
+      },
+      {
+        "check": "Price set correctly",
+        "pass": true
+      },
+      {
+        "check": "Formats specified",
+        "pass": true
+      },
+      {
+        "check": "Tags generated",
+        "pass": true
+      },
+      {
+        "check": "Outline has at least 3 sections",
+        "pass": true
+      }
+    ]
+  },
+  "status": "draft",
+  "gumroad_listing": {
+    "title": "Daily Calm Routine: The Ultimate Step-by-Step Checklist",
+    "description": "A comprehensive checklist designed to help you master daily calm routine. This 1-10 pages PDF resource includes Overview, practical exercises, and actionable strategies. Created with evidence-based approaches and grounded in the Calm Mind Blueprint methodology — warm, science-backed, and immediately useful.",
+    "price": 7.0,
+    "tags": [
+      "checklist",
+      "daily calm routine",
+      "digital product",
+      "routine",
+      "daily",
+      "printable",
+      "calm"
+    ],
+    "published": false,
+    "url": null
+  },
+  "metadata": {
+    "generator": "ProductFactory v1.0",
+    "generated_at": "2026-07-07T08:13:06Z",
+    "product_type_spec": {
+      "label": "Checklist",
+      "description": "Actionable step-by-step checklist for a specific process",
+      "est_production_hours": 4,
+      "suggested_price": 7.0,
+      "formats": [
+        "PDF",
+        "Canva"
+      ],
+      "page_range": "1-10 pages",
+      "sections": [
+        "Overview",
+        "Preparation Steps",
+        "Main Checklist (10-25 items)",
+        "Daily/Weekly Tracking",
+        "Resources & References"
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Department Status Report",
+  "description": "Standard status report submitted by every department to the Executive Decision Department",
+  "type": "object",
+  "required": ["department", "date", "status", "metrics", "blocking_issues", "pending_decisions"],
+  "properties": {
+    "department": {
+      "type": "string",
+      "description": "Department name"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Report date (YYYY-MM-DD)"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["operational", "degraded", "down", "not_started"],
+      "description": "Department operational status"
+    },
+    "metrics": {
+      "type": "object",
+      "description": "Key metrics for this department",
+      "additionalProperties": {
+        "type": ["number", "string", "null"]
+      }
+    },
+    "blocking_issues": {
+      "type": "array",
+      "description": "Issues blocking this department from operating",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "description": { "type": "string" },
+          "severity": { "type": "string", "enum": ["critical", "high", "medium", "low"] },
+          "needs_decision": { "type": "boolean" }
+        },
+        "required": ["id", "description", "severity"]
+      }
+    },
+    "pending_decisions": {
+      "type": "array",
+      "description": "Decisions this department needs from the Executive",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "question": { "type": "string" },
+          "options": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "deadline": { "type": "string", "format": "date" }
+        },
+        "required": ["id", "question"]
+      }
+    },
+    "work_completed": {
+      "type": "array",
+      "description": "Recent work completed",
+      "items": { "type": "string" }
+    },
+    "work_planned": {
+      "type": "array",
+      "description": "Next planned work items",
+      "items": { "type": "string" }
+    }
+  }
+}

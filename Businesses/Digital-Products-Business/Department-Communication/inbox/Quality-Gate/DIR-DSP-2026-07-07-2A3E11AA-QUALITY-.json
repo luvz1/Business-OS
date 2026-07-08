@@ -1,0 +1,13 @@
+{
+  "directive_id": "DIR-DSP-2026-07-07-2A3E11AA-QUALITY-",
+  "issued_at": "2026-07-07T08:12:06Z",
+  "priority": "medium",
+  "action": "Quality check all assets for: The 90-Day Anxiety Journal v2. Verify brand compliance, formatting, and completeness.",
+  "recipient_department": "Quality-Gate",
+  "department_label": "Testing Department",
+  "reasoning": "",
+  "evidence_sources": [],
+  "source_decision_id": "PIPE-PROD-2026-07-07-5C1131EA",
+  "dispatch_id": "DSP-2026-07-07-2A3E11AA",
+  "due_by": ""
+}

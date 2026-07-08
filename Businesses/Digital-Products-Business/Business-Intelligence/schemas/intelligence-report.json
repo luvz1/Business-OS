@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Daily Intelligence Report",
+  "description": "Complete daily intelligence report covering all active data sources",
+  "type": "object",
+  "required": ["date", "data_sources", "revenue", "traffic", "engagement", "anomalies", "opportunities", "source_health"],
+  "properties": {
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Report date"
+    },
+    "data_sources": {
+      "type": "array",
+      "description": "List of data sources included in this report",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "status": { "type": "string", "enum": ["collected", "stale", "failed", "not_connected"] },
+          "last_collected": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "revenue": {
+      "type": "object",
+      "properties": {
+        "today": { "type": ["number", "null"] },
+        "yesterday": { "type": ["number", "null"] },
+        "this_week": { "type": ["number", "null"] },
+        "this_month": { "type": ["number", "null"] },
+        "daily_target": { "type": "number" },
+        "vs_target_pct": { "type": ["number", "null"] },
+        "vs_yesterday_pct": { "type": ["number", "null"] },
+        "products_sold_today": { "type": ["integer", "null"] }
+      }
+    },
+    "traffic": {
+      "type": "object",
+      "properties": {
+        "total_visits": { "type": ["number", "null"] },
+        "top_sources": { "type": "array", "items": { "type": "object", "properties": { "source": { "type": "string" }, "visits": { "type": "number" } } } },
+        "gsc": {
+          "type": "object",
+          "properties": {
+            "clicks": { "type": ["number", "null"] },
+            "impressions": { "type": ["number", "null"] },
+            "ctr": { "type": ["number", "null"] },
+            "avg_position": { "type": ["number", "null"] }
+          }
+        }
+      }
+    },
+    "engagement": {
+      "type": "object",
+      "properties": {
+        "total_social_engagement": { "type": ["number", "null"] },
+        "top_platform": { "type": ["string", "null"] },
+        "content_published_today": { "type": ["integer", "null"] }
+      }
+    },
+    "anomalies": {
+      "type": "array",
+      "description": "Detected anomalies for today",
+      "items": { "$ref": "anomaly-alert.json" }
+    },
+    "opportunities": {
+      "type": "array",
+      "description": "Detected opportunity signals for today",
+      "items": { "$ref": "opportunity-signal.json" }
+    },
+    "source_health": {
+      "type": "object",
+      "description": "Health status of all data sources",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "status": { "type": "string", "enum": ["healthy", "degraded", "down", "not_configured"] },
+          "last_ok": { "type": ["string", "null"], "format": "date-time" },
+          "error": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "summary": {
+      "type": "string",
+      "description": "One-paragraph executive summary of today's intelligence"
+    }
+  }
+}

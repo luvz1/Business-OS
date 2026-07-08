@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-07-34B2",
+  "directive_id": "DIR-DSP-2026-07-07-48709541-REPORTS",
+  "dispatch_id": "DSP-2026-07-07-48709541",
+  "department": "Reports",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-07-48709541-REPORTS received by Reports. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-07-D94C",
+    "directive_id": "DIR-DSP-2026-07-07-48709541-REPORTS",
+    "department": "Reports",
+    "status": "acknowledged",
+    "received_at": "2026-07-07T07:45:55Z",
+    "message": "Reports has received directive DIR-DSP-2026-07-07-48709541-REPORTS"
+  },
+  "processing_started_at": "2026-07-07T07:45:55Z",
+  "processing_completed_at": "2026-07-07T07:45:55Z",
+  "department_status": {
+    "department": "Reports",
+    "status": "operational",
+    "last_activity": "2026-07-07T07:45:55Z"
+  }
+}

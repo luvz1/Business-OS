@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gumroad Intelligence Report",
+  "description": "Daily/weekly report on Gumroad store performance with revenue, product, and customer analytics",
+  "type": "object",
+  "required": ["report_id", "date", "revenue", "products", "summary"],
+  "properties": {
+    "report_id": {
+      "type": "string",
+      "description": "Unique report identifier (GR-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Report date"
+    },
+    "revenue": {
+      "type": "object",
+      "properties": {
+        "today": { "type": ["number", "null"] },
+        "yesterday": { "type": ["number", "null"] },
+        "this_week": { "type": "number" },
+        "this_month": { "type": "number" },
+        "all_time": { "type": "number" },
+        "daily_target": { "type": "number" },
+        "vs_target_pct": { "type": ["number", "null"] },
+        "vs_yesterday_pct": { "type": ["number", "null"] }
+      }
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "price": { "type": "number" },
+          "sales_today": { "type": "integer" },
+          "total_sales": { "type": "integer" },
+          "total_revenue": { "type": "number" }
+        }
+      }
+    },
+    "customers": {
+      "type": "object",
+      "properties": {
+        "new_customers_today": { "type": "integer" },
+        "total_customers": { "type": "integer" },
+        "repeat_customers": { "type": "integer" }
+      }
+    },
+    "summary": {
+      "type": "string",
+      "description": "Executive summary of Gumroad performance"
+    }
+  }
+}

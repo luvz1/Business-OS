@@ -1,0 +1,18 @@
+{
+  "directive_id": "DIR-DSP-2026-07-07-48709541-SALES",
+  "issued_at": "2026-07-07T07:44:18Z",
+  "priority": "medium",
+  "action": "Prepare sales listing for: Calm Mind Bundle. Price optimization, listing copy, and conversion optimization.",
+  "recipient_department": "Sales",
+  "department_label": "Sales Department",
+  "reasoning": "CLI dispatch",
+  "evidence_sources": [
+    {
+      "source": "CLI",
+      "finding": "Manual dispatch via dispatch_engine.py"
+    }
+  ],
+  "source_decision_id": "DEC-2026-07-07-BECC",
+  "dispatch_id": "DSP-2026-07-07-48709541",
+  "due_by": ""
+}

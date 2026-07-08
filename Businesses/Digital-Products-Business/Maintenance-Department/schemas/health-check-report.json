@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Health Check Report",
+  "description": "Daily system health report covering MCP servers, integrations, and configurations",
+  "type": "object",
+  "required": ["check_date", "overall_status", "systems"],
+  "properties": {
+    "check_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "overall_status": {
+      "type": "string",
+      "enum": ["healthy", "degraded", "critical"],
+      "description": "Overall system health: healthy = all ok, degraded = non-critical issues, critical = service down"
+    },
+    "systems": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "type", "status"],
+        "properties": {
+          "name": { "type": "string" },
+          "type": { "type": "string", "enum": ["mcp_server", "integration", "api", "automation", "config"] },
+          "status": { "type": "string", "enum": ["ok", "degraded", "down", "not_checked"] },
+          "response_time_ms": { "type": "integer" },
+          "last_verified": { "type": "string", "format": "date-time" },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "config_boundary": {
+      "type": "object",
+      "properties": {
+        "status": { "type": "string", "enum": ["clean", "breach_detected", "not_checked"] },
+        "breach_count": { "type": "integer" },
+        "details": { "type": "string" }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "total_systems": { "type": "integer" },
+        "healthy": { "type": "integer" },
+        "degraded": { "type": "integer" },
+        "down": { "type": "integer" },
+        "not_checked": { "type": "integer" }
+      }
+    },
+    "alerts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "severity": { "type": "string", "enum": ["critical", "warning", "info"] },
+          "system": { "type": "string" },
+          "message": { "type": "string" },
+          "suggested_action": { "type": "string" }
+        }
+      }
+    },
+    "comparison_vs_previous": {
+      "type": "string",
+      "enum": ["improved", "declined", "unchanged", "first_check"],
+      "description": "How today's health compares to yesterday"
+    }
+  }
+}

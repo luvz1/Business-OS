@@ -1,0 +1,348 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "duration_s": 4,
+      "narration": "You're not too sensitive — body's stuck fight-or-flight",
+      "camera": {
+        "movement": "handheld",
+        "shot_type": "close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "dramatic_shadows",
+        "key_source": "lamp"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Young adult in pajamas, sudden wakefulness",
+        "facial_expression": "surprised_wide_eyes",
+        "body_language": "slumped_defeated",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "phone",
+          "pillow"
+        ]
+      },
+      "visual_action": "Character bolts upright in bed, grabs phone with trembling hands, eyes darting to camera",
+      "emotional_objective": "Curiosity",
+      "transition": {
+        "in": "cut_from_black",
+        "out": "smash_cut"
+      },
+      "color_palette": {
+        "primary": "#1A1A2E",
+        "secondary": "#E94560",
+        "accent": "#FFFFFF",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "anxious waking up phone light",
+      "b_roll_purpose": "atmosphere"
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:04",
+      "duration_s": 4,
+      "narration": "Deep breathing alone won't fix stuck nervous system",
+      "camera": {
+        "movement": "static",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "cool_and_clinical",
+        "key_source": "overhead"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Same young adult, attempting calm",
+        "facial_expression": "concerned_furrow",
+        "body_language": "crossed_defensive",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "phone",
+          "pillow"
+        ]
+      },
+      "visual_action": "Character takes exaggerated deep breath, holds it, exhales sharply in frustration, shakes head",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "smash_cut",
+        "out": "smash_cut"
+      },
+      "color_palette": {
+        "primary": "#16213E",
+        "secondary": "#E94560",
+        "accent": "#FFFFFF",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "failed deep breathing frustration",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:08",
+      "duration_s": 4,
+      "narration": "I thought I was broken — nightly panic attacks",
+      "camera": {
+        "movement": "handheld",
+        "shot_type": "extreme_close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "harsh_and_edgy",
+        "key_source": "practical_fixture"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Young adult in memory flashback",
+        "facial_expression": "intense_stare",
+        "body_language": "pacing_restless",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "phone"
+        ]
+      },
+      "visual_action": "Character clutches chest, gasps for air, phone screen illuminates face with harsh blue light",
+      "emotional_objective": "Empathy",
+      "transition": {
+        "in": "smash_cut",
+        "out": "whip_pan_out"
+      },
+      "color_palette": {
+        "primary": "#0F0F0F",
+        "secondary": "#FF0000",
+        "accent": "#FFFFFF",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "panic attack chest clutching",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:12",
+      "duration_s": 4,
+      "narration": "Tight chest racing thoughts — sure you're dying",
+      "camera": {
+        "movement": "dolly_in",
+        "shot_type": "close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "dramatic_shadows",
+        "key_source": "window"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Young adult in visceral panic",
+        "facial_expression": "surprised_wide_eyes",
+        "body_language": "slumped_defeated",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "pillow"
+        ]
+      },
+      "visual_action": "Character presses both hands hard against chest, eyes wide, head whips side to side",
+      "emotional_objective": "Tension",
+      "transition": {
+        "in": "whip_pan_in",
+        "out": "match_cut"
+      },
+      "color_palette": {
+        "primary": "#1A1A2E",
+        "secondary": "#FF6B6B",
+        "accent": "#FFFFFF",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "racing heart tight chest",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:16",
+      "duration_s": 4,
+      "narration": "Stay stuck, body learns permanent high alert",
+      "camera": {
+        "movement": "static",
+        "shot_type": "medium_wide",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "mixed",
+        "mood": "cool_and_clinical",
+        "key_source": "overhead"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Young adult resigned, scrolling",
+        "facial_expression": "contemplative",
+        "body_language": "slumped_defeated",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "phone"
+        ]
+      },
+      "visual_action": "Character slouches against headboard, thumb scrolls phone mindlessly, shoulder twitches with hypervigilance",
+      "emotional_objective": "Realization",
+      "transition": {
+        "in": "match_cut",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#2C2C54",
+        "secondary": "#474787",
+        "accent": "#AAAAAA",
+        "vibe": "cool"
+      },
+      "b_roll_prompt": "doomscrolling hypervigilance night",
+      "b_roll_purpose": "atmosphere"
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:20",
+      "duration_s": 4,
+      "narration": "Physiological sigh: two quick nasal inhales, long exhale",
+      "camera": {
+        "movement": "static",
+        "shot_type": "extreme_close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "warm_and_intimate",
+        "key_source": "softbox"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Young adult learning technique",
+        "facial_expression": "calm_focus",
+        "body_language": "open_receptive",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "cushion"
+        ]
+      },
+      "visual_action": "Character sits tall on cushion, demonstrates: two sharp nasal inhales, one long slow exhale through pursed lips",
+      "emotional_objective": "Hope",
+      "transition": {
+        "in": "dissolve",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#2D6A4F",
+        "secondary": "#40916C",
+        "accent": "#FFFFFF",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "physiological sigh breathing technique",
+      "b_roll_purpose": "technique_demo"
+    },
+    {
+      "scene_number": 7,
+      "timestamp": "0:24",
+      "duration_s": 4,
+      "narration": "Offloads CO2, activates vagus nerve, signals safety",
+      "camera": {
+        "movement": "dolly_out",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "soft_and_diffuse",
+        "key_source": "softbox"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Young adult experiencing relief",
+        "facial_expression": "relaxed_soft",
+        "body_language": "upright_confident",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "cushion"
+        ]
+      },
+      "visual_action": "Character finishes exhale, shoulders drop visibly, eyes close, gentle smile forms, hand rests on heart",
+      "emotional_objective": "Relief",
+      "transition": {
+        "in": "dissolve",
+        "out": "fade_out"
+      },
+      "color_palette": {
+        "primary": "#52B788",
+        "secondary": "#74C69D",
+        "accent": "#FFFFFF",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "vagus nerve activation calm",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 8,
+      "timestamp": "0:28",
+      "duration_s": 2,
+      "narration": "Try it now. Follow for tools. Link in bio.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "close_up",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "high_key",
+        "mood": "warm_and_intimate",
+        "key_source": "ring_light"
+      },
+      "location": "INT. BEDROOM - NIGHT",
+      "character": {
+        "description": "Young adult empowered, direct address",
+        "facial_expression": "gentle_smile",
+        "body_language": "upright_confident",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "phone"
+        ]
+      },
+      "visual_action": "Character holds phone up, taps screen, points down toward caption area, nods encouragingly",
+      "emotional_objective": "Empowerment",
+      "transition": {
+        "in": "fade_in",
+        "out": "cut_to_black"
+      },
+      "color_palette": {
+        "primary": "#84CC16",
+        "secondary": "#A3E635",
+        "accent": "#FFFFFF",
+        "vibe": "vibrant"
+      },
+      "b_roll_prompt": "newsletter signup phone tap",
+      "b_roll_purpose": "transition_filler"
+    }
+  ],
+  "search_terms": [
+    "anxious waking up phone light",
+    "failed deep breathing frustration",
+    "panic attack chest clutching",
+    "racing heart tight chest",
+    "doomscrolling hypervigilance night",
+    "physiological sigh breathing technique",
+    "vagus nerve activation calm",
+    "newsletter signup phone tap"
+  ],
+  "combined_script": "You're not too sensitive — body's stuck fight-or-flight Deep breathing alone won't fix stuck nervous system I thought I was broken — nightly panic attacks Tight chest racing thoughts — sure you're dying Stay stuck, body learns permanent high alert Physiological sigh: two quick nasal inhales, long exhale Offloads CO2, activates vagus nerve, signals safety Try it now. Follow for tools. Link in bio.",
+  "metadata": {
+    "topic": "Nervous System Regulation for Beginners",
+    "platform": "tiktok",
+    "audience": "Young adults with anxiety",
+    "hook": "You're not 'too sensitive' — your body's just stuck in fight-or-flight",
+    "duration_s": 30,
+    "aspect_ratio": "9:16",
+    "director": "CinematicSceneDirector",
+    "director_id": "88ab20adbe4a",
+    "generated_at": "2026-07-06T12:22:39Z"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Product Opportunity",
+  "description": "A fully scored and evidence-backed product opportunity for the Product Factory Decision Engine",
+  "type": "object",
+  "required": ["opportunity_id", "date", "title", "product_type", "category", "evidence", "score", "recommendation"],
+  "properties": {
+    "opportunity_id": {
+      "type": "string",
+      "description": "Unique identifier (OPP-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date identified"
+    },
+    "title": {
+      "type": "string",
+      "description": "Product opportunity title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description of the product"
+    },
+    "product_type": {
+      "type": "string",
+      "enum": ["workbook", "planner", "checklist", "journal", "prompt_pack", "printable", "template", "guide", "course", "bundle", "other"]
+    },
+    "category": {
+      "type": "string",
+      "description": "Product category (e.g., wellness, productivity, design)"
+    },
+    "decision_type": {
+      "type": "string",
+      "enum": ["create", "improve", "bundle", "update"]
+    },
+    "target_price": {
+      "type": "number",
+      "description": "Suggested price in USD"
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["type", "source", "finding"],
+        "properties": {
+          "type": { "type": "string", "enum": ["marketplace", "search_trend", "social_signal", "competitor", "audience_feedback", "internal_data"] },
+          "source": { "type": "string" },
+          "finding": { "type": "string" },
+          "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+          "url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "score": {
+      "type": "object",
+      "required": ["overall", "market_demand", "audience_fit", "feasibility", "revenue_potential", "strategic_alignment"],
+      "properties": {
+        "overall": { "type": "number", "minimum": 0, "maximum": 5 },
+        "market_demand": { "type": "number", "minimum": 0, "maximum": 5 },
+        "audience_fit": { "type": "number", "minimum": 0, "maximum": 5 },
+        "feasibility": { "type": "number", "minimum": 0, "maximum": 5 },
+        "revenue_potential": { "type": "number", "minimum": 0, "maximum": 5 },
+        "strategic_alignment": { "type": "number", "minimum": 0, "maximum": 5 }
+      }
+    },
+    "recommendation": {
+      "type": "string",
+      "enum": ["strong_pursue", "pursue", "further_validation", "wait", "reject"]
+    },
+    "production_estimate": {
+      "type": "object",
+      "properties": {
+        "effort": { "type": "string", "enum": ["low", "medium", "high"] },
+        "estimated_hours": { "type": "number" },
+        "dependencies": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["new", "under_review", "accepted", "rejected", "actioned", "expired"]
+    }
+  }
+}

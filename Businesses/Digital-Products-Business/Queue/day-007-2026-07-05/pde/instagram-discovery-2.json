@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-7",
+  "decision_id": "ddc-007-instagram-f7991727",
+  "platform": "instagram",
+  "topic": "Digital Boundaries",
+  "format": "instagram_carousel",
+  "content_type": "discovery",
+  "cta": "Share this with someone who needs to hear it",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "educational, inspirational",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Introduce people managing anxiety to Digital Boundaries through a fresh, curiosity-driven lens that makes them want to learn more.",
+  "key_points": [
+    "The surprising truth about Digital Boundaries most people don't know",
+    "Why Digital Boundaries matters for anxiety right now",
+    "The core insight that changes how you see Digital Boundaries",
+    "A practical first step for exploring Digital Boundaries",
+    "How Digital Boundaries connects to bigger anxiety relief trends"
+  ],
+  "hook_direction": "curiosity",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image"
+  }
+}

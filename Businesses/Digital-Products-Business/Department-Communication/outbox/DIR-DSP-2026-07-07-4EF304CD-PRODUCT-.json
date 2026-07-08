@@ -1,0 +1,15 @@
+{
+  "directive_id": "DIR-DSP-2026-07-07-4EF304CD-PRODUCT-",
+  "issued_at": "2026-07-07T07:53:59Z",
+  "priority": "high",
+  "action": "Evaluate and validate product opportunity: Daily Calm Routine: The Ultimate Step-by-Step Checklist. Run 13 decision questions, score, and return evaluation.",
+  "recipient_department": "Product-Factory-Decision-Engine",
+  "department_label": "Product Factory Decision Engine",
+  "reasoning": "",
+  "evidence_sources": [],
+  "source_decision_id": "PROD-2026-07-07-812B148E-DESIGN",
+  "dispatch_id": "DSP-2026-07-07-4EF304CD",
+  "due_by": "",
+  "step_index": 0,
+  "outbox_timestamp": "2026-07-07T07:53:59Z"
+}

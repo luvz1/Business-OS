@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Daily Priority Broadcast",
+  "description": "Daily priorities broadcast from the Executive Decision Department to all departments",
+  "type": "object",
+  "required": ["date", "top_priorities", "department_priorities"],
+  "properties": {
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "top_priorities": {
+      "type": "array",
+      "description": "Top 3 company-wide priorities for today",
+      "minItems": 1,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["priority", "department", "action"],
+        "properties": {
+          "priority": { "type": "string" },
+          "department": { "type": "string" },
+          "action": { "type": "string" },
+          "deadline": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "department_priorities": {
+      "type": "object",
+      "description": "Per-department priority actions",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "action": { "type": "string" },
+            "priority": { "type": "string", "enum": ["critical", "high", "medium", "low"] },
+            "reason": { "type": "string" }
+          }
+        }
+      }
+    },
+    "strategic_context": {
+      "type": "string",
+      "description": "Brief context for today's priorities"
+    },
+    "revenue_target": {
+      "type": "number",
+      "description": "Today's revenue target in USD"
+    }
+  }
+}

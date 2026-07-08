@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-07-7C94",
+  "directive_id": "DIR-DSP-2026-07-07-48709541-DESIGN",
+  "dispatch_id": "DSP-2026-07-07-48709541",
+  "department": "Design",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-07-48709541-DESIGN received by Design. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-07-23F6",
+    "directive_id": "DIR-DSP-2026-07-07-48709541-DESIGN",
+    "department": "Design",
+    "status": "acknowledged",
+    "received_at": "2026-07-07T07:45:06Z",
+    "message": "Design has received directive DIR-DSP-2026-07-07-48709541-DESIGN"
+  },
+  "processing_started_at": "2026-07-07T07:45:06Z",
+  "processing_completed_at": "2026-07-07T07:45:06Z",
+  "department_status": {
+    "department": "Design",
+    "status": "operational",
+    "last_activity": "2026-07-07T07:45:06Z"
+  }
+}

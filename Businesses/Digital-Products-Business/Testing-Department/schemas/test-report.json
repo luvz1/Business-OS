@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Test Report",
+  "description": "Results from a pre-publish quality check on any business output",
+  "type": "object",
+  "required": ["test_id", "date", "asset_tested", "asset_type", "overall_result", "checks"],
+  "properties": {
+    "test_id": {
+      "type": "string",
+      "description": "Unique test identifier (TEST-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "asset_tested": {
+      "type": "string",
+      "description": "Name or URL of the asset tested"
+    },
+    "asset_type": {
+      "type": "string",
+      "enum": ["landing_page", "product_page", "social_post", "email", "content", "form", "other"]
+    },
+    "requesting_department": {
+      "type": "string"
+    },
+    "overall_result": {
+      "type": "string",
+      "enum": ["pass", "pass_with_warnings", "fail"]
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["check_name", "category", "result", "critical"],
+        "properties": {
+          "check_name": { "type": "string" },
+          "category": { "type": "string", "enum": ["technical", "functional", "content", "visual", "brand"] },
+          "result": { "type": "string", "enum": ["pass", "fail", "warning", "skipped"] },
+          "critical": { "type": "boolean" },
+          "details": { "type": "string" },
+          "suggested_fix": { "type": "string" }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "total_checks": { "type": "integer" },
+        "passed": { "type": "integer" },
+        "failed": { "type": "integer" },
+        "warnings": { "type": "integer" },
+        "skipped": { "type": "integer" },
+        "critical_failures": { "type": "integer" }
+      }
+    },
+    "approval": {
+      "type": "object",
+      "properties": {
+        "approved_for_publish": { "type": "boolean" },
+        "requires_override": { "type": "boolean" },
+        "override_by": { "type": "string", "description": "Executive Decision if overriding failures" }
+      }
+    }
+  }
+}

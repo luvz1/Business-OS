@@ -1,0 +1,15 @@
+{
+  "directive_id": "DIR-DSP-2026-07-07-4EF304CD-CONTENT-",
+  "issued_at": "2026-07-07T07:53:59Z",
+  "priority": "high",
+  "action": "Create Gumroad description and marketing copy for Daily Calm Routine: The Ultimate Step-by-Step Checklist",
+  "recipient_department": "Content-Factory",
+  "department_label": "Content Factory",
+  "reasoning": "",
+  "evidence_sources": [],
+  "source_decision_id": "PROD-2026-07-07-812B148E-CONTENT",
+  "dispatch_id": "DSP-2026-07-07-4EF304CD",
+  "due_by": "",
+  "step_index": 0,
+  "outbox_timestamp": "2026-07-07T07:53:59Z"
+}

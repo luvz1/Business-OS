@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Experiment Results",
+  "description": "Complete results and analysis from a completed experiment",
+  "type": "object",
+  "required": ["experiment_id", "date_completed", "hypothesis", "results", "statistical_significance", "outcome", "recommendation"],
+  "properties": {
+    "experiment_id": {
+      "type": "string",
+      "description": "References experiment-proposal.json ID"
+    },
+    "date_completed": {
+      "type": "string",
+      "format": "date",
+      "description": "When experiment concluded"
+    },
+    "hypothesis": {
+      "type": "string",
+      "description": "The original hypothesis being tested"
+    },
+    "results": {
+      "type": "object",
+      "properties": {
+        "control_value": { "type": "number" },
+        "variant_value": { "type": "number" },
+        "absolute_difference": { "type": "number" },
+        "relative_change_pct": { "type": "number" },
+        "sample_size_control": { "type": "integer" },
+        "sample_size_variant": { "type": "integer" }
+      }
+    },
+    "statistical_significance": {
+      "type": "object",
+      "properties": {
+        "p_value": { "type": "number" },
+        "confidence_level": { "type": "number" },
+        "is_significant": { "type": "boolean" }
+      }
+    },
+    "outcome": {
+      "type": "string",
+      "enum": ["pass", "fail", "inconclusive"],
+      "description": "Did the experiment meet success criteria?"
+    },
+    "learnings": {
+      "type": "array",
+      "description": "Key takeaways from this experiment",
+      "items": { "type": "string" }
+    },
+    "recommendation": {
+      "type": "string",
+      "enum": ["go", "no_go", "retest_with_changes", "insufficient_data"],
+      "description": "Recommended action based on results"
+    },
+    "next_steps": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

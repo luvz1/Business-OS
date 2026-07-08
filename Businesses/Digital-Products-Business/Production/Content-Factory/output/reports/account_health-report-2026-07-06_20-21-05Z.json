@@ -1,0 +1,6 @@
+{
+  "report_type": "account_health",
+  "timestamp": "2026-07-06T20:21:05Z",
+  "status": "no_data",
+  "message": "No data available for account_health report. Pass data to generate_all() to populate."
+}

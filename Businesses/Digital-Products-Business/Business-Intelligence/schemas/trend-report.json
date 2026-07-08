@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Trend Report",
+  "description": "Weekly trend analysis comparing current period vs prior period",
+  "type": "object",
+  "required": ["report_id", "period_start", "period_end", "sections", "summary"],
+  "properties": {
+    "report_id": {
+      "type": "string",
+      "description": "Unique report identifier (TRND-YYYYMMDD-NNN)"
+    },
+    "period_start": {
+      "type": "string",
+      "format": "date",
+      "description": "Start of the current analysis period"
+    },
+    "period_end": {
+      "type": "string",
+      "format": "date",
+      "description": "End of the current analysis period"
+    },
+    "prior_period_start": {
+      "type": "string",
+      "format": "date",
+      "description": "Start of the comparison period"
+    },
+    "prior_period_end": {
+      "type": "string",
+      "format": "date",
+      "description": "End of the comparison period"
+    },
+    "sections": {
+      "type": "object",
+      "description": "Trend analysis sections",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "current": { "type": ["number", "null"] },
+          "previous": { "type": ["number", "null"] },
+          "change_pct": { "type": ["number", "null"] },
+          "direction": { "type": "string", "enum": ["up", "down", "flat"] },
+          "assessment": { "type": "string", "enum": ["positive", "neutral", "negative", "mixed"] }
+        }
+      }
+    },
+    "key_wins": {
+      "type": "array",
+      "description": "Top 3 positive developments",
+      "maxItems": 3,
+      "items": { "type": "string" }
+    },
+    "key_concerns": {
+      "type": "array",
+      "description": "Top 3 concerns for the period",
+      "maxItems": 3,
+      "items": { "type": "string" }
+    },
+    "summary": {
+      "type": "string",
+      "description": "Executive summary of the trend report"
+    },
+    "recommendations": {
+      "type": "array",
+      "description": "Recommended actions based on trends",
+      "items": { "type": "string" }
+    }
+  }
+}

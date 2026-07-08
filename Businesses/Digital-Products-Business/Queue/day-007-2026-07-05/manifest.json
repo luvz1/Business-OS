@@ -1,0 +1,304 @@
+{
+  "day": 7,
+  "date": "2026-07-05",
+  "topic": "Digital Boundaries",
+  "mode": "evolve",
+  "total_items": 38,
+  "steps_covered": [
+    "Digital Boundaries"
+  ],
+  "category_split": {
+    "education": 13,
+    "discovery": 13,
+    "trust": 7,
+    "product": 5
+  },
+  "pipeline_stats": {
+    "evolve": 38,
+    "legacy": 0,
+    "failed": 0
+  },
+  "platforms": {
+    "bluesky": [
+      {
+        "file": "bluesky/bluesky-education-1.md",
+        "category": "education",
+        "hook": "The truth about Teach People managing anxiety looking for practical, science-backed relief techn tha",
+        "media": "text or image",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "bluesky/bluesky-education-2.md",
+        "category": "education",
+        "hook": "The truth about Teach People managing anxiety looking for practical, science-backed relief techn tha",
+        "media": "text or image",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "bluesky/bluesky-discovery-1.md",
+        "category": "discovery",
+        "hook": "The truth about Introduce People managing anxiety looking for practical, science-backed relief t tha",
+        "media": "text or image",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "bluesky/bluesky-discovery-2.md",
+        "category": "discovery",
+        "hook": "The truth about Introduce People managing anxiety looking for practical, science-backed relief t tha",
+        "media": "text or image",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "bluesky/bluesky-trust-1.md",
+        "category": "trust",
+        "hook": "I learned this about Build People managing anxiety looking for practical, science-backed re the hard",
+        "media": "text or image",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "bluesky/bluesky-product-1.md",
+        "category": "product",
+        "hook": "Stop doing this with Show People managing anxiety looking for practical, science-backed rel if you w",
+        "media": "text or image",
+        "pipeline": "evolve"
+      }
+    ],
+    "instagram": [
+      {
+        "file": "instagram/instagram-education-1.md",
+        "category": "education",
+        "hook": "",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "instagram/instagram-education-2.md",
+        "category": "education",
+        "hook": "",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "instagram/instagram-discovery-1.md",
+        "category": "discovery",
+        "hook": "",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "instagram/instagram-discovery-2.md",
+        "category": "discovery",
+        "hook": "",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "instagram/instagram-trust-1.md",
+        "category": "trust",
+        "hook": "",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "instagram/instagram-product-1.md",
+        "category": "product",
+        "hook": "",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      }
+    ],
+    "medium": [
+      {
+        "file": "medium/medium-education-1.md",
+        "category": "education",
+        "hook": "The Complete Guide to Teach People managing anxiety looking for practical, science-backed relief techn",
+        "media": "text article",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "medium/medium-discovery-1.md",
+        "category": "discovery",
+        "hook": "The Truth About Introduce People managing anxiety looking for practical, science-backed relief t: What Nobody Tells You",
+        "media": "text article",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "medium/medium-trust-1.md",
+        "category": "trust",
+        "hook": "Why Build People managing anxiety looking for practical, science-backed relief techn Matters More Than Ever",
+        "media": "text article",
+        "pipeline": "evolve"
+      }
+    ],
+    "pinterest": [
+      {
+        "file": "pinterest/pinterest-education-1.md",
+        "category": "education",
+        "hook": "The truth about Teach People managing anxiety looking for practical, science-backed relief techniques a specific, actionable Digital Boundaries sk tha",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "pinterest/pinterest-education-2.md",
+        "category": "education",
+        "hook": "The truth about Teach People managing anxiety looking for practical, science-backed relief techniques a specific, actionable Digital Boundaries sk tha",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "pinterest/pinterest-discovery-1.md",
+        "category": "discovery",
+        "hook": "The truth about Introduce People managing anxiety looking for practical, science-backed relief techniques to Digital Boundaries through a fresh, c tha",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "pinterest/pinterest-discovery-2.md",
+        "category": "discovery",
+        "hook": "The truth about Introduce People managing anxiety looking for practical, science-backed relief techniques to Digital Boundaries through a fresh, c tha",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "pinterest/pinterest-trust-1.md",
+        "category": "trust",
+        "hook": "I learned this about Build People managing anxiety looking for practical, science-backed relief techniques's confidence in Digital Boundaries the hard",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "pinterest/pinterest-product-1.md",
+        "category": "product",
+        "hook": "Stop doing this with Show People managing anxiety looking for practical, science-backed relief techniques how Digital Boundaries solves their if you w",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      }
+    ],
+    "quora": [
+      {
+        "file": "quora/quora-education-1.md",
+        "category": "education",
+        "hook": "The Complete Guide to Teach People managing anxiety looking for practical, science-backed relief techn",
+        "media": "text answer",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "quora/quora-education-2.md",
+        "category": "education",
+        "hook": "The Complete Guide to Teach People managing anxiety looking for practical, science-backed relief techn",
+        "media": "text answer",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "quora/quora-discovery-1.md",
+        "category": "discovery",
+        "hook": "The Truth About Introduce People managing anxiety looking for practical, science-backed relief t: What Nobody Tells You",
+        "media": "text answer",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "quora/quora-discovery-2.md",
+        "category": "discovery",
+        "hook": "The Truth About Introduce People managing anxiety looking for practical, science-backed relief t: What Nobody Tells You",
+        "media": "text answer",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "quora/quora-trust-1.md",
+        "category": "trust",
+        "hook": "Why Build People managing anxiety looking for practical, science-backed relief techn Matters More Than Ever",
+        "media": "text answer",
+        "pipeline": "evolve"
+      }
+    ],
+    "reddit": [
+      {
+        "file": "reddit/reddit-education-1.md",
+        "category": "education",
+        "hook": "The truth about Teach People managing anxiety looking for practical, science-backed relief techniques a specific, actionable Digital Boundaries skill or framework they can apply immediately. Lever tha",
+        "media": "text post",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "reddit/reddit-education-2.md",
+        "category": "education",
+        "hook": "The truth about Teach People managing anxiety looking for practical, science-backed relief techniques a specific, actionable Digital Boundaries skill or framework they can apply immediately. Lever tha",
+        "media": "text post",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "reddit/reddit-discovery-1.md",
+        "category": "discovery",
+        "hook": "The truth about Introduce People managing anxiety looking for practical, science-backed relief techniques to Digital Boundaries through a fresh, curiosity-driven lens that makes them want to learn tha",
+        "media": "text post",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "reddit/reddit-discovery-2.md",
+        "category": "discovery",
+        "hook": "The truth about Introduce People managing anxiety looking for practical, science-backed relief techniques to Digital Boundaries through a fresh, curiosity-driven lens that makes them want to learn tha",
+        "media": "text post",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "reddit/reddit-trust-1.md",
+        "category": "trust",
+        "hook": "I learned this about Build People managing anxiety looking for practical, science-backed relief techniques's confidence in Digital Boundaries through transparent, relatable storytelling that  the hard",
+        "media": "text post",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "reddit/reddit-product-1.md",
+        "category": "product",
+        "hook": "Stop doing this with Show People managing anxiety looking for practical, science-backed relief techniques how Digital Boundaries solves their specific pain point with clear, benefit-focused m if you w",
+        "media": "text post",
+        "pipeline": "evolve"
+      }
+    ],
+    "tiktok": [
+      {
+        "file": "tiktok/tiktok-education-1.md",
+        "category": "education",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "tiktok/tiktok-education-2.md",
+        "category": "education",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "tiktok/tiktok-discovery-1.md",
+        "category": "discovery",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "tiktok/tiktok-discovery-2.md",
+        "category": "discovery",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "tiktok/tiktok-trust-1.md",
+        "category": "trust",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "tiktok/tiktok-product-1.md",
+        "category": "product",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      }
+    ]
+  },
+  "generated_at": "2026-07-05T07:00:16Z"
+}

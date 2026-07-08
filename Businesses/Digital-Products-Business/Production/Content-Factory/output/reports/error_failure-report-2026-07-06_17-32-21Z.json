@@ -1,0 +1,13 @@
+{
+  "report_type": "error_failure",
+  "timestamp": "2026-07-06T17:32:21Z",
+  "summary": {
+    "total_errors": 0,
+    "error_types": {},
+    "error_sources": {},
+    "n_retries": 0,
+    "avg_retries_per_error": 0
+  },
+  "errors": [],
+  "critical_errors": []
+}

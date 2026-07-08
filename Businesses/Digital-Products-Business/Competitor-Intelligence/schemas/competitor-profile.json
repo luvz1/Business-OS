@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Competitor Profile",
+  "description": "Comprehensive profile of a competitor in the digital products space",
+  "type": "object",
+  "required": ["competitor_id", "name", "niche", "store_url", "products", "estimated_position", "threat_level"],
+  "properties": {
+    "competitor_id": {
+      "type": "string",
+      "description": "Unique identifier (COMP-YYYYMMDD-NNN)"
+    },
+    "name": {
+      "type": "string",
+      "description": "Competitor brand/store name"
+    },
+    "store_urls": {
+      "type": "object",
+      "properties": {
+        "gumroad": { "type": "string", "format": "uri" },
+        "etsy": { "type": "string", "format": "uri" },
+        "website": { "type": "string", "format": "uri" }
+      }
+    },
+    "niche": {
+      "type": "array",
+      "description": "Market niches they operate in",
+      "items": { "type": "string" }
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "type": { "type": "string" },
+          "price": { "type": "number" },
+          "estimated_sales": { "type": ["number", "null"] },
+          "launch_date": { "type": ["string", "null"], "format": "date" }
+        }
+      }
+    },
+    "social_presence": {
+      "type": "object",
+      "properties": {
+        "platforms": { "type": "array", "items": { "type": "string" } },
+        "estimated_followers": { "type": "object", "additionalProperties": { "type": "number" } },
+        "posting_frequency": { "type": "string" }
+      }
+    },
+    "estimated_position": {
+      "type": "string",
+      "description": "Market position estimate",
+      "enum": ["market_leader", "strong", "growing", "niche", "new_entrant"]
+    },
+    "threat_level": {
+      "type": "string",
+      "enum": ["high", "medium", "low", "not_applicable"]
+    },
+    "strengths": { "type": "array", "items": { "type": "string" } },
+    "weaknesses": { "type": "array", "items": { "type": "string" } },
+    "differentiators": { "type": "array", "items": { "type": "string" } },
+    "notes": { "type": "string" },
+    "last_updated": { "type": "string", "format": "date" }
+  }
+}

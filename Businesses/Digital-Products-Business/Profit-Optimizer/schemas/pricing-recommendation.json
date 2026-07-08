@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pricing Recommendation",
+  "description": "Formal pricing recommendation for a product or bundle, with analysis and projected impact",
+  "type": "object",
+  "required": ["product_or_bundle", "current_price", "recommended_price", "rationale", "projected_impact", "confidence", "alternative_options"],
+  "properties": {
+    "product_or_bundle": {
+      "type": "string",
+      "description": "Name of the product or bundle being priced"
+    },
+    "recommendation_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "recommendation_type": {
+      "type": "string",
+      "enum": ["price_increase", "price_decrease", "bundle_price", "new_product_price", "tier_introduction", "promotional_price", "no_change"]
+    },
+    "current_price": {
+      "type": "number",
+      "description": "Current price (or N/A for new products)"
+    },
+    "recommended_price": {
+      "type": "number"
+    },
+    "rationale": {
+      "type": "string",
+      "description": "Why this price point is recommended"
+    },
+    "supporting_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": { "type": "string", "enum": ["competitor_pricing", "historical_conversion", "market_research", "elasticity_estimate", "expert_judgment", "experiment_result"] },
+          "description": { "type": "string" },
+          "source": { "type": "string" },
+          "confidence": { "type": "string", "enum": ["high", "medium", "low"] }
+        }
+      }
+    },
+    "projected_impact": {
+      "type": "object",
+      "required": ["scenarios"],
+      "properties": {
+        "scenarios": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": { "type": "string", "enum": ["conservative", "moderate", "aggressive"] },
+              "estimated_volume_change_pct": { "type": "number" },
+              "estimated_revenue_change_pct": { "type": "number" },
+              "estimated_margin_change_pct": { "type": "number" },
+              "projected_monthly_revenue": { "type": "number" },
+              "projected_monthly_net": { "type": "number" },
+              "probability": { "type": "number", "description": "0.0 to 1.0" }
+            }
+          }
+        },
+        "break_even_volume": { "type": "integer", "description": "Units needed at new price to match current revenue" },
+        "risk_assessment": { "type": "string", "enum": ["low", "medium", "high"] }
+      }
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "low"],
+      "description": "Overall confidence in this recommendation"
+    },
+    "alternative_options": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "price": { "type": "number" },
+          "rationale": { "type": "string" },
+          "tradeoff": { "type": "string" }
+        }
+      }
+    },
+    "test_recommendation": {
+      "type": "object",
+      "properties": {
+        "recommend_test": { "type": "boolean" },
+        "test_type": { "type": "string", "enum": ["a_b_price_test", "pre_post", "sequential"] },
+        "test_duration_days": { "type": "integer" },
+        "minimum_sample": { "type": "integer" }
+      }
+    },
+    "execution_notes": {
+      "type": "string",
+      "description": "Implementation considerations and timing"
+    }
+  }
+}

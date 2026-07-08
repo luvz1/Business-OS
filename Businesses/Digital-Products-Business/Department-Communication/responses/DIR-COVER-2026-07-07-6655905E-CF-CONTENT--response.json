@@ -1,0 +1,33 @@
+{
+  "response_id": "RSP-2026-07-07-3948",
+  "directive_id": "DIR-COVER-2026-07-07-6655905E-CF-CONTENT-",
+  "dispatch_id": "DSN-D5D69C8F",
+  "department": "Content-Factory",
+  "status": "completed",
+  "output": {
+    "output_file": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\product-content\\the-cbt-anxiety-relief-workbook-cover-86ff8c791daa.json",
+    "platforms_covered": [
+      "tiktok",
+      "instagram",
+      "pinterest"
+    ],
+    "has_graphics_brief": true
+  },
+  "message": "Content-Factory processed cover directive DIR-COVER-2026-07-07-6655905E-CF-CONTENT- for The CBT Anxiety Relief Workbook. Marketing content generated for 3 platforms, graphics brief created.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-07-685C",
+    "directive_id": "DIR-COVER-2026-07-07-6655905E-CF-CONTENT-",
+    "department": "Content-Factory",
+    "status": "acknowledged",
+    "received_at": "2026-07-07T11:50:49Z",
+    "message": "Content-Factory has received directive DIR-COVER-2026-07-07-6655905E-CF-CONTENT-"
+  },
+  "processing_started_at": "2026-07-07T11:50:49Z",
+  "processing_completed_at": "2026-07-07T11:52:48Z",
+  "department_status": {
+    "department": "Content-Factory",
+    "status": "operational",
+    "last_activity": "2026-07-07T11:52:48Z"
+  }
+}

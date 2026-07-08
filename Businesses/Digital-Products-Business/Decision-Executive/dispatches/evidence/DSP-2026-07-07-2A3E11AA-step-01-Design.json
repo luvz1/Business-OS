@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Design",
+    "step_index": 1,
+    "status": "dispatched",
+    "timestamp": "2026-07-07T08:12:06Z",
+    "directive_id": "DIR-DSP-2026-07-07-2A3E11AA-DESIGN",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Design\\DIR-DSP-2026-07-07-2A3E11AA-DESIGN.json"
+  },
+  "directive": {
+    "department": "Design",
+    "directive_id": "DIR-DSP-2026-07-07-2A3E11AA-DESIGN",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Design\\DIR-DSP-2026-07-07-2A3E11AA-DESIGN.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-07-2A3E11AA-DESIGN.json",
+    "dispatched_at": "2026-07-07T08:12:06Z"
+  }
+}

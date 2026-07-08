@@ -1,0 +1,55 @@
+{
+  "dispatch_id": "DSP-2026-07-07-4EF304CD",
+  "status": "completed",
+  "decision_type": "publishing_priority",
+  "decision": "Create Gumroad listing for Daily Calm Routine: The Ultimate Step-by-Step Checklist ($7.00)",
+  "decision_id": "PROD-2026-07-07-812B148E-PUBLISH",
+  "source": "DispatchEngine",
+  "chain": [
+    "Publishing",
+    "Analytics"
+  ],
+  "chain_length": 2,
+  "failed_at": null,
+  "directives": [
+    {
+      "department": "Publishing",
+      "directive_id": "DIR-DSP-2026-07-07-4EF304CD-PUBLISHI",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Publishing\\DIR-DSP-2026-07-07-4EF304CD-PUBLISHI.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-07-4EF304CD-PUBLISHI.json",
+      "dispatched_at": "2026-07-07T07:53:59Z"
+    },
+    {
+      "department": "Analytics",
+      "directive_id": "DIR-DSP-2026-07-07-4EF304CD-ANALYTIC",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Analytics\\DIR-DSP-2026-07-07-4EF304CD-ANALYTIC.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-07-4EF304CD-ANALYTIC.json",
+      "dispatched_at": "2026-07-07T07:53:59Z"
+    }
+  ],
+  "evidence": [
+    {
+      "step": "Publishing",
+      "step_index": 0,
+      "status": "dispatched",
+      "timestamp": "2026-07-07T07:53:59Z",
+      "directive_id": "DIR-DSP-2026-07-07-4EF304CD-PUBLISHI",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Publishing\\DIR-DSP-2026-07-07-4EF304CD-PUBLISHI.json"
+    },
+    {
+      "step": "Analytics",
+      "step_index": 1,
+      "status": "dispatched",
+      "timestamp": "2026-07-07T07:53:59Z",
+      "directive_id": "DIR-DSP-2026-07-07-4EF304CD-ANALYTIC",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Analytics\\DIR-DSP-2026-07-07-4EF304CD-ANALYTIC.json"
+    }
+  ],
+  "n_evidence": 2,
+  "started_at": "2026-07-07T07:53:59Z",
+  "completed_at": "2026-07-07T07:53:59Z",
+  "dry_run": false,
+  "engine_id": "4ef304cd8a8e"
+}

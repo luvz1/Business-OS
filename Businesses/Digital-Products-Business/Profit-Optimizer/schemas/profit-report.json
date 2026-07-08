@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Profit Optimization Report",
+  "description": "Weekly profit analysis with margin breakdown, pricing intelligence, and optimization opportunities",
+  "type": "object",
+  "required": ["report_date", "period", "product_margins", "opportunities"],
+  "properties": {
+    "report_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the report is generated"
+    },
+    "period": {
+      "type": "object",
+      "required": ["start", "end"],
+      "properties": {
+        "start": { "type": "string", "format": "date" },
+        "end": { "type": "string", "format": "date" }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "total_revenue": { "type": "number" },
+        "total_fees": { "type": "number" },
+        "total_net_revenue": { "type": "number" },
+        "overall_margin_pct": { "type": "number" },
+        "period_over_period_change_pct": { "type": "number" }
+      }
+    },
+    "product_margins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["product_name", "revenue", "fees", "net_revenue", "margin_pct"],
+        "properties": {
+          "product_name": { "type": "string" },
+          "units_sold": { "type": "integer" },
+          "revenue": { "type": "number" },
+          "fees": { "type": "number", "description": "Platform + transaction fees" },
+          "production_cost": { "type": "number" },
+          "net_revenue": { "type": "number" },
+          "margin_pct": { "type": "number" },
+          "margin_change_pct": { "type": "number", "description": "Change from previous period" }
+        }
+      }
+    },
+    "opportunities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "description", "estimated_impact", "confidence", "effort"],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["price_increase", "price_decrease", "bundle", "promotion", "cost_reduction", "tiered_pricing", "cross_sell", "upsell", "other"]
+          },
+          "description": { "type": "string" },
+          "affected_products": { "type": "array", "items": { "type": "string" } },
+          "estimated_revenue_impact": { "type": "number" },
+          "estimated_margin_impact": { "type": "number" },
+          "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+          "effort": { "type": "string", "enum": ["low", "medium", "high"] },
+          "priority_score": { "type": "number", "description": "impact × confidence / effort" },
+          "recommended_action": { "type": "string" }
+        }
+      }
+    },
+    "pricing_intelligence": {
+      "type": "object",
+      "properties": {
+        "competitive_price_changes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "competitor": { "type": "string" },
+              "product": { "type": "string" },
+              "old_price": { "type": "number" },
+              "new_price": { "type": "number" },
+              "change_date": { "type": "string", "format": "date" }
+            }
+          }
+        },
+        "market_price_range": {
+          "type": "object",
+          "properties": {
+            "min": { "type": "number" },
+            "max": { "type": "number" },
+            "median": { "type": "number" }
+          }
+        }
+      }
+    },
+    "promotion_analysis": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "promotion_name": { "type": "string" },
+          "discount_pct": { "type": "number" },
+          "incremental_revenue": { "type": "number" },
+          "margin_lost": { "type": "number" },
+          "net_profit_impact": { "type": "number" },
+          "roi": { "type": "number" }
+        }
+      }
+    },
+    "key_metrics": {
+      "type": "object",
+      "properties": {
+        "avg_order_value": { "type": "number" },
+        "revenue_per_visitor": { "type": "number" },
+        "customer_acquisition_cost": { "type": "number" },
+        "ltv_to_cac_ratio": { "type": "number" }
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-4",
+  "decision_id": "ddc-004-reddit-3073c6f6",
+  "platform": "reddit",
+  "topic": "Cognitive Restructuring",
+  "format": "reddit_post",
+  "content_type": "product",
+  "cta": "Get The Calm Mind Blueprint \u2014 329 pages, 4.8/5 \u2605, 10K+ downloads \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=reddit&utm_medium=social&utm_campaign=day-4&utm_content=product-1",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "persuasive, benefit-focused",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Show people managing anxiety how Cognitive Restructuring \u2014 and The Calm Mind Blueprint \u2014 solves their specific pain point with clear, benefit-focused messaging.",
+  "key_points": [
+    "How Cognitive Restructuring addresses the root of your anxiety",
+    "The Calm Mind Blueprint's approach to Cognitive Restructuring",
+    "What makes Cognitive Restructuring different from other techniques",
+    "Results that show Cognitive Restructuring really works",
+    "Your next step: master Cognitive Restructuring with a complete system"
+  ],
+  "hook_direction": "problem",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 40000,
+    "media_type": "text"
+  }
+}

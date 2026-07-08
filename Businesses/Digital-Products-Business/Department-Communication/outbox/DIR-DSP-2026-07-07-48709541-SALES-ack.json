@@ -1,0 +1,8 @@
+{
+  "acknowledgment_id": "ACK-2026-07-07-76C1",
+  "directive_id": "DIR-DSP-2026-07-07-48709541-SALES",
+  "department": "Sales",
+  "status": "acknowledged",
+  "received_at": "2026-07-07T07:45:54Z",
+  "message": "Sales has received directive DIR-DSP-2026-07-07-48709541-SALES"
+}

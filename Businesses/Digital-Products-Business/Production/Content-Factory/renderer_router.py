@@ -1,16 +1,23 @@
-"""Multi-Renderer Router — Decision Matrix.
+"""Renderer Router V1 — DEPRECATED (Phase 1.8).
 
-Routes content to the optimal renderer based on content type,
-visual requirements, and platform constraints.
+Phase 1.8 UPDATE:
+  - ViMax is NO LONGER a renderer. It is the Creative Director.
+  - All ViMax routes now redirect to MagicHour (PRIMARY renderer).
+  - ViMax removed from CONTENT_TYPE_ROUTES and RENDERER_CAPABILITIES.
+  - Use RendererRouterV2 (Production/Renderer-Router/router_v2.py) instead.
 
-Decision Matrix:
-  Talking Head / Avatar        → Kie.ai
-  Cinematic AI Scene           → ViMax
-  B-roll Educational           → MoneyPrinter Turbo
-  Animation / Screen Recording → MoneyPrinter Turbo
-  Realistic Video Reel         → ViMax (fallback: Kie.ai)
-  Product Demo                 → Kie.ai (fallback: MoneyPrinter Turbo)
-  Future: Veo, Kling, Runway   → Route stub with readiness flag
+This V1 router is kept for backward compatibility only.
+All new routing should use RendererRouterV2.
+
+Phase 1.8 Decision Matrix:
+  Talking Head / Avatar        -> MagicHour (Primary)
+  Cinematic Scene              -> MagicHour (Primary)
+  B-roll Educational           -> MoneyPrinter Turbo (Secondary)
+  Animation / Screen Recording -> MoneyPrinter Turbo (Secondary)
+  Realistic Video Reel         -> MagicHour (Primary, fallback: KiE.ai)
+  Product Demo                 -> MagicHour (Primary, fallback: MPT)
+  Testimonial                  -> Kie.ai (Fallback Only)
+  Future: Veo, Kling, Runway   -> Route stub with readiness flag
 """
 
 import json
@@ -32,21 +39,21 @@ CONTENT_TYPE_ROUTES = {
         "required_fields": ["character_description", "dialogue"],
     },
     "cinematic_scene": {
-        "primary": "vimax",
+        "primary": "magichour",
         "fallback": "money_printer_turbo",
-        "reason": "ViMax produces cinematic multi-shot videos with camera direction, character portraits, and consistent frames.",
+        "reason": "Phase 1.8: MagicHour is PRIMARY renderer for cinematic scenes. ViMax (Creative Director) produces scene plans only.",
         "required_fields": ["script", "visual_style", "shot_descriptions"],
     },
     "b_roll_educational": {
         "primary": "money_printer_turbo",
-        "fallback": "vimax",
+        "fallback": "magichour",
         "reason": "MoneyPrinter Turbo excels at B-roll educational content with stock footage, voiceover, and subtitles.",
         "required_fields": ["narration", "b_roll_terms"],
     },
     "animation": {
         "primary": "money_printer_turbo",
-        "fallback": "vimax",
-        "reason": "MPT supports text-overlay and image animation. ViMax can generate animated-style scenes.",
+        "fallback": "magichour",
+        "reason": "MPT supports text-overlay and image animation. MagicHour as fallback.",
         "required_fields": ["narration", "visual_style"],
     },
     "product_demo": {
@@ -56,9 +63,9 @@ CONTENT_TYPE_ROUTES = {
         "required_fields": ["product_features", "demo_script"],
     },
     "realistic_video": {
-        "primary": "vimax",
+        "primary": "magichour",
         "fallback": "kie_ai",
-        "reason": "ViMax generates realistic multi-shot video with consistent characters and environments.",
+        "reason": "Phase 1.8: MagicHour is PRIMARY for realistic video. ViMax (Creative Director) provides scene plans. KiE.ai as fallback.",
         "required_fields": ["script", "scene_descriptions"],
     },
     "testimonial": {
@@ -78,13 +85,15 @@ RENDERER_CAPABILITIES = {
         "requires_internet": True,
         "api_key_env": "KIE_API_KEY",
     },
-    "vimax": {
-        "strengths": ["cinematic", "multi_shot", "character_consistent", "storyboard", "frame_gen"],
-        "cost_per_video": 0.50,
-        "max_duration_s": 120,
-        "supported_platforms": ["tiktok", "youtube_short", "instagram_reel", "youtube", "pinterest"],
-        "requires_internet": True,
-        "api_key_env": "OPENROUTER_API_KEY",
+    "vimax_creative_director": {
+        "strengths": ["scene_planning", "cinematic_direction", "renderer_prompt_generation", "character_continuity"],
+        "cost_per_video": 0.0,
+        "max_duration_s": 0,
+        "supported_platforms": [],
+        "requires_internet": False,
+        "api_key_env": "",
+        "note": "ViMax is now the Creative Director (Phase 1.8). Does NOT render video. Use ViMaxCreativeDirector for scene planning only.",
+        "renderer": False,
     },
     "money_printer_turbo": {
         "strengths": ["b_roll", "stock_footage", "educational", "subtitles", "text_overlay"],
@@ -198,11 +207,13 @@ PLATFORM: {platform}
 CONTENT TYPE HINT: {content_type or 'auto-detect'}
 HOOK: {hook or 'N/A'}
 
+Phase 1.8: ViMax is now the Creative Director — it does NOT render video.
+
 Available renderers and their strengths:
 
-1. kie_ai — Talking head, avatar, lip-sync, character animation. Best for: testimonials, direct-to-camera, product demos with avatar.
-2. vimax — Cinematic multi-shot, character-consistent, storyboard-driven. Best for: narrative scenes, realistic video reels, emotional arcs.
-3. money_printer_turbo — B-roll educational, stock footage, subtitles, animation. Best for: educational content, tutorials, text-overlay, screen recordings.
+1. magichour — Text-to-video, image-to-video, talking head, cinematic scenes. PRIMARY renderer for all content.
+2. money_printer_turbo — B-roll educational, stock footage, subtitles, animation, motion graphics. SECONDARY renderer.
+3. kie_ai — Talking head, avatar, lip-sync, character animation. FALLBACK ONLY (never primary).
 
 FUTURE (not ready):
 4. veo — Google DeepMind video, high quality realistic
@@ -212,7 +223,7 @@ FUTURE (not ready):
 
 Output JSON:
 {{
-  "selected_renderer": "kie_ai | vimax | money_printer_turbo",
+  "selected_renderer": "magichour | money_printer_turbo | kie_ai",
   "reason": "One-sentence explanation of why this renderer was selected.",
   "fallback_renderer": "The next-best renderer if primary fails.",
   "detected_content_type": "talking_head | cinematic_scene | b_roll_educational | animation | product_demo | realistic_video",

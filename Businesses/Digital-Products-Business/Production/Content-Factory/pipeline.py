@@ -1,18 +1,29 @@
-"""Production Integration Pipeline — 12-Step Revenue-First Flow.
+"""Production Integration Pipeline — Phase 1.6 (15-Step Revenue-First Flow).
 
-End-to-end autonomous pipeline following the spec:
+End-to-end autonomous pipeline following the Phase 1.6 spec:
   1. Research
   2. Content Strategy / Market Validation
   3. Hook Director
   4. Viral Script Writer
   5. Offer Injection
-  6. Scene Director
-  7. Renderer Router (MPT / MagicHour / ViMax / KiE)
-  8. Quality Gate
-  9. Platform Optimizer
- 10. Publishing Bridge (WoopSocial)
- 11. Analytics Consumer
- 12. Cleanup
+  6. Scene Director / Creative Director (ViMax → scene plans)
+  7. Renderer Router V2 (MagicHour PRIMARY / MPT SECONDARY / KiE FALLBACK)
+  8. Video Merge Agent (crossfade segment assembly)
+  9. Upscaler Agent (Lanczos, 480p→720p)
+ 10. Quality Gate
+ 11. Platform Optimizer
+ 12. Publishing Bridge (WoopSocial)
+ 13. Analytics Consumer
+ 14. Production Reporting
+ 15. Cleanup
+
+Phase 1.6 changes:
+  - ViMax is NOT a renderer — now the Creative Director (scene plan generation)
+  - MagicHour is PRIMARY renderer (text-to-video, talking head, cinematic)
+  - MoneyPrinter Turbo is SECONDARY (stock footage, motion graphics)
+  - KiE.ai is FALLBACK ONLY (never primary)
+  - Router V2 never routes to ViMax
+  - New: Video Merge Agent, Upscaler Agent, Production Reporter
 
 Usage:
     from pipeline import ContentPipeline
@@ -38,12 +49,41 @@ from config import (
     WOOP_PROJECT_ID, WOOP_ACCOUNTS, MAGICHOUR_KEYS_FILE,
     PERFORMANCE_CSV, LIVE_METRICS_JSON, WOOP_PLATFORMS,
 )
-from scene_director import CinematicSceneDirector as SceneDirector
+from creative_director import ViMaxCreativeDirector as SceneDirector
 from viral_script_writer import ViralScriptWriter
 from offer_injection import OfferInjector
 from quality_gate import QualityGate
 from cleanup_agent import CleanupAgent
-from renderer_router import RendererRouter
+# Phase 1.6: Import V2 components with V1 backward compat
+from renderer_router import RendererRouter as RendererRouterV1
+
+# Phase 1.6: New renderer router
+import sys as _sys
+_router_path = str(Path(__file__).resolve().parent.parent / "Renderer-Router")
+if _router_path not in _sys.path:
+    _sys.path.insert(0, _router_path)
+from router_v2 import RendererRouterV2
+
+# Phase 1.6: New production components
+_creative_path = str(Path(__file__).resolve().parent.parent / "Creative-Director")
+if _creative_path not in _sys.path:
+    _sys.path.insert(0, _creative_path)
+
+_merge_path = str(Path(__file__).resolve().parent.parent / "Video-Merge-Agent")
+if _merge_path not in _sys.path:
+    _sys.path.insert(0, _merge_path)
+
+_upscale_path = str(Path(__file__).resolve().parent.parent / "Upscaler-Agent")
+if _upscale_path not in _sys.path:
+    _sys.path.insert(0, _upscale_path)
+
+_report_path = str(Path(__file__).resolve().parent.parent / "Production-Reporting")
+if _report_path not in _sys.path:
+    _sys.path.insert(0, _report_path)
+
+# Structured logging
+from log import get_logger
+logger = get_logger("pipeline")
 
 # ── Lazy Imports for optional/new modules ─────────────────────────────────────
 _HookDirectorModule = None
@@ -73,7 +113,7 @@ class ContentPipeline:
         self.script_writer = ViralScriptWriter()
         self.offer_injector = OfferInjector()
         self.quality_gate = QualityGate()
-        self.renderer_router = RendererRouter()
+        self.renderer_router = RendererRouterV2()
         self.cleanup_agent = CleanupAgent(dry_run=dry_run_cleanup)
 
         # Platform optimizer — imported lazily to avoid circular issues
@@ -95,7 +135,7 @@ class ContentPipeline:
             mpt_script_override: str = "",
             publish: bool = False,
             schedule: Optional[str] = None) -> dict:
-        """Run the full 12-step pipeline for one topic + platform.
+        """Run the full 15-step Phase 1.6 pipeline for one topic + platform.
 
         Args:
             topic: Content topic.
@@ -115,7 +155,7 @@ class ContentPipeline:
         run_id = short_id()
         start_time = now_iso()
         print(f"\n{'='*60}")
-        print(f"CONTENT FACTORY PIPELINE 2.0 — RUN {run_id}")
+        print(f"CONTENT FACTORY PIPELINE 2.0 — Phase 1.6 — RUN {run_id}")
         print(f"{'='*60}")
         print(f"Topic:     {topic}")
         print(f"Platform:  {platform}")
@@ -124,19 +164,32 @@ class ContentPipeline:
         print(f"Generate:  {'Full video' if generate_video else 'Script only'}")
         print(f"Publish:   {'Yes' if publish else 'No'}")
         print(f"{'='*60}\n")
+        logger.info("Pipeline run started", extra={
+            "run_id": run_id, "topic": topic, "platform": platform,
+            "audience": audience, "duration_s": duration_s,
+            "generate_video": generate_video, "publish": publish,
+        })
 
         # ── Step 1: Research ─────────────────────────────────────────────
-        print("\n[STEP 1/12] Research — enriching topic context...")
+        print("\n[STEP 1/15] Research — enriching topic context...")
         research = self._research(topic, platform, audience)
-        print(f"  Research: {len(research.get('insights', []))} insights")
+        n_insights = len(research.get("insights", []))
+        print(f"  Research: {n_insights} insights")
+        logger.info("Step 1/15 Research complete", extra={
+            "run_id": run_id, "step": 1, "n_insights": n_insights,
+        })
 
         # ── Step 2: Content Strategy / Market Validation ─────────────────
-        print("\n[STEP 2/12] Content Strategy — defining angle & validating...")
+        print("\n[STEP 2/15] Content Strategy — defining angle & validating...")
         strategy = self._strategy(topic, platform, audience, content_type, research)
-        print(f"  Core angle: {safe(strategy.get('core_angle', 'N/A')[:80])}")
+        core_angle = strategy.get("core_angle", "N/A")
+        print(f"  Core angle: {safe(core_angle[:80])}")
+        logger.info("Step 2/15 Strategy complete", extra={
+            "run_id": run_id, "step": 2, "core_angle": core_angle[:120],
+        })
 
         # ── Step 3: Hook Director ────────────────────────────────────────
-        print("\n[STEP 3/12] Hook Director — generating scroll-stopping hooks...")
+        print("\n[STEP 3/15] Hook Director — generating scroll-stopping hooks...")
         if not hook:
             hook_result = self._generate_hook(topic, platform, audience, strategy, content_type)
             hook = hook_result.get("hook", "")
@@ -144,25 +197,35 @@ class ContentPipeline:
         else:
             hook_type = "user_provided"
         print(f"  Hook ({hook_type}): {safe(hook[:80])}")
+        logger.info("Step 3/15 Hook complete", extra={
+            "run_id": run_id, "step": 3, "hook_type": hook_type,
+            "hook_preview": hook[:100],
+        })
 
         # ── Step 4: Viral Script Writer ──────────────────────────────────
-        print("\n[STEP 4/12] Viral Script Writer — building high-retention script...")
+        print("\n[STEP 4/15] Viral Script Writer — building high-retention script...")
         script = self.script_writer.write(
             topic=topic, platform=platform, audience=audience,
             hook=hook, duration_s=duration_s
         )
         script_path = self.script_writer.write_script(script)
         print(f"  Script: {script_path}")
+        logger.info("Step 4/15 Script written", extra={
+            "run_id": run_id, "step": 4, "script_path": str(script_path),
+        })
 
         # ── Step 5: Offer Injection ──────────────────────────────────────
-        print("\n[STEP 5/12] Offer Injection — injecting platform-appropriate CTA...")
+        print("\n[STEP 5/15] Offer Injection — injecting platform-appropriate CTA...")
         script = self.offer_injector.inject(script, platform, content_type, audience)
         cta = script.get("injected_cta", script.get("cta", ""))
         offer_info = script.get("offer", {})
         print(f"  CTA: {safe(cta[:80])}")
+        logger.info("Step 5/15 Offer injection complete", extra={
+            "run_id": run_id, "step": 5, "cta": cta[:120],
+        })
 
-        # ── Step 6: Scene Director ───────────────────────────────────────
-        print("\n[STEP 6/12] Scene Director — creating scene-by-scene video plan...")
+        # ── Step 6: ViMax Creative Director ──────────────────────────────
+        print("\n[STEP 6/15] ViMax Creative Director — creating scene-by-scene production brief...")
         scene_plan = self.scene_director.plan(
             topic=topic, platform=platform, audience=audience,
             hook=hook, script_body=script.get("full_script", ""),
@@ -176,11 +239,23 @@ class ContentPipeline:
             print(f"    [{s.get('timestamp','0:00')}] {safe(s.get('emotion',''))}: "
                   f"{safe(s.get('narration','')[:60])}...")
 
+        # Generate renderer prompts from the scene plan
+        renderer_prompts = self.scene_director.generate_all_renderer_prompts(scene_plan)
+        for r_name, r_data in renderer_prompts.items():
+            n_prompts = len(r_data.get("prompts", r_data.get("scene_terms", [])))
+            print(f"  Renderer prompts [{r_name}]: {n_prompts} prompts ready")
+        scene_plan["renderer_prompts"] = renderer_prompts
+
+        logger.info("Step 6/15 ViMax Creative Director complete", extra={
+            "run_id": run_id, "step": 6, "n_scenes": n_scenes,
+            "plan_path": str(plan_path), "renderers": list(renderer_prompts.keys()),
+        })
+
         # ── Step 7: Renderer Router — Intelligent Renderer Selection ────
         video_paths = []
         rendering_result = {}
         if generate_video:
-            print("\n[STEP 7/12] Renderer Router — dispatching to optimal renderer...")
+            print("\n[STEP 7/15] Renderer Router — dispatching to optimal renderer...")
             rendering_result = self._route_and_render(
                 topic=topic,
                 script=script,
@@ -189,10 +264,10 @@ class ContentPipeline:
                 duration_s=duration_s,
                 content_type=content_type,
             )
-            video_paths = rendering_result.get("videos", [])
+            raw_video_paths = rendering_result.get("videos", [])
             selected = rendering_result.get("selected_renderer", "none")
 
-            for vp in video_paths:
+            for vp in raw_video_paths:
                 print(f"  [OK] Video ({selected}): {vp}")
                 # Copy to factory output
                 dest = VIDEOS_DIR / Path(vp).name
@@ -201,11 +276,93 @@ class ContentPipeline:
                     print(f"     Copied to: {dest}")
                 except Exception as e:
                     print(f"     Copy skipped: {e}")
+            logger.info("Step 7/15 Render complete", extra={
+                "run_id": run_id, "step": 7,
+                "selected_renderer": selected,
+                "n_videos": len(raw_video_paths),
+            })
         else:
-            print("\n[STEP 7/12] Skipped (script-only mode)")
+            print("\n[STEP 7/15] Skipped (script-only mode)")
+            raw_video_paths = []
+            selected = "none"
 
-        # ── Step 8: Quality Gate ─────────────────────────────────────────
-        print("\n[STEP 8/12] Quality Gate — scoring & verifying...")
+        # ── Step 8: Video Merge Agent ─────────────────────────────────────
+        merged_video_path = None
+        if generate_video and len(raw_video_paths) > 1:
+            print("\n[STEP 8/15] Video Merge Agent — crossfade segment assembly...")
+            try:
+                import importlib.util
+                _merge_path = str(Path(__file__).resolve().parent.parent / "Video-Merge-Agent" / "merger.py")
+                _merge_spec = importlib.util.spec_from_file_location("_merge_mod", _merge_path)
+                _merge_mod = importlib.util.module_from_spec(_merge_spec)
+                _merge_spec.loader.exec_module(_merge_mod)
+                merger = _merge_mod.VideoMergeAgent()
+                merged_video_path = merger.merge(
+                    input_paths=raw_video_paths,
+                    output_name=f"{run_id}_merged.mp4",
+                    transition_duration=0.3,
+                )
+                if merged_video_path:
+                    print(f"  Merged: {merged_video_path}")
+                    dest = VIDEOS_DIR / Path(merged_video_path).name
+                    shutil.copy2(merged_video_path, str(dest))
+                logger.info("Step 8/15 Merge complete", extra={
+                    "run_id": run_id, "step": 8,
+                    "n_segments": len(raw_video_paths),
+                    "merged": bool(merged_video_path),
+                })
+            except ImportError:
+                print(f"  VideoMergeAgent not available — using first segment")
+                merged_video_path = raw_video_paths[0] if raw_video_paths else None
+            except Exception as exc:
+                print(f"  Merge error: {exc}")
+                merged_video_path = raw_video_paths[0] if raw_video_paths else None
+        else:
+            merged_video_path = raw_video_paths[0] if raw_video_paths else None
+            if generate_video and raw_video_paths:
+                print(f"\n[STEP 8/15] Merge skipped (single segment)")
+
+        # ── Step 9: Upscaler Agent ────────────────────────────────────────
+        final_video_path = None
+        if generate_video and merged_video_path:
+            print("\n[STEP 9/15] Upscaler Agent — Lanczos resampling...")
+            try:
+                import importlib.util
+                _upscale_path = str(Path(__file__).resolve().parent.parent / "Upscaler-Agent" / "upscaler.py")
+                _upscale_spec = importlib.util.spec_from_file_location("_upscale_mod", _upscale_path)
+                _upscale_mod = importlib.util.module_from_spec(_upscale_spec)
+                _upscale_spec.loader.exec_module(_upscale_mod)
+                upscaler = _upscale_mod.UpscalerAgent()
+                final_video_path = upscaler.upscale(
+                    input_path=merged_video_path,
+                    output_name=f"{run_id}_final.mp4",
+                    source_renderer=selected,
+                )
+                if final_video_path:
+                    print(f"  Upscaled: {final_video_path}")
+                    dest = VIDEOS_DIR / Path(final_video_path).name
+                    shutil.copy2(final_video_path, str(dest))
+                logger.info("Step 9/15 Upscale complete", extra={
+                    "run_id": run_id, "step": 9,
+                    "source": selected,
+                    "upscaled": bool(final_video_path),
+                })
+            except ImportError:
+                print(f"  UpscalerAgent not available — using merged video")
+                final_video_path = merged_video_path
+            except Exception as exc:
+                print(f"  Upscale error: {exc}")
+                final_video_path = merged_video_path
+        else:
+            final_video_path = merged_video_path
+            if not generate_video:
+                print("\n[STEP 9/15] Upscale skipped (script-only mode)")
+
+        # Build the video list for downstream
+        video_paths = [final_video_path] if final_video_path else (raw_video_paths[:1] if raw_video_paths else [])
+
+        # ── Step 10: Quality Gate ────────────────────────────────────────
+        print("\n[STEP 10/15] Quality Gate — scoring & verifying...")
         quality_result = self.quality_gate.verify_and_rewrite(
             hook=hook,
             body=script.get("full_script", ""),
@@ -217,6 +374,10 @@ class ContentPipeline:
         q_score = quality_result.get("composite_score", 0)
         q_pass = quality_result.get("pass_threshold", False)
         print(f"  Score: {q_score:.2f}/10  Verdict: {'[PASS]' if q_pass else '[FAIL]'}")
+        logger.info("Step 10/15 Quality gate complete", extra={
+            "run_id": run_id, "step": 10, "composite_score": q_score,
+            "pass_threshold": q_pass,
+        })
 
         # Print dimension breakdown
         dims = quality_result.get("dimension_scores", {})
@@ -230,8 +391,8 @@ class ContentPipeline:
             bars = "#" * int(score) + "." * (10 - int(score))
             print(f"    {d:22s} [{bars}] {score}/10")
 
-        # ── Step 9: Platform Optimizer ───────────────────────────────────
-        print("\n[STEP 9/12] Platform Optimizer — adapting per-platform...")
+        # ── Step 11: Platform Optimizer ──────────────────────────────────
+        print("\n[STEP 11/15] Platform Optimizer — adapting per-platform...")
         optimized = self._optimize_for_platform(
             hook=hook,
             script=script,
@@ -239,14 +400,20 @@ class ContentPipeline:
             content_type=content_type,
             topic=topic,
         )
-        print(f"  Hashtags:    {len(optimized.get('hashtags', []))}")
+        n_hashtags = len(optimized.get("hashtags", []))
+        caption_len = len(optimized.get("formatted_caption", ""))
+        print(f"  Hashtags:    {n_hashtags}")
         print(f"  Best time:   {optimized.get('recommended_time', '?')}")
-        print(f"  Caption:     {len(optimized.get('formatted_caption', ''))} chars")
+        print(f"  Caption:     {caption_len} chars")
+        logger.info("Step 11/15 Platform optimizer complete", extra={
+            "run_id": run_id, "step": 11, "n_hashtags": n_hashtags,
+            "caption_len": caption_len,
+        })
 
-        # ── Step 10: Publishing Bridge ───────────────────────────────────
+        # ── Step 12: Publishing Bridge ───────────────────────────────────
         published = {}
         if publish:
-            print("\n[STEP 10/12] Publishing Bridge — scheduling to platform...")
+            print("\n[STEP 12/15] Publishing Bridge — scheduling to platform...")
             published = self._publish_content(
                 video_path=video_paths[0] if video_paths else None,
                 optimized=optimized,
@@ -255,11 +422,14 @@ class ContentPipeline:
             )
             pub_status = published.get("status", "failed")
             print(f"  Status: {pub_status}")
+            logger.info("Step 12/15 Publishing complete", extra={
+                "run_id": run_id, "step": 12, "status": pub_status,
+            })
         else:
-            print("\n[STEP 10/12] Publishing — skipped (use --publish to enable)")
+            print("\n[STEP 12/15] Publishing — skipped (use --publish to enable)")
 
-        # ── Step 11: Analytics Consumer ──────────────────────────────────
-        print("\n[STEP 11/12] Analytics Consumer — logging results...")
+        # ── Step 13: Analytics Consumer ──────────────────────────────────
+        print("\n[STEP 13/15] Analytics Consumer — logging results...")
         analysis = self._log_analytics({
             "run_id": run_id,
             "topic": topic,
@@ -274,21 +444,61 @@ class ContentPipeline:
             "optimized": optimized,
         })
         print(f"  Logged to analytics")
+        logger.info("Step 13/15 Analytics complete", extra={
+            "run_id": run_id, "step": 13,
+        })
 
-        # ── Step 12: Cleanup ─────────────────────────────────────────────
-        print("\n[STEP 12/12] Cleanup — removing temp artifacts...")
+        # ── Step 14: Production Reporting ────────────────────────────────
+        print("\n[STEP 14/15] Production Reporter — generating reports...")
+        production_report = {}
+        try:
+            import importlib.util
+            _reporter_path = str(Path(__file__).resolve().parent.parent / "Production-Reporting" / "reporter.py")
+            _reporter_spec = importlib.util.spec_from_file_location("_reporter_mod", _reporter_path)
+            _reporter_mod = importlib.util.module_from_spec(_reporter_spec)
+            _reporter_spec.loader.exec_module(_reporter_mod)
+            ProductionReporter = _reporter_mod.ProductionReporter
+            reporter = ProductionReporter()
+            reporter.add_pipeline_event("pipeline_start", {"run_id": run_id, "topic": topic})
+            reporter.add_pipeline_event("render_complete", {
+                "renderer": selected,
+                "n_videos": len(video_paths),
+            })
+            reporter.add_pipeline_event("quality_gate", {
+                "score": q_score,
+                "pass": q_pass,
+            })
+            production_report = reporter.generate_all()
+            logger.info("Step 14/15 Production reporting complete", extra={
+                "run_id": run_id, "step": 14,
+            })
+        except ImportError:
+            print(f"  ProductionReporter not available — skipping")
+        except Exception as exc:
+            print(f"  Reporting error: {exc}")
+            logger.error("Production reporting error", extra={"error": str(exc)[:200]})
+
+        # ── Step 15: Cleanup ─────────────────────────────────────────────
+        print("\n[STEP 15/15] Cleanup — removing temp artifacts...")
         cleanup_result = {}
         try:
             cleanup_result = self.cleanup_agent.run()
-            print(f"  Cleanup: {len(cleanup_result.get('action_summary', []))} actions")
+            n_cleanup = len(cleanup_result.get("action_summary", []))
+            print(f"  Cleanup: {n_cleanup} actions")
+            logger.info("Step 15/15 Cleanup complete", extra={
+                "run_id": run_id, "step": 15, "n_actions": n_cleanup,
+            })
         except Exception as exc:
             print(f"  Cleanup error: {exc}")
+            logger.error("Step 15/15 Cleanup failed", extra={
+                "run_id": run_id, "step": 15, "error": str(exc),
+            })
 
         # ── Compile Results ──────────────────────────────────────────────
         result = {
             "run_id": run_id,
             "pipeline_id": self.id,
-            "pipeline_version": "2.0",
+            "pipeline_version": "2.0-phase-1.6",
             "timestamp": start_time,
             "topic": topic,
             "platform": platform,
@@ -318,9 +528,20 @@ class ContentPipeline:
 
             "rendering": {
                 "selected_renderer": rendering_result.get("selected_renderer", "none"),
+                "renderer_reason": rendering_result.get("renderer_reason", ""),
+                "raw_videos": raw_video_paths,
                 "videos": video_paths,
                 "routed": rendering_result.get("routed", False),
             },
+
+            "post_processing": {
+                "merged_video": merged_video_path,
+                "final_video": final_video_path,
+                "merge_applied": len(raw_video_paths) > 1 and bool(merged_video_path),
+                "upscale_applied": final_video_path and final_video_path != merged_video_path,
+            },
+
+            "production_report": production_report,
 
             "quality": quality_result,
             "quality_pass": q_pass,
@@ -343,6 +564,12 @@ class ContentPipeline:
         print(f"\n{'='*60}")
         print(f"Pipeline 2.0 complete: {result_path}")
         print(f"{'='*60}")
+        logger.info("Pipeline run complete", extra={
+            "run_id": run_id, "topic": topic, "platform": platform,
+            "quality_score": q_score, "quality_pass": q_pass,
+            "n_videos": len(video_paths), "published": bool(published),
+            "result_path": str(result_path),
+        })
 
         return result
 
@@ -464,27 +691,24 @@ Output JSON (no markdown):
     def _route_and_render(self, topic: str, script: dict, scene_plan: dict,
                           platform: str, duration_s: int,
                           content_type: str) -> dict:
-        """Use RendererRouter to select and invoke the optimal video renderer.
+        """Use RendererRouterV2 to select and invoke the optimal renderer.
 
-        Supports: MoneyPrinter Turbo, MagicHour.ai, ViMax, KiE.ai
+        Phase 1.6:
+          MagicHour (PRIMARY) — talking head, cinematic, text-to-video
+          MoneyPrinter Turbo  — stock footage, educational, motion graphics
+          KiE.ai (FALLBACK)   — fallback only, never primary
+
+        ViMax is NOT a renderer — no routing to it.
         """
-        # Get the renderer summary from the scene plan
-        renderer_summary = {}
-        if hasattr(self.scene_director, "renderer_summary"):
-            try:
-                renderer_summary = self.scene_director.renderer_summary(scene_plan)
-            except Exception:
-                pass
-
         full_script = script.get("full_script", "")
 
-        # ── Step A: Route via RendererRouter ─────────────────────────────
+        # ── Step A: Route via RendererRouterV2 ──────────────────────────
         route = self.renderer_router.route(
+            content_type=content_type,
             topic=topic,
             platform=platform,
-            content_type=content_type,
             scene_plan=scene_plan,
-            renderer_summary=renderer_summary,
+            hook=script.get("hook", ""),
         )
         selected = route.get("selected_renderer", "money_printer_turbo")
         fallback = route.get("fallback_renderer", "")
@@ -494,6 +718,10 @@ Output JSON (no markdown):
         print(f"  Reason: {reason}")
         if fallback:
             print(f"  Fallback: {fallback}")
+        logger.info("Router decision", extra={
+            "selected_renderer": selected, "fallback": fallback,
+            "reason": reason,
+        })
 
         # ── Step B: Try selected, fall back on failure ───────────────────
         video_paths = self._invoke_renderer(
@@ -508,6 +736,9 @@ Output JSON (no markdown):
 
         if not video_paths and fallback:
             print(f"\n  [!] {selected} failed. Trying fallback: {fallback}")
+            logger.warning("Primary renderer failed, using fallback", extra={
+                "primary": selected, "fallback": fallback,
+            })
             video_paths = self._invoke_renderer(
                 renderer=fallback,
                 topic=topic,
@@ -521,6 +752,9 @@ Output JSON (no markdown):
         # ── Step C: Ultimate fallback — MPT ─────────────────────────────
         if not video_paths and selected != "money_printer_turbo":
             print(f"\n  [!] Fallback also failed. Trying MPT as ultimate fallback.")
+            logger.warning("Fallback renderer failed, using MPT ultimate fallback", extra={
+                "selected": selected, "fallback": fallback,
+            })
             video_paths = self._run_money_printer(
                 subject=topic,
                 script=full_script or scene_plan.get("combined_script", ""),
@@ -540,7 +774,15 @@ Output JSON (no markdown):
     def _invoke_renderer(self, renderer: str, topic: str, script: str,
                           scene_plan: dict, platform: str, duration_s: int,
                           content_type: str) -> list[str]:
-        """Invoke a specific renderer by name."""
+        """Invoke a specific renderer by name.
+
+        Phase 1.6:
+        - ViMax is NOT a renderer — now the Creative Director (scene plan generation).
+          The RouterV2 excludes ViMax from its registry.
+        - MagicHour is PRIMARY for text-to-video/talking-head/cinematic.
+        - MPT is SECONDARY for stock footage/motion-graphics.
+        - KiE.ai is FALLBACK ONLY (never primary).
+        """
         if renderer == "money_printer_turbo":
             return self._run_money_printer(
                 subject=topic,
@@ -552,14 +794,6 @@ Output JSON (no markdown):
 
         elif renderer == "magichour":
             return self._run_magichour(
-                scene_plan=scene_plan,
-                topic=topic,
-                platform=platform,
-                duration_s=duration_s,
-            )
-
-        elif renderer == "vimax":
-            return self._run_vimax(
                 scene_plan=scene_plan,
                 topic=topic,
                 platform=platform,
@@ -635,64 +869,60 @@ Output JSON (no markdown):
                 print(f"  [MPT] [OK] {len(video_paths)} video(s)")
             else:
                 print(f"  [MPT] [!] No video files found in output")
+                logger.warning("MPT produced no videos", extra={
+                    "subject": subject[:100], "platform": platform,
+                })
             return video_paths
 
         except subprocess.TimeoutExpired:
             print("  [MPT] Timed out after 10 minutes")
+            logger.error("MPT timed out", extra={"subject": subject[:100]})
             return []
         except Exception as exc:
             print(f"  [MPT] Error: {exc}")
+            logger.error("MPT error", extra={"error": str(exc)[:200]})
             return []
 
     # ── Renderer: MagicHour.ai ────────────────────────────────────────────────
     def _run_magichour(self, scene_plan: dict, topic: str,
                         platform: str, duration_s: int) -> list[str]:
-        """Render via MagicHour.ai multi-account renderer."""
+        """Render via MagicHour.ai — Phase 1.6 Production Manager."""
         try:
-            from magichour_renderer import MagicHourRenderer
-            renderer = MagicHourRenderer()
-            print(f"  [MAGICHOUR] Rendering via MagicHour.ai...")
-            videos = renderer.render_scene_plan(
+            import importlib.util
+            _prodmgr_path = str(Path(__file__).resolve().parent.parent / "MagicHour-Production-Manager" / "production_manager.py")
+            _prodmgr_spec = importlib.util.spec_from_file_location("_prodmgr_mod", _prodmgr_path)
+            _prodmgr_mod = importlib.util.module_from_spec(_prodmgr_spec)
+            _prodmgr_spec.loader.exec_module(_prodmgr_mod)
+            MagicHourProductionManager = _prodmgr_mod.MagicHourProductionManager
+            mgr = MagicHourProductionManager()
+            print(f"  [MAGICHOUR] Segment rendering via Production Manager...")
+            videos = mgr.render(
                 scene_plan=scene_plan,
                 topic=topic,
                 platform=platform,
                 duration_s=duration_s,
             )
             return videos
-        except ImportError as exc:
-            print(f"  [MAGICHOUR] Import error: {exc}")
-            return []
+        except ImportError:
+            # Fall back to legacy MagicHour bridge
+            try:
+                from magichour_renderer import MagicHourRenderer
+                renderer = MagicHourRenderer()
+                print(f"  [MAGICHOUR] Rendering via legacy MagicHour.ai bridge...")
+                videos = renderer.render_scene_plan(
+                    scene_plan=scene_plan,
+                    topic=topic,
+                    platform=platform,
+                    duration_s=duration_s,
+                )
+                return videos
+            except ImportError:
+                print(f"  [MAGICHOUR] Neither ProductionManager nor legacy importer available")
+                logger.warning("MagicHour unavailable — no renderer module found")
+                return []
         except Exception as exc:
             print(f"  [MAGICHOUR] Render error: {exc}")
-            return []
-
-    # ── Renderer: ViMax ────────────────────────────────────────────────────────
-    def _run_vimax(self, scene_plan: dict, topic: str,
-                    platform: str, duration_s: int) -> list[str]:
-        """Render via HKUDS ViMax bridge."""
-        try:
-            from vimax_bridge import VimaxBridge
-            bridge = VimaxBridge()
-            print(f"  [ViMax] Rendering via HKUDS ViMax...")
-            videos = bridge.render_from_scene_plan(
-                scene_plan=scene_plan,
-                topic=topic,
-                platform=platform,
-                duration=duration_s,
-            )
-            # Normalize to list if single path returned
-            if isinstance(videos, str):
-                videos = [videos]
-            elif not isinstance(videos, list):
-                videos = []
-            if videos:
-                print(f"  [ViMax] [OK] {len(videos)} video(s)")
-            return videos
-        except ImportError as exc:
-            print(f"  [ViMax] Import error: {exc}")
-            return []
-        except Exception as exc:
-            print(f"  [ViMax] Render error: {exc}")
+            logger.error("MagicHour render error", extra={"error": str(exc)[:200]})
             return []
 
     # ── Renderer: KiE.ai ───────────────────────────────────────────────────────
@@ -702,38 +932,61 @@ Output JSON (no markdown):
         api_key = __import__('os').getenv("KIE_API_KEY", "")
         if not api_key:
             print(f"  [KiE] Skipped — KIE_API_KEY not set")
+            logger.info("KiE skipped — no API key", extra={"topic": topic[:100]})
             return []
         try:
             import requests
             print(f"  [KiE] Rendering via KiE.ai...")
-            # KiE API call — adapt to actual KiE endpoint
+            # KiE talking head API: requires hosted image + audio URLs
+            # Reference image is hosted at the URL from kie_reference_avatar.png.url.txt
+            avatar_url = "https://files.catbox.moe/wftn8l.png"
             resp = requests.post(
-                "https://api.kie.ai/v1/videos",
+                "https://api.kie.ai/api/v1/jobs/createTask",
                 headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
                 json={
-                    "script": script[:3000],
-                    "topic": topic,
-                    "duration": min(duration_s, 120),
-                    "aspect_ratio": "9:16" if platform in ("tiktok", "instagram_reel", "youtube_short") else "16:9",
+                    "model": "kling/ai-avatar-v1-pro",
+                    "input": {
+                        "prompt": (script or topic)[:500],
+                        "image_url": avatar_url,
+                        "audio_url": "",  # Set a hosted audio URL when audio is available
+                    },
                 },
                 timeout=300,
             )
             if resp.status_code == 200:
                 data = resp.json()
-                video_url = data.get("video_url", "")
-                if video_url:
-                    # Download video
-                    video_resp = requests.get(video_url, timeout=120)
-                    if video_resp.status_code == 200:
-                        out_path = VIDEOS_DIR / f"kieai_{short_id()}.mp4"
-                        with open(out_path, "wb") as f:
-                            f.write(video_resp.content)
-                        print(f"  [KiE] [OK] Video saved: {out_path}")
-                        return [str(out_path)]
-            print(f"  [KiE] API returned {resp.status_code}: {resp.text[:200]}")
+                code = data.get("code", 0)
+                msg = data.get("msg", "")
+                if code == 200:
+                    d = data.get("data", {}) or {}
+                    video_url = d.get("video_url", "")
+                    task_id = d.get("taskId", "")
+                    if video_url:
+                        # Download video
+                        video_resp = requests.get(video_url, timeout=120)
+                        if video_resp.status_code == 200:
+                            out_path = VIDEOS_DIR / f"kieai_{short_id()}.mp4"
+                            with open(out_path, "wb") as f:
+                                f.write(video_resp.content)
+                            print(f"  [KiE] [OK] Video saved: {out_path}")
+                            return [str(out_path)]
+                    elif task_id:
+                        print(f"  [KiE] Task queued (async): {task_id}")
+                        return []
+                    else:
+                        logger.warning("KiE returned no video/task", extra={"data": str(data)[:200]})
+                else:
+                    print(f"  [KiE] API returned code={code}: {msg[:200]}")
+                    logger.warning("KiE API business error", extra={"code": code, "msg": msg})
+            else:
+                print(f"  [KiE] HTTP {resp.status_code}: {resp.text[:200]}")
+                logger.error("KiE HTTP error", extra={
+                    "status": resp.status_code, "detail": resp.text[:200],
+                })
             return []
         except Exception as exc:
             print(f"  [KiE] Error: {exc}")
+            logger.error("KiE error", extra={"error": str(exc)[:200]})
             return []
 
     # ── Step 9: Platform Optimizer ────────────────────────────────────────────
@@ -758,9 +1011,11 @@ Output JSON (no markdown):
             )
         except ImportError as exc:
             print(f"  [OPTIMIZER] Import error: {exc}")
+            logger.warning("Platform optimizer unavailable", extra={"error": str(exc)[:200]})
             return {"hashtags": [], "formatted_caption": hook, "recommended_time": ""}
         except Exception as exc:
             print(f"  [OPTIMIZER] Error: {exc}")
+            logger.error("Platform optimizer error", extra={"error": str(exc)[:200]})
             return {"hashtags": [], "formatted_caption": hook, "recommended_time": ""}
 
     # ── Step 10: Publishing Bridge ────────────────────────────────────────────
@@ -769,10 +1024,14 @@ Output JSON (no markdown):
         """Publish content via PublishingBridge."""
         if platform not in WOOP_PLATFORMS:
             print(f"  Publishing not supported for {platform} via WoopSocial")
+            logger.info("Publishing skipped — unsupported platform",
+                         extra={"platform": platform})
             return {"status": "unsupported_platform", "platform": platform}
 
         if self.dry_run_publish:
             print(f"  [DRY RUN] Would publish to {platform}")
+            logger.info("Dry run — publish skipped",
+                         extra={"platform": platform})
             return {"status": "dry_run", "platform": platform}
 
         try:
@@ -788,9 +1047,11 @@ Output JSON (no markdown):
             )
         except ImportError as exc:
             print(f"  [PUBLISH] Import error: {exc}")
+            logger.error("Publishing bridge import error", extra={"error": str(exc)[:200]})
             return {"status": "error", "error": str(exc)}
         except Exception as exc:
             print(f"  [PUBLISH] Error: {exc}")
+            logger.error("Publishing bridge error", extra={"error": str(exc)[:200]})
             return {"status": "error", "error": str(exc)}
 
     # ── Step 11: Analytics Consumer ───────────────────────────────────────────
@@ -815,9 +1076,11 @@ Output JSON (no markdown):
             })
         except ImportError as exc:
             print(f"  [ANALYTICS] Import error: {exc}")
+            logger.warning("Analytics consumer unavailable", extra={"error": str(exc)[:200]})
             return {"logged": False, "error": str(exc)}
         except Exception as exc:
             print(f"  [ANALYTICS] Error: {exc}")
+            logger.error("Analytics consumer error", extra={"error": str(exc)[:200]})
             return {"logged": False, "error": str(exc)}
 
     # ══════════════════════════════════════════════════════════════════════════
@@ -846,7 +1109,9 @@ Output JSON (no markdown):
         print("\n" + "=" * 60)
         print("POST-PIPELINE CLEANUP")
         print("=" * 60)
-        return self.cleanup_agent.run()
+        result = self.cleanup_agent.run()
+        logger.info("Pipeline cleanup completed", extra={"result": str(result)[:200]})
+        return result
 
     def generate_report(self, results: Optional[list] = None) -> str:
         """Generate a comprehensive pipeline report."""
@@ -887,6 +1152,9 @@ Output JSON (no markdown):
         with open(report_path, "w", encoding="utf-8") as f:
             f.write(text)
         print(f"\nPipeline report written to {report_path}")
+        logger.info("Pipeline report generated", extra={
+            "path": str(report_path), "run_count": len(runs),
+        })
         return text
 
 

@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Opportunity Signal",
+  "description": "A detected business opportunity surfaced to the Executive Decision Department and Product Factory",
+  "type": "object",
+  "required": ["signal_id", "date", "title", "description", "evidence", "score", "recommendation"],
+  "properties": {
+    "signal_id": {
+      "type": "string",
+      "description": "Unique signal identifier (SIG-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date signal was identified"
+    },
+    "source": {
+      "type": "string",
+      "description": "Source of the signal (e.g., GSC, Gumroad, social, research)"
+    },
+    "title": {
+      "type": "string",
+      "description": "Brief title for the opportunity"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description of the opportunity"
+    },
+    "category": {
+      "type": "string",
+      "enum": ["product_create", "product_improve", "content_topic", "market_expansion", "pricing_optimization", "platform_expansion", "bundle_opportunity", "audience_insight", "competitor_gap"]
+    },
+    "evidence": {
+      "type": "array",
+      "description": "Supporting evidence",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["source", "finding"],
+        "properties": {
+          "source": { "type": "string" },
+          "finding": { "type": "string" },
+          "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+          "url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "score": {
+      "type": "object",
+      "description": "Opportunity scoring breakdown",
+      "required": ["overall", "demand", "audience_fit", "feasibility", "revenue_potential"],
+      "properties": {
+        "overall": { "type": "number", "minimum": 0, "maximum": 5 },
+        "demand": { "type": "number", "minimum": 0, "maximum": 5 },
+        "audience_fit": { "type": "number", "minimum": 0, "maximum": 5 },
+        "feasibility": { "type": "number", "minimum": 0, "maximum": 5 },
+        "revenue_potential": { "type": "number", "minimum": 0, "maximum": 5 }
+      }
+    },
+    "recommendation": {
+      "type": "string",
+      "description": "Recommended action based on this signal"
+    },
+    "estimated_impact": {
+      "type": "string",
+      "description": "Estimated impact if pursued (e.g., '+$50/mo', '100+ visits/week')"
+    },
+    "estimated_effort": {
+      "type": "string",
+      "enum": ["low", "medium", "high"],
+      "description": "Estimated effort to act on this opportunity"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["new", "under_review", "accepted", "rejected", "actioned", "expired"]
+    }
+  }
+}

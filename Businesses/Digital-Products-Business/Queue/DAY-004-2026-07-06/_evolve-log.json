@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.048038",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.048975",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.049894",
+        "brief_id": "2b2b2152-dcac-4e5c-bd32-c27e0b77d744"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.170270",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-2b2b2152"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.288910",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:02.048022"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.290986",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.291872",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.292117",
+        "brief_id": "d173f913-2df6-442e-9537-7c36c4fdb145"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.403954",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-d173f913"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.528132",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:02.290979"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.533389",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.534312",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.534557",
+        "brief_id": "18c7b4e4-1a17-429e-a216-fbe37f50c982"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.648868",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-18c7b4e4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.764507",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:02.533383"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.766786",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.767679",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.767928",
+        "brief_id": "5abca6e9-bfc8-474d-abba-266b450e1cd9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:02.882244",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-5abca6e9"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.000354",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:02.766780"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.003707",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.004672",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.004906",
+        "brief_id": "5f4d469d-11a9-4ad7-a153-21d90c732544"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.117575",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-5f4d469d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.236458",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:03.003676"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.238844",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.239518",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.239759",
+        "brief_id": "c3a98d62-8d55-436f-886b-0270bcbd5b0f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.353162",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-c3a98d62"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.470565",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:03.238838"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.476048",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.477033",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.477273",
+        "brief_id": "489b788a-140b-42e7-963e-92c1dfbe10c9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.593024",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-489b788a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.714739",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:03.476016"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.717430",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.718257",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.718510",
+        "brief_id": "d76e1ac5-3f96-4a5e-83ef-f36eef113622"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.830749",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-d76e1ac5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.954505",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:03.717420"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.960055",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.960860",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:03.961196",
+        "brief_id": "5a0447c1-189f-44c9-bb24-b3ee997dc157"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.077474",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-5a0447c1"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.195614",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:03.960049"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.197776",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.198512",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.198734",
+        "brief_id": "62681f07-f587-4318-bd74-6a335dde830b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.310674",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-62681f07"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.430747",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:04.197769"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.432875",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.433774",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.434017",
+        "brief_id": "06a76c32-0429-4d78-92f8-b1c5db6968be"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.547884",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-06a76c32"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.671449",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:04.432869"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.673767",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.674595",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.674830",
+        "brief_id": "84e1c4a4-7cad-4129-921d-e9f1f4eb5e01"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.790027",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-84e1c4a4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.907625",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:04.673761"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.910253",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.911007",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:04.911253",
+        "brief_id": "83728caa-4ac8-4539-b40c-a4dc5ebf0711"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.026890",
+        "writer": "Article-Writer",
+        "script_id": "art-83728caa"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.149578",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:04.910243"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.151926",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.152698",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.152930",
+        "brief_id": "8e728ba5-3258-4dda-9549-4e88fe8fac3a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.267832",
+        "writer": "Article-Writer",
+        "script_id": "art-8e728ba5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.389662",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:05.151920"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.393423",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.394190",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.394418",
+        "brief_id": "23ca2c42-cdc4-400a-ad65-8a82cad76bbd"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.507181",
+        "writer": "Article-Writer",
+        "script_id": "art-23ca2c42"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.621119",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:05.393417"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.623550",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.624328",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.624570",
+        "brief_id": "64a86fbd-849d-41af-8904-dbd41515d5ca"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.740895",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-64a86fbd"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.858195",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:05.623540"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.860685",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.862890",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.863130",
+        "brief_id": "87dffdba-2e47-4c6a-b4a0-cb902d75e772"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:05.975953",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-87dffdba"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.095154",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:05.860679"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.097818",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.098845",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.099101",
+        "brief_id": "d554cab1-ea5c-413b-8e07-3d40171864c8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.218273",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-d554cab1"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.334883",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:06.097810"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.337419",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.338368",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.338692",
+        "brief_id": "474c8ec2-ff96-42bf-8d5e-7ef558897e0b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.452896",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-474c8ec2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.568873",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:06.337413"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.571324",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.572103",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.572349",
+        "brief_id": "5ee26813-73b5-47a2-a706-06cb5ce24774"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.684616",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-5ee26813"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.800546",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:06.571318"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.803349",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.804198",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.804450",
+        "brief_id": "7063da36-d57e-4fd8-bb16-be9a8595433a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:06.917857",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-7063da36"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.035206",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:06.803343"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.037903",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.038740",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.038982",
+        "brief_id": "d3a059ac-f9b3-46b0-9752-38dfee56f580"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.150494",
+        "writer": "Article-Writer",
+        "script_id": "art-d3a059ac"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.272972",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:07.037890"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.275686",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.276431",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.276670",
+        "brief_id": "572166ac-2de8-4213-843f-6fe9e6c906a7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.389303",
+        "writer": "Article-Writer",
+        "script_id": "art-572166ac"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.508902",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:07.275679"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.514587",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.515355",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.515728",
+        "brief_id": "e40be9f7-8343-480d-a3bb-55cb356d5568"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.629902",
+        "writer": "Article-Writer",
+        "script_id": "art-e40be9f7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.746106",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:07.514580"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.748982",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.749799",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.750037",
+        "brief_id": "edbb4bcc-9864-4a39-a36b-7a4b3b18ee5d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.864056",
+        "writer": "Article-Writer",
+        "script_id": "art-edbb4bcc"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.978204",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:07.748975"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.980790",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.985062",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:07.985424",
+        "brief_id": "bcff2104-9d7c-43ed-8e84-a001a5218784"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.102664",
+        "writer": "Article-Writer",
+        "script_id": "art-bcff2104"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.220298",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:07.980784"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.223030",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.223720",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.223945",
+        "brief_id": "1fa106f1-a3b7-45ca-bd30-e6620f712c2d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.339280",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-1fa106f1"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.456288",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:08.223019"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.458667",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.459548",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.459790",
+        "brief_id": "c51f5ae9-c035-47c5-bd1b-ce2a396cc92f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.570400",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-c51f5ae9"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.686266",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:08.458661"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.692893",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.694117",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.694375",
+        "brief_id": "c16d4003-df35-4522-b3d0-706297169243"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.812035",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-c16d4003"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.930539",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:08.692885"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.933813",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.934798",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:08.935117",
+        "brief_id": "7ff3add7-6260-43c5-b79a-faf6b89faccb"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.051813",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-7ff3add7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.166018",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:08.933806"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.168724",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.169500",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.169736",
+        "brief_id": "1e81578d-17bf-4935-9fe6-0ee344d4d349"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.281234",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-1e81578d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.404546",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:09.168718"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.407328",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.408133",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.408383",
+        "brief_id": "74db2271-cf74-4c46-b3de-70438edce9b9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.522874",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-74db2271"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.637662",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:09.407322"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.640495",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.641323",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.641571",
+        "brief_id": "af5f27e5-6fb7-4783-8b08-f85a327b320d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.758594",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-af5f27e5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.877812",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:09.640488"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.880629",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.882913",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.883180",
+        "brief_id": "0b60371e-d40c-44ec-b718-288333f6d0e9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:09.997698",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-0b60371e"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.112307",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:09.880623"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.117003",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.117785",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.118028",
+        "brief_id": "98ca1606-cce0-41b7-b6d7-8107db0ae2b5"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.230615",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-98ca1606"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.345091",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:10.116997"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.347868",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.348759",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.349079",
+        "brief_id": "a5bcda23-3909-4450-907f-7e5f663a7d05"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.468079",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-a5bcda23"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.585047",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:10.347863"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.587899",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.588726",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.588967",
+        "brief_id": "d6c112f1-eaea-4697-ae9d-50e439d3b575"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.701013",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-d6c112f1"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.818279",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:10.587893"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Cognitive Restructuring",
+    "day": 4,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.821454",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.822253",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-004-2026-07-06\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.822497",
+        "brief_id": "ec77e806-7fb4-4d65-bd08-a32203d155bb"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:10.939041",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-ec77e806"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-06T07:00:11.057733",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-06T07:00:10.821448"
+  }
+]

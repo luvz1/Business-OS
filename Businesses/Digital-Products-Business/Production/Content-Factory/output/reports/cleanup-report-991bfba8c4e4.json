@@ -1,0 +1,22 @@
+{
+  "report_id": "991bfba8c4e4",
+  "generated_at": "2026-07-06T12:28:12Z",
+  "dry_run": true,
+  "action_summary": {
+    "temp_renders_deleted": 0,
+    "cache_videos_deleted": 0,
+    "old_logs_deleted": 0,
+    "duplicates_deleted": 0,
+    "tasks_archived": 0,
+    "factory_outputs_cleaned": 34,
+    "vimax_outputs_cleaned": 0,
+    "total_freed_bytes": 30589204,
+    "total_freed_mb": 29.2,
+    "total_archived_mb": 0.0
+  },
+  "current_storage": {
+    "total_bytes": 0,
+    "total_mb": 0.0,
+    "total_files": 0
+  }
+}

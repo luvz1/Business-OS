@@ -1,0 +1,104 @@
+{
+  "$schema": "business://schemas/report-schema-v1.json",
+  "report_type": "execution_log",
+  "report_version": "1.0.0",
+  "report_id": "CONFIGVAL-2026-07-05-001",
+  "generated_at": "2026-07-05T22:25:00Z",
+  "generated_by": "Claude Code (Independent Auditor)",
+  "department": "Operations",
+  "status": "completed",
+
+  "title": "Phase 1.5 Part 13 — Configuration Cleanup Audit Report",
+  "purpose": "Audit all configuration files, environment settings, and schema definitions for consistency, drift, and documentation gaps.",
+
+  "config_layers": {
+    "layer_1_mcp": {
+      "contents": ".mcp.json (project root)",
+      "status": "VALIDATED",
+      "note": "All MCP server definitions live in Business-OS/.mcp.json per CLAUDE.md standards. ~/.claude.json has no inline mcpServers entries. Config boundary compliance: ✅"
+    },
+    "layer_2_environment": {
+      "file": ".env (project root)",
+      "vars_count": 33,
+      "status": "ACTIVE",
+      "notes": "Contains actual API keys and credentials"
+    },
+    "layer_3_env_template": {
+      "file": ".env.example",
+      "vars_count": 26,
+      "status": "DOCUMENTATION GAP",
+      "gap": "7 variables present in .env but not documented in .env.example",
+      "missing_documentation": [
+        "GSC_SITE_URL", "GSC_AUTH_MODE", "GSC_OAUTH_SECRETS_FILE",
+        "MEDIUM_INTEGRATION_TOKEN", "BLUESKY_HANDLE", "BLUESKY_PASSWORD",
+        "BUFFER_ACCESS_TOKEN"
+      ]
+    },
+    "layer_4_business_configs": {
+      "schemas": {
+        "Queue/schemas/": {"valid_schemas": 2, "misplaced_data_files": 3},
+        "Marketing/schemas/": {"valid_schemas": 3, "misplaced_data_files": 0},
+        "Reports/schemas/": {"valid_schemas": 1, "misplaced_data_files": 0}
+      },
+      "total_config_files_estimated": 5,
+      "note": "Excluding .venv/, node_modules/, and third-party dependencies"
+    }
+  },
+
+  "config_drift_findings": [
+    {
+      "id": "CFG-001",
+      "severity": "MEDIUM",
+      "title": ".env / .env.example drift",
+      "detail": ".env contains 33 variables but .env.example only documents 26. New agents or developers won't know 7 required variables exist.",
+      "fix_update_env_example": true
+    },
+    {
+      "id": "CFG-002",
+      "severity": "LOW",
+      "title": "Multiple schema directories",
+      "detail": "Schemas are spread across 3 directories: Queue/schemas/, Marketing/schemas/, Reports/schemas/. No single source of truth for schema locations.",
+      "recommendation": "Consolidate all schemas into Reports/schemas/ or create a unified Schemas/ directory"
+    },
+    {
+      "id": "CFG-003",
+      "severity": "LOW",
+      "title": "Data files in schema directories",
+      "detail": "3 data files exist in schema directories (nsr-topics.json, quick_render_items.json, render_queue.json in Queue/schemas/)"
+    }
+  ],
+
+  "compliance_validations": {
+    "mcp_config_boundary": {
+      "status": "PASS",
+      "detail": "All MCP servers defined in .mcp.json only. No inline definitions in ~/.claude.json."
+    },
+    "env_gitignore": {
+      "status": "PASS",
+      "detail": ".env is in .gitignore"
+    },
+    "example_env_has_keys_documented": {
+      "status": "FAIL",
+      "detail": "7 variables missing from .env.example"
+    }
+  },
+
+  "config_health_score": {
+    "score": 6.5,
+    "out_of": 10,
+    "reason": "MCP config boundary is clean. Env documentation has 7-variable drift. Schemas split across 3 locations with 3 misplaced data files."
+  },
+
+  "recommendations": [
+    {
+      "priority": "P2",
+      "action": "Sync .env.example with .env",
+      "detail": "Add all 7 missing variables with descriptive comments so agents know how to configure them."
+    },
+    {
+      "priority": "P3",
+      "action": "Consolidate schemas into single location",
+      "detail": "Move all schemas to Reports/schemas/ with aliases in original locations for backward compatibility."
+    }
+  ]
+}

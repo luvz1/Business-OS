@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-07-06_17-36-23Z",
+  "n_reports": 8,
+  "report_types": [
+    "pipeline",
+    "renderer_usage",
+    "account_health",
+    "credit_tracking",
+    "quality_gate",
+    "production_log",
+    "error_failure",
+    "performance"
+  ],
+  "paths": {
+    "pipeline": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\reports\\pipeline-report-2026-07-06_17-36-23Z.json",
+    "renderer_usage": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\reports\\renderer_usage-report-2026-07-06_17-36-23Z.json",
+    "account_health": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\reports\\account_health-report-2026-07-06_17-36-23Z.json",
+    "credit_tracking": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\reports\\credit_tracking-report-2026-07-06_17-36-23Z.json",
+    "quality_gate": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\reports\\quality_gate-report-2026-07-06_17-36-23Z.json",
+    "production_log": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\reports\\production_log-report-2026-07-06_17-36-23Z.json",
+    "error_failure": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\reports\\error_failure-report-2026-07-06_17-36-23Z.json",
+    "performance": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\reports\\performance-report-2026-07-06_17-36-23Z.json"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Executive Directive",
+  "description": "Standard directive sent from the Executive Decision Department to any department",
+  "type": "object",
+  "required": ["directive_id", "issued_at", "priority", "action", "recipient_department", "reasoning"],
+  "properties": {
+    "directive_id": {
+      "type": "string",
+      "description": "Unique directive identifier (DIR-YYYYMMDD-NNN)"
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "priority": {
+      "type": "string",
+      "enum": ["critical", "high", "medium", "low"]
+    },
+    "action": {
+      "type": "string",
+      "description": "What action the recipient department must take"
+    },
+    "recipient_department": {
+      "type": "string",
+      "description": "Target department"
+    },
+    "reasoning": {
+      "type": "string",
+      "description": "Why this decision was made"
+    },
+    "evidence_sources": {
+      "type": "array",
+      "description": "Data sources that informed this decision",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": { "type": "string" },
+          "finding": { "type": "string" }
+        }
+      }
+    },
+    "due_by": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Deadline for action"
+    },
+    "supersedes": {
+      "type": "string",
+      "description": "ID of a prior directive this replaces"
+    }
+  }
+}

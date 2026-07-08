@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""
+Landing Page Build Script — Blueprint Studios
+Assembles component HTML fragments + CSS modules into deployable index.html.
+
+Usage:
+    python build.py              # Build index.html
+    python build.py --serve      # Build + preview on localhost
+"""
+
+import os
+import sys
+import glob
+import json
+from datetime import datetime
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+COMPONENTS_DIR = os.path.join(ROOT, "components")
+SECTIONS_DIR = os.path.join(ROOT, "sections")
+TEMPLATES_DIR = os.path.join(ROOT, "templates")
+OUTPUT = os.path.join(ROOT, "index.html")
+
+# ── Component order (controls section sequence on the page) ──
+COMPONENT_ORDER = [
+    "hero-section.html",
+    "trust-strip.html",
+    "pain-points.html",
+    "testimonials.html",
+    "social-proof.html",
+    "case-studies.html",
+    "endorsements.html",
+    "credibility.html",
+    "what-inside.html",
+    "preview.html",
+    "guarantee.html",
+    "email-capture.html",
+    "cta-section.html",
+    "footer.html",
+    "cookie-banner.html",
+]
+
+# ── CSS module order ──
+CSS_ORDER = [
+    "_variables.css",
+    "_section.css",
+    "_animations.css",
+    "_responsive.css",
+]
+
+
+def read_file(path):
+    """Read a file and return its contents, or empty string if missing."""
+    if not os.path.exists(path):
+        print(f"  ⚠ Missing: {path}")
+        return ""
+    with open(path, "r", encoding="utf-8") as f:
+        return f.read()
+
+
+def build_css():
+    """Concatenate CSS modules into a single block."""
+    parts = []
+    for name in CSS_ORDER:
+        path = os.path.join(SECTIONS_DIR, name)
+        content = read_file(path)
+        if content:
+            parts.append(content)
+    return "\n".join(parts)
+
+
+def build_body():
+    """Concatenate component HTML fragments in order."""
+    parts = []
+    for name in COMPONENT_ORDER:
+        path = os.path.join(COMPONENTS_DIR, name)
+        content = read_file(path)
+        if content:
+            parts.append(content.strip())
+    return "\n\n".join(parts)
+
+
+def get_shell():
+    """Return the page shell (head, scripts, wrapper)."""
+    return r"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Calm Mind Blueprint — Reclaim Your Peace</title>
+<meta name="description" content="21 proven steps to overcome chronic anxiety, silence overthinking, and reclaim your peace. Evidence-based CBT, ACT, and nervous system regulation tools.">
+<meta name="keywords" content="anxiety relief,nervous system regulation,calm mind,CBT,ACT,panic attacks,stress reduction">
+<link rel="canonical" href="https://blueprintstudios.site/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='28' font-size='26'%3E🧘%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<script>window.ANALYTICS={gaId:null,fbPixelId:null,tiktokPixelId:null};function initAnalytics(){if(ANALYTICS.gaId){var s=document.createElement('script');s.async=!0;s.src='https://www.googletagmanager.com/gtag/js?id='+ANALYTICS.gaId;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ANALYTICS.gaId)}if(ANALYTICS.fbPixelId){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',ANALYTICS.fbPixelId);fbq('track','PageView')}}</script>
+<style>
+/* =============================================================
+   Calm Mind Blueprint Landing Page — Blueprint Studios
+   Built: BUILD_DATE
+   Brand Identity v1.0: Calm Teal · Deep Charcoal · Warm Amber
+   ============================================================= */
+
+CSS_CONTENT
+</style>
+</head>
+<body>
+
+BODY_CONTENT
+
+<script>
+// UTM capture
+function getUTMParams() {
+  const p = new URLSearchParams(window.location.search);
+  return { utm_source: p.get('utm_source')||'', utm_medium: p.get('utm_medium')||'', utm_campaign: p.get('utm_campaign')||'', utm_content: p.get('utm_content')||'', ref: p.get('ref')||p.get('r')||'' };
+}
+
+// Email form
+document.getElementById('email-form').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const email = document.getElementById('email-input').value;
+  const btn = this.querySelector('button');
+  const bt = btn.textContent;
+  btn.textContent = 'Sending...'; btn.disabled = true;
+  const utm = getUTMParams();
+  document.getElementById('form-utm_source').value = utm.utm_source;
+  document.getElementById('form-utm_medium').value = utm.utm_medium;
+  document.getElementById('form-utm_campaign').value = utm.utm_campaign;
+  document.getElementById('form-utm_content').value = utm.utm_content;
+  document.getElementById('form-ref').value = utm.ref;
+  try {
+    const r = await fetch('/.netlify/functions/capture-email', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email, source:'landing-page', product:'calm-mind-blueprint', ref: utm.ref||'free-chapter', utm_source: utm.utm_source, utm_medium: utm.utm_medium, utm_campaign: utm.utm_campaign, utm_content: utm.utm_content })
+    });
+    if (r.ok) { document.getElementById('email-form').style.display='none'; document.getElementById('email-success').style.display='block'; }
+    else { btn.textContent=bt; btn.disabled=false; alert('Please try again.'); }
+  } catch(e) { btn.textContent=bt; btn.disabled=false; alert('Connection error. Please try again.'); }
+});
+
+// Fade-in on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if(e.isIntersecting) {
+      if(e.target.classList.contains('fade-in-stagger')) {
+        e.target.classList.add('visible');
+      } else {
+        e.target.classList.add('visible');
+      }
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-in, .fade-in-stagger').forEach(el => observer.observe(el));
+
+// Cookie consent
+if(!localStorage.getItem('cookie_consent')){
+  document.getElementById('cookie-banner').style.display='block';
+} else if(localStorage.getItem('cookie_consent')==='accepted'){
+  initAnalytics();
+}
+</script>
+
+</body>
+</html>"""
+
+
+def build():
+    """Assemble the landing page from components and CSS modules."""
+    print("[build] Building Blueprint Studios Landing Page...")
+    print(f"  Components: {COMPONENTS_DIR}")
+    print(f"  CSS Modules: {SECTIONS_DIR}")
+
+    css = build_css()
+    body = build_body()
+    shell = get_shell()
+
+    now = datetime.now().strftime("%Y-%m-%d %H:%M")
+
+    html = shell.replace("CSS_CONTENT", css).replace("BODY_CONTENT", body).replace("BUILD_DATE", now)
+
+    with open(OUTPUT, "w", encoding="utf-8") as f:
+        f.write(html)
+
+    size = os.path.getsize(OUTPUT)
+    lines = html.count("\n")
+    print(f"[done] Built: {OUTPUT}")
+    print(f"  Size: {size / 1024:.1f} KB  |  Lines: {lines}")
+    return html
+
+
+def serve():
+    """Simple HTTP server for local preview."""
+    import http.server
+    import socketserver
+
+    PORT = 8000
+    os.chdir(ROOT)
+
+    handler = http.server.SimpleHTTPRequestHandler
+    handler.extensions_map.update({
+        ".html": "text/html",
+        ".css": "text/css",
+    })
+
+    with socketserver.TCPServer(("", PORT), handler) as httpd:
+        print(f"\n[preview] http://localhost:{PORT}")
+        print("  Ctrl+C to stop\n")
+        httpd.serve_forever()
+
+
+if __name__ == "__main__":
+    build()
+    if "--serve" in sys.argv:
+        serve()

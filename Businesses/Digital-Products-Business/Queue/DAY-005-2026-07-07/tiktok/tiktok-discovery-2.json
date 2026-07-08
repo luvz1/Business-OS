@@ -1,0 +1,97 @@
+{
+  "script_id": "sfv-430e615c",
+  "brief_id": "430e615c-6b62-4578-86ed-a33f527b9262",
+  "platform": "tiktok",
+  "content_type": "discovery",
+  "script_body": "Most people think Introduce People managing anxiety looking for practical, science-backed relief t, but here's what actually happens...\n\nEmotional Processing is one of the most effective tools for calming an overactive nervous system\n\nMost people overcomplicate Emotional Processing \u2014 the real power is in consistency, not intensity\n\nResearch shows Emotional Processing activates the parasympathetic nervous system within 2-5 minutes\n\nEmotional Processing works best when integrated into a complete anxiety management system\n\nShare this with someone who needs to hear it",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "Most people think Introduce People managing anxiety looking for practical, science-backed relief t, but here's what actually happens...",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "Opening visual hook",
+        "Text overlay: Most people think Introduce People managing anxiety looking "
+      ],
+      "audio_cues": [
+        "Hook music/beat drop",
+        "Voiceover: Most people think Introduce People managing anxiety looking for practical, science-backed relief t, but here's what actually happens..."
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Emotional Processing is one of the most effective tools for calming an overactive nervous system",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Emotional Processing is one of the most effective tools for calming an overactive nervous system",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Emotional Processing is one of the most effective tools for calming an overactive nervous system"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Most people overcomplicate Emotional Processing \u2014 the real power is in consistency, not intensity",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Most people overcomplicate Emotional Processing \u2014 the real power is in consistency, not intensity",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Most people overcomplicate Emotional Processing \u2014 the real power is in consistency, not intensity"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Research shows Emotional Processing activates the parasympathetic nervous system within 2-5 minutes",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Research shows Emotional Processing activates the parasympathetic nervous system within 2-5 minutes",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Research shows Emotional Processing activates the parasympathetic nervous system within 2-5 minutes"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Emotional Processing works best when integrated into a complete anxiety management system",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Emotional Processing works best when integrated into a complete anxiety management system",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Emotional Processing works best when integrated into a complete anxiety management system"
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Share this with someone who needs to hear it",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "CTA overlay",
+        "Follow/comment animation"
+      ],
+      "audio_cues": [
+        "CTA voiceover",
+        "End screen music"
+      ]
+    }
+  ],
+  "visual_cues": [
+    "Visual: Emotional Processing is one of the most effective tools for calming an overactive nervous system",
+    "Visual: Most people overcomplicate Emotional Processing \u2014 the real power is in consistency, not intensity",
+    "Visual: Research shows Emotional Processing activates the parasympathetic nervous system within 2-5 minutes",
+    "Visual: Emotional Processing works best when integrated into a complete anxiety management system"
+  ],
+  "estimated_duration_seconds": 54,
+  "character_count": 570,
+  "status": "completed",
+  "created_at": "2026-07-07T12:00:15.848523+00:00"
+}

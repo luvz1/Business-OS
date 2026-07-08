@@ -107,6 +107,34 @@ python Products/Factory/product_factory.py --product-type tracker --topic "Habit
 
 ---
 
+## Gumroad Manager V2
+
+The autonomous Gumroad Manager (`Products/Gumroad/`) provides full API integration for product management and analytics:
+
+| Capability | Status | Tool |
+|------------|--------|------|
+| API Client | 🟢 Operational | `gumroad_client.py` |
+| Product Manager | 🟢 Operational | `gumroad_manager.py` |
+| Daily Reports | 🟢 Operational | `--mode report` → `Analytics/revenue/gumroad-*.json` |
+| Catalog Sync | 🟢 Operational | `--mode sync` → `Products/Gumroad/reports/catalog-*.json` |
+| Stats Dashboard | 🟢 Operational | `--mode stats` |
+
+```bash
+# Daily report
+python Products/Gumroad/gumroad_manager.py --mode report
+
+# Full sync
+python Products/Gumroad/gumroad_manager.py --mode sync
+
+# Quick stats
+python Products/Gumroad/gumroad_manager.py --mode stats
+
+# API health
+python Products/Gumroad/gumroad_client.py --mode health
+```
+
+---
+
 ## Key Gaps
 
 | Gap | Impact | Priority |

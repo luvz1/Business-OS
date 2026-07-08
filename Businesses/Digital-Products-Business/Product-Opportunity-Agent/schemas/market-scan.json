@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Market Scan Report",
+  "description": "Results of a marketplace scan identifying trends, pricing, and gaps",
+  "type": "object",
+  "required": ["scan_id", "date", "marketplaces", "trends", "top_opportunities", "summary"],
+  "properties": {
+    "scan_id": {
+      "type": "string",
+      "description": "Unique scan identifier (SCAN-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Scan date"
+    },
+    "marketplaces": {
+      "type": "array",
+      "description": "Marketplaces scanned",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "categories_scanned": { "type": "array", "items": { "type": "string" } },
+          "top_products_found": { "type": "array", "items": { "type": "object", "properties": { "name": { "type": "string" }, "price": { "type": "number" }, "category": { "type": "string" } } } },
+          "avg_price_range": { "type": "object", "properties": { "min": { "type": "number" }, "max": { "type": "number" } } }
+        }
+      }
+    },
+    "trends": {
+      "type": "array",
+      "description": "Identified market trends",
+      "items": {
+        "type": "object",
+        "properties": {
+          "trend": { "type": "string" },
+          "direction": { "type": "string", "enum": ["up", "down", "stable"] },
+          "evidence": { "type": "string" }
+        }
+      }
+    },
+    "top_opportunities": {
+      "type": "array",
+      "description": "Top opportunities identified in this scan",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "rationale": { "type": "string" },
+          "priority_score": { "type": "number", "minimum": 0, "maximum": 5 }
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "description": "Product gaps identified (demand exists but no product)",
+      "items": { "type": "string" }
+    },
+    "summary": {
+      "type": "string",
+      "description": "Executive summary of scan findings"
+    }
+  }
+}

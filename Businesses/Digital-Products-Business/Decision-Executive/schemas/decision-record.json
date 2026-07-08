@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Decision Record",
+  "description": "Standard schema for logging all executive decisions",
+  "type": "object",
+  "required": ["decision_id", "date", "decision_type", "decision", "rationale", "evidence", "decision_maker"],
+  "properties": {
+    "decision_id": {
+      "type": "string",
+      "description": "Unique decision identifier (DEC-YYYYMMDD-NNN)"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "decision_type": {
+      "type": "string",
+      "enum": [
+        "product_create", "product_improve", "product_bundle",
+        "product_discontinue", "product_update",
+        "content_priority", "content_topic",
+        "publishing_priority",
+        "budget_allocation",
+        "experiment_authorization",
+        "experiment_result_apply",
+        "strategic_direction",
+        "go_no_go",
+        "exception_response",
+        "department_priority",
+        "daily_goal"
+      ]
+    },
+    "decision": {
+      "type": "string",
+      "description": "The actual decision made"
+    },
+    "rationale": {
+      "type": "string",
+      "description": "Reasoning behind the decision"
+    },
+    "evidence": {
+      "type": "array",
+      "description": "Evidence sources supporting this decision",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["source", "finding"],
+        "properties": {
+          "source": { "type": "string" },
+          "finding": { "type": "string" },
+          "confidence": {
+            "type": "string",
+            "enum": ["high", "medium", "low"]
+          }
+        }
+      }
+    },
+    "alternatives_considered": {
+      "type": "array",
+      "description": "Other options that were evaluated",
+      "items": {
+        "type": "object",
+        "properties": {
+          "option": { "type": "string" },
+          "rejected_because": { "type": "string" }
+        }
+      }
+    },
+    "decision_maker": {
+      "type": "string",
+      "description": "Entity that made the decision"
+    },
+    "recipient_department": {
+      "type": "string",
+      "description": "Department that must execute this decision"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "executed", "superseded", "reversed", "cancelled"],
+      "default": "active"
+    },
+    "review_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date when this decision should be reviewed"
+    },
+    "reversal_reason": {
+      "type": "string",
+      "description": "If reversed, why"
+    }
+  }
+}
