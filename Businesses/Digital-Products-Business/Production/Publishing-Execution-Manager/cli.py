@@ -257,6 +257,61 @@ def cmd_schedule_cycle(args: argparse.Namespace) -> list[dict]:
     return scheduler.schedule_4cycle(platform_packages, cycle=args.cycle)
 
 
+def cmd_buffer_outbox(args: argparse.Namespace) -> dict:
+    """List pending Buffer MCP publish items from the outbox."""
+    from pathlib import Path
+
+    # Resolve buffer-outbox directory via Content Factory
+    cf_dir = Path(__file__).resolve().parent.parent / "Content-Factory" / "output" / "buffer-outbox"
+    if not cf_dir.exists():
+        print("[BUFFER] No buffer-outbox directory found")
+        return {"count": 0, "items": []}
+
+    items = []
+    for f in sorted(cf_dir.glob("*.json")):
+        platform = f.stem.split("_")[0]
+        if args.platform and platform != args.platform:
+            continue
+        try:
+            data = json.loads(f.read_text(encoding="utf-8"))
+            items.append({
+                "file": str(f),
+                "platform": data.get("platform", platform),
+                "timestamp": data.get("timestamp", ""),
+                "has_media": bool(data.get("media", {}).get("video_path")
+                                  or data.get("media", {}).get("image_path")),
+                "text_preview": data.get("content", {}).get("text", "")[:80],
+                "buffer_mcp": data.get("buffer_mcp", {}),
+            })
+        except (json.JSONDecodeError, OSError):
+            continue
+
+    if args.count:
+        print(f"[BUFFER] {len(items)} pending item(s)")
+        return {"count": len(items)}
+
+    if not items:
+        print("[BUFFER] No pending Buffer MCP items")
+        return {"count": 0, "items": []}
+
+    if args.json:
+        _json_or_print(items, json_output=True)
+    else:
+        print(f"\n  Buffer MCP Outbox ({len(items)} pending)")
+        print(f"  {'=' * 50}")
+        for item in items:
+            plat = item["platform"].upper()
+            ts = item["timestamp"][:16]
+            preview = item["text_preview"][:60]
+            media = " [MEDIA]" if item["has_media"] else ""
+            print(f"  [{plat}] {ts}{media}")
+            print(f"    {preview}")
+            print(f"    {item['file']}")
+            print()
+
+    return {"count": len(items), "items": items}
+
+
 def cmd_history(args: argparse.Namespace) -> list[dict]:
     """View recent publish history."""
     log = PublishingLog()
@@ -312,7 +367,7 @@ def main():
     p.add_argument("--video", help="Path to video file")
     p.add_argument("--image", help="Path to image file")
     p.add_argument("--platform", default="tiktok",
-                   choices=["tiktok", "instagram", "pinterest"],
+                   choices=["tiktok", "instagram", "pinterest", "youtube", "bluesky"],
                    help="Target platform")
     p.add_argument("--caption", help="Post caption text")
     p.add_argument("--caption-file", help="Read caption from a text file")
@@ -343,7 +398,7 @@ def main():
     p.add_argument("--video", help="Path to video file")
     p.add_argument("--image", help="Path to image file")
     p.add_argument("--platform", default="tiktok",
-                   choices=["tiktok", "instagram", "pinterest"],
+                   choices=["tiktok", "instagram", "pinterest", "youtube", "bluesky"],
                    help="Target platform")
     p.add_argument("--at", required=True,
                    help="ISO 8601 schedule time (e.g. 2026-07-07T14:00:00Z)")
@@ -372,6 +427,18 @@ def main():
                    help="Execute ready jobs")
     p.set_defaults(func=cmd_schedule_ready)
 
+    # ── buffer-outbox ──────────────────────────────────────────────────────────
+    p = subparsers.add_parser("buffer-outbox",
+                              help="List pending Buffer MCP publish items")
+    p.add_argument("--platform",
+                   choices=["youtube", "bluesky"],
+                   help="Filter by platform")
+    p.add_argument("--count", action="store_true",
+                   help="Show count only")
+    p.add_argument("--json", action="store_true",
+                   help="Output raw JSON for MCP processing")
+    p.set_defaults(func=cmd_buffer_outbox)
+
     # ── schedule-cycle (4-cycle) ─────────────────────────────────────────────
     p = subparsers.add_parser("schedule-cycle",
                               help="Schedule a 4-cycle publishing wave")
@@ -383,6 +450,8 @@ def main():
     p.add_argument("--tiktok-video", help="Video for TikTok")
     p.add_argument("--instagram-video", help="Video for Instagram")
     p.add_argument("--pinterest-video", help="Video for Pinterest")
+    p.add_argument("--youtube-video", help="Video for YouTube Shorts (via Buffer)")
+    p.add_argument("--bluesky-image", help="Image for Bluesky (via Buffer)")
     p.add_argument("--caption", help="Post caption text")
     p.add_argument("--hook", help="Hook/intro text")
     p.add_argument("--hashtags", help="Comma-separated hashtags")

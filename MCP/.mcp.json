@@ -64,11 +64,10 @@
       }
     },
     "buffer": {
-      "type": "stdio",
-      "command": "npx",
-      "args": ["@damusix/buffer-mcp"],
-      "env": {
-        "BUFFER_ACCESS_TOKEN": "${BUFFER_ACCESS_TOKEN}"
+      "type": "http",
+      "url": "https://mcp.buffer.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${BUFFER_ACCESS_TOKEN}"
       }
     }
   }

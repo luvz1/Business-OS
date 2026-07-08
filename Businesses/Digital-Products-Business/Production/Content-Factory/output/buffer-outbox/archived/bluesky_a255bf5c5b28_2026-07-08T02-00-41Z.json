@@ -1,0 +1,16 @@
+{
+  "platform": "bluesky",
+  "timestamp": "2026-07-08T02-00-41Z",
+  "bridger_id": "a255bf5c5b28",
+  "dry_run": true,
+  "content": {
+    "text": "New post!\n\nBluesky test",
+    "hashtags": [],
+    "max_chars": 300
+  },
+  "media": {},
+  "buffer_mcp": {
+    "action": "createPost",
+    "hint": "Use Buffer MCP createPost with text content"
+  }
+}

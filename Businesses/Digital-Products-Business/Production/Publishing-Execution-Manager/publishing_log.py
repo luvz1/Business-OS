@@ -31,10 +31,10 @@ from typing import Any, Optional
 
 # ── Data Paths ──────────────────────────────────────────────────────────────────
 PM_DIR = Path(__file__).resolve().parent
-OUTPUT_DIR = PM_DIR.parent.parent.parent.parent.parent / "output" / "publishing"
+OUTPUT_DIR = PM_DIR.parent.parent.parent.parent / "output" / "publishing"
 LOGS_DIR = OUTPUT_DIR / "logs"
 DAILY_DIR = LOGS_DIR / "daily"
-ANALYTICS_DIR = PM_DIR.parent.parent.parent.parent.parent.parent / "Analytics" / "revenue"
+ANALYTICS_DIR = PM_DIR.parent.parent.parent.parent / "Analytics" / "revenue"
 
 for d in [LOGS_DIR, DAILY_DIR, ANALYTICS_DIR]:
     d.mkdir(parents=True, exist_ok=True)

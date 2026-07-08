@@ -66,6 +66,8 @@ PLATFORM_POST_TYPES = {
     "tiktok": "VIDEO",
     "instagram": "REEL",
     "pinterest": "PIN",
+    "youtube": "SHORTS",    # via Buffer MCP
+    "bluesky": "TEXT",      # via Buffer MCP
 }
 
 MAX_CONCURRENT_PUBLISHES = 2  # WoopSocial/platform rate limits
@@ -75,6 +77,8 @@ PLATFORM_COOLDOWN_SECONDS = {
     "tiktok": 60,
     "instagram": 60,
     "pinterest": 30,
+    "youtube": 120,   # Buffer/YouTube rate limits
+    "bluesky": 10,    # No significant rate limit
 }
 
 
@@ -245,7 +249,7 @@ class PublishingExecutor:
           - video_path (str): path to video file
           - image_path (str): path to image file
           - content (dict): caption, hashtags, title, hook, etc.
-          - platform (str): tiktok, instagram, pinterest
+          - platform (str): tiktok, instagram, pinterest, youtube, bluesky
           - schedule (str): ISO 8601 datetime (None = publish now)
 
         Returns:

@@ -1,0 +1,27 @@
+{
+  "platform": "youtube",
+  "timestamp": "2026-07-08T02-00-41Z",
+  "bridger_id": "a255bf5c5b28",
+  "dry_run": true,
+  "content": {
+    "text": "Try this!\n\nTest post\n\n#test",
+    "hashtags": [
+      "test"
+    ],
+    "title": "Try this!",
+    "privacy": "public",
+    "category": "22",
+    "tags": [
+      "mindfulness",
+      "anxiety relief",
+      "nervous system",
+      "test"
+    ],
+    "description": "Try this!\n\nTest post\n\n#test"
+  },
+  "media": {},
+  "buffer_mcp": {
+    "action": "createPost",
+    "hint": "Use Buffer MCP createPost with video asset, metadata.youtube={{title, categoryId, privacy}}"
+  }
+}

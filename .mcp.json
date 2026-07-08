@@ -74,13 +74,13 @@
       }
     },
     "buffer": {
-      "type": "stdio",
-      "command": "npx",
-      "args": [
-        "@damusix/buffer-mcp"
-      ],
+      "type": "http",
+      "url": "https://mcp.buffer.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${BUFFER_ACCESS_TOKEN}"
+      },
       "env": {
-        "BUFFER_ACCESS_TOKEN": "${BUFFER_ACCESS_TOKEN}"
+        "BUFFER_ACCESS_TOKEN": "dgX9i4GX8PHpdp60LD725MD3jn4YlvzRY2f0RPApt0i"
       }
     }
   }

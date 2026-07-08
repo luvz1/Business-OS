@@ -1,0 +1,115 @@
+{
+  "report_type": "weekly_performance",
+  "generated_at": "2026-07-08T01:30:26.265583+00:00",
+  "week_ending": "2026-07-08",
+  "period": {
+    "start": "2026-07-02",
+    "end": "2026-07-08"
+  },
+  "summary": {
+    "total_revenue": 0.0,
+    "total_sales": 0,
+    "aov": 0.0,
+    "avg_daily_queue": 200.4,
+    "automation_days": 18,
+    "revenue_vs_prior_week_pct": 0
+  },
+  "revenue_trend": {
+    "daily": [
+      {
+        "date": "2026-07-01",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-02",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-03",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-04",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-05",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-06",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-07",
+        "revenue": 0.0,
+        "sales": 0
+      }
+    ],
+    "total": 0.0,
+    "month_to_date": 0.0,
+    "trend": 0
+  },
+  "operations": {
+    "queue_trend": [
+      {
+        "date": "2026-07-01",
+        "queue_total": 270,
+        "orchestrator_completed": 7
+      },
+      {
+        "date": "2026-07-02",
+        "queue_total": 270,
+        "orchestrator_completed": 7
+      },
+      {
+        "date": "2026-07-03",
+        "queue_total": 270,
+        "orchestrator_completed": 7
+      },
+      {
+        "date": "2026-07-04",
+        "queue_total": 270,
+        "orchestrator_completed": 8
+      },
+      {
+        "date": "2026-07-05",
+        "queue_total": 38,
+        "orchestrator_completed": 7
+      },
+      {
+        "date": "2026-07-06",
+        "queue_total": 38,
+        "orchestrator_completed": 7
+      },
+      {
+        "date": "2026-07-07",
+        "queue_total": 38,
+        "orchestrator_completed": 8
+      }
+    ],
+    "current_platform_distribution": {
+      "bluesky": 6,
+      "instagram": 6,
+      "medium": 3,
+      "pinterest": 6,
+      "quora": 5,
+      "reddit": 6,
+      "tiktok": 6
+    },
+    "automation_streak": 18
+  },
+  "content": {
+    "iterations": 2,
+    "hooks_generated": 20,
+    "themes_covered": 5,
+    "total_publishes": 0,
+    "email_sent": 0
+  }
+}

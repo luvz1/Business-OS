@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Blueprint Studios</title>
+<meta name="description" content="Blueprint Studios creates evidence-based digital products for anxiety relief, nervous system regulation, and mental wellness. Learn about our mission and approach.">
+<meta name="robots" content="index, follow">
+<style>
+:root {
+  --brand-teal: #4A9E8E; --brand-sage: #8CBEB2; --brand-amber: #E8A87C;
+  --brand-coral: #D98A7A; --brand-charcoal: #2D2A26; --brand-warm-gray: #8C8A86;
+  --brand-off-white: #F7F5F0; --brand-text: #2D2A26;
+  --brand-text-on-dark: #E8E4DF;
+  --gradient-hero: linear-gradient(135deg, #4A9E8E, #2D2A26);
+  --gradient-cta: linear-gradient(135deg, #E8A87C, #D4946A);
+  --gradient-accent: linear-gradient(135deg, #E8A87C, #4A9E8E);
+  --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:var(--font-body); color:var(--brand-text); background:var(--brand-off-white); line-height:1.7; }
+a { color:var(--brand-teal); text-decoration:none; }
+
+.nav-bar { position:fixed; top:0; left:0; right:0; z-index:100; padding:16px 24px; background:rgba(45,42,38,0.95); backdrop-filter:blur(8px); display:flex; justify-content:space-between; align-items:center; }
+.nav-links { display:flex; gap:20px; align-items:center; }
+.nav-links a { color:var(--brand-text-on-dark); font-size:13px; font-weight:500; }
+.nav-links a:hover { color:var(--brand-amber); text-decoration:none; }
+.nav-cta { padding:8px 20px; background:var(--gradient-cta); color:var(--brand-charcoal) !important; border-radius:50px; font-weight:600; font-size:13px; }
+
+.hero { min-height:40vh; display:flex; align-items:center; justify-content:center; background:var(--gradient-hero); padding:120px 24px 80px; text-align:center; color:#fff; }
+.hero-content { max-width:700px; }
+.hero h1 { font-family:var(--font-heading); font-size:clamp(34px,5vw,52px); font-weight:800; line-height:1.2; margin-bottom:16px; }
+.hero p { font-size:18px; color:var(--brand-text-on-dark); max-width:560px; margin:0 auto; }
+
+.section { padding:80px 24px; }
+.section-alt { background:#fff; }
+.section-dark { background:var(--brand-charcoal); color:#fff; }
+.container { max-width:720px; margin:0 auto; }
+.wide-container { max-width:960px; margin:0 auto; }
+.section h2 { font-family:var(--font-heading); font-size:clamp(28px,4vw,36px); font-weight:700; margin-bottom:16px; }
+.section h2 .accent { background:var(--gradient-accent); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+.section p, .section li { font-size:16px; color:var(--brand-warm-gray); margin-bottom:12px; }
+.section ul { padding-left:24px; margin-bottom:16px; }
+.section li { margin-bottom:8px; }
+
+.about-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:24px; margin:32px 0; }
+.about-card { background:#fff; border-radius:12px; padding:28px 20px; text-align:center; box-shadow:0 2px 12px rgba(0,0,0,0.06); }
+.about-card .icon { font-size:36px; margin-bottom:8px; }
+.about-card h3 { font-family:var(--font-heading); font-size:17px; font-weight:700; margin-bottom:6px; }
+.about-card p { font-size:14px; }
+
+.footer { background:var(--brand-charcoal); color:var(--brand-text-on-dark); padding:48px 24px; text-align:center; }
+.footer-links { display:flex; justify-content:center; gap:24px; flex-wrap:wrap; margin-bottom:24px; }
+.footer-links a { color:var(--brand-text-on-dark); font-size:13px; }
+.footer-links a:hover { color:var(--brand-amber); text-decoration:none; }
+.footer p { font-size:13px; opacity:0.6; }
+
+@media (max-width:768px) {
+  .hero { min-height:30vh; padding:100px 20px 60px; }
+  .section { padding:60px 20px; }
+  .nav-links a:not(.nav-cta) { display:none; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav-bar">
+  <div style="display:flex; align-items:center; gap:8px;">
+    <svg viewBox="0 0 80 80" fill="none" width="28" height="28"><circle cx="40" cy="40" r="30" stroke="#4A9E8E" stroke-width="2" fill="none" opacity="0.9"/><path d="M40 22C52 28 58 40 40 58C22 40 28 28 40 22Z" fill="#4A9E8E" opacity="0.7"/><circle cx="40" cy="40" r="10" stroke="#4A9E8E" stroke-width="1" fill="none" opacity="0.3"/></svg>
+    <span style="font-size:13px; font-weight:600; letter-spacing:2px; background:var(--gradient-cta); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;">BLUEPRINT STUDIOS</span>
+  </div>
+  <div class="nav-links">
+    <a href="/">Home</a>
+    <a href="/free-toolkit">Free Toolkit</a>
+    <a href="/contact">Contact</a>
+    <a href="https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=about&utm_medium=web&utm_campaign=nav-cta" class="nav-cta">Get The Blueprint →</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>About Blueprint Studios</h1>
+    <p>We create evidence-based digital products that help people understand their nervous system, calm chronic anxiety, and reclaim their peace.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Our <span class="accent">Mission</span></h2>
+    <p>Millions of people struggle with anxiety, overthinking, and nervous system dysregulation — yet most don't have access to clear, actionable, science-backed guidance.</p>
+    <p>Mental wellness shouldn't be confusing, expensive, or one-size-fits-all. Blueprint Studios exists to bridge the gap between clinical research and everyday practice — giving people the same techniques used by therapists, in a format they can use at home, on their own time.</p>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wide-container">
+    <h2 style="text-align:center;">What We <span class="accent">Stand For</span></h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="icon">🔬</div>
+        <h3>Science First</h3>
+        <p>Every technique in our products is grounded in established clinical frameworks — CBT, ACT, polyvagal theory, and somatic psychology.</p>
+      </div>
+      <div class="about-card">
+        <div class="icon">👥</div>
+        <h3>Accessible to All</h3>
+        <p>We offer free resources alongside premium products because everyone deserves access to quality mental wellness tools.</p>
+      </div>
+      <div class="about-card">
+        <div class="icon">🛡️</div>
+        <h3>No Hype, No Fluff</h3>
+        <p>We don't sell quick fixes or miracle cures. We provide real, evidence-based tools that work — backed by clinical research.</p>
+      </div>
+      <div class="about-card">
+        <div class="icon">🌱</div>
+        <h3>Privacy Matters</h3>
+        <p>We never sell your data, never spam your inbox, and never use dark patterns. Your trust is our most valuable asset.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Our <span class="accent">Products</span></h2>
+    <p>The Calm Mind Blueprint is our flagship product — 329 pages of evidence-based techniques, printable worksheets, and a complete 21-day action plan for nervous system regulation and anxiety relief.</p>
+    <p>We also offer free resources including our Toolkit Sampler, 7-Day Anxiety Reset Guide, and Nervous System Regulation Guide — because everyone deserves a starting point.</p>
+    <p style="margin-top:24px;"><a href="https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=about&utm_medium=web&utm_campaign=learn-more" style="display:inline-block; padding:14px 36px; background:var(--gradient-cta); color:var(--brand-charcoal); border-radius:50px; font-weight:700; text-decoration:none;">Explore The Calm Mind Blueprint →</a></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/free-toolkit">Free Toolkit</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
+  </div>
+  <p>&copy; 2026 Blueprint Studios. For educational purposes only.</p>
+</footer>
+</body>
+</html>

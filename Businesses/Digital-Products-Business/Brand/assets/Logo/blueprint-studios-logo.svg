@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" fill="none">
+  <defs>
+    <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A9E8E"/>
+      <stop offset="100%" stop-color="#8CBEB2"/>
+    </linearGradient>
+  </defs>
+  <!-- Zen circle (enso) symbol -->
+  <g transform="translate(40,60)">
+    <!-- Outer circle -->
+    <circle cx="0" cy="0" r="30" stroke="url(#logoGrad)" stroke-width="2.5" fill="none" opacity="0.9"/>
+    <!-- Inner calm leaf shape -->
+    <path d="M0 -18 C12 -12 18 0 0 18 C-18 0 -12 -12 0 -18Z" fill="url(#logoGrad)" opacity="0.7"/>
+    <!-- Subtle inner circle -->
+    <circle cx="0" cy="0" r="10" stroke="#4A9E8E" stroke-width="1" fill="none" opacity="0.3"/>
+  </g>
+  <!-- Wordmark -->
+  <g transform="translate(90, 52)">
+    <text x="0" y="0" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#2D2A26" letter-spacing="1">BLUEPRINT</text>
+    <text x="0" y="32" font-family="'Inter', -apple-system, sans-serif" font-size="13" font-weight="400" fill="#8C8A86" letter-spacing="6">STUDIOS</text>
+  </g>
+</svg>

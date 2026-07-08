@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Toolkit — The Calm Mind Blueprint</title>
+<meta name="description" content="Download your free Calm Mind Blueprint Toolkit — 50+ printable worksheets, anxiety tracking system, and 21-day action plan.">
+<meta name="robots" content="index, follow">
+<style>
+/* ── Brand Variables ── */
+:root {
+  --brand-teal: #4A9E8E;
+  --brand-sage: #8CBEB2;
+  --brand-amber: #E8A87C;
+  --brand-coral: #D98A7A;
+  --brand-charcoal: #2D2A26;
+  --brand-warm-gray: #8C8A86;
+  --brand-off-white: #F7F5F0;
+  --brand-bg: #F7F5F0;
+  --brand-text: #2D2A26;
+  --brand-text-muted: #8C8A86;
+  --brand-text-on-dark: #E8E4DF;
+  --gradient-hero: linear-gradient(135deg, #4A9E8E, #2D2A26);
+  --gradient-cta: linear-gradient(135deg, #E8A87C, #D4946A);
+  --gradient-accent: linear-gradient(135deg, #E8A87C, #4A9E8E);
+  --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); color: var(--brand-text); background: var(--brand-off-white); line-height: 1.7; }
+img { max-width: 100%; height: auto; }
+a { color: var(--brand-teal); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ── Nav ── */
+.nav-bar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 16px 24px; background: rgba(45,42,38,0.92); backdrop-filter: blur(8px);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.nav-bar .logo { display: flex; align-items: center; gap: 8px; }
+.nav-bar .logo svg { width: 28px; height: 28px; }
+.nav-bar .logo span { font-family: var(--font-body); font-size: 13px; font-weight: 600; letter-spacing: 2px; background: var(--gradient-cta); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.nav-links { display: flex; gap: 20px; align-items: center; }
+.nav-links a { color: var(--brand-text-on-dark); font-size: 13px; font-weight: 500; transition: color 0.2s; }
+.nav-links a:hover { color: var(--brand-amber); text-decoration: none; }
+.nav-cta { padding: 8px 20px; background: var(--gradient-cta); color: var(--brand-charcoal) !important; border-radius: 50px; font-weight: 600; font-size: 13px; }
+.nav-cta:hover { opacity: 0.9; text-decoration: none !important; }
+
+/* ── Hero ── */
+.hero {
+  min-height: 70vh; display: flex; align-items: center; justify-content: center;
+  background: var(--gradient-hero); padding: 120px 24px 80px; text-align: center; color: #fff;
+}
+.hero-content { max-width: 720px; }
+.hero .badge { display: inline-block; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 20px; padding: 6px 18px; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 24px; font-family: var(--font-body); color: var(--brand-text-on-dark); }
+.hero h1 { font-family: var(--font-heading); font-size: clamp(32px, 5vw, 48px); font-weight: 800; line-height: 1.2; margin-bottom: 16px; }
+.hero p { font-size: clamp(16px, 2vw, 20px); color: var(--brand-text-on-dark); max-width: 600px; margin: 0 auto 32px; }
+.hero-stats { display: flex; justify-content: center; gap: 32px; flex-wrap: wrap; margin-bottom: 32px; }
+.hero-stat-num { color: var(--brand-amber); font-size: 28px; font-weight: 700; }
+.hero-stat-label { color: var(--brand-warm-gray); font-size: 12px; text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
+
+/* ── Email Form ── */
+.email-form { display: flex; gap: 12px; max-width: 500px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
+.email-form input { flex: 1; min-width: 240px; padding: 14px 20px; border: 2px solid rgba(255,255,255,0.2); border-radius: 50px; font-size: 15px; background: rgba(255,255,255,0.08); color: #fff; outline: none; font-family: var(--font-body); }
+.email-form input::placeholder { color: rgba(255,255,255,0.5); }
+.email-form input:focus { border-color: var(--brand-amber); background: rgba(255,255,255,0.12); }
+.email-form button { padding: 14px 36px; background: var(--gradient-cta); color: var(--brand-charcoal); border: none; border-radius: 50px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: var(--font-body); transition: transform 0.2s, box-shadow 0.2s; }
+.email-form button:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(232,168,124,0.35); }
+
+/* ── Sections ── */
+.section { padding: 80px 24px; }
+.section-dark { background: var(--brand-charcoal); color: #fff; }
+.section-alt { background: #fff; }
+.container { max-width: 900px; margin: 0 auto; }
+.container-narrow { max-width: 640px; margin: 0 auto; }
+.section h2 { font-family: var(--font-heading); font-size: clamp(28px, 4vw, 38px); font-weight: 700; text-align: center; margin-bottom: 16px; line-height: 1.3; }
+.section h2 .accent { background: var(--gradient-accent); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.section .subtitle { text-align: center; color: var(--brand-warm-gray); font-size: 17px; max-width: 600px; margin: 0 auto 48px; }
+.section-dark .subtitle { color: var(--brand-text-on-dark); opacity: 0.7; }
+
+/* ── Benefit Cards ── */
+.benefits { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+.benefit-card { background: #fff; border-radius: 12px; padding: 32px 24px; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+.section-dark .benefit-card { background: rgba(255,255,255,0.06); box-shadow: none; }
+.benefit-card .icon { font-size: 36px; margin-bottom: 12px; }
+.benefit-card h3 { font-family: var(--font-heading); font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+.benefit-card p { font-size: 14px; color: var(--brand-warm-gray); }
+.section-dark .benefit-card p { color: var(--brand-text-on-dark); opacity: 0.7; }
+
+/* ── Testimonial ── */
+.testimonial-card { background: #fff; border-radius: 12px; padding: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); max-width: 600px; margin: 0 auto; }
+.testimonial-card .stars { color: var(--brand-amber); font-size: 16px; margin-bottom: 8px; }
+.testimonial-card blockquote { font-size: 16px; line-height: 1.7; margin-bottom: 12px; font-style: italic; }
+.testimonial-card cite { font-size: 14px; color: var(--brand-warm-gray); font-style: normal; }
+
+/* ── Trust Strip ── */
+.trust-strip { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; padding: 0 24px; }
+.trust-strip span { font-size: 13px; color: var(--brand-text-on-dark); opacity: 0.8; }
+.trust-strip-light span { color: var(--brand-warm-gray); }
+
+/* ── Footer ── */
+.footer { background: var(--brand-charcoal); color: var(--brand-text-on-dark); padding: 48px 24px; text-align: center; }
+.footer a { color: var(--brand-amber); }
+.footer-links { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin-bottom: 24px; }
+.footer-links a { color: var(--brand-text-on-dark); font-size: 13px; }
+.footer-links a:hover { color: var(--brand-amber); }
+.footer p { font-size: 13px; opacity: 0.6; }
+
+/* ── Success Message ── */
+#email-success { display: none; padding: 20px; background: rgba(255,255,255,0.08); border-radius: 12px; margin-top: 20px; max-width: 500px; margin-left: auto; margin-right: auto; }
+#email-success p:first-child { color: var(--brand-amber); font-weight: 600; font-size: 18px; }
+#email-success p { color: var(--brand-text-on-dark); font-size: 15px; }
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .hero { min-height: 60vh; padding: 100px 20px 60px; }
+  .section { padding: 60px 20px; }
+  .nav-links a:not(.nav-cta) { display: none; }
+  .email-form input { min-width: 100%; }
+  .email-form button { width: 100%; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ Nav ═══ -->
+<nav class="nav-bar">
+  <div class="logo">
+    <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="30" stroke="#4A9E8E" stroke-width="2" fill="none" opacity="0.9"/><path d="M40 22C52 28 58 40 40 58C22 40 28 28 40 22Z" fill="#4A9E8E" opacity="0.7"/><circle cx="40" cy="40" r="10" stroke="#4A9E8E" stroke-width="1" fill="none" opacity="0.3"/></svg>
+    <span>BLUEPRINT STUDIOS</span>
+  </div>
+  <div class="nav-links">
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+    <a href="https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=landing-page&utm_medium=web&utm_campaign=nav-cta" class="nav-cta">Get The Blueprint →</a>
+  </div>
+</nav>
+
+<!-- ═══ Hero ═══ -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="badge">Free Download</div>
+    <h1>Get The Calm Mind Blueprint Toolkit — Free</h1>
+    <p>50+ printable worksheets, an anxiety tracking system, and a complete 21-day action plan to regulate your nervous system and break free from chronic stress.</p>
+    <form class="email-form" id="email-form" action="#" method="post" data-netlify="true" name="toolkit-capture">
+      <input type="hidden" name="form-name" value="toolkit-capture">
+      <input type="hidden" name="utm_source" id="form-utm_source" value="">
+      <input type="hidden" name="utm_medium" id="form-utm_medium" value="">
+      <input type="hidden" name="utm_campaign" id="form-utm_campaign" value="">
+      <input type="hidden" name="utm_content" id="form-utm_content" value="">
+      <input type="hidden" name="ref" id="form-ref" value="">
+      <input type="hidden" name="product" value="free-toolkit">
+      <input type="email" name="email" id="email-input" placeholder="Enter your email address" required>
+      <button type="submit">Send Me The Free Toolkit →</button>
+    </form>
+    <div class="trust-strip" style="margin-top:24px;">
+      <span>✅ No spam</span>
+      <span>🔒 Your data stays private</span>
+      <span>📥 Instant download</span>
+    </div>
+    <div id="email-success">
+      <p>✅ Check your inbox!</p>
+      <p>Your free toolkit download link is on the way.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Why This Toolkit ═══ -->
+<section class="section section-alt">
+  <div class="container">
+    <h2>What You'll Get Inside <span class="accent">The Free Toolkit</span></h2>
+    <p class="subtitle">Everything you need to start your calm mind journey — no strings attached.</p>
+    <div class="benefits">
+      <div class="benefit-card">
+        <div class="icon">📝</div>
+        <h3>50+ Printable Worksheets</h3>
+        <p>CBT thought records, anxiety tracking sheets, gratitude journals, and daily reflection templates you can use immediately.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">📊</div>
+        <h3>Anxiety Tracking System</h3>
+        <p>Track your triggers, symptoms, and progress over 21 days with our evidence-based scoring system.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">🗓️</div>
+        <h3>21-Day Action Plan</h3>
+        <p>Day-by-day guidance combining CBT, ACT, polyvagal theory, and somatic exercises into one manageable plan.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">🧘</div>
+        <h3>Somatic Exercises</h3>
+        <p>Step-by-step body-based exercises — physiological sighs, progressive muscle relaxation, box breathing, and grounding techniques.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">📖</div>
+        <h3>Sleep Recovery Protocol</h3>
+        <p>Evidence-based sleep hygiene plan proven to reduce racing thoughts at night and improve sleep quality within 7 days.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">🆘</div>
+        <h3>Crisis Plan Builder</h3>
+        <p>Create your personalized panic attack and anxiety crisis plan — know exactly what to do when the overwhelm hits.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Testimonial ═══ -->
+<section class="section">
+  <div class="container-narrow">
+    <h2>What Readers Are <span class="accent">Saying</span></h2>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <blockquote>"The toolkit alone was worth everything. Having printable worksheets I can fill out by hand made the concepts finally click for me. The anxiety tracking system helped me identify patterns I'd been missing for years."</blockquote>
+      <cite>— Sarah K., Anxiety Recovery Journey</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Trust Section ═══ -->
+<section class="section section-dark">
+  <div class="container">
+    <h2>Why <span class="accent">Free?</span></h2>
+    <p class="subtitle">We believe everyone deserves access to evidence-based mental wellness tools. The full Calm Mind Blueprint (329 pages) is our premium product, but this free toolkit gives you real, usable resources — not a tease, not a sample, but genuinely useful tools.</p>
+    <div class="benefits">
+      <div class="benefit-card">
+        <h3>Evidence-Based</h3>
+        <p>All techniques grounded in CBT, ACT, polyvagal theory, and clinical research.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Used Immediately</h3>
+        <p>No setup, no accounts — download and start using within 2 minutes.</p>
+      </div>
+      <div class="benefit-card">
+        <h3>Zero Obligation</h3>
+        <p>We send max 1 email per day. Unsubscribe anytime with one click.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Final CTA ═══ -->
+<section class="section section-alt">
+  <div class="container-narrow" style="text-align:center;">
+    <h2>Ready for the <span class="accent">Full Blueprint?</span></h2>
+    <p style="font-size:17px; color:var(--brand-warm-gray); margin-bottom:32px;">329 pages. 21 evidence-based steps. Printable worksheets. Lifetime updates. 30-day guarantee.</p>
+    <a href="https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=free-toolkit&utm_medium=web&utm_campaign=bottom-cta" style="display:inline-block; padding:16px 48px; background:var(--gradient-cta); color:var(--brand-charcoal); border-radius:50px; font-size:18px; font-weight:700; text-decoration:none; box-shadow:0 4px 20px rgba(232,168,124,0.35); transition:transform 0.2s;">Get The Calm Mind Blueprint →</a>
+  </div>
+</section>
+
+<!-- ═══ Footer ═══ -->
+<footer class="footer">
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/free-toolkit">Free Toolkit</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
+  </div>
+  <p>&copy; 2026 Blueprint Studios. All rights reserved. This site is for educational purposes and does not replace professional medical advice.</p>
+</footer>
+
+<script>
+(function() {
+  /* ── UTM Capture ── */
+  (function() {
+    var params = new URLSearchParams(window.location.search);
+    var fields = ['utm_source','utm_medium','utm_campaign','utm_content','ref'];
+    fields.forEach(function(f) {
+      var el = document.getElementById('form-' + f);
+      if (el && params.get(f)) el.value = params.get(f);
+    });
+    if (params.get('ref')) {
+      var refInput = document.getElementById('form-ref');
+      if (refInput) refInput.value = params.get('ref');
+    }
+  })();
+
+  /* ── Email Form Submit ── */
+  var form = document.getElementById('email-form');
+  if (form) {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var email = document.getElementById('email-input').value.trim();
+      if (!email) return;
+
+      var btn = form.querySelector('button');
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+
+      var formData = new FormData(form);
+      var data = {};
+      formData.forEach(function(val, key) { data[key] = val; });
+
+      fetch('/api/capture-email', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      })
+      .then(function(r) { return r.json(); })
+      .then(function(res) {
+        if (res.success) {
+          form.style.display = 'none';
+          document.getElementById('email-success').style.display = 'block';
+        } else {
+          btn.disabled = false;
+          btn.textContent = 'Send Me The Free Toolkit →';
+          alert('Something went wrong. Please try again.');
+        }
+      })
+      .catch(function() {
+        btn.disabled = false;
+        btn.textContent = 'Send Me The Free Toolkit →';
+        alert('Network error. Please check your connection and try again.');
+      });
+    });
+  }
+})();
+</script>
+
+</body>
+</html>

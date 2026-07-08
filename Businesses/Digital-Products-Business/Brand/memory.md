@@ -11,7 +11,7 @@
 | Area | Status | Notes |
 |------|--------|-------|
 | Brand Style Guide | ✅ Complete | `Design/brand_style.json` — comprehensive |
-| Logo Files | 🔴 Not Created | Need PNG, SVG, ICO, favicon |
+| Logo Files | 🟡 Partial | SVG created at Brand/assets/Logo/ — PNG/ICO still needed (placeholder docs exist) |
 | Color Palette | ✅ Defined | Teal/sage primary, warm amber accents |
 | Typography | ✅ Defined | Playfair Display + Inter |
 | Voice/Tone | ✅ Defined | 5 tone modes documented |
@@ -33,8 +33,8 @@
 
 | Gap | Priority | Assigned | Target Resolution |
 |-----|----------|----------|-------------------|
-| Logo files not created | P0 | Design | Phase 1.7 |
-| Landing page uses wrong colors | P0 | Design | Phase 1.7 |
+| Logo files not created | P0 | Design | 🟡 SVG created — PNG/ICO still needed |
+| Landing page uses wrong colors | P0 | Design | ✅ Complete — teal/charcoal theme deployed |
 | Gumroad store unbranded | P0 | Brand | Phase 1.7 |
 | Social profiles unbranded | P1 | Brand | Phase 1.7 |
 | Email templates unbranded | P1 | Brand | Phase 1.7 |

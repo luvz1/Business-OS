@@ -1,8 +1,12 @@
-"""Publishing Bridge — Multi-Platform Publishing via WoopSocial REST API.
+"""Publishing Bridge — Multi-Platform Publishing.
 
-Connects the Content Factory pipeline to WoopSocial for scheduled publishing
-across TikTok, Instagram, and Pinterest. Falls back to local save for platforms
-WoopSocial doesn't support (Reddit, Quora, Bluesky, Medium).
+Routes content to the correct publishing channel:
+  - WoopSocial (REST API): TikTok, Instagram, Pinterest
+  - Buffer (MCP outbox): YouTube Shorts, Bluesky
+  - Disk save (manual): Reddit, Quora, Medium
+
+Buffer-routed platforms save structured JSON to a buffer-outbox/ directory.
+Claude Code picks up outbox items and pushes them through the Buffer MCP.
 
 Usage:
     from publishing_bridge import PublishingBridge
@@ -57,6 +61,10 @@ MEDIA_MAX_SIZE = {
 
 SUPPORTED_WOOP_PLATFORMS = {"tiktok", "instagram", "pinterest"}
 
+# Buffer-routed platforms (content saved to outbox for MCP publishing)
+BUFFER_ROUTED_PLATFORMS = {"youtube", "bluesky"}
+BUFFER_OUTBOX_DIR = OUTPUT_DIR / "buffer-outbox"
+
 # ── Platform-Specific Publishing Config ────────────────────────────────────────
 
 PLATFORM_CONFIG = {
@@ -75,6 +83,17 @@ PLATFORM_CONFIG = {
     },
     "pinterest": {
         "board_id": "thecalmmindz/nervous-system-regulation",
+    },
+    "youtube": {
+        "title_prefix": "YouTube Shorts",
+        "privacy": "public",
+        "category": "22",  # People & Blogs
+        "tags": ["mindfulness", "anxiety relief", "nervous system"],
+    },
+    "bluesky": {
+        "max_chars": 300,
+        "max_hashtags": 3,
+        "link_support": "yes",
     },
     "reddit": {
         "subreddit": "r/AnxietyHelp",
@@ -116,6 +135,11 @@ class PublishingBridge:
     ) -> dict:
         """Publish content to a social platform.
 
+        Routes by platform:
+          - WoopSocial (REST API):  tiktok, instagram, pinterest
+          - Buffer (MCP outbox):    youtube, bluesky
+          - Disk save (manual):     reddit, quora, medium
+
         Args:
             video_path: Path to video file (for video platforms).
             image_path: Path to image file (for image-only platforms).
@@ -144,7 +168,17 @@ class PublishingBridge:
                 dry_run=dry_run,
             )
 
-        # ── Fallback for non-WoopSocial platforms ─────────────────────────
+        # ── Buffer-routed platforms (MCP outbox) ──────────────────────────
+        if platform in BUFFER_ROUTED_PLATFORMS:
+            return self._save_for_buffer_publish(
+                file_path=payload_path,
+                content=content,
+                platform=platform,
+                schedule=schedule,
+                dry_run=dry_run,
+            )
+
+        # ── Fallback for manual-publish platforms ─────────────────────────
         return self._save_for_manual_publish(
             file_path=payload_path,
             content=content,
@@ -479,6 +513,108 @@ class PublishingBridge:
 
         return {"status": "saved_for_manual", "path": str(json_path), **entry}
 
+    # ── Buffer MCP Publishing ─────────────────────────────────────────────────
+
+    def _save_for_buffer_publish(
+        self,
+        file_path: str,
+        content: dict,
+        platform: str,
+        schedule: Optional[str] = None,
+        dry_run: bool = False,
+    ) -> dict:
+        """Save content for Buffer MCP publishing.
+
+        Writes a structured JSON file to buffer-outbox/ that Claude Code
+        picks up and publishes via the Buffer MCP tools.
+
+        Buffer MCP createPost parameters per platform:
+          - YouTube: channelId, text, assets=[{video: {url}}],
+                     metadata={youtube: {title, categoryId, privacy}}
+          - Bluesky: channelId, text, schedulingType, mode
+        """
+        buffer_outbox_dir = OUTPUT_DIR / "buffer-outbox"
+        buffer_outbox_dir.mkdir(parents=True, exist_ok=True)
+
+        timestamp = now_iso().replace(":", "-")
+        filename = f"{platform}_{self.id}_{timestamp}.json"
+
+        # Build common fields
+        caption = content.get("formatted_caption", "") or content.get("caption", "")
+        text = content.get("hook", "") + "\n\n" + caption if content.get("hook") else caption
+        hashtags = content.get("hashtags", [])
+        tag_text = " ".join(f"#{t}" for t in hashtags) if hashtags else ""
+        if tag_text:
+            text = text + "\n\n" + tag_text
+
+        outbox_entry = {
+            "platform": platform,
+            "timestamp": timestamp,
+            "bridger_id": self.id,
+            "dry_run": dry_run,
+            "content": {
+                "text": text,
+                "hashtags": hashtags,
+            },
+            "media": {},
+        }
+
+        # ── YouTube-specific ──────────────────────────────────────────────
+        if platform == "youtube":
+            cfg = PLATFORM_CONFIG.get("youtube", {})
+            title = content.get("title", "") or content.get("hook", "")
+            outbox_entry["content"]["title"] = title
+            outbox_entry["content"]["privacy"] = cfg.get("privacy", "public")
+            outbox_entry["content"]["category"] = cfg.get("category", "22")
+            outbox_entry["content"]["tags"] = cfg.get("tags", []) + hashtags
+            outbox_entry["content"]["description"] = text
+
+            if file_path and os.path.isfile(file_path):
+                outbox_entry["media"]["video_path"] = file_path
+                # Buffer needs a public URL, so we note the local path
+                outbox_entry["media"]["local_path"] = file_path
+                outbox_entry["media"]["needs_upload"] = True
+
+            outbox_entry["buffer_mcp"] = {
+                "action": "createPost",
+                "hint": "Use Buffer MCP createPost with video asset, "
+                        "metadata.youtube={{title, categoryId, privacy}}",
+            }
+
+        # ── Bluesky-specific ──────────────────────────────────────────────
+        elif platform == "bluesky":
+            cfg = PLATFORM_CONFIG.get("bluesky", {})
+            # Bluesky has 300 char limit — truncate if needed
+            max_chars = cfg.get("max_chars", 300)
+            if len(text) > max_chars:
+                text = text[:max_chars - 3] + "..."
+            outbox_entry["content"]["text"] = text
+            outbox_entry["content"]["max_chars"] = max_chars
+
+            if file_path and os.path.isfile(file_path):
+                outbox_entry["media"]["image_path"] = file_path
+                outbox_entry["media"]["local_path"] = file_path
+                outbox_entry["media"]["needs_upload"] = True
+
+            outbox_entry["buffer_mcp"] = {
+                "action": "createPost",
+                "hint": "Use Buffer MCP createPost with text content",
+            }
+
+        # Write the outbox entry
+        outbox_path = buffer_outbox_dir / filename
+        outbox_path.write_text(json.dumps(outbox_entry, indent=2), encoding="utf-8")
+        print(f"[PUBLISH] Saved for Buffer MCP publish: {outbox_path}")
+
+        entry = {
+            "timestamp": timestamp,
+            "platform": platform,
+            "saved_to": str(outbox_path),
+        }
+        self.publish_log.append(entry)
+
+        return {"status": "saved_for_buffer_mcp", "path": str(outbox_path), **entry}
+
     # ── Reporting ──────────────────────────────────────────────────────────────
 
     def publish_summary(self) -> str:
@@ -501,7 +637,8 @@ def main():
 
     parser = argparse.ArgumentParser(description="Publishing Bridge")
     parser.add_argument("--platform", default="tiktok",
-                        choices=list(WOOP_ACCOUNTS.keys()) + ["reddit", "quora", "bluesky", "medium"])
+                        choices=list(WOOP_ACCOUNTS.keys())
+                        + ["youtube", "bluesky", "reddit", "quora", "medium"])
     parser.add_argument("--video", help="Path to video file")
     parser.add_argument("--caption", default="Test caption from Publishing Bridge")
     parser.add_argument("--schedule", help="ISO 8601 schedule time")
