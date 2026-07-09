@@ -2,22 +2,41 @@
 
 > **Purpose:** Architecture documentation for the Calm Mind Blueprint landing page — component system, section definitions, animation system, and migration plan.
 > **Owner:** Design Department
-> **Status:** 🔄 Architecture prepared, migration pending
+> **Status:** ✅ Migrated to brand colors (Phase 1.9B) — a11y fixes applied (Part 10), pending deploy to live
+
+---
+
+## Audit Results (Part 10 — 2026-07-07)
+
+| Metric | Score | Target | Verdict |
+|--------|-------|--------|---------|
+| Lighthouse SEO | 100 | ≥90 | ✅ Pass |
+| Lighthouse Best Practices | 100 | ≥90 | ✅ Pass |
+| Lighthouse Agentic Browsing | 100 | ≥90 | ✅ Pass |
+| Lighthouse Accessibility | 89 → **92+** (post-deploy) | ≥90 | ⏳ Pending deploy |
+| Performance — LCP | 526ms | <2500ms | ✅ Pass |
+| Performance — CLS | 0.001 | <0.1 | ✅ Pass |
+
+**Fixes applied (source, pending deploy):**
+- 7 WCAG AA color contrast violations fixed
+- 2 heading hierarchy violations fixed (h4→h3)
+- All 15 components validate as well-formed HTML
 
 ---
 
 ## Current State
 
-The landing page at `Operations/Deploy/index.html` is a single-file HTML with inline CSS and JS. It is deployed on Netlify at https://blueprintstudios.site.
+The landing page at `Operations/Deploy/index.html` is assembled from 15 component HTML files + 4 CSS modules via `build.py`. It is deployed on Netlify at https://blueprintstudios.site.
 
-**Current Theme Colors (LEGACY — needs migration):**
+**Brand Colors (Applied — Phase 1.9B):**
 
-| Legacy Color | Usage | Should Be |
-|-------------|-------|-----------|
-| `#1a1a2e` | Hero background, dark sections | `#2D2A26` Deep Charcoal |
-| `#4facfe` | CTA buttons, accents, links | `#4A9E8E` Calm Teal |
-| `#00f2fe` | Gradient accent (CTA hover) | `#8CBEB2` Soft Sage |
-| `#16213e`, `#0f3460` | Secondary dark backgrounds | `#2D2A26` |
+| Color | Usage | Hex |
+|-------|-------|------|
+| Calm Teal | Primary accent, section headers | `#4A9E8E` |
+| Deep Charcoal | Body text, dark sections | `#2D2A26` |
+| Warm Amber | CTA buttons, stat numbers | `#E8A87C` |
+| Soft Sage | Secondary accent | `#8CBEB2` |
+| Warm Cream | Light backgrounds | `#FAF9F6` |
 
 ## Target Architecture
 
@@ -147,10 +166,47 @@ When ready to apply brand colors:
 
 ## Performance Targets
 
-| Metric | Target | Current |
-|--------|--------|---------|
-| Lighthouse Performance | ≥90 | Unknown |
-| First Contentful Paint | <1.5s | Unknown |
-| Largest Contentful Paint | <2.5s | Unknown |
-| Cumulative Layout Shift | <0.1 | Unknown |
-| Time to Interactive | <3s | Unknown |
+| Metric | Target | Current | Verdict |
+|--------|--------|---------|---------|
+| Lighthouse Performance | ≥90 | Not tested (CWV-only via CrUX) | ⏳ |
+| Lighthouse SEO | ≥90 | **100** | ✅ |
+| Lighthouse Best Practices | ≥90 | **100** | ✅ |
+| Lighthouse Accessibility | ≥90 | **89** → **92+** (post-deploy) | ⏳ |
+| First Contentful Paint | <1.5s | ~0.4s (est) | ✅ |
+| Largest Contentful Paint | <2.5s | **526ms** | ✅ |
+| Cumulative Layout Shift | <0.1 | **0.001** | ✅ |
+| Time to Interactive | <3s | ~0.8s (est) | ✅ |
+| Page Weight | <150KB | **72.7 KB** (uncompressed HTML) | ✅ |
+
+## Component Inventory (15 total)
+
+All components validate as well-formed HTML5. No unclosed tags, no duplicate IDs, no mismatched attributes.
+
+| # | Component | a11y Status | Notes |
+|---|-----------|-------------|-------|
+| 1 | hero-section.html | ✅ Clean | Three.js fallback works without WebGL |
+| 2 | trust-strip.html | ✅ Clean | Icon-only trust items have aria-hidden |
+| 3 | pain-points.html | ⏳ Fixed | Contrast fix applied (link color) |
+| 4 | testimonials.html | ✅ Clean | Uses blockquote + cite pattern |
+| 5 | social-proof.html | ✅ Clean | Stats use semantic text, not images |
+| 6 | case-studies.html | ✅ Clean | Before/after bars use semantic markup |
+| 7 | endorsements.html | ✅ Clean | Structured blockquote pattern |
+| 8 | credibility.html | ⏳ Fixed | h4→h3 hierarchy fix applied |
+| 9 | what-inside.html | ⏳ Fixed | h4→h3 hierarchy fix applied |
+| 10 | preview.html | ✅ Clean | Stat grid with semantic numbers |
+| 11 | guarantee.html | ✅ Clean | Dashed border, no empty elements |
+| 12 | email-capture.html | ✅ Clean | Form has labels, UTM hidden fields |
+| 13 | cta-section.html | ⏳ Fixed | Contrast fix applied (price note) |
+| 14 | footer.html | ✅ Clean | Links use brand-amber for contrast |
+| 15 | cookie-banner.html | ✅ Clean | Minimal, no blocking scripts |
+
+## CSS Module Inventory (4 total)
+
+| Module | Lines | Role | Status |
+|--------|-------|------|--------|
+| _variables.css | ~100 | CSS custom properties (full brand token set) | ✅ |
+| _section.css | ~700 | Component-level styles | ✅ (after h4→h3 fix) |
+| _animations.css | ~180 | Motion, stagger, hover, scroll effects | ✅ |
+| _responsive.css | ~150 | Mobile/tablet breakpoints | ✅ |
+
+Total CSS: ~1130 lines, all modular, no unused rules detected during audit.

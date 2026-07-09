@@ -1,0 +1,399 @@
+{
+  "product_id": "PROD-2026-07-09-E3CB2598",
+  "created_at": "2026-07-09T01:48:14Z",
+  "title": "The CBT Anxiety Relief Workbook",
+  "type": "workbook",
+  "type_label": "Workbook",
+  "topic": "CBT Techniques for Daily Anxiety Management",
+  "description": "A comprehensive workbook designed to help you master cbt techniques for daily anxiety management. This 30-60 pages PDF resource includes Introduction & How to Use, practical exercises, and actionable strategies. Created with evidence-based approaches and grounded in the Calm Mind Blueprint methodology — warm, science-backed, and immediately useful.",
+  "price": 17.0,
+  "currency": "USD",
+  "format": "PDF",
+  "available_formats": [
+    "PDF"
+  ],
+  "page_range": "30-60 pages",
+  "estimated_production_hours": 16,
+  "tags": [
+    "digital product",
+    "printable",
+    "cbt techniques for daily anxiety management",
+    "workbook",
+    "techniques"
+  ],
+  "outline": [
+    {
+      "section_number": 1,
+      "title": "Introduction & How to Use",
+      "description": "Content covering introduction & how to use for cbt techniques for daily anxiety management"
+    },
+    {
+      "section_number": 2,
+      "title": "Core Exercises (6-8)",
+      "description": "Content covering core exercises (6-8) for cbt techniques for daily anxiety management"
+    },
+    {
+      "section_number": 3,
+      "title": "Self-Assessment Quizzes",
+      "description": "Content covering self-assessment quizzes for cbt techniques for daily anxiety management"
+    },
+    {
+      "section_number": 4,
+      "title": "Action Worksheets",
+      "description": "Content covering action worksheets for cbt techniques for daily anxiety management"
+    },
+    {
+      "section_number": 5,
+      "title": "Progress Tracker",
+      "description": "Content covering progress tracker for cbt techniques for daily anxiety management"
+    },
+    {
+      "section_number": 6,
+      "title": "Resource Guide",
+      "description": "Content covering resource guide for cbt techniques for daily anxiety management"
+    },
+    {
+      "section_number": 7,
+      "title": "Glossary",
+      "description": "Content covering glossary for cbt techniques for daily anxiety management"
+    }
+  ],
+  "content_sections": [
+    {
+      "section_number": 1,
+      "title": "Introduction & How to Use",
+      "description": "Content covering introduction & how to use for cbt techniques for daily anxiety management",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to introduction & how to use",
+        "Practical application for cbt techniques for daily anxiety management",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Empathetic and validating",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    },
+    {
+      "section_number": 2,
+      "title": "Core Exercises (6-8)",
+      "description": "Content covering core exercises (6-8) for cbt techniques for daily anxiety management",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to core exercises (6-8)",
+        "Practical application for cbt techniques for daily anxiety management",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Direct and action-oriented",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    },
+    {
+      "section_number": 3,
+      "title": "Self-Assessment Quizzes",
+      "description": "Content covering self-assessment quizzes for cbt techniques for daily anxiety management",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to self-assessment quizzes",
+        "Practical application for cbt techniques for daily anxiety management",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    },
+    {
+      "section_number": 4,
+      "title": "Action Worksheets",
+      "description": "Content covering action worksheets for cbt techniques for daily anxiety management",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to action worksheets",
+        "Practical application for cbt techniques for daily anxiety management",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Direct and action-oriented",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    },
+    {
+      "section_number": 5,
+      "title": "Progress Tracker",
+      "description": "Content covering progress tracker for cbt techniques for daily anxiety management",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to progress tracker",
+        "Practical application for cbt techniques for daily anxiety management",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    },
+    {
+      "section_number": 6,
+      "title": "Resource Guide",
+      "description": "Content covering resource guide for cbt techniques for daily anxiety management",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to resource guide",
+        "Practical application for cbt techniques for daily anxiety management",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Authoritative and evidence-based",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    },
+    {
+      "section_number": 7,
+      "title": "Glossary",
+      "description": "Content covering glossary for cbt techniques for daily anxiety management",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Introduction to glossary",
+        "Practical application for cbt techniques for daily anxiety management",
+        "Actionable exercises and reflection prompts",
+        "Summary and key takeaways"
+      ],
+      "brand_voice_applied": {
+        "tone": "Authoritative and evidence-based",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      }
+    }
+  ],
+  "brand": {
+    "brand_name": "Calm Mind Blueprint",
+    "colors": {
+      "primary": {
+        "calm_teal": "#4A9E8E",
+        "soft_sage": "#8CBEB2"
+      },
+      "accent": {
+        "warm_amber": "#E8A87C",
+        "gentle_coral": "#D98A7A"
+      },
+      "neutral": {
+        "off_white": "#F7F5F0",
+        "warm_gray": "#8C8A86",
+        "deep_charcoal": "#2D2A26"
+      },
+      "functional": {
+        "success": "#5CB87A",
+        "info": "#6B9FD2",
+        "warning": "#E8A87C",
+        "error": "#C96B6B"
+      },
+      "rules": [
+        "Primary text MUST be Deep Charcoal #2D2A26 on light backgrounds",
+        "CTA buttons: Calm Teal #4A9E8E default, Warm Amber #E8A87C for high-emphasis",
+        "Never use pure black (#000) or pure white (#FFF)"
+      ]
+    },
+    "typography": {
+      "headings": {
+        "family": "Playfair Display",
+        "fallback": "Georgia, serif",
+        "weight": 700
+      },
+      "body": {
+        "family": "Inter",
+        "fallback": "-apple-system, BlinkMacSystemFont, sans-serif",
+        "weight": 400
+      },
+      "scale": {
+        "h1": "clamp(32px, 5vw, 52px)",
+        "body": "15-17px",
+        "caption": "11-12px"
+      }
+    },
+    "voice_guidelines": {
+      "personality": "Warm, science-literate, direct — like a friend who's a neuroscientist.",
+      "do": [
+        "Use second-person ('you') to create connection",
+        "Name the feeling first — anxiety, overthinking, sleeplessness",
+        "Lead with the problem, then offer the solution",
+        "Keep sentences short and scannable",
+        "Use concrete numbers",
+        "End with a specific, actionable takeaway",
+        "Cite credible sources when making scientific claims"
+      ],
+      "dont": [
+        "Use clinical jargon without explanation",
+        "Promise cures or guaranteed results",
+        "Shame or guilt the reader",
+        "Use toxic positivity",
+        "Make unsupported medical claims",
+        "Minimize the reader's experience"
+      ]
+    }
+  },
+  "quality_gate": {
+    "score": 10.0,
+    "status": "pass",
+    "passed": 12,
+    "total": 12,
+    "failures": [],
+    "checks": [
+      {
+        "check": "Product type is valid",
+        "pass": true
+      },
+      {
+        "check": "Title is non-empty",
+        "pass": true
+      },
+      {
+        "check": "Description is non-empty",
+        "pass": true
+      },
+      {
+        "check": "Description uses second-person voice",
+        "pass": true
+      },
+      {
+        "check": "At least 3 content sections",
+        "pass": true
+      },
+      {
+        "check": "No medical claims detected",
+        "pass": true
+      },
+      {
+        "check": "Brand voice 'do' rules applied",
+        "pass": true
+      },
+      {
+        "check": "Brand voice 'dont' rules referenced",
+        "pass": true
+      },
+      {
+        "check": "Price set correctly",
+        "pass": true
+      },
+      {
+        "check": "Formats specified",
+        "pass": true
+      },
+      {
+        "check": "Tags generated",
+        "pass": true
+      },
+      {
+        "check": "Outline has at least 3 sections",
+        "pass": true
+      }
+    ]
+  },
+  "status": "draft",
+  "gumroad_listing": {
+    "title": "The CBT Anxiety Relief Workbook",
+    "description": "A comprehensive workbook designed to help you master cbt techniques for daily anxiety management. This 30-60 pages PDF resource includes Introduction & How to Use, practical exercises, and actionable strategies. Created with evidence-based approaches and grounded in the Calm Mind Blueprint methodology — warm, science-backed, and immediately useful.",
+    "price": 17.0,
+    "tags": [
+      "digital product",
+      "printable",
+      "cbt techniques for daily anxiety management",
+      "workbook",
+      "techniques"
+    ],
+    "published": false,
+    "url": null
+  },
+  "metadata": {
+    "generator": "ProductFactory v1.0",
+    "generated_at": "2026-07-09T01:48:14Z",
+    "product_type_spec": {
+      "label": "Workbook",
+      "description": "Printable exercise book with activities and exercises",
+      "est_production_hours": 16,
+      "suggested_price": 17.0,
+      "formats": [
+        "PDF"
+      ],
+      "page_range": "30-60 pages",
+      "sections": [
+        "Introduction & How to Use",
+        "Core Exercises (6-8)",
+        "Self-Assessment Quizzes",
+        "Action Worksheets",
+        "Progress Tracker",
+        "Resource Guide",
+        "Glossary"
+      ]
+    }
+  }
+}
