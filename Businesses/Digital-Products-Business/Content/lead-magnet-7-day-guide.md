@@ -281,6 +281,6 @@ The Calm Mind Blueprint contains **21 evidence-based techniques** across **6 com
 
 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace
 
-**$19.00** — One-time purchase, lifetime access
+**$25.00** — One-time purchase, lifetime access
 
 [Download the full blueprint at the link above]

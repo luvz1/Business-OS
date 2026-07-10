@@ -15,7 +15,7 @@
 <style>
 /* =============================================================
    Calm Mind Blueprint Landing Page — Blueprint Studios
-   Built: 2026-07-07 21:55
+   Built: 2026-07-08 18:45
    Brand Identity v1.0: Calm Teal · Deep Charcoal · Warm Amber
    ============================================================= */
 
@@ -39,7 +39,7 @@
   --color-bg-card:     #F5F3F0;
   --color-text:        var(--brand-charcoal);
   --color-text-light:  #6B6560;
-  --color-text-muted:  #999490;
+  --color-text-muted:  #7A7570;
   --color-text-on-dark:#E8E4DF;
   --color-text-muted-dark: #9A9590;
   --color-accent:      var(--brand-teal);
@@ -251,7 +251,7 @@ section { padding: var(--section-padding); }
   color: var(--color-text-light);
 }
 
-.trust-item span { color: var(--brand-teal); font-weight: 600; }
+.trust-item span { color: var(--color-text); font-weight: 700; }
 
 /* ── Pain Points ── */
 .pain-points { background: var(--color-bg-alt); }
@@ -536,7 +536,7 @@ section { padding: var(--section-padding); }
 
 .cred-icon { font-size: 24px; flex-shrink: 0; }
 
-.cred-card h4 {
+.cred-card .card-title {
   font-size: 14px;
   font-weight: 600;
   color: var(--color-text);
@@ -570,7 +570,7 @@ section { padding: var(--section-padding); }
 
 .inside-icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
 
-.inside-card h4 {
+.inside-card .card-title {
   font-size: 15px;
   font-weight: 600;
   margin-bottom: 4px;
@@ -1546,7 +1546,7 @@ html {
     </div>
     <div style="text-align:center; margin-top:32px;">
       <p style="color:var(--color-text-light); font-size:15px;">73% of readers report fewer panic attacks within 14 days →</p>
-      <a href="#testimonials" style="color:var(--brand-teal); font-weight:600; font-size:14px;">See what real readers say ↓</a>
+      <a href="#testimonials" style="color:var(--color-text-light); font-weight:600; font-size:14px;">See what real readers say ↓</a>
     </div>
   </div>
 </section>
@@ -1799,35 +1799,35 @@ html {
     <div class="cred-grid fade-in-stagger">
       <div class="cred-card fade-in hover-lift">
         <div class="cred-icon">🧠</div>
-        <div><h4>CBT (Cognitive Behavioral Therapy)</h4><p>Beck Institute standard — backed by over 2,000 clinical trials. Gold-standard treatment for anxiety disorders.</p></div>
+        <div><h3 class="card-title">CBT (Cognitive Behavioral Therapy)</h3><p>Beck Institute standard — backed by over 2,000 clinical trials. Gold-standard treatment for anxiety disorders.</p></div>
       </div>
       <div class="cred-card fade-in hover-lift">
         <div class="cred-icon">🎯</div>
-        <div><h4>ACT (Acceptance & Commitment Therapy)</h4><p>300+ randomized controlled trials. Teaches psychological flexibility — the ability to feel discomfort without being controlled by it.</p></div>
+        <div><h3 class="card-title">ACT (Acceptance & Commitment Therapy)</h3><p>300+ randomized controlled trials. Teaches psychological flexibility — the ability to feel discomfort without being controlled by it.</p></div>
       </div>
       <div class="cred-card fade-in hover-lift">
         <div class="cred-icon">🫁</div>
-        <div><h4>Physiological Sigh</h4><p>Stanford University Neuroscience Lab research (Dr. Andrew Huberman). Resets the diaphragm and lowers heart rate in under 30 seconds.</p></div>
+        <div><h3 class="card-title">Physiological Sigh</h3><p>Stanford University Neuroscience Lab research (Dr. Andrew Huberman). Resets the diaphragm and lowers heart rate in under 30 seconds.</p></div>
       </div>
       <div class="cred-card fade-in hover-lift">
         <div class="cred-icon">🔄</div>
-        <div><h4>Polyvagal Theory</h4><p>Dr. Stephen Porges' framework — 30+ years of research on how the vagus nerve regulates safety and connection states.</p></div>
+        <div><h3 class="card-title">Polyvagal Theory</h3><p>Dr. Stephen Porges' framework — 30+ years of research on how the vagus nerve regulates safety and connection states.</p></div>
       </div>
       <div class="cred-card fade-in hover-lift">
         <div class="cred-icon">💪</div>
-        <div><h4>Progressive Muscle Relaxation</h4><p>Dr. Edmund Jacobson's clinical standard (1938). Reduces physiological tension by systematically releasing muscle groups.</p></div>
+        <div><h3 class="card-title">Progressive Muscle Relaxation</h3><p>Dr. Edmund Jacobson's clinical standard (1938). Reduces physiological tension by systematically releasing muscle groups.</p></div>
       </div>
       <div class="cred-card fade-in hover-lift">
         <div class="cred-icon">⛑️</div>
-        <div><h4>Box Breathing</h4><p>US Navy SEAL tactical breathing protocol. Used by first responders and high-performers to maintain calm under extreme pressure.</p></div>
+        <div><h3 class="card-title">Box Breathing</h3><p>US Navy SEAL tactical breathing protocol. Used by first responders and high-performers to maintain calm under extreme pressure.</p></div>
       </div>
       <div class="cred-card fade-in hover-lift">
         <div class="cred-icon">🪜</div>
-        <div><h4>Exposure Therapy</h4><p>APA Clinical Practice Guideline — strongest evidence-based treatment for specific phobias and social anxiety. 60-80% response rate.</p></div>
+        <div><h3 class="card-title">Exposure Therapy</h3><p>APA Clinical Practice Guideline — strongest evidence-based treatment for specific phobias and social anxiety. 60-80% response rate.</p></div>
       </div>
       <div class="cred-card fade-in hover-lift">
         <div class="cred-icon">📋</div>
-        <div><h4>All Techniques Clinically Adapted</h4><p>Developed in collaboration with licensed mental health professionals. Clinical accuracy with real-world usability.</p></div>
+        <div><h3 class="card-title">All Techniques Clinically Adapted</h3><p>Developed in collaboration with licensed mental health professionals. Clinical accuracy with real-world usability.</p></div>
       </div>
     </div>
     <p class="disclaimer" style="text-align:center;">This is an educational resource and does not replace professional medical advice, diagnosis, or treatment. If you are in crisis, please contact emergency services or the Suicide & Crisis Lifeline at 988.</p>
@@ -1839,15 +1839,15 @@ html {
     <h2 class="section-title">What's Inside The Calm Mind Blueprint</h2>
     <p class="section-sub">Evidence-based tools, not fluffy motivation. Every technique is backed by clinical psychology and neuroscience.</p>
     <div class="inside-grid fade-in-stagger">
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🧘</div><div><h4>Nervous System Regulation</h4><p>The physiological sigh, box breathing, grounding techniques, and progressive muscle relaxation</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🔄</div><div><h4>CBT Thought Restructuring</h4><p>Identify cognitive distortions, challenge automatic thoughts, and build a balanced inner voice</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🎯</div><div><h4>ACT & Acceptance Skills</h4><p>Stop fighting your thoughts. Learn to make space for discomfort without letting it control you</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">📊</div><div><h4>Anxiety Tracking System</h4><p>Track triggers, patterns, and progress with printable worksheets and daily logs</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🌙</div><div><h4>Sleep Recovery Protocol</h4><p>Wind-down routines, sleep hygiene, and techniques to quiet racing thoughts at night</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🪜</div><div><h4>Exposure Hierarchy</h4><p>Gradual, structured exposure to feared situations — at your pace, with your tools</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">📝</div><div><h4>Printable Worksheets</h4><p>Morning/evening routines, decision journal, trigger tracker, weekly check-ins, quarterly reviews</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🗺️</div><div><h4>21-Day Action Plan</h4><p>A day-by-day roadmap to build calm into a habit — one small step at a time</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🚨</div><div><h4>Crisis Plan Builder</h4><p>Create your personal relapse prevention plan. Know exactly what to do when anxiety spikes</p></div></div>
+      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🧘</div><div><h3 class="card-title">Nervous System Regulation</h3><p>The physiological sigh, box breathing, grounding techniques, and progressive muscle relaxation</p></div></div>
+      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🔄</div><div><h3 class="card-title">CBT Thought Restructuring</h3><p>Identify cognitive distortions, challenge automatic thoughts, and build a balanced inner voice</p></div></div>
+      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🎯</div><div><h3 class="card-title">ACT & Acceptance Skills</h3><p>Stop fighting your thoughts. Learn to make space for discomfort without letting it control you</p></div></div>
+      <div class="inside-card fade-in hover-lift"><div class="inside-icon">📊</div><div><h3 class="card-title">Anxiety Tracking System</h3><p>Track triggers, patterns, and progress with printable worksheets and daily logs</p></div></div>
+      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🌙</div><div><h3 class="card-title">Sleep Recovery Protocol</h3><p>Wind-down routines, sleep hygiene, and techniques to quiet racing thoughts at night</p></div></div>
+      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🪜</div><div><h3 class="card-title">Exposure Hierarchy</h3><p>Gradual, structured exposure to feared situations — at your pace, with your tools</p></div></div>
+      <div class="inside-card fade-in hover-lift"><div class="inside-icon">📝</div><div><h3 class="card-title">Printable Worksheets</h3><p>Morning/evening routines, decision journal, trigger tracker, weekly check-ins, quarterly reviews</p></div></div>
+      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🗺️</div><div><h3 class="card-title">21-Day Action Plan</h3><p>A day-by-day roadmap to build calm into a habit — one small step at a time</p></div></div>
+      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🚨</div><div><h3 class="card-title">Crisis Plan Builder</h3><p>Create your personal relapse prevention plan. Know exactly what to do when anxiety spikes</p></div></div>
     </div>
   </div>
 </section>
@@ -1907,7 +1907,7 @@ html {
     <h2>Ready to Reclaim Your Peace?</h2>
     <p>329 pages of evidence-based tools, printable worksheets, and a complete 21-day action plan.</p>
     <div class="price-tag">$25</div>
-    <p class="price-note">One-time payment · Instant access · Lifetime updates · 30-day guarantee · <strong style="color:var(--brand-amber);">Pay-what-you-want</strong> (price what feels fair, $25 minimum)</p>
+    <p class="price-note">One-time payment · Instant access · Lifetime updates · 30-day guarantee · <strong style="color:var(--color-text-light);">Pay-what-you-want</strong> (price what feels fair, $25 minimum)</p>
     <a href="https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=landing-page&utm_medium=web&utm_campaign=bottom-cta&utm_content=main" class="cta-button">Buy The Calm Mind Blueprint →</a>
     <div class="trust-strip-inner" style="margin-top:24px; justify-content:center;">
       <span style="font-size:13px; color:var(--color-text-muted);">🔒 Secure checkout via Gumroad</span>

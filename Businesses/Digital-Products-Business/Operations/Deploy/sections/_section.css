@@ -172,7 +172,7 @@ section { padding: var(--section-padding); }
   color: var(--color-text-light);
 }
 
-.trust-item span { color: var(--brand-teal); font-weight: 600; }
+.trust-item span { color: var(--color-text); font-weight: 700; }
 
 /* ── Pain Points ── */
 .pain-points { background: var(--color-bg-alt); }
@@ -457,7 +457,7 @@ section { padding: var(--section-padding); }
 
 .cred-icon { font-size: 24px; flex-shrink: 0; }
 
-.cred-card h4 {
+.cred-card .card-title {
   font-size: 14px;
   font-weight: 600;
   color: var(--color-text);
@@ -491,7 +491,7 @@ section { padding: var(--section-padding); }
 
 .inside-icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
 
-.inside-card h4 {
+.inside-card .card-title {
   font-size: 15px;
   font-weight: 600;
   margin-bottom: 4px;
