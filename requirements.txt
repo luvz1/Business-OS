@@ -9,6 +9,8 @@
 # === Shared ===
 python-dotenv>=1.0.0
 httpx>=0.28.0
+openai>=1.55.0
+pydantic-ai>=0.0.18
 
 # === MCP Support ===
 # All MCP servers are npm packages managed outside Python:
