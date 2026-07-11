@@ -1,4 +1,4 @@
-"""Publishing Bridge — Multi-Platform Publishing.
+"""Publishing Bridge — Multi-Platform Publishing with Persistent Logging.
 
 Routes content to the correct publishing channel:
   - WoopSocial (REST API): TikTok, Instagram, Pinterest
@@ -7,6 +7,9 @@ Routes content to the correct publishing channel:
 
 Buffer-routed platforms save structured JSON to a buffer-outbox/ directory.
 Claude Code picks up outbox items and pushes them through the Buffer MCP.
+
+Every publish action is logged persistently to `Analytics/publishing-log.json`
+so the full history survives session restarts.
 
 Usage:
     from publishing_bridge import PublishingBridge
@@ -35,6 +38,11 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent.parent.parent))
 from config import OUTPUT_DIR, now_iso, short_id, safe
+
+# ── Persistent Publish Log Path ────────────────────────────────────────────────
+PUBLISH_LOG_PATH = (
+    Path(__file__).resolve().parent.parent.parent / "Analytics" / "publishing-log.json"
+)
 
 # ── WoopSocial API Config ──────────────────────────────────────────────────────
 WOOP_BASE_URL = "https://api.woopsocial.com/v1"
@@ -117,10 +125,63 @@ class PublishingBridge:
         self.project_id = project_id
         self.api_key = os.getenv("WOOP_API_KEY", "")
         self.publish_log = []
+        self._log_path = PUBLISH_LOG_PATH
+
+        # Load persistent publish log from disk
+        self._load_persistent_log()
 
         if not self.api_key:
             print("[PUBLISH] WARNING: WOOP_API_KEY not set — "
                   "publishing will save to disk instead.")
+
+    # ── Persistent Logging ──────────────────────────────────────────────────────
+
+    def _load_persistent_log(self) -> None:
+        """Load publish log from disk into self.publish_log."""
+        try:
+            if self._log_path.exists():
+                raw = self._log_path.read_text(encoding="utf-8").strip()
+                if raw:
+                    data = json.loads(raw)
+                    if isinstance(data, list):
+                        self.publish_log = data
+                        print(f"[PUBLISH] Loaded {len(data)} entries from "
+                              f"publish log: {self._log_path.name}")
+        except (json.JSONDecodeError, OSError) as exc:
+            print(f"[PUBLISH] Could not load publish log ({exc}) — "
+                  f"starting fresh")
+
+    def _save_persistent_log(self) -> None:
+        """Write the entire publish log to disk atomically."""
+        try:
+            self._log_path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = self._log_path.with_suffix(".tmp")
+            tmp.write_text(
+                json.dumps(self.publish_log, indent=2, default=str),
+                encoding="utf-8",
+            )
+            tmp.replace(self._log_path)
+        except OSError as exc:
+            print(f"[PUBLISH] Could not save publish log: {exc}")
+
+    def get_publish_history(
+        self,
+        platform: Optional[str] = None,
+        limit: int = 50,
+    ) -> list[dict]:
+        """Return filtered publish history from the persistent log.
+
+        Args:
+            platform: Optional filter by platform key (e.g. 'tiktok').
+            limit: Max entries to return (newest first).
+
+        Returns:
+            List of publish log entries, newest first.
+        """
+        entries = list(reversed(self.publish_log))
+        if platform:
+            entries = [e for e in entries if e.get("platform") == platform]
+        return entries[:limit]
 
     # ── Public API ──────────────────────────────────────────────────────────────
 
@@ -282,8 +343,10 @@ class PublishingBridge:
                 "post_id": post_id,
                 "media_id": media_id,
                 "scheduled": schedule or "now",
+                "action": "woopsocial_publish",
             }
             self.publish_log.append(entry)
+            self._save_persistent_log()
             return {"status": "published", "post_id": post_id, **entry}
         else:
             return {
@@ -508,8 +571,10 @@ class PublishingBridge:
             "timestamp": timestamp,
             "platform": platform,
             "saved_to": str(json_path),
+            "action": "manual_save",
         }
         self.publish_log.append(entry)
+        self._save_persistent_log()
 
         return {"status": "saved_for_manual", "path": str(json_path), **entry}
 
@@ -610,8 +675,10 @@ class PublishingBridge:
             "timestamp": timestamp,
             "platform": platform,
             "saved_to": str(outbox_path),
+            "action": "buffer_mcp_outbox",
         }
         self.publish_log.append(entry)
+        self._save_persistent_log()
 
         return {"status": "saved_for_buffer_mcp", "path": str(outbox_path), **entry}
 
