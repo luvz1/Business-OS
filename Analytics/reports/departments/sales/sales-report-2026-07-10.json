@@ -1,0 +1,38 @@
+{
+  "report_type": "department_sales",
+  "department": "Sales",
+  "generated_at": "2026-07-10T05:28:25.918670+00:00",
+  "date": "2026-07-10",
+  "revenue_summary": {
+    "total_revenue": 0.0,
+    "today_revenue": 0,
+    "today_sales": 0,
+    "total_sales": 0,
+    "aov": 0
+  },
+  "products": {
+    "total_products": 0,
+    "best_sellers": []
+  },
+  "conversion_metrics": {
+    "revenue_per_sale": 0,
+    "sales_velocity": 0
+  },
+  "sales_recommendations": [
+    {
+      "priority": "critical",
+      "area": "revenue",
+      "action": "No sales yet. Activate Gumroad products and drive traffic through content."
+    },
+    {
+      "priority": "high",
+      "area": "conversion",
+      "action": "Low sales volume. Optimize CTAs and offer placement in content."
+    },
+    {
+      "priority": "low",
+      "area": "upsell",
+      "action": "Review product bundling opportunities to increase AOV."
+    }
+  ]
+}

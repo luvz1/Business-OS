@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-07-07 22:22:48",
-  "date": "2026-07-07",
+  "timestamp": "2026-07-11 08:12:36",
+  "date": "2026-07-11",
   "queue": {
     "total": 38,
     "by_platform": {
@@ -12,7 +12,7 @@
       "reddit": 6,
       "tiktok": 6
     },
-    "days": 3
+    "days": 5
   },
   "posts": {
     "today": 0,
@@ -20,8 +20,8 @@
     "by_platform": {}
   },
   "orchestrator": {
-    "days_run": 19,
-    "last_run": "2026-07-07",
+    "days_run": 21,
+    "last_run": "2026-07-11",
     "today_status": "7/9 phases completed",
     "today_completed": 7
   },
@@ -34,8 +34,8 @@
     }
   },
   "disk": {
-    "queue": "1776 KB",
-    "agents": "7394 KB",
-    "engine": "216 KB"
+    "queue": "3148 KB",
+    "agents": "8321 KB",
+    "engine": "217 KB"
   }
 }

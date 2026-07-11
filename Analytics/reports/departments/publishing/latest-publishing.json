@@ -1,0 +1,42 @@
+{
+  "report_type": "department_publishing",
+  "department": "Multi-Platform Publishing",
+  "generated_at": "2026-07-10T05:28:25.951350+00:00",
+  "date": "2026-07-10",
+  "publishing_summary": {
+    "total_publishes": 0,
+    "success_rate_pct": 0,
+    "failed_publishes": 0,
+    "queue_by_platform": {
+      "bluesky": 6,
+      "instagram": 6,
+      "medium": 3,
+      "pinterest": 6,
+      "quora": 5,
+      "reddit": 6,
+      "tiktok": 6
+    }
+  },
+  "platform_availability": {
+    "tiktok": "configured",
+    "instagram": "configured",
+    "pinterest": "configured"
+  },
+  "publishing_recommendations": [
+    {
+      "priority": "critical",
+      "area": "publishing",
+      "action": "No content published. Verify WoopSocial API key and account connections."
+    },
+    {
+      "priority": "high",
+      "area": "reliability",
+      "action": "Publishing success rate 0%. Investigate failed deliveries."
+    },
+    {
+      "priority": "low",
+      "area": "expansion",
+      "action": "Add Bluesky and YouTube Shorts to auto-publish pipeline."
+    }
+  ]
+}

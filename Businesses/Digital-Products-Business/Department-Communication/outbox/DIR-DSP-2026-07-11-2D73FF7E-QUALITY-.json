@@ -1,0 +1,15 @@
+{
+  "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-QUALITY-",
+  "issued_at": "2026-07-11T00:23:31Z",
+  "priority": "high",
+  "action": "Quality check all assets for: Nervous System Regulation: A Complete Workbook for Lasting Change. Verify brand compliance, formatting, and completeness.",
+  "recipient_department": "Quality-Gate",
+  "department_label": "Testing Department",
+  "reasoning": "",
+  "evidence_sources": [],
+  "source_decision_id": "PROD-2026-07-11-19201050-DESIGN",
+  "dispatch_id": "DSP-2026-07-11-2D73FF7E",
+  "due_by": "",
+  "step_index": 3,
+  "outbox_timestamp": "2026-07-11T00:23:31Z"
+}

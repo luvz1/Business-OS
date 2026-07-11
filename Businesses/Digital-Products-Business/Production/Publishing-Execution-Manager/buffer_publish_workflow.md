@@ -14,11 +14,11 @@ them through the official Buffer MCP server at `https://mcp.buffer.com/mcp`.
 
 ## Platform Division
 
-| Publishing Channel | Platforms | Method |
-|-------------------|-----------|--------|
-| **WoopSocial** | TikTok, Instagram, Pinterest | `publishing_bridge.py` → REST API |
-| **Buffer MCP** | YouTube Shorts, Bluesky | `buffer-outbox/` → Buffer MCP |
-| **Manual** | Reddit, Quora, Medium | Saved to `pending-publishes/` |
+| Publishing Channel | Platforms | Method | Status |
+|-------------------|-----------|--------|--------|
+| **WoopSocial** | TikTok, Instagram, Pinterest | `publishing_bridge.py` → REST API | ✅ Active |
+| **Buffer MCP** | YouTube Shorts, Bluesky | `buffer-outbox/` → Buffer MCP | ✅ Active |
+| **Manual** | Reddit, Quora, Medium | Saved to `pending-publishes/` | 🟡 Manual process |
 
 ---
 
@@ -31,19 +31,29 @@ them through the official Buffer MCP server at `https://mcp.buffer.com/mcp`.
 5. The file contains: text, hashtags, media path, platform-specific metadata,
    and hints for the Buffer MCP call
 
+## Confirmed Channels (Tested 2026-07-10)
+
+| Platform | Buffer Channel ID | Channel Name | Status |
+|----------|------------------|--------------|--------|
+| **YouTube** | `6a418ffb5ab6d2f106819b17` | CalmMind | ✅ Text-only ❌ / Video ✅ |
+| **Bluesky** | `6a41922f5ab6d2f10681a24f` | Calmmindz | ✅ Text ✅ / Image ⚠️ (needs public URL) |
+
+> **Org:** `6a418da6d0bf4334f89590de` — "My Organization" (calmmind540@gmail.com)
+> **Token source:** `BUFFER_ACCESS_TOKEN` in `.env` (hardcoded in `.mcp.json`)
+
 ## Buffer MCP Tools
 
 After a session restart with the updated `.mcp.json`, the Buffer MCP provides:
 
-| Tool | Purpose |
-|------|---------|
-| `listOrganizations` | List Buffer accounts |
-| `listChannels` | List connected social channels per org |
-| `createPost` | Create and publish/schedule posts |
-| `listPosts` | List existing posts |
-| `getPost` | Get post details |
-| `deletePost` | Remove a post |
-| `createIdea` | Create an idea for later |
+| MCP Tool | REST Equivalent | Purpose |
+|----------|---------------|---------|
+| `mcp__buffer__use_buffer_api` (action: `"listOrganizations"`) | `GET /organizations` | List Buffer accounts |
+| `mcp__buffer__use_buffer_api` (action: `"listChannels"`) | `GET /channels` | List connected social channels per org |
+| `mcp__buffer__use_buffer_api` (action: `"createPost"`) | `POST /posts` | Create and publish/schedule posts |
+| `mcp__buffer__use_buffer_api` (action: `"listPosts"`) | `GET /posts` | List existing posts |
+| `mcp__buffer__use_buffer_api` (action: `"getPost"`) | `GET /posts/{id}` | Get post details |
+| `mcp__buffer__use_buffer_api` (action: `"deletePost"`) | `DELETE /posts/{id}` | Remove a post |
+| `mcp__buffer__use_buffer_api` (action: `"createIdea"`) | `POST /ideas` | Create an idea for later |
 
 ---
 
@@ -63,12 +73,18 @@ python cli.py buffer-outbox --json
 
 ### 2. Get Buffer organization and channels
 
-Use the Buffer MCP tools directly:
+```json
+// Via MCP
+mcp__buffer__use_buffer_api({action: "listOrganizations"})
+mcp__buffer__use_buffer_api({
+  action: "listChannels",
+  payload: {organizationId: "6a418da6d0bf4334f89590de"}
+})
+```
 
-```
-mcp__buffer__listOrganizations({})
-mcp__buffer__listChannels({organizationId: "<org-id>"})
-```
+> **Known org:** `6a418da6d0bf4334f89590de` — "My Organization"
+> **YouTube channel:** `6a418ffb5ab6d2f106819b17` — "CalmMind"
+> **Bluesky channel:** `6a41922f5ab6d2f10681a24f` — "Calmmindz"
 
 ### 3. Read each outbox item
 
@@ -76,39 +92,71 @@ Read the JSON file at the path shown by `buffer-outbox`.
 
 ### 4. Post via Buffer MCP
 
-**YouTube Shorts** — requires a video URL and YouTube metadata:
+**YouTube Shorts** — requires a video URL and YouTube metadata. Uses the `use_buffer_api` wrapper with `action: "createPost"`:
 
-```
-mcp__buffer__createPost({
-  channelId: "<youtube-channel-id>",
-  text: "<description>",
-  schedulingType: "automatic",
-  mode: "addToQueue",  # or "shareNow" for immediate
-  assets: [{video: {url: "<public-video-url>"}}],
-  metadata: {
-    youtube: {
-      title: "<video title>",
-      categoryId: "22",
-      privacy: "public"
+```json
+mcp__buffer__use_buffer_api({
+  action: "createPost",
+  payload: {
+    channelId: "6a418ffb5ab6d2f106819b17",
+    text: "Video description with #hashtags",
+    schedulingType: "automatic",
+    mode: "addToQueue",
+    media: {video: {url: "https://example.com/video.mp4"}},
+    metadata: {
+      youtube: {
+        title: "Video Title",
+        categoryId: "22",
+        privacy: "public"
+      }
     }
   }
 })
 ```
 
-> **Note:** Buffer requires a **public URL** for video uploads. If the video
-> is local-only, you'll need to host it temporarily or use a different approach.
-> For now, Claude Code will note this requirement when it encounters local media.
+> **⚠️ Buffer requires a public URL for video uploads.** Videos generated locally
+> by the Content Factory (under `Production/Videos/`) do not have public URLs.
+> Options to solve this:
+> 1. Upload renders to a public S3 bucket, GitHub release, or CDN
+> 2. Use YouTube's own upload API directly for local files
+> 3. The outbox marks `media.needs_upload: true` — a future consumer script
+>    could upload and then trigger the Buffer post
+>
+> **Text-only YouTube posts always fail** — Buffer's API rejects them with
+> "YouTube posts require a video."
 
-**Bluesky** — text-only post (or text + image):
+**Bluesky (text-only)** — confirmed working as of 2026-07-10:
 
-```
-mcp__buffer__createPost({
-  channelId: "<bluesky-channel-id>",
-  text: "<post text with hashtags>",
-  schedulingType: "automatic",
-  mode: "addToQueue",  # or "shareNow"
+```json
+mcp__buffer__use_buffer_api({
+  action: "createPost",
+  payload: {
+    channelId: "6a41922f5ab6d2f10681a24f",
+    text: "Your post content here. #hashtag",
+    schedulingType: "automatic",
+    mode: "addToQueue"
+  }
 })
 ```
+
+**Bluesky (with image)** — image URL must be publicly accessible:
+
+```json
+mcp__buffer__use_buffer_api({
+  action: "createPost",
+  payload: {
+    channelId: "6a41922f5ab6d2f10681a24f",
+    text: "Post with image #hashtag",
+    schedulingType: "automatic",
+    mode: "addToQueue",
+    media: {image: {url: "https://example.com/image.jpg"}}
+  }
+})
+```
+
+> **Note:** Pollinations AI generates images at public URLs (used by the Content
+> Factory for TikTok/Instagram/Pinterest). Bluesky image support via Buffer MCP
+> requires a public URL — the same Pollinations URLs would work here.
 
 ### 5. Archive processed items
 
@@ -119,13 +167,19 @@ double-posting. Claude Code handles this automatically.
 
 ## Error Handling
 
-- **No Buffer organizations**: The MCP returns `"Unauthorized"` — the API token
-  needs to be refreshed from https://publish.buffer.com/settings/api
+- **Unauthorized (401)**: The API token in `.mcp.json` is stale. Refresh from
+  https://publish.buffer.com/settings/api and update both `.mcp.json` and
+  `MCP/.mcp.json`. Kill and restart the Claude Code session for changes to take effect.
+- **"YouTube posts require a video"**: Buffer rejects text-only YouTube posts. A
+  public video URL is required. This is a Buffer API limitation, not a code bug.
 - **No YouTube channel in Buffer**: The user needs to connect a YouTube account
   in Buffer's web UI first
 - **No Bluesky channel in Buffer**: The user needs to connect a Bluesky account
   in Buffer's web UI first
 - **Video too large**: Buffer has a 1 GB limit for video uploads
+- **Image needs public URL**: Buffer MCP cannot accept local file paths for
+  image/video assets. `needs_upload: true` in outbox signals this. The image
+  must be hosted at a publicly accessible URL.
 
 ---
 
@@ -157,7 +211,7 @@ double-posting. Claude Code handles this automatically.
 }
 ```
 
-### Bluesky
+### Bluesky (text-only)
 ```json
 {
   "platform": "bluesky",
@@ -170,7 +224,30 @@ double-posting. Claude Code handles this automatically.
   "media": {},
   "buffer_mcp": {
     "action": "createPost",
-    "hint": "Use Buffer MCP createPost with text content"
+    "hint": "Use Buffer MCP createPost with text content only."
+  }
+}
+```
+
+### Bluesky (with image)
+```json
+{
+  "platform": "bluesky",
+  "timestamp": "2026-07-10T12-00-00.000000",
+  "bridger_id": "abc12345",
+  "content": {
+    "text": "Post text with image #hashtag",
+    "image_path": "../renders/image.jpg"
+  },
+  "media": {
+    "image_path": "../renders/image.jpg",
+    "local_path": "../renders/image.jpg",
+    "needs_upload": true
+  },
+  "buffer_mcp": {
+    "action": "createPost",
+    "hint": "Use Buffer MCP createPost with image asset (image.url must be a public URL, not a local path).",
+    "assets": [{"image": {"url": "<PUBLIC_URL_REQUIRED>"}}]
   }
 }
 ```

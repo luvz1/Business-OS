@@ -1,0 +1,5 @@
+{"timestamp": "2026-07-11T03:20:39Z", "filename": "bluesky_54a0f7abcff7_2026-07-11T02-36-05Z.json", "platform": "bluesky", "status": "dry_run", "detail": "Would publish (dry-run)"}
+{"timestamp": "2026-07-11T03:20:39Z", "filename": "bluesky_1ace3f31bb98_2026-07-11T03-06-35Z.json", "platform": "bluesky", "status": "dry_run", "detail": "Would publish (dry-run)"}
+{"timestamp": "2026-07-11T03:20:39Z", "filename": "bluesky_eb06ce74bcae_2026-07-11T03-20-04Z.json", "platform": "bluesky", "status": "dry_run", "detail": "Would publish (dry-run)"}
+{"timestamp": "2026-07-11T03:20:51Z", "filename": "bluesky_eb06ce74bcae_2026-07-11T03-20-04Z.json", "platform": "bluesky", "status": "failed", "detail": "HTTP error: 406 Client Error: Not Acceptable for url: https://mcp.buffer.com/mcp"}
+{"timestamp": "2026-07-11T03:34:29Z", "filename": "bluesky_eb06ce74bcae_2026-07-11T03-20-04Z.json", "platform": "bluesky", "status": "success", "detail": "Published | post_id="}

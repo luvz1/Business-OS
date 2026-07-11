@@ -1,0 +1,35 @@
+{
+  "platform": "youtube",
+  "timestamp": "2026-07-11T04-00-03Z",
+  "bridger_id": "1c58992aa251",
+  "dry_run": false,
+  "content": {
+    "text": "",
+    "hashtags": [],
+    "title": "",
+    "privacy": "public",
+    "category": "22",
+    "tags": [
+      "mindfulness",
+      "anxiety relief",
+      "nervous system"
+    ],
+    "description": ""
+  },
+  "media": {
+    "video_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\videos\\final-1.mp4",
+    "local_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\videos\\final-1.mp4",
+    "needs_upload": true
+  },
+  "buffer_mcp": {
+    "action": "createPost",
+    "assets": [
+      {
+        "video": {
+          "url": "<PUBLIC_URL_REQUIRED>"
+        }
+      }
+    ],
+    "hint": "Use Buffer MCP createPost with video asset (video.url must be a public URL, not a local path), metadata.youtube={{title, categoryId, privacy}}"
+  }
+}

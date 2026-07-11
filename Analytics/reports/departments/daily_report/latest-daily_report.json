@@ -1,0 +1,20 @@
+{
+  "report_type": "department_daily_report",
+  "department": "Daily-Report",
+  "generated_at": "2026-07-10T05:28:25.952989+00:00",
+  "date": "2026-07-10",
+  "reporting_health": {
+    "daily_reports_generated": 2,
+    "weekly_reports_generated": 1,
+    "monthly_reports_generated": 1,
+    "department_reports_generated": 30,
+    "last_daily_report": "daily-summary-2026-07-10.json",
+    "last_weekly_report": "weekly-report-2026-07-08.json",
+    "last_monthly_report": "monthly-review-2026-07-08.json"
+  },
+  "report_generation": {
+    "today": "2026-07-10",
+    "all_reports_available": true
+  },
+  "reporting_recommendations": []
+}

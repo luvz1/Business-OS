@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-11-BE46",
+  "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-QUALITY-",
+  "dispatch_id": "DSP-2026-07-11-2D73FF7E",
+  "department": "Quality-Gate",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-11-2D73FF7E-QUALITY- received by Quality-Gate. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-11-663E",
+    "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-QUALITY-",
+    "department": "Quality-Gate",
+    "status": "acknowledged",
+    "received_at": "2026-07-11T14:58:21Z",
+    "message": "Quality-Gate has received directive DIR-DSP-2026-07-11-2D73FF7E-QUALITY-"
+  },
+  "processing_started_at": "2026-07-11T14:58:21Z",
+  "processing_completed_at": "2026-07-11T14:58:21Z",
+  "department_status": {
+    "department": "Quality-Gate",
+    "status": "operational",
+    "last_activity": "2026-07-11T14:58:21Z"
+  }
+}

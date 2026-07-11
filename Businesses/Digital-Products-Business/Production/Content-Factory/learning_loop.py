@@ -86,7 +86,17 @@ def read_pipeline_outputs() -> list[dict]:
     outputs_dir = FACTORY_DIR / "output"
     records = []
 
-    # Scan scripts directory for pipeline run files
+    # Scan output root for pipeline-result-*.json files (primary location)
+    if outputs_dir.exists():
+        for f in sorted(outputs_dir.glob("pipeline-result-*.json")):
+            try:
+                with open(f, "r", encoding="utf-8") as fh:
+                    data = json.load(fh)
+                records.append(data)
+            except (json.JSONDecodeError, OSError):
+                continue
+
+    # Scan scripts directory for pipeline run files (legacy location)
     scripts_dir = outputs_dir / "scripts"
     if scripts_dir.exists():
         for f in sorted(scripts_dir.glob("*.json")):

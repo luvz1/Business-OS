@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-11-BA21",
+  "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-SALES",
+  "dispatch_id": "DSP-2026-07-11-2D73FF7E",
+  "department": "Sales",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-11-2D73FF7E-SALES received by Sales. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-11-677B",
+    "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-SALES",
+    "department": "Sales",
+    "status": "acknowledged",
+    "received_at": "2026-07-11T14:58:22Z",
+    "message": "Sales has received directive DIR-DSP-2026-07-11-2D73FF7E-SALES"
+  },
+  "processing_started_at": "2026-07-11T14:58:22Z",
+  "processing_completed_at": "2026-07-11T14:58:22Z",
+  "department_status": {
+    "department": "Sales",
+    "status": "operational",
+    "last_activity": "2026-07-11T14:58:22Z"
+  }
+}

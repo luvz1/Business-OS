@@ -1,4 +1,4 @@
-"""Publishing Bridge — Multi-Platform Publishing with Persistent Logging.
+﻿"""Publishing Bridge — Multi-Platform Publishing with Persistent Logging.
 
 Routes content to the correct publishing channel:
   - WoopSocial (REST API): TikTok, Instagram, Pinterest
@@ -87,7 +87,7 @@ PLATFORM_CONFIG = {
         "auto_add_music": False,
     },
     "instagram": {
-        "post_type": "REEL",
+        "post_type": "POST",       # Default: POST (single image). Override: REEL (video), CAROUSEL (multi-image)
     },
     "pinterest": {
         "board_id": "thecalmmindz/nervous-system-regulation",
@@ -193,6 +193,7 @@ class PublishingBridge:
         platform: str = "tiktok",
         schedule: Optional[str] = None,
         dry_run: bool = False,
+        post_type: Optional[str] = None,
     ) -> dict:
         """Publish content to a social platform.
 
@@ -208,12 +209,37 @@ class PublishingBridge:
             platform: Target platform key.
             schedule: ISO 8601 datetime for scheduled posting (None = publish now).
             dry_run: If True, validate only — don't actually publish.
+            post_type: Override platform post type. Auto-detected from file when omitted:
+                       Instagram: image->POST, video->REEL, multi-image->CAROUSEL
+                       TikTok:    image->PHOTO, video->VIDEO
 
         Returns:
             Dict with publish result: status, post_id, platform, url, errors.
         """
         content = content or {}
-        payload_path = video_path or image_path or ""
+        # Fall back to image_path from content dict when not passed as parameter
+        content_image = content.get("image_path")
+        payload_path = video_path or image_path or content_image or ""
+
+        # Auto-detect post_type from file extension if not specified
+        if not post_type and payload_path and platform in ("instagram", "tiktok"):
+            ext = payload_path.lower()
+            if platform == "instagram":
+                if ext.endswith((".mp4", ".mov", ".avi", ".webm", ".gif")):
+                    post_type = "REEL"
+                elif content and content.get("image_paths") and len(content["image_paths"]) > 1:
+                    post_type = "CAROUSEL"
+                else:
+                    post_type = "POST"  # single image
+            elif platform == "tiktok":
+                if ext.endswith((".mp4", ".mov", ".avi", ".webm")):
+                    post_type = "VIDEO"
+                else:
+                    post_type = "PHOTO"  # image post
+
+        # Store post_type in content for downstream use
+        if post_type:
+            content["post_type"] = post_type
 
         print(f"\n[PUBLISH] {'='*50}")
         print(f"[PUBLISH] Publishing to {platform.upper()}")
@@ -227,8 +253,8 @@ class PublishingBridge:
                 platform=platform,
                 schedule=schedule,
                 dry_run=dry_run,
+                post_type=content.get("post_type"),
             )
-
         # ── Buffer-routed platforms (MCP outbox) ──────────────────────────
         if platform in BUFFER_ROUTED_PLATFORMS:
             return self._save_for_buffer_publish(
@@ -288,6 +314,7 @@ class PublishingBridge:
         platform: str,
         schedule: Optional[str] = None,
         dry_run: bool = False,
+        post_type: Optional[str] = None,
     ) -> dict:
         """Publish via WoopSocial REST API."""
         social_account_id = WOOP_ACCOUNTS.get(platform)
@@ -318,6 +345,7 @@ class PublishingBridge:
             platform=platform,
             social_account_id=social_account_id,
             schedule=schedule,
+            post_type=content.get("post_type"),
         )
 
         if dry_run:
@@ -335,7 +363,7 @@ class PublishingBridge:
         result = self._call_woop_api("POST", WOOP_POSTS_URL, post_payload)
         if result:
             post_id = result.get("id", "")
-            print(f"[PUBLISH] ✅ Post created: {post_id}")
+            print(f"[PUBLISH] Post created: {post_id}")
             entry = {
                 "timestamp": now_iso(),
                 "bridger_id": self.id,
@@ -427,18 +455,23 @@ class PublishingBridge:
         platform: str,
         social_account_id: str,
         schedule: Optional[str] = None,
+        post_type: Optional[str] = None,
     ) -> dict:
         """Build the WoopSocial post creation payload."""
         caption = content.get("formatted_caption", "") or content.get("caption", "")
         text = content.get("hook", "") + "\n\n" + caption if content.get("hook") else caption
 
+        # Determine effective post_type: explicit > content-specified > config default
+        effective_post_type = post_type or content.get("post_type") or ""
+
         # Build platform-specific payload
         if platform == "tiktok":
             cfg = PLATFORM_CONFIG["tiktok"]
+            pt = effective_post_type or cfg["post_type"]
             social_account = {
                 "platform": "TIKTOK",
                 "socialAccountId": social_account_id,
-                "postType": cfg["post_type"],
+                "postType": pt,
                 "privacyLevel": cfg["privacy_level"],
                 "allowComment": cfg["allow_comment"],
                 "allowDuet": cfg["allow_duet"],
@@ -454,12 +487,24 @@ class PublishingBridge:
 
         elif platform == "instagram":
             cfg = PLATFORM_CONFIG["instagram"]
+            pt = effective_post_type or cfg["post_type"]
+
+            # Validate: REEL requires contentOverride with media, POST/STORY do too
             social_account = {
                 "platform": "INSTAGRAM",
                 "socialAccountId": social_account_id,
-                "postType": cfg["post_type"],
+                "postType": pt,
             }
-            if media_id:
+
+            # For CAROUSEL, pass multiple media IDs if available
+            if pt == "CAROUSEL":
+                media_ids = content.get("media_ids", [media_id] if media_id else [])
+                if media_ids:
+                    social_account["contentOverride"] = [{
+                        "text": text,
+                        "media": [{"type": "MEDIA_LIBRARY", "mediaId": mid} for mid in media_ids if mid],
+                    }]
+            elif media_id:
                 social_account["contentOverride"] = [
                     {"text": text, "media": [{"type": "MEDIA_LIBRARY", "mediaId": media_id}]}
                 ]
@@ -624,6 +669,12 @@ class PublishingBridge:
             "media": {},
         }
 
+        # ── Public URL support (for Buffer MCP) ───────────────────────────
+        # If the caller supplies a public_media_url (e.g. from Pollinations),
+        # use it in the outbox so the consumer script can post without uploading.
+        public_url = content.get("public_media_url", "")
+        file_path_is_valid = file_path and os.path.isfile(file_path)
+
         # ── YouTube-specific ──────────────────────────────────────────────
         if platform == "youtube":
             cfg = PLATFORM_CONFIG.get("youtube", {})
@@ -634,17 +685,35 @@ class PublishingBridge:
             outbox_entry["content"]["tags"] = cfg.get("tags", []) + hashtags
             outbox_entry["content"]["description"] = text
 
-            if file_path and os.path.isfile(file_path):
+            if public_url:
+                # Public URL provided — no upload needed
+                outbox_entry["media"]["video_path"] = file_path or ""
+                outbox_entry["media"]["public_url"] = public_url
+                outbox_entry["media"]["needs_upload"] = False
+                outbox_entry["buffer_mcp"] = {
+                    "action": "createPost",
+                    "assets": [{"video": {"url": public_url}}],
+                    "hint": "Use Buffer MCP createPost with video asset.",
+                }
+            elif file_path_is_valid:
                 outbox_entry["media"]["video_path"] = file_path
                 # Buffer needs a public URL, so we note the local path
                 outbox_entry["media"]["local_path"] = file_path
                 outbox_entry["media"]["needs_upload"] = True
 
-            outbox_entry["buffer_mcp"] = {
-                "action": "createPost",
-                "hint": "Use Buffer MCP createPost with video asset, "
-                        "metadata.youtube={{title, categoryId, privacy}}",
-            }
+                outbox_entry["buffer_mcp"] = {
+                    "action": "createPost",
+                    "assets": [{"video": {"url": "<PUBLIC_URL_REQUIRED>"}}],
+                    "hint": "Use Buffer MCP createPost with video asset "
+                            "(video.url must be a public URL, not a local path), "
+                            "metadata.youtube={{title, categoryId, privacy}}",
+                }
+            else:
+                outbox_entry["buffer_mcp"] = {
+                    "action": "createPost",
+                    "hint": "Use Buffer MCP createPost with text content only, "
+                            "metadata.youtube={{title, categoryId, privacy}}",
+                }
 
         # ── Bluesky-specific ──────────────────────────────────────────────
         elif platform == "bluesky":
@@ -656,15 +725,32 @@ class PublishingBridge:
             outbox_entry["content"]["text"] = text
             outbox_entry["content"]["max_chars"] = max_chars
 
-            if file_path and os.path.isfile(file_path):
+            if public_url:
+                # Public URL provided (e.g. Pollinations image) — no upload needed
+                outbox_entry["media"]["image_path"] = file_path or ""
+                outbox_entry["media"]["public_url"] = public_url
+                outbox_entry["media"]["needs_upload"] = False
+                outbox_entry["buffer_mcp"] = {
+                    "action": "createPost",
+                    "hint": "Use Buffer MCP createPost with image asset.",
+                    "assets": [{"image": {"url": public_url}}],
+                }
+            elif file_path_is_valid:
                 outbox_entry["media"]["image_path"] = file_path
                 outbox_entry["media"]["local_path"] = file_path
                 outbox_entry["media"]["needs_upload"] = True
 
-            outbox_entry["buffer_mcp"] = {
-                "action": "createPost",
-                "hint": "Use Buffer MCP createPost with text content",
-            }
+                outbox_entry["buffer_mcp"] = {
+                    "action": "createPost",
+                    "hint": "Use Buffer MCP createPost with image asset "
+                            "(image.url must be a public URL, not a local path).",
+                    "assets": [{"image": {"url": "<PUBLIC_URL_REQUIRED>"}}],
+                }
+            else:
+                outbox_entry["buffer_mcp"] = {
+                    "action": "createPost",
+                    "hint": "Use Buffer MCP createPost with text content only.",
+                }
 
         # Write the outbox entry
         outbox_path = buffer_outbox_dir / filename
@@ -689,7 +775,7 @@ class PublishingBridge:
         lines = ["=== Publishing Bridge Log ==="]
         for entry in self.publish_log:
             lines.append(
-                f"  {entry.get('timestamp', '?'):s}: "
+                f"  {entry.get('timestamp', '?')}: "
                 f"{entry.get('platform', '?')} -> "
                 f"post_id={entry.get('post_id', 'N/A')}"
             )

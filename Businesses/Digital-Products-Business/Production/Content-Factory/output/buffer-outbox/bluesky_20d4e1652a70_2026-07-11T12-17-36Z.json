@@ -1,0 +1,16 @@
+{
+  "platform": "bluesky",
+  "timestamp": "2026-07-11T12-17-36Z",
+  "bridger_id": "20d4e1652a70",
+  "dry_run": false,
+  "content": {
+    "text": "# The truth about Teach People managing anxiety looking for practical, science-backed relief techn tha\n\n**Platform:** bluesky\n**Category:** education\n**Topic:** Social Anxiety\n**Char Limit:** 300\n**Media:** text or image\n**Mode:** Content-Agent Pipeline\n**Script ID:** soc-4baacd5c\n\n---\n\nThe truth...",
+    "hashtags": [],
+    "max_chars": 300
+  },
+  "media": {},
+  "buffer_mcp": {
+    "action": "createPost",
+    "hint": "Use Buffer MCP createPost with text content only."
+  }
+}

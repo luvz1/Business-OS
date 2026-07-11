@@ -1,0 +1,13 @@
+{
+  "date": "2026-07-11",
+  "type": "email",
+  "total": 3,
+  "emails": {
+    "skipped": 1,
+    "sent": 2
+  },
+  "by_template": {
+    "unknown": 1,
+    "generic": 2
+  }
+}

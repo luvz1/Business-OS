@@ -35,6 +35,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
 
+# Lazy import for Pollinations image generation (only when image generation is enabled)
+_image_gen: Optional[Any] = None
+
 # ── Paths ──────────────────────────────────────────────────────────────────────
 
 BUSINESS_DIR = Path(__file__).resolve().parent.parent
@@ -216,8 +219,16 @@ class DesignPipeline:
         results = pipeline.process_inbox()
     """
 
-    def __init__(self):
+    def __init__(self, auto_generate_images: bool = False):
+        """Initialize the Design Pipeline.
+
+        Args:
+            auto_generate_images: If True, automatically generates actual
+                images (via Pollinations AI) alongside each design brief.
+                Can be enabled globally here or passed per-method.
+        """
         self.generated: list[dict] = []
+        self.auto_generate_images = auto_generate_images
 
     # ── Public API ──────────────────────────────────────────────────────────
 
@@ -228,6 +239,7 @@ class DesignPipeline:
         product_type: str = "ebook",
         format: str = "PDF",
         brand: Optional[dict] = None,
+        generate: Optional[bool] = None,
     ) -> dict:
         """Generate a Canva-ready design brief for a product cover.
 
@@ -237,6 +249,8 @@ class DesignPipeline:
             product_type: 'ebook', 'workbook', 'toolkit', 'planner', etc.
             format: Output format.
             brand: Optional brand override (uses default if omitted).
+            generate: Override auto_generate_images for this call.
+                None = use instance default.
 
         Returns:
             Design brief dict with all specifications.
@@ -278,6 +292,22 @@ class DesignPipeline:
             ),
             "status": "brief_generated",
         }
+
+        # Auto-generate image via Pollinations if requested
+        do_generate = self.auto_generate_images if generate is None else generate
+        if do_generate:
+            img_result = self.generate_cover_image(brief, generate=True)
+            if img_result:
+                brief["generated_image"] = {
+                    "path": img_result["path"],
+                    "filename": img_result["filename"],
+                    "width": img_result["width"],
+                    "height": img_result["height"],
+                    "size_bytes": img_result["size_bytes"],
+                    "size_formatted": img_result["size_formatted"],
+                }
+                brief["status"] = "brief_and_image_generated"
+
         self._save_brief(brief)
         self.generated.append(brief)
         return brief
@@ -290,6 +320,7 @@ class DesignPipeline:
         headline: str = "",
         body_text: str = "",
         cta: str = "",
+        generate: Optional[bool] = None,
     ) -> dict:
         """Generate a design brief for a social media graphic.
 
@@ -300,6 +331,7 @@ class DesignPipeline:
             headline: Primary text.
             body_text: Supporting text.
             cta: Call-to-action text.
+            generate: Override auto_generate_images for this call.
 
         Returns:
             Design brief dict.
@@ -343,12 +375,29 @@ class DesignPipeline:
             ),
             "status": "brief_generated",
         }
+
+        # Auto-generate image via Pollinations if requested
+        do_generate = self.auto_generate_images if generate is None else generate
+        if do_generate:
+            img_result = self.generate_social_image(brief, generate=True)
+            if img_result:
+                brief["generated_image"] = {
+                    "path": img_result["path"],
+                    "filename": img_result["filename"],
+                    "width": img_result["width"],
+                    "height": img_result["height"],
+                    "size_bytes": img_result["size_bytes"],
+                    "size_formatted": img_result["size_formatted"],
+                }
+                brief["status"] = "brief_and_image_generated"
+
         self._save_social_brief(brief)
         self.generated.append(brief)
         return brief
 
     def generate_asset_brief(
-        self, asset_type: str, name: str, description: str = ""
+        self, asset_type: str, name: str, description: str = "",
+        generate: Optional[bool] = None,
     ) -> dict:
         """Generate a design brief for a brand asset.
 
@@ -356,6 +405,7 @@ class DesignPipeline:
             asset_type: Type of asset (logo, email_header, banner, etc.).
             name: Asset name.
             description: Asset purpose description.
+            generate: Override auto_generate_images for this call.
 
         Returns:
             Design brief dict.
@@ -395,6 +445,22 @@ class DesignPipeline:
             ),
             "status": "brief_generated",
         }
+
+        # Auto-generate image via Pollinations if requested
+        do_generate = self.auto_generate_images if generate is None else generate
+        if do_generate:
+            img_result = self.generate_asset_image(brief, generate=True)
+            if img_result:
+                brief["generated_image"] = {
+                    "path": img_result["path"],
+                    "filename": img_result["filename"],
+                    "width": img_result["width"],
+                    "height": img_result["height"],
+                    "size_bytes": img_result["size_bytes"],
+                    "size_formatted": img_result["size_formatted"],
+                }
+                brief["status"] = "brief_and_image_generated"
+
         self._save_asset_brief(brief)
         self.generated.append(brief)
         return brief
@@ -491,24 +557,32 @@ class DesignPipeline:
                 brief = self.generate_cover_brief(
                     title=product_title,
                     product_type="ebook",
+                    generate=self.auto_generate_images,
                 )
+                has_img = "generated_image" in brief
                 return {
                     "directive_id": directive.get("directive_id", ""),
                     "status": "completed",
                     "brief_id": brief["brief_id"],
                     "brief_type": "product_cover",
-                    "message": f"Cover brief generated for '{product_title}'",
+                    "message": f"Cover brief generated for '{product_title}'"
+                               + (" + image rendered" if has_img else ""),
+                    "image_path": brief.get("generated_image", {}).get("path", "") if has_img else "",
                 }
 
             elif design_task == "social_graphic":
                 topic = product_title
-                brief = self.generate_social_brief(topic=topic, platform="instagram")
+                brief = self.generate_social_brief(topic=topic, platform="instagram",
+                                                   generate=self.auto_generate_images)
+                has_img = "generated_image" in brief
                 return {
                     "directive_id": directive.get("directive_id", ""),
                     "status": "completed",
                     "brief_id": brief["brief_id"],
                     "brief_type": "social_graphic",
-                    "message": f"Social brief generated for '{topic}'",
+                    "message": f"Social brief generated for '{topic}'"
+                               + (" + image rendered" if has_img else ""),
+                    "image_path": brief.get("generated_image", {}).get("path", "") if has_img else "",
                 }
 
             elif design_task == "brand_asset":
@@ -516,23 +590,31 @@ class DesignPipeline:
                     asset_type="logo_horizontal",
                     name=product_title,
                     description=action_text,
+                    generate=self.auto_generate_images,
                 )
+                has_img = "generated_image" in brief
                 return {
                     "directive_id": directive.get("directive_id", ""),
                     "status": "completed",
                     "brief_id": brief["brief_id"],
                     "brief_type": "brand_asset",
-                    "message": f"Asset brief generated for '{product_title}'",
+                    "message": f"Asset brief generated for '{product_title}'"
+                               + (" + image rendered" if has_img else ""),
+                    "image_path": brief.get("generated_image", {}).get("path", "") if has_img else "",
                 }
 
             else:
-                brief = self.generate_cover_brief(title=product_title)
+                brief = self.generate_cover_brief(title=product_title,
+                                                   generate=self.auto_generate_images)
+                has_img = "generated_image" in brief
                 return {
                     "directive_id": directive.get("directive_id", ""),
                     "status": "completed",
                     "brief_id": brief["brief_id"],
                     "brief_type": "product_cover",
-                    "message": f"Default cover brief generated for '{product_title}'",
+                    "message": f"Default cover brief generated for '{product_title}'"
+                               + (" + image rendered" if has_img else ""),
+                    "image_path": brief.get("generated_image", {}).get("path", "") if has_img else "",
                 }
 
         except Exception as exc:
@@ -626,6 +708,172 @@ class DesignPipeline:
             f"  Keep all critical content within the {safe}px safe zone.\n"
             f"  Export as PNG at full resolution."
         )
+
+    # ── Pollinations AI Image Generation ────────────────────────────────────
+
+    @staticmethod
+    def _ensure_image_gen():
+        """Lazy-import and return the ImageGenerator.
+
+        Only loads when image generation is actually requested, so the
+        pipeline works without Pollinations dependencies when not needed.
+        """
+        global _image_gen
+        if _image_gen is None:
+            try:
+                from image_generator import ImageGenerator
+                _image_gen = ImageGenerator()
+            except ImportError as exc:
+                logger = logging.getLogger(__name__)
+                logger.warning("ImageGenerator not available: %s. Install requests or check path.", exc)
+                return None
+        return _image_gen
+
+    def generate_cover_image(
+        self,
+        brief: dict,
+        generate: bool = True,
+    ) -> Optional[dict]:
+        """Generate an actual cover image from a design brief via Pollinations.
+
+        Args:
+            brief: Design brief dict (from generate_cover_brief).
+            generate: If False, skip generation (return None).
+
+        Returns:
+            Image generation result dict, or None if skipped/failed.
+        """
+        if not generate and not self.auto_generate_images:
+            return None
+
+        gen = self._ensure_image_gen()
+        if gen is None:
+            return None
+
+        title = brief.get("title", "Product")
+        product_type = brief.get("product_type", "ebook")
+        dims = brief.get("dimensions", {})
+        w = dims.get("width", 850)
+        h = dims.get("height", 1100)
+
+        desc = brief.get("subtitle", "")
+        if not desc and brief.get("canva_instructions"):
+            desc = brief["canva_instructions"][:120]
+
+        safe_filename = "".join(
+            c if c.isalnum() or c in " _-" else "" for c in title
+        ).strip().replace(" ", "_")[:40]
+
+        try:
+            result = gen.generate_cover(
+                cover_type=product_type if product_type in (
+                    "workbook", "planner", "checklist", "journal",
+                    "prompt_pack", "printable", "guide", "tracker",
+                    "cheat_sheet", "toolkit", "lead_magnet",
+                ) else "ebook",
+                title=title,
+                description=desc,
+                width=w,
+                height=h,
+                filename=f"cover_{product_type}_{safe_filename}.jpg",
+            )
+            return result
+        except Exception as exc:
+            logger = logging.getLogger(__name__)
+            logger.warning("Cover image generation failed for '%s': %s", title, exc)
+            return None
+
+    def generate_social_image(
+        self,
+        brief: dict,
+        generate: bool = True,
+    ) -> Optional[dict]:
+        """Generate an actual social media image from a design brief.
+
+        Args:
+            brief: Design brief dict (from generate_social_brief).
+            generate: If False, skip generation.
+
+        Returns:
+            Image generation result dict, or None.
+        """
+        if not generate and not self.auto_generate_images:
+            return None
+
+        gen = self._ensure_image_gen()
+        if gen is None:
+            return None
+
+        topic = brief.get("topic", "Wellness")
+        platform = brief.get("platform", "instagram")
+        headline = brief.get("headline", "")
+        body = brief.get("body_text", "")
+        text = headline or body or topic
+
+        # Map platform to dimension key
+        post_type = brief.get("post_type", "feed")
+        dim_key = f"{platform}_{post_type}" if post_type in ("story", "reel") else f"{platform}_post"
+
+        safe_text = "".join(
+            c if c.isalnum() or c in " _-" else "" for c in text[:30]
+        ).strip().replace(" ", "_")[:30]
+
+        try:
+            result = gen.generate_social(
+                platform_key=dim_key,
+                content_text=text,
+                style="quote",
+                filename=f"social_{platform}_{safe_text}.jpg",
+            )
+            return result
+        except Exception as exc:
+            logger = logging.getLogger(__name__)
+            logger.warning("Social image generation failed for '%s': %s", topic, exc)
+            return None
+
+    def generate_asset_image(
+        self,
+        brief: dict,
+        generate: bool = True,
+    ) -> Optional[dict]:
+        """Generate an actual brand asset image from a design brief.
+
+        Args:
+            brief: Design brief dict (from generate_asset_brief).
+            generate: If False, skip generation.
+
+        Returns:
+            Image generation result dict, or None.
+        """
+        if not generate and not self.auto_generate_images:
+            return None
+
+        gen = self._ensure_image_gen()
+        if gen is None:
+            return None
+
+        name = brief.get("name", "Brand Asset")
+        asset_type = brief.get("asset_type", "logo_horizontal")
+        dims = brief.get("dimensions", {})
+        w = dims.get("width", 1200)
+        h = dims.get("height", 300)
+
+        safe_name = "".join(
+            c if c.isalnum() or c in " _-" else "" for c in name[:30]
+        ).strip().replace(" ", "_")[:30]
+
+        try:
+            result = gen.generate_asset(
+                asset_type=asset_type,
+                subject=name,
+                width=w, height=h,
+                filename=f"asset_{asset_type}_{safe_name}.jpg",
+            )
+            return result
+        except Exception as exc:
+            logger = logging.getLogger(__name__)
+            logger.warning("Asset image generation failed for '%s': %s", name, exc)
+            return None
 
     # ── Persistence ─────────────────────────────────────────────────────────
 
@@ -721,6 +969,16 @@ class DesignPipeline:
         title = brief.get("title") or brief.get("name") or brief.get("topic", "Design Asset")
         dims = brief.get("dimensions", {})
         brief_type = brief.get("brief_type", "unknown")
+        generated_image = brief.get("generated_image", {})
+
+        # Include image info in dispatch metadata
+        img_info = ""
+        if generated_image:
+            img_info = (
+                f"Image generated: {generated_image.get('filename', '')} "
+                f"({generated_image.get('width', '?')}x{generated_image.get('height', '?')}px, "
+                f"{generated_image.get('size_formatted', '')})"
+            )
 
         # Paths
         inbox_base = BUSINESS_DIR / "Department-Communication" / "inbox"
@@ -744,6 +1002,7 @@ class DesignPipeline:
                     "brief_type": brief_type,
                     "product_title": title,
                     "dimensions": f"{dims.get('width', '?')}x{dims.get('height', '?')}px",
+                    "image_path": generated_image.get("path", "") if generated_image else "",
                 },
             }
             dept_inbox = inbox_base / department
@@ -812,11 +1071,13 @@ if __name__ == "__main__":
                         help="Asset type (logo_horizontal, email_header, banner, etc.)")
     parser.add_argument("--brief-id", type=str, default="",
                         help="Brief ID to dispatch (for --mode dispatch)")
+    parser.add_argument("--generate-images", action="store_true",
+                        help="Also generate actual images via Pollinations AI alongside briefs")
     parser.add_argument("--json", action="store_true",
                         help="Output as JSON")
 
     args = parser.parse_args()
-    pipeline = DesignPipeline()
+    pipeline = DesignPipeline(auto_generate_images=args.generate_images)
 
     if args.mode == "list":
         briefs = pipeline.list_briefs()
@@ -911,10 +1172,14 @@ if __name__ == "__main__":
         print(json.dumps(result, indent=2, default=str))
     else:
         dims = result["dimensions"]
+        img_info = result.get("generated_image", {})
         print(f"\n[OK] {result['brief_type'].replace('_', ' ').title()} Brief Generated")
         print(f"  ID: {result['brief_id']}")
         print(f"  Title: {result.get('title', result.get('name', result.get('topic', '')))}")
         print(f"  Canvas: {dims['width']}×{dims['height']}px ({dims['ratio']})")
         print(f"  Safe Zone: {dims.get('safe_zone', 'N/A')}px")
         print(f"  Status: {result['status']}")
+        if img_info:
+            print(f"  Image: {img_info['filename']} ({img_info['width']}x{img_info['height']}, {img_info['size_formatted']})")
+            print(f"  Path:  {img_info['path']}")
         print()

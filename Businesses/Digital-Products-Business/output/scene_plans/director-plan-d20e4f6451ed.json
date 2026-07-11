@@ -1,0 +1,356 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "duration_s": 4,
+      "narration": "Stop guessing. Start testing.",
+      "camera": {
+        "movement": "dolly_in",
+        "shot_type": "extreme_close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "dramatic_shadows",
+        "key_source": "practical_fixture"
+      },
+      "location": "INT. STUDIO - DAY",
+      "character": {
+        "description": "Curious creator, early 30s, glasses, thoughtful",
+        "facial_expression": "intense_stare",
+        "body_language": "leaning_in",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "notebook",
+          "pen"
+        ]
+      },
+      "visual_action": "Eyes snap open, leans toward camera, taps notebook decisively",
+      "emotional_objective": "Intrigue",
+      "transition": {
+        "in": "cut_from_black",
+        "out": "smash_cut"
+      },
+      "color_palette": {
+        "primary": "#0D0D0D",
+        "secondary": "#1A1A2E",
+        "accent": "#E94560",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:04",
+      "duration_s": 4,
+      "narration": "Three steps. Real results.",
+      "camera": {
+        "movement": "whip_pan_in",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "cool_and_clinical",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - DAY",
+      "character": {
+        "description": "Same creator, now standing at whiteboard",
+        "facial_expression": "determined_set_jaw",
+        "body_language": "animated_gesturing",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "whiteboard",
+          "marker",
+          "sticky_notes"
+        ]
+      },
+      "visual_action": "Draws three numbered boxes rapidly, taps each with marker",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "smash_cut",
+        "out": "match_cut"
+      },
+      "color_palette": {
+        "primary": "#16213E",
+        "secondary": "#0F3460",
+        "accent": "#00D9FF",
+        "vibe": "cool"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:08",
+      "duration_s": 4,
+      "narration": "Step one: Hypothesize boldly.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "close_up",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "rim",
+        "mood": "soft_and_diffuse",
+        "key_source": "window"
+      },
+      "location": "INT. HOME_OFFICE - MORNING",
+      "character": {
+        "description": "Creator at desk, morning light",
+        "facial_expression": "contemplative",
+        "body_language": "upright_confident",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "coffee_mug",
+          "journal",
+          "phone"
+        ]
+      },
+      "visual_action": "Writes 'IF... THEN...' statement in journal, underlines key metric",
+      "emotional_objective": "Curiosity",
+      "transition": {
+        "in": "match_cut",
+        "out": "whip_pan_out"
+      },
+      "color_palette": {
+        "primary": "#F5F0E1",
+        "secondary": "#D4C9BE",
+        "accent": "#C9A84C",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:12",
+      "duration_s": 4,
+      "narration": "Step two: Build tiny.",
+      "camera": {
+        "movement": "tracking",
+        "shot_type": "medium_wide",
+        "framing": "environmental"
+      },
+      "lighting": {
+        "setup": "mixed",
+        "mood": "golden_hour",
+        "key_source": "sun"
+      },
+      "location": "EXT. ROOFTOP_GARDEN - DAY",
+      "character": {
+        "description": "Creator building cardboard prototype",
+        "facial_expression": "gentle_smile",
+        "body_language": "animated_gesturing",
+        "wardrobe": "layered",
+        "props": [
+          "cardboard",
+          "scissors",
+          "tape",
+          "markers"
+        ]
+      },
+      "visual_action": "Cuts cardboard, assembles rough prototype, places phone on top to record",
+      "emotional_objective": "Hope",
+      "transition": {
+        "in": "whip_pan_in",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#FFF8E7",
+        "secondary": "#FFE8A3",
+        "accent": "#FFB84D",
+        "vibe": "golden_hour"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 5,
+      "timestamp": "0:16",
+      "duration_s": 4,
+      "narration": "Step three: Measure truth.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "over_the_shoulder",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "high_key",
+        "mood": "cool_and_clinical",
+        "key_source": "overhead"
+      },
+      "location": "INT. STUDIO - DAY",
+      "character": {
+        "description": "Creator reviewing analytics on laptop",
+        "facial_expression": "calm_focus",
+        "body_language": "still_listening",
+        "wardrobe": "professional_attire",
+        "props": [
+          "laptop",
+          "dashboard_on_screen",
+          "notebook"
+        ]
+      },
+      "visual_action": "Scrolls dashboard, nods, writes insight in notebook, checks off step three",
+      "emotional_objective": "Trust",
+      "transition": {
+        "in": "dissolve",
+        "out": "zoom_in"
+      },
+      "color_palette": {
+        "primary": "#FFFFFF",
+        "secondary": "#E8F4FD",
+        "accent": "#00B4D8",
+        "vibe": "cool"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 6,
+      "timestamp": "0:20",
+      "duration_s": 4,
+      "narration": "Iterate. Repeat. Win.",
+      "camera": {
+        "movement": "crane_up",
+        "shot_type": "wide",
+        "framing": "full_body"
+      },
+      "lighting": {
+        "setup": "natural",
+        "mood": "warm_and_intimate",
+        "key_source": "window"
+      },
+      "location": "INT. STUDIO - DAY",
+      "character": {
+        "description": "Creator back at whiteboard, adding fourth box",
+        "facial_expression": "determined_set_jaw",
+        "body_language": "upright_confident",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "whiteboard",
+          "marker",
+          "sticky_notes"
+        ]
+      },
+      "visual_action": "Draws arrow looping back to step one, writes 'LOOP' in large letters",
+      "emotional_objective": "Empowerment",
+      "transition": {
+        "in": "zoom_out",
+        "out": "fade_out"
+      },
+      "color_palette": {
+        "primary": "#F0FDF4",
+        "secondary": "#DCFCE7",
+        "accent": "#22C55E",
+        "vibe": "vibrant"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 7,
+      "timestamp": "0:24",
+      "duration_s": 4,
+      "narration": "Your next test starts now.",
+      "camera": {
+        "movement": "dolly_in",
+        "shot_type": "close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "ring_light",
+        "mood": "soft_and_diffuse",
+        "key_source": "ring_light"
+      },
+      "location": "INT. STUDIO - DAY",
+      "character": {
+        "description": "Creator direct to camera, warm lighting",
+        "facial_expression": "gentle_smile",
+        "body_language": "open_receptive",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "phone_held_up_showing_app"
+        ]
+      },
+      "visual_action": "Holds up phone with 'TestLab' app open, taps 'New Experiment', smiles at camera",
+      "emotional_objective": "Excitement",
+      "transition": {
+        "in": "fade_in",
+        "out": "cut_to_black"
+      },
+      "color_palette": {
+        "primary": "#FAFAFA",
+        "secondary": "#F3F4F6",
+        "accent": "#6366F1",
+        "vibe": "neutral"
+      },
+      "b_roll_prompt": "",
+      "b_roll_purpose": ""
+    },
+    {
+      "scene_number": 8,
+      "timestamp": "0:28",
+      "duration_s": -13,
+      "narration": "Download TestLab. Test free.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "extreme_close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "high_key",
+        "mood": "cool_and_clinical",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - DAY",
+      "character": {
+        "description": "App interface close-up on phone screen",
+        "facial_expression": "calm_focus",
+        "body_language": "still_listening",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "phone_screen_showing_download_button"
+        ]
+      },
+      "visual_action": "Finger taps 'GET' button, transitions to home screen with app icon",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "cut_from_black",
+        "out": "fade_out"
+      },
+      "color_palette": {
+        "primary": "#000000",
+        "secondary": "#1F2937",
+        "accent": "#6366F1",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "app store download button mobile",
+      "b_roll_purpose": "technique_demo"
+    }
+  ],
+  "search_terms": [
+    "app store download button mobile"
+  ],
+  "combined_script": "Test.",
+  "renderer_ready": true,
+  "metadata": {
+    "topic": "Test",
+    "platform": "tiktok",
+    "content_type": "educational",
+    "audience": "",
+    "hook": "",
+    "duration_s": 15,
+    "aspect_ratio": "9:16",
+    "director": "ViMaxCreativeDirector",
+    "director_id": "17d52f284d4d",
+    "generated_at": "2026-07-11T04:54:16Z",
+    "phase": "1.8",
+    "note": "ViMax is the Creative Director \u2014 does NOT render video"
+  },
+  "injected_cta": ""
+}

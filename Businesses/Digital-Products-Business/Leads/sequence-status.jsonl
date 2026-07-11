@@ -1,0 +1,1 @@
+{"email": "test-sync-test@example.com", "stage": "lead_magnet", "leadMagnetSent": true, "welcomeSent": false, "nurtureSent": false, "salesSent": false, "failedAttempts": 0, "lastAttemptAt": "2026-07-11T01:25:02.478792+00:00", "nextRetryAt": null, "leadMagnetFailed": false, "updatedAt": "2026-07-11T01:25:02.479014+00:00"}

@@ -12,6 +12,8 @@ Usage:
     python cli.py render <file>      # Render a JSON report as markdown
     python cli.py validate           # Validate reporting system config
     python cli.py sources            # List available data sources
+    python cli.py department <dept>  # Generate a department-specific report
+    python cli.py departments        # Generate all 15 department reports
 """
 
 from __future__ import annotations
@@ -21,6 +23,7 @@ import sys
 from datetime import datetime, timezone
 
 from report_generator import ReportGenerator, validate_reporting_config, ANALYTICS_DIR, REVENUE_DIR, REPORTS_DIR
+from department_reports import DepartmentReportFactory, DEPARTMENT_NAMES
 
 
 def _print_json(data, indent=2):
@@ -228,6 +231,62 @@ def cmd_sources(args: list[str], json_output: bool) -> int:
     return 0
 
 
+def cmd_department(args: list[str], json_output: bool) -> int:
+    """Generate a department-specific report."""
+    if not args or args[0] not in DEPARTMENT_NAMES:
+        print(f"  Usage: python cli.py department <dept_id>")
+        print(f"  Departments: {', '.join(sorted(DEPARTMENT_NAMES.keys()))}")
+        return 1
+
+    dept_id = args[0]
+    factory = DepartmentReportFactory()
+    result = factory.generate(dept_id)
+
+    if json_output:
+        _print_json(result)
+    else:
+        name = DEPARTMENT_NAMES.get(dept_id, dept_id)
+        print(f"\n  Department Report — {name}")
+        print(f"  {'=' * 55}")
+        for key, val in result.items():
+            if key in ("report_type", "department", "generated_at", "date"):
+                print(f"  {key.replace('_', ' ').title():30s} {val}")
+            elif isinstance(val, dict):
+                for sub_key, sub_val in val.items():
+                    if not isinstance(sub_val, (dict, list)):
+                        label = sub_key.replace('_', ' ').title()
+                        print(f"  {label:30s} {sub_val}")
+        print()
+    return 0
+
+
+def cmd_departments(args: list[str], json_output: bool) -> int:
+    """Generate all 15 department reports."""
+    factory = DepartmentReportFactory()
+    results = factory.generate_all()
+
+    if json_output:
+        _print_json(results)
+    else:
+        success = sum(1 for r in results.values() if r.get("status") != "error")
+        failed = sum(1 for r in results.values() if r.get("status") == "error")
+        now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        print(f"\n  Department Reports Generated — {now}")
+        print(f"  {'=' * 55}")
+        print(f"  Successful: {success}/15")
+        print(f"  Failed:     {failed}/15")
+        print()
+        for dept_id in sorted(DEPARTMENT_NAMES.keys()):
+            r = results.get(dept_id, {})
+            name = DEPARTMENT_NAMES[dept_id]
+            if r.get("status") == "error":
+                print(f"    [!] {name:35s} ERROR: {r.get('error', 'unknown')}")
+            else:
+                print(f"    [OK] {name}")
+        print()
+    return 0
+
+
 def print_help():
     print("""Business Reporting CLI — Generate structured business reports.
 
@@ -244,6 +303,13 @@ Commands:
     render <file>        Render a JSON report as markdown
     validate             Validate reporting system configuration
     sources              List available data sources
+    department <dept>    Generate a department-specific report
+    departments          Generate all 15 department reports
+
+Departments:
+    ceo, coo, cso, marketing, sales, product, revenue, finance,
+    content_strategy, content_writing, content_agent, publishing,
+    daily_report, product_builder, operations
 
 Options:
     --json               Output raw JSON instead of formatted text
@@ -273,6 +339,8 @@ def main():
         "render": cmd_render,
         "validate": cmd_validate,
         "sources": cmd_sources,
+        "department": cmd_department,
+        "departments": cmd_departments,
     }
 
     if command not in commands:

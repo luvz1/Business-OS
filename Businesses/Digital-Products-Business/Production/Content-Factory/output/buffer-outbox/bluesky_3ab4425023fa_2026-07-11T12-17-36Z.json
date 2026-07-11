@@ -1,0 +1,16 @@
+{
+  "platform": "bluesky",
+  "timestamp": "2026-07-11T12-17-36Z",
+  "bridger_id": "3ab4425023fa",
+  "dry_run": false,
+  "content": {
+    "text": "# Stop doing this with Show People managing anxiety looking for practical, science-backed rel if you w\n\n**Platform:** bluesky\n**Category:** product\n**Topic:** Social Anxiety\n**Char Limit:** 300\n**Media:** text or image\n**Mode:** Content-Agent Pipeline\n**Script ID:** soc-1b066dc2\n\n---\n\nStop doing ...",
+    "hashtags": [],
+    "max_chars": 300
+  },
+  "media": {},
+  "buffer_mcp": {
+    "action": "createPost",
+    "hint": "Use Buffer MCP createPost with text content only."
+  }
+}

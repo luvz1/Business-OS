@@ -1,0 +1,107 @@
+[
+  {
+    "timestamp": "2026-07-11T02-36-05Z",
+    "platform": "bluesky",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\buffer-outbox\\bluesky_54a0f7abcff7_2026-07-11T02-36-05Z.json",
+    "action": "buffer_mcp_outbox"
+  },
+  {
+    "timestamp": "2026-07-11T03-05-12Z",
+    "platform": "tiktok",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\pending-publishes\\tiktok\\tiktok_0f8f18ccbaf3_2026-07-11T03-05-12Z.json",
+    "action": "manual_save"
+  },
+  {
+    "timestamp": "2026-07-11T03-05-14Z",
+    "platform": "instagram",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\pending-publishes\\instagram\\instagram_0f8f18ccbaf3_2026-07-11T03-05-14Z.json",
+    "action": "manual_save"
+  },
+  {
+    "timestamp": "2026-07-11T03-05-14Z",
+    "platform": "pinterest",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\pending-publishes\\pinterest\\pinterest_0f8f18ccbaf3_2026-07-11T03-05-14Z.json",
+    "action": "manual_save"
+  },
+  {
+    "timestamp": "2026-07-11T03-06-35Z",
+    "platform": "bluesky",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\buffer-outbox\\bluesky_1ace3f31bb98_2026-07-11T03-06-35Z.json",
+    "action": "buffer_mcp_outbox"
+  },
+  {
+    "timestamp": "2026-07-11T03-20-04Z",
+    "platform": "bluesky",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\buffer-outbox\\bluesky_eb06ce74bcae_2026-07-11T03-20-04Z.json",
+    "action": "buffer_mcp_outbox"
+  },
+  {
+    "timestamp": "2026-07-11T04-00-02Z",
+    "platform": "tiktok",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\pending-publishes\\tiktok\\tiktok_1c58992aa251_2026-07-11T04-00-02Z.json",
+    "action": "manual_save"
+  },
+  {
+    "timestamp": "2026-07-11T04-00-03Z",
+    "platform": "instagram",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\pending-publishes\\instagram\\instagram_1c58992aa251_2026-07-11T04-00-03Z.json",
+    "action": "manual_save"
+  },
+  {
+    "timestamp": "2026-07-11T04-00-03Z",
+    "platform": "pinterest",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\pending-publishes\\pinterest\\pinterest_1c58992aa251_2026-07-11T04-00-03Z.json",
+    "action": "manual_save"
+  },
+  {
+    "timestamp": "2026-07-11T04-00-03Z",
+    "platform": "youtube",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\buffer-outbox\\youtube_1c58992aa251_2026-07-11T04-00-03Z.json",
+    "action": "buffer_mcp_outbox"
+  },
+  {
+    "timestamp": "2026-07-11T04-00-04Z",
+    "platform": "bluesky",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\buffer-outbox\\bluesky_1c58992aa251_2026-07-11T04-00-04Z.json",
+    "action": "buffer_mcp_outbox"
+  },
+  {
+    "timestamp": "2026-07-11T11-58-30Z",
+    "platform": "tiktok",
+    "media_id": "149484611515187200",
+    "post_id": "149484611532296192",
+    "action": "woopsocial_publish",
+    "status": "PUBLISHED",
+    "caption": "Science-backed anxiety relief technique. Nervous system reset."
+  },
+  {
+    "timestamp": "2026-07-11T12-17-36Z",
+    "platform": "bluesky",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\buffer-outbox\\bluesky_3ab4425023fa_2026-07-11T12-17-36Z.json",
+    "action": "buffer_mcp_outbox"
+  },
+  {
+    "timestamp": "2026-07-11T12-17-36Z",
+    "platform": "bluesky",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\buffer-outbox\\bluesky_3ab4425023fa_2026-07-11T12-17-36Z.json",
+    "action": "buffer_mcp_outbox"
+  },
+  {
+    "timestamp": "2026-07-11T12-17-36Z",
+    "platform": "bluesky",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\buffer-outbox\\bluesky_3ab4425023fa_2026-07-11T12-17-36Z.json",
+    "action": "buffer_mcp_outbox"
+  },
+  {
+    "timestamp": "2026-07-11T12-17-36Z",
+    "platform": "bluesky",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\buffer-outbox\\bluesky_3ab4425023fa_2026-07-11T12-17-36Z.json",
+    "action": "buffer_mcp_outbox"
+  },
+  {
+    "timestamp": "2026-07-11T12-17-36Z",
+    "platform": "bluesky",
+    "saved_to": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\buffer-outbox\\bluesky_3ab4425023fa_2026-07-11T12-17-36Z.json",
+    "action": "buffer_mcp_outbox"
+  }
+]

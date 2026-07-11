@@ -1,0 +1,40 @@
+{
+  "report_type": "department_finance",
+  "department": "Finance",
+  "generated_at": "2026-07-10T05:28:25.933853+00:00",
+  "date": "2026-07-10",
+  "financial_summary": {
+    "total_revenue": 0.0,
+    "today_revenue": 0,
+    "monthly_revenue": 0.0,
+    "total_sales": 0,
+    "aov": 0
+  },
+  "estimated_costs": {
+    "api_costs_monthly": 0,
+    "infrastructure": 0,
+    "tools_subscriptions": 0
+  },
+  "profitability": {
+    "estimated_monthly_profit": 0.0,
+    "margin_pct": 0,
+    "status": "pre_revenue"
+  },
+  "financial_recommendations": [
+    {
+      "priority": "critical",
+      "area": "revenue",
+      "action": "Pre-revenue. Focus on activating first sales channel to establish cash flow."
+    },
+    {
+      "priority": "high",
+      "area": "growth",
+      "action": "Monthly revenue below $100. Scale content production to drive sales."
+    },
+    {
+      "priority": "low",
+      "area": "costs",
+      "action": "Review API usage and tool subscriptions for cost optimization."
+    }
+  ]
+}

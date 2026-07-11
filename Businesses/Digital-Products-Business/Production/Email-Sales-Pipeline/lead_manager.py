@@ -27,7 +27,7 @@ logger = logging.getLogger(__name__)
 
 # ── Paths ──────────────────────────────────────────────────────────────────────
 PM_DIR = Path(__file__).resolve().parent
-OUTPUT_DIR = PM_DIR.parent.parent.parent.parent.parent / "output" / "email-sales"
+OUTPUT_DIR = PM_DIR.parent.parent.parent.parent / "output" / "email-sales"
 LEADS_FILE = OUTPUT_DIR / "leads.json"
 LEADS_HISTORY_FILE = OUTPUT_DIR / "leads_history.jsonl"
 ERROR_LOG_FILE = OUTPUT_DIR / "logs" / "errors.jsonl"

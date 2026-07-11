@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-11",
+  "decision_id": "ddc-011-reddit-fe9e7d73",
+  "platform": "reddit",
+  "topic": "Social Anxiety",
+  "format": "reddit_post",
+  "content_type": "education",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Teach people managing anxiety how Social Anxiety works as a practical skill they can apply immediately for relief.",
+  "key_points": [
+    "What Social Anxiety actually does to your nervous system",
+    "Step-by-step: How to practice Social Anxiety",
+    "Real example: Social Anxiety in action for anxiety relief",
+    "Common mistakes people make with Social Anxiety",
+    "Key takeaway: making Social Anxiety a daily habit"
+  ],
+  "hook_direction": "education",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 40000,
+    "media_type": "text"
+  }
+}

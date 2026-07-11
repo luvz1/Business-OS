@@ -1,0 +1,13 @@
+{
+  "directive_id": "DIR-DSP-2026-07-11-A1773684-PRODUCT-",
+  "issued_at": "2026-07-11T00:22:18Z",
+  "priority": "high",
+  "action": "Evaluate and validate product opportunity: Test Product. Run 13 decision questions, score, and return evaluation.",
+  "recipient_department": "Product-Factory-Decision-Engine",
+  "department_label": "Product Factory Decision Engine",
+  "reasoning": "",
+  "evidence_sources": [],
+  "source_decision_id": "TEST-PROD-001",
+  "dispatch_id": "DSP-2026-07-11-A1773684",
+  "due_by": ""
+}

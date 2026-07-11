@@ -1,0 +1,301 @@
+{
+  "report_id": "CEO-2026-07-11-001",
+  "report_type": "ceo_daily_intelligence",
+  "generated_at": "2026-07-11T12:11:25Z",
+  "date": "2026-07-11",
+  "revenue": {
+    "status": "connected",
+    "today_revenue": 0,
+    "today_sales": 0,
+    "total_revenue": 0.0,
+    "total_sales": 0,
+    "unique_customers": 0,
+    "daily_target": 71.0,
+    "vs_target_pct": 0.0,
+    "products": [
+      {
+        "id": "pYr9LP63QE_CoBbqCvVjVg==",
+        "name": "Professional Wellness Report Canva Template",
+        "price": 10.0,
+        "sales_count": 0,
+        "permalink": "wellness-report-template",
+        "revenue": 0.0
+      },
+      {
+        "id": "9yDsOJ2lqxjED9A8Ckv_6w==",
+        "name": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+        "price": 17.0,
+        "sales_count": 0,
+        "permalink": "toolkit",
+        "revenue": 0.0
+      },
+      {
+        "id": "bCmzbdWNTVTwJeTFHYExvA==",
+        "name": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+        "price": 25.0,
+        "sales_count": 0,
+        "permalink": "the-calm-mind-blueprint",
+        "revenue": 0.0
+      },
+      {
+        "id": "8tzTkFso9gz_7RBSp-DCzA==",
+        "name": "pic",
+        "price": 15.0,
+        "sales_count": 0,
+        "permalink": null,
+        "revenue": 0.0
+      }
+    ],
+    "errors": []
+  },
+  "content": {
+    "total_publishes": 12,
+    "today_publishes": 12,
+    "today_by_platform": {
+      "bluesky": 4,
+      "tiktok": 3,
+      "instagram": 2,
+      "pinterest": 2,
+      "youtube": 1
+    },
+    "by_platform": {
+      "bluesky": 4,
+      "tiktok": 3,
+      "instagram": 2,
+      "pinterest": 2,
+      "youtube": 1
+    },
+    "by_action": {
+      "buffer_mcp_outbox": 5,
+      "manual_save": 6,
+      "woopsocial_publish": 1
+    },
+    "wins": 1,
+    "fails": 0,
+    "last_publish": "2026-07-11T11-58-30Z",
+    "recent_publishes": [
+      {
+        "timestamp": "2026-07-11T11-58-30Z",
+        "platform": "tiktok",
+        "action": "woopsocial_publish",
+        "status": "PUBLISHED",
+        "caption": "Science-backed anxiety relief technique. Nervous system reset."
+      },
+      {
+        "timestamp": "2026-07-11T04-00-04Z",
+        "platform": "bluesky",
+        "action": "buffer_mcp_outbox",
+        "status": "",
+        "caption": ""
+      },
+      {
+        "timestamp": "2026-07-11T04-00-03Z",
+        "platform": "instagram",
+        "action": "manual_save",
+        "status": "",
+        "caption": ""
+      },
+      {
+        "timestamp": "2026-07-11T04-00-03Z",
+        "platform": "pinterest",
+        "action": "manual_save",
+        "status": "",
+        "caption": ""
+      },
+      {
+        "timestamp": "2026-07-11T04-00-03Z",
+        "platform": "youtube",
+        "action": "buffer_mcp_outbox",
+        "status": "",
+        "caption": ""
+      },
+      {
+        "timestamp": "2026-07-11T04-00-02Z",
+        "platform": "tiktok",
+        "action": "manual_save",
+        "status": "",
+        "caption": ""
+      },
+      {
+        "timestamp": "2026-07-11T03-20-04Z",
+        "platform": "bluesky",
+        "action": "buffer_mcp_outbox",
+        "status": "",
+        "caption": ""
+      },
+      {
+        "timestamp": "2026-07-11T03-06-35Z",
+        "platform": "bluesky",
+        "action": "buffer_mcp_outbox",
+        "status": "",
+        "caption": ""
+      },
+      {
+        "timestamp": "2026-07-11T03-05-14Z",
+        "platform": "instagram",
+        "action": "manual_save",
+        "status": "",
+        "caption": ""
+      },
+      {
+        "timestamp": "2026-07-11T03-05-14Z",
+        "platform": "pinterest",
+        "action": "manual_save",
+        "status": "",
+        "caption": ""
+      }
+    ]
+  },
+  "system": {
+    "status": "operational",
+    "queue": {
+      "total": 38,
+      "by_platform": {
+        "bluesky": 6,
+        "instagram": 6,
+        "medium": 3,
+        "pinterest": 6,
+        "quora": 5,
+        "reddit": 6,
+        "tiktok": 6
+      },
+      "days_remaining": 4
+    },
+    "orchestrator": {
+      "days_run": 20,
+      "last_run": "2026-07-10",
+      "today_status": "8/9 phases completed",
+      "today_completed": 8
+    },
+    "mcp": {
+      "client_status": "unavailable",
+      "engine_status": "error"
+    },
+    "timestamp": "2026-07-11 04:57:31"
+  },
+  "conversion": {
+    "conversion_rate_pct": 0.0,
+    "revenue_per_post": 0.0,
+    "content_to_sale_ratio": "1:12"
+  },
+  "kpi_history": {
+    "entries": 12,
+    "recent": [
+      {
+        "date": "2026-07-11",
+        "queue_total": 38,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 20
+      },
+      {
+        "date": "2026-07-10",
+        "queue_total": 38,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 19
+      },
+      {
+        "date": "2026-07-07",
+        "queue_total": 38,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 18
+      },
+      {
+        "date": "2026-07-06",
+        "queue_total": 38,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 17
+      },
+      {
+        "date": "2026-07-05",
+        "queue_total": 270,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 16
+      },
+      {
+        "date": "2026-07-04",
+        "queue_total": 270,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 15
+      },
+      {
+        "date": "2026-07-03",
+        "queue_total": 270,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 14
+      },
+      {
+        "date": "2026-07-02",
+        "queue_total": 270,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 13
+      },
+      {
+        "date": "2026-07-01",
+        "queue_total": 270,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 12
+      },
+      {
+        "date": "2026-06-30",
+        "queue_total": 270,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 11
+      },
+      {
+        "date": "2026-06-29",
+        "queue_total": 270,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 10
+      },
+      {
+        "date": "2026-06-28",
+        "queue_total": 270,
+        "posts_today": 0,
+        "posts_all_time": 0,
+        "days_automated": 9
+      }
+    ]
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "category": "revenue",
+      "message": "Zero revenue — no sales recorded across any product",
+      "action": "Verify product links work, consider pricing review, accelerate publishing"
+    },
+    {
+      "severity": "medium",
+      "category": "conversion",
+      "message": "No sales today — target is $71.0/day",
+      "action": "Review CTA placement in recent posts, check Gumroad product pages"
+    },
+    {
+      "severity": "low",
+      "category": "infrastructure",
+      "message": "MCP client is unavailable",
+      "action": "Check MCP health: python Scripts/mcp_health_check.py"
+    },
+    {
+      "severity": "medium",
+      "category": "conversion",
+      "message": "12 posts published but 0 sales — no conversions happening",
+      "action": "Audit CTA injection: are revenue CTAs present in all posts?"
+    }
+  ],
+  "recommendations": [
+    "Zero sales across 4 Gumroad products. Priority: publish content with direct product CTAs daily. Consider: limited-time launch discount, cross-promotion across platforms.",
+    "Published 12 posts today with 0 sales. Review CTA strength and offer relevance in those posts.",
+    "Revenue loop is broken: content flows but conversions don't. Verify: (1) Gumroad product links are correct, (2) CTAs include tracking, (3) landing pages are optimized for mobile."
+  ]
+}

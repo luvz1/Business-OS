@@ -26,10 +26,10 @@ logger = logging.getLogger(__name__)
 
 # ── Paths ──────────────────────────────────────────────────────────────────────
 PM_DIR = Path(__file__).resolve().parent
-OUTPUT_DIR = PM_DIR.parent.parent.parent.parent.parent / "output" / "email-sales"
+OUTPUT_DIR = PM_DIR.parent.parent.parent.parent / "output" / "email-sales"
 LOGS_DIR = OUTPUT_DIR / "logs"
 DAILY_DIR = LOGS_DIR / "daily"
-ANALYTICS_DIR = PM_DIR.parent.parent.parent.parent.parent / "Analytics" / "revenue"
+ANALYTICS_DIR = PM_DIR.parent.parent.parent.parent / "Analytics" / "revenue"
 
 EMAIL_LOG_FILE = LOGS_DIR / "emails.jsonl"
 SALES_LOG_FILE = LOGS_DIR / "sales.jsonl"

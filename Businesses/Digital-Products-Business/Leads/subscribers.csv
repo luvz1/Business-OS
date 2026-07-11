@@ -1,0 +1,3 @@
+email,firstName,source,capturedAt,status,sequenceStarted
+test@business-os.internal,Test,pipeline-test,2026-07-11T00:50:53.060529+00:00,active,False
+test-sync-test@example.com,SyncTest,sync-test,2026-07-11T01:25:01.380750+00:00,active,False

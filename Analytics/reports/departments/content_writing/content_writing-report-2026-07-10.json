@@ -1,0 +1,22 @@
+{
+  "report_type": "department_content_writing",
+  "department": "Content-Writing",
+  "generated_at": "2026-07-10T05:28:25.941981+00:00",
+  "date": "2026-07-10",
+  "writing_output": {
+    "scripts_generated": 38,
+    "content_iterations": 2,
+    "avg_quality_score": 0.0
+  },
+  "quality_metrics": {
+    "last_score": 0,
+    "quality_gate_pass_rate": 0.0
+  },
+  "writing_recommendations": [
+    {
+      "priority": "high",
+      "area": "quality",
+      "action": "Content quality below 8.0. Focus on hook strength and retention."
+    }
+  ]
+}

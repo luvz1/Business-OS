@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-13",
+  "decision_id": "ddc-013-quora-85b585d3",
+  "platform": "quora",
+  "topic": "Nervous System Regulation",
+  "format": "quora_answer",
+  "content_type": "trust",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "conversational, relatable",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Build confidence in Nervous System Regulation through transparent, relatable storytelling that aligns with shared values around mental health.",
+  "key_points": [
+    "A relatable moment: when Nervous System Regulation clicked for me",
+    "Why Nervous System Regulation aligns with how we naturally heal",
+    "Behind the science: Nervous System Regulation isn't as complicated as it sounds",
+    "Real stories from people who use Nervous System Regulation for anxiety",
+    "An invitation to try Nervous System Regulation at your own pace"
+  ],
+  "hook_direction": "story",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 15000,
+    "media_type": "text"
+  }
+}

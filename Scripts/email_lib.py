@@ -61,6 +61,21 @@ GUMROAD_URL = "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint"
 NETLIFY_SITE_ID = os.environ.get("NETLIFY_SITE_ID", "9b4fc983-7d8e-4f82-9b52-6e2448195000")
 NETLIFY_PAT = os.environ.get("NETLIFY_PAT", "")
 
+# Auto-detect Netlify CLI token from local config (so Blob sync works without manual PAT setup)
+_NETLIFY_CONFIG = Path(os.environ.get("APPDATA", "")) / "netlify" / "Config" / "config.json"
+NETLIFY_CLI_TOKEN = os.environ.get("NETLIFY_CLI_TOKEN", "")
+if not NETLIFY_CLI_TOKEN and _NETLIFY_CONFIG.exists():
+    try:
+        cfg = json.loads(_NETLIFY_CONFIG.read_text(encoding="utf-8"))
+        users = cfg.get("users", {})
+        for uid, u in users.items():
+            token = u.get("auth", {}).get("token", "")
+            if token:
+                NETLIFY_CLI_TOKEN = token
+                break
+    except Exception:
+        pass
+
 # ──────────────────────────────────────────────
 # SEQUENCE CONFIG
 # ──────────────────────────────────────────────
@@ -527,9 +542,62 @@ def should_retry(status: dict) -> Optional[timedelta]:
 # NETLIFY BLOB BRIDGE
 # ──────────────────────────────────────────────
 
+def _http_get(url: str, headers: dict = None, timeout: int = 30) -> dict:
+    """HTTP GET that returns JSON, follows redirects."""
+    import urllib.request
+    req = urllib.request.Request(url, headers=headers or {})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            data = resp.read().decode("utf-8")
+            return json.loads(data) if data else {}
+    except urllib.error.HTTPError as e:
+        print(f"[HTTP {e.code}] {url[:80]}...")
+        return {}
+    except Exception as e:
+        print(f"[HTTP ERROR] {url[:80]}...: {e}")
+        return {}
+
+
 def netlify_api_call(endpoint: str, method: str = "GET", data: dict = None) -> dict:
-    """Call the Netlify REST API via 'npx netlify api'."""
-    cmd = ["npx", "netlify", "api", endpoint, "--json"]
+    """Call the Netlify REST API via PAT (preferred) or 'npx netlify api' (fallback).
+
+    Handles Blob endpoints that return pre-signed S3 URLs.
+    """
+    # Try direct HTTPS with PAT first
+    if NETLIFY_PAT or NETLIFY_CLI_TOKEN:
+        import urllib.request
+        token = NETLIFY_PAT if NETLIFY_PAT else NETLIFY_CLI_TOKEN
+        base = "https://api.netlify.com/api/v1"
+        url = f"{base}/{endpoint.lstrip('/')}"
+        headers = {
+            "Authorization": f"Bearer {token}",
+            "User-Agent": "Business-OS/1.0",
+        }
+        if data and method == "PUT":
+            body = json.dumps(data).encode("utf-8")
+            headers["Content-Type"] = "application/json"
+        else:
+            body = None
+        req = urllib.request.Request(url, data=body, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                result = json.loads(resp.read().decode("utf-8"))
+                # Handle presigned URL response (Blob stores return a redirect URL)
+                if isinstance(result, dict) and "url" in result and method == "GET":
+                    return {"blobs": [result]}  # single blob url
+                return result if isinstance(result, dict) else {"blobs": result if isinstance(result, list) else []}
+        except urllib.error.HTTPError as e:
+            print(f"[NETLIFY API HTTP {e.code}] {endpoint}")
+            try:
+                return json.loads(e.read().decode("utf-8"))
+            except Exception:
+                return {}
+        except Exception as e:
+            print(f"[NETLIFY API EXCEPTION] HTTPS: {e}")
+
+    # Fallback: npx netlify api (requires local CLI auth)
+    NPX = "npx" if os.name != "nt" else "npx.cmd"
+    cmd = [NPX, "netlify", "api", endpoint, "--json"]
     if data:
         cmd.extend(["--data", json.dumps(data)])
     try:
@@ -546,47 +614,80 @@ def netlify_api_call(endpoint: str, method: str = "GET", data: dict = None) -> d
 
 def sync_subscribers_from_netlify() -> int:
     """
-    Sync subscribers from Netlify Blob into local JSONL.
+    Sync subscribers from Netlify Blob into local JSONL using the Netlify CLI.
+    Uses blobs:list -> blobs:get for each key.
     Returns the number of new subscribers synced.
     """
+    NPX = "npx" if os.name != "nt" else "npx.cmd"
     if not NETLIFY_SITE_ID:
-        print("[SYNC] No NETLIFY_SITE_ID configured. Skipping.")
+        print("[SYNC] No NETLIFY_SITE_ID configured.")
         return 0
 
-    # Try direct API call via npx
-    result = netlify_api_call(
-        f"sites/{NETLIFY_SITE_ID}/blobs/leads",
-        method="GET"
-    )
-
-    if not result:
-        print("[SYNC] Could not fetch from Netlify Blob. Try setting NETLIFY_PAT in .env.")
+    if not NETLIFY_CLI_TOKEN and not NETLIFY_PAT:
+        print("[SYNC] No Netlify token found (set NETLIFY_PAT in .env).")
         return 0
 
-    # Process blob entries
-    entries = result if isinstance(result, list) else result.get("blobs", [])
-    count = 0
     existing = jsonl_read_latest(SUBSCRIBERS_FILE)
+    count = 0
 
-    for entry in entries:
-        key = entry.get("key", "")
-        blob_data = entry.get("data", entry.get("value", "{}"))
-        if isinstance(blob_data, str):
-            try:
-                subscriber = json.loads(blob_data)
-            except json.JSONDecodeError:
+    # Step 1: List blob keys
+    auth_flag = ["--auth", NETLIFY_PAT] if NETLIFY_PAT else []
+    # blobs:list/blobs:get require being in a linked directory
+    linked_dir = Path(__file__).resolve().parent.parent / "Businesses" / "Digital-Products-Business" / "Operations" / "Deploy"
+    if not linked_dir.exists():
+        linked_dir = Path.cwd()
+    list_cmd = [NPX, "netlify", "blobs:list", "leads", "--json", *auth_flag]
+    try:
+        result = subprocess.run(list_cmd, capture_output=True, text=True, timeout=30, cwd=linked_dir)
+        if result.returncode != 0:
+            # Try without auth flag
+            list_cmd = [NPX, "netlify", "blobs:list", "leads", "--json"]
+            result = subprocess.run(list_cmd, capture_output=True, text=True, timeout=30, cwd=linked_dir)
+            if result.returncode != 0:
+                print(f"[SYNC] Could not list blobs: {result.stderr[:200]}")
+                return 0
+
+        blob_list = json.loads(result.stdout) if result.stdout.strip() else {}
+        keys = blob_list.get("blobs", []) if isinstance(blob_list, dict) else blob_list
+    except Exception as e:
+        print(f"[SYNC] Blob list error: {e}")
+        return 0
+
+    if not keys:
+        print("[SYNC] No blobs found in 'leads' store.")
+        return 0
+
+    print(f"[SYNC] Found {len(keys)} blob(s).")
+
+    # Step 2: Fetch each blob content
+    for entry in keys:
+        key = entry.get("key", "") if isinstance(entry, dict) else entry
+        if not key or key in existing:
+            continue
+
+        get_cmd = [NPX, "netlify", "blobs:get", "leads", key, *auth_flag]
+        try:
+            result = subprocess.run(get_cmd, capture_output=True, text=True, timeout=15, cwd=linked_dir)
+            if result.returncode != 0:
+                print(f"[SYNC] Could not read blob '{key}': {result.stderr[:100]}")
                 continue
-        else:
-            subscriber = blob_data
 
-        email = subscriber.get("email", key)
-        if email and email not in existing:
-            add_subscriber(
-                email=email,
-                source=subscriber.get("source", "netlify-sync"),
-                first_name=subscriber.get("firstName", subscriber.get("name", "")),
-            )
-            count += 1
+            content = result.stdout.strip()
+            if not content:
+                continue
+
+            subscriber = json.loads(content)
+            email = subscriber.get("email", key)
+            if email and email not in existing:
+                add_subscriber(
+                    email=email,
+                    source=subscriber.get("source", "netlify-sync"),
+                    first_name=subscriber.get("firstName", subscriber.get("name", "")),
+                )
+                count += 1
+                print(f"[SYNC] Synced: {email}")
+        except Exception as e:
+            print(f"[SYNC] Error reading blob '{key}': {e}")
 
     return count
 

@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-11-8A6C",
+  "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-ANALYTIC",
+  "dispatch_id": "DSP-2026-07-11-2D73FF7E",
+  "department": "Analytics",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-11-2D73FF7E-ANALYTIC received by Analytics. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-11-2082",
+    "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-ANALYTIC",
+    "department": "Analytics",
+    "status": "acknowledged",
+    "received_at": "2026-07-11T14:57:02Z",
+    "message": "Analytics has received directive DIR-DSP-2026-07-11-2D73FF7E-ANALYTIC"
+  },
+  "processing_started_at": "2026-07-11T14:57:02Z",
+  "processing_completed_at": "2026-07-11T14:57:02Z",
+  "department_status": {
+    "department": "Analytics",
+    "status": "operational",
+    "last_activity": "2026-07-11T14:57:02Z"
+  }
+}

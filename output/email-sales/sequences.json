@@ -1,0 +1,83 @@
+{
+  "sequences": [
+    {
+      "id": "1",
+      "type": "lead_magnet",
+      "email": "test@example.com",
+      "customer_name": "Test User",
+      "product_permalink": "anxiety-reset-guide",
+      "product_name": "5-Minute Anxiety Reset Guide",
+      "created_at": "2026-07-11T12:40:28.243765+00:00",
+      "status": "completed",
+      "steps": [
+        {
+          "step_id": "1_lm",
+          "sequence_key": "lead_magnet",
+          "status": "sent",
+          "scheduled_at": "2026-07-11T12:40:28.243765+00:00",
+          "sent_at": "2026-07-11T12:42:16.087017+00:00",
+          "template_data": {
+            "resource_name": "5-Minute Anxiety Reset Guide",
+            "download_link": "https://blueprintstudios.gumroad.com/l/anxiety-reset-guide",
+            "customer_name": "Test User"
+          }
+        }
+      ],
+      "completed_at": "2026-07-11T12:42:16.561380+00:00"
+    },
+    {
+      "id": "2",
+      "type": "post_purchase",
+      "email": "customer@example.com",
+      "customer_name": "John Doe",
+      "product_permalink": "the-calm-mind-blueprint",
+      "product_name": "The Calm Mind Blueprint",
+      "created_at": "2026-07-11T12:40:35.097738+00:00",
+      "status": "active",
+      "steps": [
+        {
+          "step_id": "2_d0",
+          "sequence_key": "post_purchase_day_0",
+          "status": "sent",
+          "scheduled_at": "2026-07-11T12:40:35.097738+00:00",
+          "sent_at": "2026-07-11T12:42:16.561355+00:00",
+          "template_data": {
+            "product_name": "The Calm Mind Blueprint",
+            "download_link": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+            "customer_name": "John Doe"
+          }
+        },
+        {
+          "step_id": "2_d3",
+          "sequence_key": "post_purchase_day_3",
+          "status": "pending",
+          "scheduled_at": "2026-07-14T12:40:35.097738+00:00",
+          "sent_at": null,
+          "template_data": {
+            "product_name": "The Calm Mind Blueprint",
+            "customer_name": "John Doe"
+          }
+        },
+        {
+          "step_id": "2_d7",
+          "sequence_key": "post_purchase_day_7",
+          "status": "pending",
+          "scheduled_at": "2026-07-18T12:40:35.097738+00:00",
+          "sent_at": null,
+          "template_data": {
+            "product_name": "The Calm Mind Blueprint",
+            "customer_name": "John Doe",
+            "upsell_link": "https://blueprintstudios.gumroad.com/l/nsr-course",
+            "upsell_name": "Nervous System Regulation Course"
+          }
+        }
+      ]
+    }
+  ],
+  "next_id": 3,
+  "stats": {
+    "total_registered": 2,
+    "total_completed": 1,
+    "total_sent": 2
+  }
+}

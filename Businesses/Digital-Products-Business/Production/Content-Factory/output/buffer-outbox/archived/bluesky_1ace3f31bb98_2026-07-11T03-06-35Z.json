@@ -1,0 +1,16 @@
+{
+  "platform": "bluesky",
+  "timestamp": "2026-07-11T03-06-35Z",
+  "bridger_id": "1ace3f31bb98",
+  "dry_run": false,
+  "content": {
+    "text": "",
+    "hashtags": [],
+    "max_chars": 300
+  },
+  "media": {},
+  "buffer_mcp": {
+    "action": "createPost",
+    "hint": "Use Buffer MCP createPost with text content only."
+  }
+}

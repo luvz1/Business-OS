@@ -56,6 +56,8 @@ class PublishStatus(str, Enum):
     PENDING = "pending"
     PUBLISHING = "publishing"
     PUBLISHED = "published"
+    SAVED_FOR_BUFFER = "saved_for_buffer"  # Content routed to Buffer MCP outbox
+    SAVED_FOR_MANUAL = "saved_for_manual"  # Content saved for manual publishing
     FAILED = "failed"
     SKIPPED = "skipped"
     CANCELLED = "cancelled"
@@ -64,7 +66,7 @@ class PublishStatus(str, Enum):
 # ── Platform Configuration ──────────────────────────────────────────────────────
 PLATFORM_POST_TYPES = {
     "tiktok": "VIDEO",
-    "instagram": "REEL",
+    "instagram": "POST",    # POST (image), REEL (video), STORY — set per publish job
     "pinterest": "PIN",
     "youtube": "SHORTS",    # via Buffer MCP
     "bluesky": "TEXT",      # via Buffer MCP
@@ -209,6 +211,7 @@ class PublishingExecutor:
                 content=content,
                 platform=platform,
                 schedule=schedule,
+                post_type=content.get("post_type"),
             )
 
             elapsed = round(time.time() - start, 2)
@@ -219,6 +222,14 @@ class PublishingExecutor:
                 job["post_id"] = result.get("post_id", "")
                 self._set_cooldown(platform)
                 print(f"  [PUBLISH] Published to {platform} in {elapsed}s")
+            elif status == "saved_for_buffer_mcp":
+                job["status"] = PublishStatus.SAVED_FOR_BUFFER.value
+                job["post_id"] = result.get("path", "")
+                print(f"  [PUBLISH] Saved to Buffer outbox for {platform} in {elapsed}s")
+            elif status == "saved_for_manual":
+                job["status"] = PublishStatus.SAVED_FOR_MANUAL.value
+                job["post_id"] = result.get("path", "")
+                print(f"  [PUBLISH] Saved for manual publishing: {platform} in {elapsed}s")
             else:
                 job["status"] = PublishStatus.FAILED.value
                 job["error"] = result.get("error", f"Publish returned status: {status}")
@@ -337,14 +348,19 @@ class PublishingExecutor:
 
         # Summary
         total = len(completed)
-        succeeded = sum(1 for j in completed if j["status"] == PublishStatus.PUBLISHED.value)
+        _SUCCESS_STATUSES = {
+            PublishStatus.PUBLISHED.value,
+            PublishStatus.SAVED_FOR_BUFFER.value,
+            PublishStatus.SAVED_FOR_MANUAL.value,
+        }
+        succeeded = sum(1 for j in completed if j["status"] in _SUCCESS_STATUSES)
         failed = sum(1 for j in completed if j["status"] == PublishStatus.FAILED.value)
 
         print(f"\n[EXECUTOR] Batch complete:")
         for plat, jobs in sorted(results_by_platform.items()):
-            plat_ok = sum(1 for j in jobs if j["status"] == PublishStatus.PUBLISHED.value)
+            plat_ok = sum(1 for j in jobs if j["status"] in _SUCCESS_STATUSES)
             plat_fail = sum(1 for j in jobs if j["status"] == PublishStatus.FAILED.value)
-            print(f"  {plat}: {plat_ok} published, {plat_fail} failed")
+            print(f"  {plat}: {plat_ok} ok, {plat_fail} failed")
 
         # Webhook
         if webhook_url:
@@ -380,7 +396,12 @@ class PublishingExecutor:
         completed = self.execute_batch(batch_id=batch_id, webhook_url=webhook_url)
 
         total = len(completed)
-        succeeded = sum(1 for j in completed if j["status"] == PublishStatus.PUBLISHED.value)
+        _SUCCESS_STATUSES = {
+            PublishStatus.PUBLISHED.value,
+            PublishStatus.SAVED_FOR_BUFFER.value,
+            PublishStatus.SAVED_FOR_MANUAL.value,
+        }
+        succeeded = sum(1 for j in completed if j["status"] in _SUCCESS_STATUSES)
         failed = sum(1 for j in completed if j["status"] == PublishStatus.FAILED.value)
 
         return {

@@ -1,0 +1,13 @@
+{
+  "directive_id": "DIR-DSP-2026-07-11-A1773684-PUBLISHI",
+  "issued_at": "2026-07-11T00:22:18Z",
+  "priority": "high",
+  "action": "Publish product listing for: Test Product to designated platform.",
+  "recipient_department": "Publishing",
+  "department_label": "Multi-Platform Publishing",
+  "reasoning": "",
+  "evidence_sources": [],
+  "source_decision_id": "TEST-PROD-001",
+  "dispatch_id": "DSP-2026-07-11-A1773684",
+  "due_by": ""
+}

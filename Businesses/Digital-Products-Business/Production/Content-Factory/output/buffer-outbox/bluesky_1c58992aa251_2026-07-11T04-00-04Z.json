@@ -1,0 +1,27 @@
+{
+  "platform": "bluesky",
+  "timestamp": "2026-07-11T04-00-04Z",
+  "bridger_id": "1c58992aa251",
+  "dry_run": false,
+  "content": {
+    "text": "The truth about Introduce People managing anxiety looking for practical, science-backed relief t tha\n\nIntegration & Identity is one of the most effective tools for calming an overactive nervous system\n\nDrop a \ud83e\uddd8 if this resonates with you",
+    "hashtags": [],
+    "max_chars": 300
+  },
+  "media": {
+    "image_path": "",
+    "public_url": "https://image.pollinations.ai/prompt/calm%2C%20wellness%2C%20minimalist%2C%20teal%20and%20sage%20green%20color%20palette%2C%20soft%20natural%20lighting%2C%20clean%20design%2C%20premium%20feel%2C%20serene%20atmosphere%2C%20nature-inspired%2C%20elegant%20quote%20card%20design%20with%20beautiful%20typography%20space%2C%20soft%20gradient%20or%20textured%20background%2C%20inspirational%20aesthetic%2C%20for%20a%20Bluesky%20Post%2C%20suggested%20text%20overlay%3A%20%27The%20truth%20about%20Introduce%20People%20managing%20anxiety%20looking%20for%20practical%2C%20science-backed%20relief%20t%20tha%27?width=1080&height=1080&model=flux&nologo=true",
+    "needs_upload": false
+  },
+  "buffer_mcp": {
+    "action": "createPost",
+    "hint": "Use Buffer MCP createPost with image asset.",
+    "assets": [
+      {
+        "image": {
+          "url": "https://image.pollinations.ai/prompt/calm%2C%20wellness%2C%20minimalist%2C%20teal%20and%20sage%20green%20color%20palette%2C%20soft%20natural%20lighting%2C%20clean%20design%2C%20premium%20feel%2C%20serene%20atmosphere%2C%20nature-inspired%2C%20elegant%20quote%20card%20design%20with%20beautiful%20typography%20space%2C%20soft%20gradient%20or%20textured%20background%2C%20inspirational%20aesthetic%2C%20for%20a%20Bluesky%20Post%2C%20suggested%20text%20overlay%3A%20%27The%20truth%20about%20Introduce%20People%20managing%20anxiety%20looking%20for%20practical%2C%20science-backed%20relief%20t%20tha%27?width=1080&height=1080&model=flux&nologo=true"
+        }
+      }
+    ]
+  }
+}

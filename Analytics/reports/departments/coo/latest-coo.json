@@ -1,0 +1,69 @@
+{
+  "report_type": "department_coo",
+  "department": "COO (Operations)",
+  "generated_at": "2026-07-10T05:28:25.903377+00:00",
+  "date": "2026-07-10",
+  "queue_status": {
+    "current_total": 38,
+    "by_platform": {
+      "bluesky": 6,
+      "instagram": 6,
+      "medium": 3,
+      "pinterest": 6,
+      "quora": 5,
+      "reddit": 6,
+      "tiktok": 6
+    },
+    "trend_7d": [
+      {
+        "date": "2026-07-01",
+        "total": 270,
+        "completed": 0
+      },
+      {
+        "date": "2026-07-02",
+        "total": 270,
+        "completed": 0
+      },
+      {
+        "date": "2026-07-03",
+        "total": 270,
+        "completed": 0
+      },
+      {
+        "date": "2026-07-04",
+        "total": 270,
+        "completed": 0
+      },
+      {
+        "date": "2026-07-05",
+        "total": 38,
+        "completed": 0
+      },
+      {
+        "date": "2026-07-06",
+        "total": 38,
+        "completed": 0
+      },
+      {
+        "date": "2026-07-07",
+        "total": 38,
+        "completed": 0
+      }
+    ]
+  },
+  "system_health": {
+    "mcp_servers": {
+      "mcp_client": "unavailable",
+      "content_engine": "error"
+    },
+    "automation_days_run": 10,
+    "orchestrator_status": "7/9 phases completed"
+  },
+  "performance_metrics": {
+    "avg_processing_time": "N/A",
+    "queue_clear_rate": "N/A",
+    "uptime_pct": 33.3
+  },
+  "operational_recommendations": []
+}

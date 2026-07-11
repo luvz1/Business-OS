@@ -1,0 +1,28 @@
+{
+  "exported_at": "2026-07-11T12:44:06.332951+00:00",
+  "period_days": 30,
+  "source": "email-sales-pipeline",
+  "emails": {
+    "period_days": 30,
+    "total_emails": 0,
+    "sent": 0,
+    "failed": 0,
+    "skipped": 0,
+    "success_rate": 0,
+    "by_template": {},
+    "daily": []
+  },
+  "sales": {
+    "period_days": 30,
+    "total_sales": 0,
+    "total_revenue": 0.0,
+    "refunds": 0,
+    "daily": []
+  },
+  "combined": {
+    "total_sent": 0,
+    "total_sales": 0,
+    "total_revenue": 0.0,
+    "refund_rate": 0.0
+  }
+}

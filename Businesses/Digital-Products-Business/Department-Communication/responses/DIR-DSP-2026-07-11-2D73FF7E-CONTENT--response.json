@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-11-D582",
+  "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-CONTENT-",
+  "dispatch_id": "DSP-2026-07-11-2D73FF7E",
+  "department": "Content-Factory",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-11-2D73FF7E-CONTENT- received by Content-Factory. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-11-FD3F",
+    "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-CONTENT-",
+    "department": "Content-Factory",
+    "status": "acknowledged",
+    "received_at": "2026-07-11T14:58:21Z",
+    "message": "Content-Factory has received directive DIR-DSP-2026-07-11-2D73FF7E-CONTENT-"
+  },
+  "processing_started_at": "2026-07-11T14:58:21Z",
+  "processing_completed_at": "2026-07-11T14:58:21Z",
+  "department_status": {
+    "department": "Content-Factory",
+    "status": "operational",
+    "last_activity": "2026-07-11T14:58:21Z"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "report_type": "department_product",
+  "department": "Product",
+  "generated_at": "2026-07-10T05:28:25.923685+00:00",
+  "date": "2026-07-10",
+  "product_portfolio": {
+    "total_products": 2,
+    "categories": {
+      "other": 2
+    },
+    "products_by_category": {
+      "other": [
+        "Calm Mind Blueprint",
+        "Overview"
+      ]
+    }
+  },
+  "revenue_by_product": {
+    "total_product_revenue": 0.0
+  },
+  "product_health": {
+    "avg_products_per_category": 2.0,
+    "coverage_gaps": [
+      "More workbooks needed",
+      "Expand planner category",
+      "Add more journal products"
+    ]
+  },
+  "product_recommendations": [
+    {
+      "priority": "high",
+      "area": "catalog",
+      "action": "Only 2 products. Expand product catalog to 20+."
+    },
+    {
+      "priority": "critical",
+      "area": "monetization",
+      "action": "Products exist but no revenue. Verify Gumroad integration and product links."
+    }
+  ]
+}

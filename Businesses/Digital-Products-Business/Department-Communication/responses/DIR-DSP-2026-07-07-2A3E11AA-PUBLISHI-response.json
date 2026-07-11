@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-11-0522",
+  "directive_id": "DIR-DSP-2026-07-07-2A3E11AA-PUBLISHI",
+  "dispatch_id": "DSP-2026-07-07-2A3E11AA",
+  "department": "Publishing",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-07-2A3E11AA-PUBLISHI received by Publishing. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-11-8D3E",
+    "directive_id": "DIR-DSP-2026-07-07-2A3E11AA-PUBLISHI",
+    "department": "Publishing",
+    "status": "acknowledged",
+    "received_at": "2026-07-11T14:58:21Z",
+    "message": "Publishing has received directive DIR-DSP-2026-07-07-2A3E11AA-PUBLISHI"
+  },
+  "processing_started_at": "2026-07-11T14:58:21Z",
+  "processing_completed_at": "2026-07-11T14:58:21Z",
+  "department_status": {
+    "department": "Publishing",
+    "status": "operational",
+    "last_activity": "2026-07-11T14:58:21Z"
+  }
+}

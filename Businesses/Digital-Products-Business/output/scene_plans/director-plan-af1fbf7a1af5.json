@@ -1,0 +1,196 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "timestamp": "0:00",
+      "duration_s": 4,
+      "narration": "Test hook",
+      "camera": {
+        "movement": "dolly_in",
+        "shot_type": "extreme_close_up",
+        "framing": "tight_on_face"
+      },
+      "lighting": {
+        "setup": "low_key",
+        "mood": "dramatic_shadows",
+        "key_source": "ring_light"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "Young professional looking overwhelmed by notifications",
+        "facial_expression": "concerned_furrow",
+        "body_language": "slumped_defeated",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "smartphone",
+          "laptop",
+          "coffee_cup"
+        ]
+      },
+      "visual_action": "Character stares at phone screen flooded with notifications, thumb hovers frozen, coffee untouched",
+      "emotional_objective": "Curiosity",
+      "transition": {
+        "in": "fade_in",
+        "out": "whip_pan_out"
+      },
+      "color_palette": {
+        "primary": "#1A1A2E",
+        "secondary": "#E94560",
+        "accent": "#F5F5F5",
+        "vibe": "dark_and_moody"
+      },
+      "b_roll_prompt": "phone notifications overload anxiety",
+      "b_roll_purpose": "visual_metaphor"
+    },
+    {
+      "scene_number": 2,
+      "timestamp": "0:04",
+      "duration_s": 4,
+      "narration": "Test script.",
+      "camera": {
+        "movement": "handheld",
+        "shot_type": "medium",
+        "framing": "waist_up"
+      },
+      "lighting": {
+        "setup": "mixed",
+        "mood": "harsh_and_edgy",
+        "key_source": "overhead"
+      },
+      "location": "INT. HOME_OFFICE - DAY",
+      "character": {
+        "description": "Same character attempting to work but constantly interrupted",
+        "facial_expression": "intense_stare",
+        "body_language": "pacing_restless",
+        "wardrobe": "casual_home_wear",
+        "props": [
+          "laptop",
+          "notebook",
+          "pen",
+          "timer"
+        ]
+      },
+      "visual_action": "Character types furiously, phone buzzes, they check it, sigh, return to laptop, repeat cycle",
+      "emotional_objective": "Urgency",
+      "transition": {
+        "in": "whip_pan_in",
+        "out": "match_cut"
+      },
+      "color_palette": {
+        "primary": "#FF6B35",
+        "secondary": "#F7F7F7",
+        "accent": "#004E89",
+        "vibe": "vibrant"
+      },
+      "b_roll_prompt": "distracted working multitasking stress",
+      "b_roll_purpose": "technique_demo"
+    },
+    {
+      "scene_number": 3,
+      "timestamp": "0:08",
+      "duration_s": 4,
+      "narration": "Three steps. Focus mode. Done.",
+      "camera": {
+        "movement": "static",
+        "shot_type": "close_up",
+        "framing": "head_and_shoulders"
+      },
+      "lighting": {
+        "setup": "three_point",
+        "mood": "soft_and_diffuse",
+        "key_source": "softbox"
+      },
+      "location": "INT. STUDIO - MORNING",
+      "character": {
+        "description": "Character demonstrating focus technique calmly",
+        "facial_expression": "calm_focus",
+        "body_language": "upright_confident",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "phone_face_down",
+          "timer",
+          "noise_canceling_headphones"
+        ]
+      },
+      "visual_action": "Character flips phone face-down, puts on headphones, sets timer, begins deep work with visible relief",
+      "emotional_objective": "Hope",
+      "transition": {
+        "in": "match_cut",
+        "out": "dissolve"
+      },
+      "color_palette": {
+        "primary": "#2ECC71",
+        "secondary": "#ECF0F1",
+        "accent": "#3498DB",
+        "vibe": "cool"
+      },
+      "b_roll_prompt": "deep work focus productivity timer",
+      "b_roll_purpose": "technique_demo"
+    },
+    {
+      "scene_number": 4,
+      "timestamp": "0:12",
+      "duration_s": 4,
+      "narration": "Buy now",
+      "camera": {
+        "movement": "dolly_out",
+        "shot_type": "medium_wide",
+        "framing": "environmental"
+      },
+      "lighting": {
+        "setup": "high_key",
+        "mood": "warm_and_intimate",
+        "key_source": "window"
+      },
+      "location": "INT. HOME_OFFICE - DAY",
+      "character": {
+        "description": "Character finished work, relaxed and satisfied",
+        "facial_expression": "gentle_smile",
+        "body_language": "relaxed_soft",
+        "wardrobe": "minimalist_neutral",
+        "props": [
+          "completed_notebook",
+          "phone_silent",
+          "water_glass"
+        ]
+      },
+      "visual_action": "Character stretches, checks completed tasks, picks up phone intentionally (not reactively), smiles at camera",
+      "emotional_objective": "Empowerment",
+      "transition": {
+        "in": "dissolve",
+        "out": "fade_out"
+      },
+      "color_palette": {
+        "primary": "#F39C12",
+        "secondary": "#FFFFFF",
+        "accent": "#27AE60",
+        "vibe": "warm"
+      },
+      "b_roll_prompt": "productive morning routine success",
+      "b_roll_purpose": "atmosphere"
+    }
+  ],
+  "search_terms": [
+    "phone notifications overload anxiety",
+    "distracted working multitasking stress",
+    "deep work focus productivity timer",
+    "productive morning routine success"
+  ],
+  "combined_script": "Test script.",
+  "renderer_ready": true,
+  "metadata": {
+    "topic": "Test Topic",
+    "platform": "tiktok",
+    "content_type": "educational",
+    "audience": "",
+    "hook": "Test hook",
+    "duration_s": 15,
+    "aspect_ratio": "9:16",
+    "director": "ViMaxCreativeDirector",
+    "director_id": "1b0626999b0c",
+    "generated_at": "2026-07-11T04:52:38Z",
+    "phase": "1.8",
+    "note": "ViMax is the Creative Director \u2014 does NOT render video"
+  },
+  "injected_cta": "Buy now"
+}

@@ -28,9 +28,18 @@ from typing import Any, Optional
 
 logger = logging.getLogger(__name__)
 
+# ── Load .env ─────────────────────────────────────────────────────────────────
+_ENV_PATH = Path(__file__).resolve().parent.parent.parent.parent.parent / ".env"
+try:
+    from dotenv import load_dotenv
+    if _ENV_PATH.exists():
+        load_dotenv(str(_ENV_PATH))
+except ImportError:
+    pass
+
 # ── Paths ──────────────────────────────────────────────────────────────────────
 PM_DIR = Path(__file__).resolve().parent
-OUTPUT_DIR = PM_DIR.parent.parent.parent.parent.parent / "output" / "email-sales"
+OUTPUT_DIR = PM_DIR.parent.parent.parent.parent / "output" / "email-sales"
 SALES_DIR = OUTPUT_DIR / "sales"
 SALES_CACHE_FILE = SALES_DIR / "sales_cache.json"
 DAILY_SALES_FILE = SALES_DIR / "daily_sales.json"

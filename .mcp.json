@@ -68,7 +68,7 @@
         "suganthan-gsc-mcp"
       ],
       "env": {
-        "GSC_SITE_URL": "sc-domain:blueprintstudios.site",
+        "GSC_SITE_URL": "https://blueprintstudios.site/",
         "GSC_AUTH_MODE": "oauth",
         "GSC_OAUTH_SECRETS_FILE": "C:\\Users\\tnduk\\OneDrive\\Pictures\\Camera Roll\\client_secret_300128230368-2ogfhsuti4921fs2ukpdfk3o3k7rv47a.apps.googleusercontent.com.json"
       }
@@ -77,10 +77,7 @@
       "type": "http",
       "url": "https://mcp.buffer.com/mcp",
       "headers": {
-        "Authorization": "Bearer ${BUFFER_ACCESS_TOKEN}"
-      },
-      "env": {
-        "BUFFER_ACCESS_TOKEN": "dgX9i4GX8PHpdp60LD725MD3jn4YlvzRY2f0RPApt0i"
+        "Authorization": "Bearer ZrtrFEtMA4BdVpchNaY6mlAVcqecUchHFBmsdN1uFGs"
       }
     }
   }

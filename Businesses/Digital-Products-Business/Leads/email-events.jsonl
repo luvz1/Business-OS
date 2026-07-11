@@ -1,0 +1,4 @@
+{"email": "test@business-os.internal", "event": "captured", "details": {"source": "pipeline-test"}, "timestamp": "2026-07-11T00:50:53.061253+00:00"}
+{"email": "test@business-os.internal", "event": "sent", "details": {"stage": "lead_magnet", "emailId": "680a028a-9477-4171-b66e-ec2452e012b7", "subject": "Your 7-Day Anxiety Relief Guide \u2014 Download Now"}, "timestamp": "2026-07-11T00:51:18.971465+00:00"}
+{"email": "test-sync-test@example.com", "event": "captured", "details": {"source": "sync-test"}, "timestamp": "2026-07-11T01:25:01.381405+00:00"}
+{"email": "test-sync-test@example.com", "event": "sent", "details": {"stage": "lead_magnet", "emailId": "e67cabe1-fb41-4d77-a101-0a3366bd6d07", "subject": "Your 7-Day Anxiety Relief Guide \u2014 Download Now"}, "timestamp": "2026-07-11T01:25:02.480455+00:00"}

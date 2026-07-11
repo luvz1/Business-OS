@@ -150,7 +150,7 @@ PLATFORM_CONFIGS = {
 
 # ── Quality Gate Thresholds ────────────────────────────────────────────────
 
-PUBLISH_THRESHOLD = 8.0
+PUBLISH_THRESHOLD = 8.5
 REWRITE_MAX_ATTEMPTS = 3
 
 QUALITY_DIMENSIONS = [
@@ -181,35 +181,35 @@ DIMENSION_WEIGHTS = {
 
 OFFERS = {
     "toolkit_cta": {
-        "text": "Get the free Nervous System Regulation Toolkit -> blueprintstudios.site/free-toolkit",
-        "gumroad_link": "https://blueprintstudios.gumroad.com/l/nsr-toolkit",
+        "text": "Get the free 7-Day Calm Mind Quick-Start Guide -> blueprintstudios.gumroad.com/l/calm-mind-quickstart",
+        "gumroad_link": "https://blueprintstudios.gumroad.com/l/calm-mind-quickstart",
     },
     "lead_magnet_cta": {
-        "text": "Download the 5-Minute Anxiety Reset Guide -> blueprintstudios.site/anxiety-guide",
-        "gumroad_link": "https://blueprintstudios.gumroad.com/l/anxiety-reset-guide",
+        "text": "Download the free 21 Anxiety Techniques Reference Card -> blueprintstudios.gumroad.com/l/calm-mind-reference",
+        "gumroad_link": "https://blueprintstudios.gumroad.com/l/calm-mind-reference",
     },
     "newsletter_cta": {
-        "text": "Get science-backed calm in your inbox every week -> blueprintstudios.site/newsletter",
+        "text": "Get evidence-based calm in your inbox every week -> thecalmmind.com/newsletter",
         "gumroad_link": "",
     },
     "gumroad_cta": {
-        "text": "Full Nervous System Regulation Course -> blueprintstudios.gumroad.com/l/nsr-course",
-        "gumroad_link": "https://blueprintstudios.gumroad.com/l/nsr-course",
+        "text": "Get the full 329-page Calm Mind Blueprint for $19 -> blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
+        "gumroad_link": "https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint",
     },
     "ebook_cta": {
-        "text": "Download the Free Nervous System Regulation eBook -> blueprintstudios.site/nsr-ebook",
-        "gumroad_link": "https://blueprintstudios.gumroad.com/l/nsr-ebook",
+        "text": "Download the free chapter: 5 Steps to Stop Overthinking Tonight -> blueprintstudios.gumroad.com/l/calm-mind-sample",
+        "gumroad_link": "https://blueprintstudios.gumroad.com/l/calm-mind-sample",
     },
 }
 
 # ── Pricing / Revenue ──────────────────────────────────────────────────────
 
 MONETIZATION = {
-    "toolkit_cta": {"type": "free_lead_magnet", "value": 0, "conversion_target": "newsletter"},
-    "lead_magnet_cta": {"type": "free_lead_magnet", "value": 0, "conversion_target": "email"},
-    "newsletter_cta": {"type": "free_subscription", "value": 0, "conversion_target": "newsletter_growth"},
-    "gumroad_cta": {"type": "paid_product", "value": 27.00, "conversion_target": "sale"},
-    "ebook_cta": {"type": "free_lead_magnet", "value": 0, "conversion_target": "email"},
+    "toolkit_cta": {"type": "free_lead_magnet", "value": 0, "conversion_target": "newsletter", "product": "7-Day Calm Mind Quick-Start Guide"},
+    "lead_magnet_cta": {"type": "free_lead_magnet", "value": 0, "conversion_target": "email", "product": "21 Anxiety Techniques Reference Card"},
+    "newsletter_cta": {"type": "free_subscription", "value": 0, "conversion_target": "newsletter_growth", "product": "The Calm Mind Newsletter"},
+    "gumroad_cta": {"type": "paid_product", "value": 19.00, "conversion_target": "sale", "product": "The Calm Mind Blueprint (329 pages, 21 steps)"},
+    "ebook_cta": {"type": "free_lead_magnet", "value": 0, "conversion_target": "email", "product": "5 Steps to Stop Overthinking Tonight (sample chapter)"},
 }
 
 

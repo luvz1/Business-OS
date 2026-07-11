@@ -1,0 +1,29 @@
+{
+  "report_type": "department_content_agent",
+  "department": "Content-Agent",
+  "generated_at": "2026-07-10T05:28:25.946752+00:00",
+  "date": "2026-07-10",
+  "content_operations": {
+    "platform_breakdown": {
+      "bluesky": 6,
+      "instagram": 6,
+      "medium": 3,
+      "pinterest": 6,
+      "quora": 5,
+      "reddit": 6,
+      "tiktok": 6
+    },
+    "learning_iterations": 2
+  },
+  "resource_usage": {
+    "llm_calls": {},
+    "tokens_used": 0
+  },
+  "agent_recommendations": [
+    {
+      "priority": "medium",
+      "area": "learning",
+      "action": "Low learning iterations. Run Content Factory to gather performance data."
+    }
+  ]
+}

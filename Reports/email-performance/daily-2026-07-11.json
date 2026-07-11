@@ -1,0 +1,39 @@
+{
+  "date": "2026-07-11",
+  "generatedAt": "2026-07-11T06:30:06.894189+00:00",
+  "totals": {
+    "totalSubscribers": 1,
+    "activeSubscribers": 1,
+    "unsubscribed": 0
+  },
+  "today": {
+    "newLeads": 2,
+    "emailsSent": 2,
+    "emailsDelivered": 0,
+    "emailsOpened": 0,
+    "linksClicked": 0,
+    "unsubscribes": 0,
+    "failed": 0
+  },
+  "yesterday": {
+    "newLeads": 0,
+    "emailsSent": 0,
+    "emailsDelivered": 0,
+    "emailsOpened": 0,
+    "linksClicked": 0,
+    "unsubscribes": 0,
+    "failed": 0
+  },
+  "sequences": {
+    "leadMagnetSent": 1,
+    "welcomeSent": 0,
+    "nurtureSent": 0,
+    "salesSent": 0,
+    "failedEmails": 0
+  },
+  "rates": {
+    "openRate": 0.0,
+    "clickRate": 0.0,
+    "conversionRate": 0.0
+  }
+}

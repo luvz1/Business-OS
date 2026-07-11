@@ -107,11 +107,22 @@ class ViMaxCreativeDirector:
     # ═══════════════════════════════════════════════════════════════════════════
 
     def plan(self, topic: str, platform: str, audience: str, hook: str,
-             script_body: str = "", cta: str = "", duration_s: int = 30) -> dict:
+             script_body: str = "", cta: str = "", duration_s: int = 30,
+             content_type: str = "educational") -> dict:
         """Generate a complete cinematic production brief.
 
         This is the MANDATORY entry point for all content going to rendering.
         Every renderer MUST consume this output.
+
+        Args:
+            topic: Content topic/subject.
+            platform: Target platform (tiktok, youtube_short, instagram_reel, etc.).
+            audience: Target audience description.
+            hook: Attention-grabbing hook text.
+            script_body: Full script / narration text.
+            cta: Call-to-action text.
+            duration_s: Target video duration in seconds.
+            content_type: Content format (educational, promotional, storytelling, etc.).
 
         Returns:
             dict with:
@@ -130,6 +141,7 @@ class ViMaxCreativeDirector:
 
 TOPIC: {topic}
 PLATFORM: {platform}
+CONTENT TYPE: {content_type}
 ASPECT RATIO: {aspect}
 DURATION: {duration_s} seconds
 MAX SCENES: {max_scenes} (each {scene_duration}s)
@@ -150,6 +162,7 @@ DIRECTING NOTES:
 - Transitions should match emotional pace (smash cuts for urgency, dissolves for calm)
 - Every scene must have meaningful visual_action — characters DO things
 - Props should be relevant to the topic and feel natural
+- For {content_type} content: balance educational depth with visual engagement
 
 Output ONLY valid JSON array of scene objects (no markdown, no wrapper object)."""
 
@@ -186,6 +199,7 @@ Output ONLY valid JSON array of scene objects (no markdown, no wrapper object)."
             "metadata": {
                 "topic": topic,
                 "platform": platform,
+                "content_type": content_type,
                 "audience": audience,
                 "hook": hook,
                 "duration_s": duration_s,

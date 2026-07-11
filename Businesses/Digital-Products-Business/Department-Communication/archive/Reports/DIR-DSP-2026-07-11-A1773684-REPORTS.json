@@ -1,0 +1,13 @@
+{
+  "directive_id": "DIR-DSP-2026-07-11-A1773684-REPORTS",
+  "issued_at": "2026-07-11T00:22:18Z",
+  "priority": "high",
+  "action": "Generate product launch report for: Test Product. Include all quality scores and publishing status.",
+  "recipient_department": "Reports",
+  "department_label": "Business Intelligence",
+  "reasoning": "",
+  "evidence_sources": [],
+  "source_decision_id": "TEST-PROD-001",
+  "dispatch_id": "DSP-2026-07-11-A1773684",
+  "due_by": ""
+}

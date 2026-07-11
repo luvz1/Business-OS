@@ -1,0 +1,55 @@
+{
+  "dispatch_id": "DSP-2026-07-11-2D73FF7E",
+  "status": "completed",
+  "decision_type": "publishing_priority",
+  "decision": "Create Gumroad listing for Nervous System Regulation: A Complete Workbook for Lasting Change ($17.00)",
+  "decision_id": "PROD-2026-07-11-19201050-PUBLISH",
+  "source": "DispatchEngine",
+  "chain": [
+    "Publishing",
+    "Analytics"
+  ],
+  "chain_length": 2,
+  "failed_at": null,
+  "directives": [
+    {
+      "department": "Publishing",
+      "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-PUBLISHI",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Publishing\\DIR-DSP-2026-07-11-2D73FF7E-PUBLISHI.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-11-2D73FF7E-PUBLISHI.json",
+      "dispatched_at": "2026-07-11T00:23:31Z"
+    },
+    {
+      "department": "Analytics",
+      "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-ANALYTIC",
+      "status": "dispatched",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Analytics\\DIR-DSP-2026-07-11-2D73FF7E-ANALYTIC.json",
+      "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-11-2D73FF7E-ANALYTIC.json",
+      "dispatched_at": "2026-07-11T00:23:31Z"
+    }
+  ],
+  "evidence": [
+    {
+      "step": "Publishing",
+      "step_index": 0,
+      "status": "dispatched",
+      "timestamp": "2026-07-11T00:23:31Z",
+      "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-PUBLISHI",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Publishing\\DIR-DSP-2026-07-11-2D73FF7E-PUBLISHI.json"
+    },
+    {
+      "step": "Analytics",
+      "step_index": 1,
+      "status": "dispatched",
+      "timestamp": "2026-07-11T00:23:31Z",
+      "directive_id": "DIR-DSP-2026-07-11-2D73FF7E-ANALYTIC",
+      "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Analytics\\DIR-DSP-2026-07-11-2D73FF7E-ANALYTIC.json"
+    }
+  ],
+  "n_evidence": 2,
+  "started_at": "2026-07-11T00:23:31Z",
+  "completed_at": "2026-07-11T00:23:31Z",
+  "dry_run": false,
+  "engine_id": "2d73ff7e956e"
+}

@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:01.737646",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:01.738823",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:01.739654",
+        "brief_id": "20a76a28-14ea-410e-9916-20e2e079e55b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:01.858183",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-20a76a28"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:01.975812",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:01.737630"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:01.977729",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:01.978560",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:01.978806",
+        "brief_id": "662e7726-3ce5-43a7-8643-bc1dcf6c83b6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.095904",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-662e7726"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.211818",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:01.977723"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.217454",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.218442",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.218677",
+        "brief_id": "01ad4491-a735-4688-bed7-2c4c0895a0de"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.328978",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-01ad4491"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.445170",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:02.217448"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.447146",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.447914",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.448155",
+        "brief_id": "092e9686-8ece-4f5f-a6c5-7ef689bad911"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.562027",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-092e9686"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.676473",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:02.447139"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.678436",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.679231",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.679465",
+        "brief_id": "913e6bf2-2538-4eba-81a1-237680727d25"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.791589",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-913e6bf2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.908194",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:02.678429"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.910231",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.911073",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:02.911356",
+        "brief_id": "c661bb30-4fd8-4a6a-a01c-3ba2253afbd6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.025167",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-c661bb30"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.144414",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:02.910224"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.149937",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.150793",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.151017",
+        "brief_id": "77e75483-1352-4e55-b715-66f3a8b3141c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.262401",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-77e75483"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.377031",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:03.149924"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.379242",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.380101",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.380345",
+        "brief_id": "5b29e258-48e8-4a43-a7f2-5fd1a232b8ef"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.495003",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-5b29e258"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.611161",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:03.379235"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.616574",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.617337",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.617573",
+        "brief_id": "7f50ac5e-dc4f-452d-ace9-b1acb40a3e1d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.728184",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-7f50ac5e"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.845840",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:03.616567"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.848206",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.849214",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.849545",
+        "brief_id": "9c38efa6-3fce-426a-ad96-bbd6b139e16b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:03.961671",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-9c38efa6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.112084",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:03.848198"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.114855",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.116220",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.116476",
+        "brief_id": "3799f541-9e1a-4367-b51c-0a967049811d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.244058",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-3799f541"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.359793",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:04.114848"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.362072",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.362792",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.363141",
+        "brief_id": "5731dc30-d574-4efb-9bc7-bc13a4fff061"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.473513",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-5731dc30"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.587701",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:04.362066"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.590274",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.590982",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.591217",
+        "brief_id": "1d0e99a2-4fcf-434b-81be-b8d9cf42e041"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.705327",
+        "writer": "Article-Writer",
+        "script_id": "art-1d0e99a2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.821690",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:04.590267"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.824283",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.825055",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.825291",
+        "brief_id": "2fdf185a-379c-4aca-b428-38dfd13df218"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:04.947421",
+        "writer": "Article-Writer",
+        "script_id": "art-2fdf185a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.066159",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:04.824277"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.071514",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.072284",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.072519",
+        "brief_id": "2bba4f11-5cdb-44f1-8f07-d0886d1de1d0"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.185596",
+        "writer": "Article-Writer",
+        "script_id": "art-2bba4f11"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.300573",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:05.071508"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.303395",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.304122",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.304347",
+        "brief_id": "0dea3202-abb4-4af5-9a5b-ee20ae73bd11"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.420092",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-0dea3202"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.535164",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:05.303383"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.537775",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.541369",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.541618",
+        "brief_id": "0e9e6e5b-401b-4bbf-870b-c4817d439966"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.654298",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-0e9e6e5b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.770644",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:05.537768"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.776472",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.777303",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.777540",
+        "brief_id": "15014055-f849-4500-9309-c6365c896be1"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:05.891146",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-15014055"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.016375",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:05.776466"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.018963",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.019720",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.020109",
+        "brief_id": "cb3f8dca-9e42-40ca-8fb8-2d846aa925c9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.132359",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-cb3f8dca"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.249941",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:06.018956"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.252468",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.253403",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.253668",
+        "brief_id": "2a626871-d9bf-4b77-acc6-b901faffbb78"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.368255",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-2a626871"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.482718",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:06.252461"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.485268",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.486076",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.486315",
+        "brief_id": "a4b6a420-c0c6-4d74-abee-37f856c153f3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.597031",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-a4b6a420"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.712334",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:06.485261"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.715522",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.716339",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.716580",
+        "brief_id": "52308c68-1b2f-4249-979d-7445a21d34b9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.829924",
+        "writer": "Article-Writer",
+        "script_id": "art-52308c68"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.946064",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:06.715511"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.948709",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.949497",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:06.949733",
+        "brief_id": "31f17f32-98ad-4814-b064-fd7e5747502f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.063859",
+        "writer": "Article-Writer",
+        "script_id": "art-31f17f32"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.185902",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:06.948703"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.188482",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.189254",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.189494",
+        "brief_id": "553469b5-1668-441b-bd45-ccb41c8f199b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.301059",
+        "writer": "Article-Writer",
+        "script_id": "art-553469b5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.417468",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:07.188476"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.419916",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.420750",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.421077",
+        "brief_id": "e2ca38ce-273f-4977-a39c-a0328e36d4cf"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.535254",
+        "writer": "Article-Writer",
+        "script_id": "art-e2ca38ce"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.651023",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:07.419909"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.653669",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.657365",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.657608",
+        "brief_id": "9f2b0b77-3790-4f32-87a0-5663f76beddc"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.771947",
+        "writer": "Article-Writer",
+        "script_id": "art-9f2b0b77"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.889499",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:07.653663"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.892558",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.893385",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:07.893625",
+        "brief_id": "f030f949-11cf-4178-bc31-11aefd9ca39e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.010263",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f030f949"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.132311",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:07.892546"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.134943",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.135753",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.136030",
+        "brief_id": "2d265bb5-6cfb-47db-909f-4fa93529b773"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.247099",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-2d265bb5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.364662",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:08.134938"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.370332",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.371121",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.371351",
+        "brief_id": "9b6242a9-c4ca-4335-af88-0eb5a62f4b5e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.485138",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-9b6242a9"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.601918",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:08.370325"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.604485",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.605269",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.605510",
+        "brief_id": "4a376209-26f1-43d9-9a11-446f3de9db0e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.717578",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-4a376209"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.832226",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:08.604479"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.835261",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.835992",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.836225",
+        "brief_id": "7ac86bd8-1cfd-4958-b3e0-a73ae073db77"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:08.951092",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-7ac86bd8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.070782",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:08.835253"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.073859",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.074801",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.075041",
+        "brief_id": "56d77693-8833-4f9f-89e9-2c4866767e70"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.185650",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-56d77693"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.300309",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:09.073852"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.303285",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.304151",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.304388",
+        "brief_id": "889f0a1a-a71b-4fbd-bc76-59bcf213bf6c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.416946",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-889f0a1a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.535594",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:09.303275"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.538304",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.542843",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.543259",
+        "brief_id": "83b0c0eb-2934-4032-a6a0-033da8809374"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.654754",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-83b0c0eb"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.770264",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:09.538298"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.776104",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.776952",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.777258",
+        "brief_id": "ad14b029-b557-47f3-a279-bd4db73fbddc"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:09.888710",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-ad14b029"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.011385",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:09.776098"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.015038",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.015848",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.016113",
+        "brief_id": "a86cfcd4-5959-4e79-97aa-e8c94375f4d3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.133430",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-a86cfcd4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.257794",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:10.015031"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.260977",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.261664",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.261882",
+        "brief_id": "b64dbe99-3287-40bc-842a-16c3763d0ce1"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.373837",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-b64dbe99"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.490245",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:10.260971"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Nervous System Regulation",
+    "day": 13,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.493323",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.494227",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-013-2026-07-11\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.494501",
+        "brief_id": "bf42cbf0-d033-4f0b-ae9a-f22700b1c8fb"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.604788",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-bf42cbf0"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-11T07:00:10.719959",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-11T07:00:10.493315"
+  }
+]

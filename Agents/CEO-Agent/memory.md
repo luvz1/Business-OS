@@ -1,8 +1,8 @@
-# 🧠 CEO-Agent — Memory
+# CEO-Agent — Memory
 
 > **Purpose:** Persistent executive context and business state
 > **Owner:** User
-> **Last Updated:** 2026-06-20
+> **Last Updated:** 2026-07-11
 
 ---
 
@@ -10,30 +10,33 @@
 
 | Metric | Value |
 |--------|-------|
-| Product | The Calm Mind Blueprint ($19 ebook) |
-| Revenue Target | $500 in 7 days ($71.43/day) |
-| Platforms | 8 (Reddit, Bluesky, Quora, Medium, Instagram, TikTok, Facebook, Pinterest) |
-| Automation Method | Master Intelligence System → CEO → Strategy → Publishing (4x daily) |
+| Product | The Calm Mind Blueprint ($25 ebook) |
+| Revenue | $0 (pre-revenue since launch Jul 6) |
+| Revenue Target | Daily reporting operational |
+| Active Products | 3 on Gumroad (CMB, NSR Toolkit, Anxiety Reset Guide) |
+| Platforms | 8 (TikTok, Instagram, Pinterest, Reddit, Bluesky, Quora, Medium, Facebook) |
+| Automation Method | Content Factory pipeline + Daily Intel Briefs |
 | Ad Budget | $0 (organic only) |
-| System Brain | Master-Intelligence-Agent (runs at 06:20) |
-| Publishing Cycles | 4x daily: 12:00, 15:00, 18:00, 21:00 |
-| Platform Publishers | 7 (TikTok, Instagram, Pinterest, Reddit, Quora, Medium, Bluesky) |
-| Viral Optimizers | 7 (one per platform) |
-| Total Agents | 85 |
+| System Brain | Master-Intelligence-Agent (06:20 daily intel briefs) |
+| Content Pipeline | Phase 1.6 Content Factory (learning loop active, avg 8.58/10 quality) |
+| Email Pipeline | Operational (Resend API, SequenceEngine, SalesTracker) |
+| Total Agents | 85+ |
 
 ## Current State
 
 | Area | Status | Notes |
 |------|--------|-------|
-| Product | ✅ Live on Gumroad | $19, 325+ pages |
-| Platform Logins | ✅ 4/8 saved sessions | Reddit, Bluesky, Quora, Medium |
-| WoopSocial | 🔴 0 connected accounts | Needs OAuth for IG, TT, FB, Pin |
-| Content Ready | ✅ 50+ pieces | Platform-compliant |
-| Automation Scripts | ✅ 4 Python files | daily_automation.py, etc. |
-| Lead Magnet | 🟡 Written, not uploaded | 7-day guide on disk |
-| Higgsfield Credits | 🔴 Insufficient | Can't generate visuals |
-| kie.ai MCP | ✅ Configured | 29 generation tools available |
-| Remotion MCP | ❌ Removed | Replaced by MoneyPrinterTurbo Content Factory |
+| Product | ✅ Live on Gumroad | $25, 329 pages, 6 images |
+| Content Factory Pipeline | ✅ Operational | 12-step pipeline, learning loop active |
+| Publishing (WoopSocial) | 🔴 39 error entries | TikTok/IG/Pinterest connected but deliveries failing |
+| Publishing (Bluesky) | ✅ 4 successful posts | Logged in publishing log |
+| Email Pipeline | ✅ Operational | Dotenv fix applied, test email sent successfully |
+| Inbox Processing | ✅ Automated | 27 batch-processed across 8 departments |
+| Learning Loop | ✅ Active | 5 pipeline runs analyzed, strategy briefs generated |
+| API Keys | ✅ All set | 14 keys configured in .env |
+| Lead Magnet | 🟡 Written, not deployed | 7-day guide on disk, not on Gumroad |
+| Brand Identity | ❌ Not created | No logo, no visual brand |
+| Persistent Automation | ❌ Not configured | Session-only operation |
 
 ## Key Decisions Log
 
@@ -70,3 +73,5 @@
 | 2026-07-05 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-05.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-05.md) | intelligence |
 | 2026-07-06 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-06.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-06.md) | intelligence |
 | 2026-07-07 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-07.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-07.md) | intelligence |
+| 2026-07-10 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-10.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-10.md) | intelligence |
+| 2026-07-11 06:22 UTC | 📬 Intel brief routed: [Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-11.md](/Businesses\Digital-Products-Business\Research\intelligence\routed\ceo-brief-2026-07-11.md) | intelligence |

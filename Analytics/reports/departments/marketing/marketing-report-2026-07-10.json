@@ -1,0 +1,40 @@
+{
+  "report_type": "department_marketing",
+  "department": "CMO (Marketing)",
+  "generated_at": "2026-07-10T05:28:25.913714+00:00",
+  "date": "2026-07-10",
+  "content_output": {
+    "total_30d": 38,
+    "by_platform": {
+      "bluesky": 6,
+      "instagram": 6,
+      "medium": 3,
+      "pinterest": 6,
+      "quora": 5,
+      "reddit": 6,
+      "tiktok": 6
+    },
+    "total_publishes": 0
+  },
+  "email_marketing": {
+    "sent": 0,
+    "success_rate_pct": 0
+  },
+  "brand_reach": {
+    "hooks_generated": 20,
+    "themes_covered": 5,
+    "platforms_active": 7
+  },
+  "marketing_recommendations": [
+    {
+      "priority": "medium",
+      "area": "email",
+      "action": "Email marketing inactive. Set up email sequences."
+    },
+    {
+      "priority": "low",
+      "area": "growth",
+      "action": "Test new content formats and expand to additional platforms."
+    }
+  ]
+}

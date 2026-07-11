@@ -22,6 +22,15 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
 
+# Load environment variables from project .env
+_ENV_PATH = Path(__file__).resolve().parent.parent.parent.parent.parent / ".env"
+try:
+    from dotenv import load_dotenv
+    if _ENV_PATH.exists():
+        load_dotenv(str(_ENV_PATH))
+except ImportError:
+    pass
+
 # Ensure package can resolve sibling imports
 PM_DIR = Path(__file__).resolve().parent
 if str(PM_DIR) not in sys.path:

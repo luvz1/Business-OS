@@ -6,6 +6,11 @@ const fs = require("fs");
 async function main() {
   console.error("Starting GSC OAuth flow...");
   console.error(`Using secrets file: ${process.env.GSC_OAUTH_SECRETS_FILE}`);
+  console.error("");
+  console.error("=== IMPORTANT ===");
+  console.error("When the browser opens, SIGN IN AS: ntiagu2@gmail.com");
+  console.error("This account owns Search Console for blueprintstudios.site");
+  console.error("=================");
 
   try {
     const client = await oauth.authenticateWithOAuth();

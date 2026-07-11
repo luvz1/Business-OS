@@ -1,0 +1,35 @@
+{
+  "leads": {
+    "test@example.com": {
+      "email": "test@example.com",
+      "name": "Test Lead",
+      "status": "lead",
+      "source": "manual",
+      "sources": [
+        "manual"
+      ],
+      "products": [],
+      "tags": [
+        "test",
+        "verification"
+      ],
+      "created_at": "2026-07-11T12:37:31.340357+00:00",
+      "updated_at": "2026-07-11T12:37:31.340357+00:00",
+      "last_contacted": "",
+      "engagement_score": 0,
+      "notes": ""
+    }
+  },
+  "lists": {},
+  "stats": {
+    "total_leads": 1,
+    "total_customers": 0,
+    "total_subscribers": 0,
+    "total_leads_pure": 1,
+    "by_source": {
+      "manual": 1
+    },
+    "by_product": {},
+    "avg_engagement": 0.0
+  }
+}

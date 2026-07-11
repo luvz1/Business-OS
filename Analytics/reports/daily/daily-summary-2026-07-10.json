@@ -1,0 +1,143 @@
+{
+  "report_type": "daily_summary",
+  "generated_at": "2026-07-10T05:28:32.879882+00:00",
+  "date": "2026-07-10",
+  "highlights": {
+    "status": "operational",
+    "queue_health": "healthy",
+    "orchestrator": "7/9 phases completed",
+    "data_sources": {
+      "kpis": true,
+      "revenues": true,
+      "live_metrics": true,
+      "kpi_history": true,
+      "content_memory": true,
+      "publishing_stats": false,
+      "email_sales_stats": false,
+      "available_sources": 5,
+      "total_possible": 7
+    }
+  },
+  "today": {
+    "queue_items": 38,
+    "posts_published": 0,
+    "revenue": 0,
+    "sales": 0,
+    "automation_days_run": 18,
+    "platform_breakdown": {
+      "bluesky": 6,
+      "instagram": 6,
+      "medium": 3,
+      "pinterest": 6,
+      "quora": 5,
+      "reddit": 6,
+      "tiktok": 6
+    }
+  },
+  "rolling_metrics": {
+    "avg_queue_7d": 200.4,
+    "queue_trend": "decreasing",
+    "automation_streak": 18,
+    "total_revenue": 0.0,
+    "weekly_revenue": 0.0,
+    "monthly_revenue": 0.0,
+    "total_sales": 0,
+    "aov": 0.0,
+    "revenue_trend_pct": 0
+  },
+  "content": {
+    "iterations": 2,
+    "hooks_generated": 20,
+    "themes_covered": 5,
+    "total_publishes": 0,
+    "email_sent": 0
+  },
+  "recent_history": [
+    {
+      "date": "2026-06-28",
+      "queue_total": 270,
+      "posts_today": 0,
+      "posts_all_time": 0,
+      "days_automated": 9
+    },
+    {
+      "date": "2026-06-29",
+      "queue_total": 270,
+      "posts_today": 0,
+      "posts_all_time": 0,
+      "days_automated": 10
+    },
+    {
+      "date": "2026-06-30",
+      "queue_total": 270,
+      "posts_today": 0,
+      "posts_all_time": 0,
+      "days_automated": 11
+    },
+    {
+      "date": "2026-07-01",
+      "queue_total": 270,
+      "posts_today": 0,
+      "posts_all_time": 0,
+      "days_automated": 12
+    },
+    {
+      "date": "2026-07-02",
+      "queue_total": 270,
+      "posts_today": 0,
+      "posts_all_time": 0,
+      "days_automated": 13
+    },
+    {
+      "date": "2026-07-03",
+      "queue_total": 270,
+      "posts_today": 0,
+      "posts_all_time": 0,
+      "days_automated": 14
+    },
+    {
+      "date": "2026-07-04",
+      "queue_total": 270,
+      "posts_today": 0,
+      "posts_all_time": 0,
+      "days_automated": 15
+    },
+    {
+      "date": "2026-07-05",
+      "queue_total": 270,
+      "posts_today": 0,
+      "posts_all_time": 0,
+      "days_automated": 16
+    },
+    {
+      "date": "2026-07-06",
+      "queue_total": 38,
+      "posts_today": 0,
+      "posts_all_time": 0,
+      "days_automated": 17
+    },
+    {
+      "date": "2026-07-07",
+      "queue_total": 38,
+      "posts_today": 0,
+      "posts_all_time": 0,
+      "days_automated": 18
+    }
+  ],
+  "quality_history": [
+    {
+      "iteration": 1,
+      "date": "2026-07-07",
+      "average_score": 0,
+      "total_runs": 0,
+      "trend": "no_data"
+    },
+    {
+      "iteration": 2,
+      "date": "2026-07-07",
+      "average_score": 0,
+      "total_runs": 0,
+      "trend": "no_data"
+    }
+  ]
+}

@@ -388,55 +388,109 @@ def main():
         print("NOTE: Legacy CONTENT_POOL is deprecated — use --new-engine for PlatformPackage schema.")
         return
 
-    # ─── NEW ENGINE ────────────────────────────────────────────
+    # ─── NEW ENGINE (Content Factory pipeline) ──────────────────
     if sys.argv[1] == "--new-engine":
-        from content_package.publisher import Publisher as NewPublisher
+        # Route to PublishingExecutor from the active Content Factory pipeline
+        _EXECUTOR_DIR = Path(__file__).resolve().parent.parent.parent / "Production" / "Publishing-Execution-Manager"
+        if str(_EXECUTOR_DIR) not in sys.path:
+            sys.path.insert(0, str(_EXECUTOR_DIR))
+        from publishing_executor import PublishingExecutor, PublishStatus
 
-        new_pub = NewPublisher()
-        queue_dir = None
+        executor = PublishingExecutor()
+        queue_dir_name = None
         platform_filter = None
 
         if "--queue" in sys.argv:
             idx = sys.argv.index("--queue") + 1
             if idx < len(sys.argv):
-                queue_dir = sys.argv[idx]
+                queue_dir_name = sys.argv[idx]
         if "--platform" in sys.argv:
             idx = sys.argv.index("--platform") + 1
             if idx < len(sys.argv):
                 platform_filter = sys.argv[idx]
 
-        if queue_dir:
-            results = new_pub.publish_queue(queue_dir)
+        # Resolve queue directory
+        base_queue_root = Path(__file__).resolve().parent.parent.parent / "Queue"
+        queue_path = None
+        if queue_dir_name:
+            candidate = base_queue_root / queue_dir_name
+            if candidate.exists():
+                queue_path = candidate
+            elif (base_queue_root / queue_dir_name).exists():
+                queue_path = base_queue_root / queue_dir_name
         else:
-            # Try to find latest queue
-            queue_root = Path("Queue")
-            if queue_root.exists():
-                candidates = sorted(
-                    [d for d in queue_root.iterdir() if d.is_dir() and d.name.startswith("DAY-")],
-                    reverse=True,
-                )
-                if candidates:
-                    results = new_pub.publish_queue(candidates[0])
-                else:
-                    print("  [X] No DAY-* queues found in Queue/. Generate content first.")
-                    return
-            else:
-                print("  [X] Queue/ directory not found. Generate content first.")
-                return
+            candidates = sorted(
+                [d for d in base_queue_root.iterdir() if d.is_dir() and d.name.startswith("DAY-")],
+                key=lambda d: d.name,
+                reverse=True,
+            )
+            # Filter to only dirs with a manifest.json
+            valid = [d for d in candidates if (d / "manifest.json").exists()]
+            if valid:
+                queue_path = valid[0]
 
-        if platform_filter:
-            results = [r for r in results if r.platform == platform_filter]
+        if not queue_path:
+            print("  [X] No DAY-* queues found in Queue/. Generate content first.")
+            return
+
+        print(f"  Using queue: {queue_path.name}")
+
+        # Build publish jobs from the queue manifest
+        manifest_path = queue_path / "manifest.json"
+        if not manifest_path.exists():
+            print(f"  [X] No manifest.json in {queue_path.name}. Cannot generate jobs.")
+            return
+
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        jobs = []
+
+        for platform_key, items in manifest.get("platforms", {}).items():
+            if platform_filter and platform_key != platform_filter:
+                continue
+
+            # Only dispatch platforms the executor supports
+            if platform_key not in ("tiktok", "instagram", "pinterest", "youtube", "bluesky"):
+                print(f"  ~ [{platform_key:12s}] Skipped (manual platform)")
+                continue
+
+            for item in items:
+                content_file = queue_path / item["file"]
+                text = ""
+                if content_file.exists():
+                    text = content_file.read_text(encoding="utf-8").strip()
+
+                jobs.append({
+                    "video_path": None,
+                    "image_path": None,
+                    "content": {
+                        "caption": text,
+                        "text": text,
+                        "platform": platform_key,
+                        "post_type": "VIDEO" if platform_key == "tiktok" else "POST" if platform_key == "instagram" else "PIN",
+                    },
+                    "platform": platform_key,
+                })
+
+        if not jobs:
+            print("  [X] No publishable jobs found in queue.")
+            return
+
+        print(f"  Submitting {len(jobs)} publish jobs...")
+        batch_id = executor.submit_batch(jobs)
+        results = executor.execute_batch(batch_id=batch_id)
 
         # Print summary
-        success = sum(1 for r in results if r.status == "success")
-        mock = sum(1 for r in results if r.status == "mock")
-        failed = sum(1 for r in results if r.status == "failed")
+        success = sum(1 for r in results if r.get("status") == PublishStatus.PUBLISHED.value)
+        failed = sum(1 for r in results if r.get("status") == PublishStatus.FAILED.value)
+        skipped = sum(1 for r in results if r.get("status") == PublishStatus.SKIPPED.value)
         print(f"\n{'='*60}")
-        print(f"  PUBLISH RESULTS: {len(results)} total | {success} success | {mock} mock | {failed} failed")
+        print(f"  PUBLISH RESULTS: {len(results)} total | {success} success | {failed} failed | {skipped} skipped")
         print(f"{'='*60}")
         for r in results:
-            icon = {"success": "✓", "mock": "~", "failed": "✗"}.get(r.status, "?")
-            print(f"  {icon} {r.platform:20s} {r.status:7s} {r.error or ''}")
+            status = r.get("status", "?")
+            err = r.get("error", "")
+            icon = {"published": "[OK]", "failed": "[FAIL]", "skipped": "[SKIP]", "saved_for_buffer": "[BUF]"}.get(status, f"[{status}]")
+            print(f"  {icon} {r.get('platform', '?'):20s} {status:7s} {err or ''}")
         return
 
     # ─── LEGACY COMMANDS ──────────────────────────────────────

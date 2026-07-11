@@ -67,8 +67,7 @@ _upscaler = None
 def _get_creative_director():
     global _creative_director
     if _creative_director is None:
-        sys.path.insert(0, str(PRODUCTION_DIR / "Creative-Director"))
-        from creative_director import CreativeDirector
+        from creative_director import ViMaxCreativeDirector as CreativeDirector
         _creative_director = CreativeDirector()
     return _creative_director
 
@@ -518,19 +517,15 @@ Return ONLY the script text — no JSON, no markdown."""
         print(f"\n[VIDEO GEN] Creative Director: planning scenes for {platform}...")
 
         director = _get_creative_director()
-        script_dict = {
-            "full_script": script,
-            "combined_script": script,
-            "sections": {},
-            "hook": "",
-            "injected_cta": "",
-        }
 
         try:
-            plan = director.direct(
-                script=script_dict,
+            plan = director.plan(
                 topic=topic,
                 platform=platform,
+                audience="",
+                hook="",
+                script_body=script,
+                cta="",
                 duration_s=duration_s,
                 content_type=content_type,
             )

@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-07-07T22:24:48.244643",
-  "today": "2026-07-07",
+  "timestamp": "2026-07-11T08:16:36.168250",
+  "today": "2026-07-11",
   "daemon_action": "alive",
   "daemon_phase": null,
-  "queue_total": 190,
-  "queue_days": 7,
+  "queue_total": 342,
+  "queue_days": 13,
   "posts_today": 0,
   "posts_all_time": 0,
   "today_completed": 7,
-  "total_days_run": 19,
-  "last_full_run": "2026-07-07",
-  "daemon_pid": 8172,
-  "daemon_uptime": "2 days, 4:00:00"
+  "total_days_run": 21,
+  "last_full_run": "2026-07-11",
+  "daemon_pid": 4320,
+  "daemon_uptime": "4:34:09"
 }

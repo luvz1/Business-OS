@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.367441",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.368505",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.369378",
+        "brief_id": "fd82a496-b089-4ce3-a2fe-9213f8224eb2"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.487139",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-fd82a496"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.609823",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:06.367425"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.611684",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.612446",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.612671",
+        "brief_id": "c6171ea0-ec78-4c93-aca5-72f6084cdda2"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.721870",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-c6171ea0"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.834832",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:06.611676"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.837215",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.838155",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.838399",
+        "brief_id": "22802ccd-0afe-46e7-b1aa-df238d04af45"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:06.948095",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-22802ccd"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.061862",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:06.837208"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.063788",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.064551",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.064809",
+        "brief_id": "2f4cceaa-195d-42ad-921d-8932a60073c0"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.175103",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-2f4cceaa"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.290307",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:07.063782"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.292312",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.293094",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.293331",
+        "brief_id": "8d6e39db-45a2-4cde-87d5-77321e4a5d04"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.405228",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-8d6e39db"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.518353",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:07.292306"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.520428",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.521141",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.521361",
+        "brief_id": "6b67d60a-a14d-43cc-9226-af2cc03920e4"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.632409",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-6b67d60a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.747237",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:07.520422"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.749881",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.750611",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.750828",
+        "brief_id": "350adc63-a305-43ad-9030-2813b6e766ab"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.861277",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-350adc63"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.975399",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:07.749874"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.977376",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.978074",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:07.978302",
+        "brief_id": "2b310762-d033-4258-b425-8b7be18acc32"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.088781",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-2b310762"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.203603",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:07.977370"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.206086",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.206860",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.207084",
+        "brief_id": "70ead608-98ac-487f-94e1-eff9894ec435"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.317984",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-70ead608"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.454267",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:08.206079"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.458185",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.459517",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.459906",
+        "brief_id": "f3d21d43-f677-4fdc-966f-1c414520d32c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.599972",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-f3d21d43"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.723626",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:08.458175"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.727713",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.729121",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.729570",
+        "brief_id": "fb8f7b46-f3ba-4684-812e-fa76b2406dd1"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.853763",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-fb8f7b46"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.972015",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:08.727701"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.975175",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.976190",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:08.976536",
+        "brief_id": "941ca668-3948-4bde-bbb9-0e9f72be87d7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.098821",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-941ca668"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.217923",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:08.975169"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.221676",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.222984",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.223235",
+        "brief_id": "fbecb741-778f-411a-9cd3-b270a89ec1df"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.337258",
+        "writer": "Article-Writer",
+        "script_id": "art-fbecb741"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.457351",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:09.221662"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.460109",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.461130",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.461412",
+        "brief_id": "480871e1-0597-429a-8140-bca44626e5e2"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.579271",
+        "writer": "Article-Writer",
+        "script_id": "art-480871e1"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.698273",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:09.460102"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.701433",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.702570",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.702873",
+        "brief_id": "229bf088-949d-439b-8674-300044c5fa05"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.817615",
+        "writer": "Article-Writer",
+        "script_id": "art-229bf088"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.933391",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:09.701422"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.935985",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.936734",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:09.936961",
+        "brief_id": "0f082c0d-ee38-4796-bd86-89db286cca85"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.047704",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-0f082c0d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.162101",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:09.935978"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.164293",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.167647",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.168047",
+        "brief_id": "2e659835-9c10-4471-921f-4f9edf4c4400"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.278221",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-2e659835"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.391880",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:10.164286"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.396570",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.397479",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.397716",
+        "brief_id": "af046c31-07ec-4790-9158-aee2220cb8d2"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.506935",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-af046c31"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.623671",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:10.396562"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.626037",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.626751",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.626976",
+        "brief_id": "fa648daa-a93d-4228-b030-e7cecd1c8e83"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.737776",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-fa648daa"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.854313",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:10.626031"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.857943",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.858787",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.859108",
+        "brief_id": "ea86b98f-56d5-4efc-a1d2-4a516f95011b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:10.968921",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-ea86b98f"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.083531",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:10.857935"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.086150",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.086929",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.087163",
+        "brief_id": "bd4dab22-8ffa-41e1-80ed-e2b045cf7538"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.198865",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-bd4dab22"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.312933",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:11.086140"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.316319",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.317298",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.317609",
+        "brief_id": "7c89d920-1d27-40e3-afa7-8595c1e56d1c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.429325",
+        "writer": "Article-Writer",
+        "script_id": "art-7c89d920"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.542227",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:11.316306"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.544813",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.545663",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.545902",
+        "brief_id": "e100a451-7c93-441f-98ae-fc9e9a33b135"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.655718",
+        "writer": "Article-Writer",
+        "script_id": "art-e100a451"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.769465",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:11.544807"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.773058",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.773837",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.774071",
+        "brief_id": "21f6963a-7d12-4e5a-bb58-a8c90bbe8659"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:11.884466",
+        "writer": "Article-Writer",
+        "script_id": "art-21f6963a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.001091",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:11.773052"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.003665",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.004474",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.004722",
+        "brief_id": "dcabd75a-ce35-4933-a56c-4396f8a8db3d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.115861",
+        "writer": "Article-Writer",
+        "script_id": "art-dcabd75a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.230803",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:12.003658"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.233369",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.235275",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.235541",
+        "brief_id": "8601a125-577f-4765-861b-cd2aa2a49b4a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.345845",
+        "writer": "Article-Writer",
+        "script_id": "art-8601a125"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.461022",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:12.233361"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.464055",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.464849",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.465086",
+        "brief_id": "2d4d03dc-eead-4105-9826-cafb57d906c4"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.573804",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-2d4d03dc"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.686420",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:12.464045"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.689015",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.689736",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.690039",
+        "brief_id": "6ff45bd3-c52d-40b7-ac22-427f899197c8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.799826",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-6ff45bd3"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.912667",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:12.689009"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.918052",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.918838",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:12.919072",
+        "brief_id": "b4241bba-c33c-41a7-b19d-3abf397d493b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.029745",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-b4241bba"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.142036",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:12.918046"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.144560",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.145288",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.145530",
+        "brief_id": "dbfc614d-9c02-414d-b5b1-fc9bc460fb1d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.256088",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-dbfc614d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.368975",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:13.144554"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.371750",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.372478",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.372702",
+        "brief_id": "4c171375-ff62-4248-b2eb-69238fb757f3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.482373",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-4c171375"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.598512",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:13.371743"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.601090",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.601801",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.602025",
+        "brief_id": "a3fa812f-c158-43fa-bae3-205291e7478c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.711643",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-a3fa812f"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.825492",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:13.601083"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.828549",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.829374",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.829610",
+        "brief_id": "eb4c887d-23d2-4b14-98ac-e30951e686af"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:13.938967",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-eb4c887d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.054620",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:13.828540"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.057366",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.059643",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.059885",
+        "brief_id": "25d13a33-433e-40ba-aa2b-5703aee752e6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.168839",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-25d13a33"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.282298",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:14.057360"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.286475",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.287290",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.287529",
+        "brief_id": "7119e8c4-451b-48ef-a53f-b8d54f105a4e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.398340",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-7119e8c4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.512967",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:14.286464"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.515756",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.516454",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.516697",
+        "brief_id": "4343b47f-de6c-4238-90f0-5cbdba4832ba"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.626383",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-4343b47f"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.738666",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:14.515749"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.741470",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.742271",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.742580",
+        "brief_id": "83f54844-4cb0-4954-9caf-0ab6a62e2475"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.851908",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-83f54844"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.965637",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:14.741464"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Support Systems",
+    "day": 8,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.968393",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.969262",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-008-2026-07-10\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:14.969501",
+        "brief_id": "9a49819c-3dae-49e3-aae4-c3f7d5316e2b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:15.080652",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-9a49819c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-10T05:00:15.193937",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-10T05:00:14.968387"
+  }
+]

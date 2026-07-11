@@ -1,7 +1,7 @@
 {
   "techniques_used": {
-    "unknown": 26,
-    "tiktok": 20
+    "unknown": 29,
+    "tiktok": 45
   },
   "hooks_used": [
     "30-second breathing stops panic attacks?",
@@ -12,6 +12,7 @@
     "Deep breaths fuel panic. The 4-second exhale works",
     "Match panic's rhythm to stop it in 10s",
     "One 3-second breath drops heart rate 20%",
+    "Stanford study: 90% of anxiety is stored in your body, not your mind 🧠💡",
     "Stanford: 90% anxiety lives in body, not mind",
     "Stop breathing exercises. Your body has a 3-second reset button.",
     "Stop calming down. Purge CO2 in 10 seconds.",
@@ -20,6 +21,8 @@
     "Stop panic NOW: The 2-breath hack science swears by 😮‍💨",
     "That 'can't breathe' feeling? Proof the reset works.",
     "The 30-sec breath hack therapists don't want you to miss",
+    "The 30-sec breath hack therapists don't want you to miss 😱",
+    "What if 30 seconds of breathing could stop your panic attack? 🤯",
     "You sigh every 5 minutes — here's the hack",
     "You're not 'too sensitive' — your body's just stuck in fight-or-flight",
     "Your breath controls your nervous system in 10 seconds",
@@ -34,7 +37,7 @@
     "the 30-second breathing",
     "the physiological sigh"
   ],
-  "last_generated": "2026-07-07T11:58:01Z",
+  "last_generated": "2026-07-11T14:59:08Z",
   "quality_history": [
     {
       "iteration": 1,
@@ -49,18 +52,32 @@
       "average_score": 0,
       "total_runs": 0,
       "trend": "no_data"
+    },
+    {
+      "iteration": 3,
+      "date": "2026-07-11",
+      "average_score": 8.58,
+      "total_runs": 5,
+      "trend": "stable"
     }
   ],
-  "best_performers": {},
-  "learning_iterations": 2,
+  "best_performers": {
+    "3": {
+      "score": 8.8,
+      "platform": "tiktok",
+      "topic": "The 30-Second Breathing Trick to Calm Anxiety",
+      "run_id": "c118acd3a28c"
+    }
+  },
+  "learning_iterations": 3,
   "recommendations": [
     {
-      "iteration": 2,
-      "date": "2026-07-07",
+      "iteration": 3,
+      "date": "2026-07-11",
       "recommendations": [
         {
           "priority": "info",
-          "action": "Run initial pipeline batch to establish quality baseline."
+          "action": "Prioritize tiktok - strongest quality scores."
         }
       ]
     }

@@ -1,0 +1,51 @@
+{
+  "report_type": "department_content_strategy",
+  "department": "Content-Strategy",
+  "generated_at": "2026-07-10T05:28:25.937952+00:00",
+  "date": "2026-07-10",
+  "content_strategy": {
+    "themes_covered": [
+      "nervous system regulation",
+      "the 10-second anxiety",
+      "the 3-second breathing",
+      "the 30-second breathing",
+      "the physiological sigh"
+    ],
+    "hooks_generated": [
+      "30-second breathing stops panic attacks?",
+      "Anxiety isn't mental \u2014 it's CO2 buildup",
+      "Anxiety isn't mindset \u2014 it's CO2, reset in 10 seconds",
+      "Anxiety isn't mindset \u2014 it's a gas problem",
+      "Calming down fails. This 10-second breath hacks panic.",
+      "Deep breaths fuel panic. The 4-second exhale works",
+      "Match panic's rhythm to stop it in 10s",
+      "One 3-second breath drops heart rate 20%",
+      "Stanford: 90% anxiety lives in body, not mind",
+      "Stop breathing exercises. Your body has a 3-second reset button.",
+      "Stop calming down. Purge CO2 in 10 seconds.",
+      "Stop calming down. This 10-second switch kills panic.",
+      "Stop calming down. Two breaths. Panic gone in 10s.",
+      "Stop panic NOW: The 2-breath hack science swears by \ud83d\ude2e\u200d\ud83d\udca8",
+      "That 'can't breathe' feeling? Proof the reset works.",
+      "The 30-sec breath hack therapists don't want you to miss",
+      "You sigh every 5 minutes \u2014 here's the hack",
+      "You're not 'too sensitive' \u2014 your body's just stuck in fight-or-flight",
+      "Your breath controls your nervous system in 10 seconds",
+      "Your lungs have a panic button. Press it."
+    ],
+    "learning_iterations": 2,
+    "avg_quality_score": 0.0
+  },
+  "strategy_effectiveness": {
+    "total_themes": 5,
+    "total_hooks": 20,
+    "quality_trend": "needs_improvement"
+  },
+  "content_recommendations": [
+    {
+      "priority": "high",
+      "area": "quality",
+      "action": "Avg quality score 0.0/10. Improve content quality through iteration."
+    }
+  ]
+}

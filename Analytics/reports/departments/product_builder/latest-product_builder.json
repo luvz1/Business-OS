@@ -1,0 +1,37 @@
+{
+  "report_type": "department_product_builder",
+  "department": "Product-Builder",
+  "generated_at": "2026-07-10T05:28:25.957264+00:00",
+  "date": "2026-07-10",
+  "product_inventory": {
+    "total_products": 2,
+    "products": [
+      {
+        "name": "Calm Mind Blueprint",
+        "file": "calm-mind-blueprint.md",
+        "size_kb": 2.3
+      },
+      {
+        "name": "Overview",
+        "file": "overview.md",
+        "size_kb": 5.9
+      }
+    ],
+    "gumroad_products": 0
+  },
+  "product_quality": {
+    "avg_product_size_kb": 4.1
+  },
+  "builder_recommendations": [
+    {
+      "priority": "high",
+      "area": "catalog",
+      "action": "Only 2 products shipped. Run Product Factory to generate more."
+    },
+    {
+      "priority": "low",
+      "area": "optimization",
+      "action": "Audit existing products for quality improvements and price optimization."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "report_type": "department_revenue",
+  "department": "Revenue",
+  "generated_at": "2026-07-10T05:28:25.928533+00:00",
+  "date": "2026-07-10",
+  "revenue_summary": {
+    "today_revenue": 0,
+    "today_sales": 0,
+    "current_month_revenue": 0.0,
+    "previous_month_revenue": 0,
+    "growth_pct": 0,
+    "daily_trend_14d": [
+      {
+        "date": "2026-06-28",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-06-29",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-06-30",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-01",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-02",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-03",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-04",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-05",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-06",
+        "revenue": 0.0,
+        "sales": 0
+      },
+      {
+        "date": "2026-07-07",
+        "revenue": 0.0,
+        "sales": 0
+      }
+    ]
+  },
+  "revenue_health": {
+    "status": "flat",
+    "avg_daily_revenue_7d": 0.0
+  },
+  "revenue_recommendations": [
+    {
+      "priority": "critical",
+      "area": "revenue",
+      "action": "Zero revenue today. Investigate Gumroad and traffic sources."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# 
+
+**Platform:** instagram
+**Category:** trust
+**Topic:** Social Anxiety
+**Char Limit:** 2200
+**Media:** image (1080x1080) or carousel
+**Mode:** Content-Agent Pipeline
+**Script ID:** car-90562d78
+
+---
+
+
+
+---
+
+**Hashtags:** #socialanxiety #calmmind #anxietyrelief
+**CTA:** Follow @thecalmmindz for daily anxiety relief tips
+
+*Generated: 2026-07-11T12:00:07.560567+00:00*
+*Pipeline: PDE → Brief → Validated → Writer → Validated*

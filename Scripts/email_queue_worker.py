@@ -86,7 +86,7 @@ def get_overdue_recipients(force: bool = False) -> list[dict]:
                     "stage": "lead_magnet",
                     "capturedAt": captured_str,
                 })
-                print(f"  [QUEUE] {firstName} <{email}> → lead_magnet ({hours_since_capture:.1f}h)")
+                print(f"  [QUEUE] {firstName} <{email}> -> lead_magnet ({hours_since_capture:.1f}h)")
 
         # --- WELCOME (24h) ---
         sent_field = STAGE_FIELDS["welcome"]["sent"]
@@ -99,7 +99,7 @@ def get_overdue_recipients(force: bool = False) -> list[dict]:
                     "stage": "welcome",
                     "capturedAt": captured_str,
                 })
-                print(f"  [QUEUE] {firstName} <{email}> → welcome ({hours_since_capture:.1f}h)")
+                print(f"  [QUEUE] {firstName} <{email}> -> welcome ({hours_since_capture:.1f}h)")
 
         # --- NURTURE (72h) ---
         sent_field = STAGE_FIELDS["nurture"]["sent"]
@@ -112,7 +112,7 @@ def get_overdue_recipients(force: bool = False) -> list[dict]:
                     "stage": "nurture",
                     "capturedAt": captured_str,
                 })
-                print(f"  [QUEUE] {firstName} <{email}> → nurture ({hours_since_capture:.1f}h)")
+                print(f"  [QUEUE] {firstName} <{email}> -> nurture ({hours_since_capture:.1f}h)")
 
         # --- SALES (168h) ---
         sent_field = STAGE_FIELDS["sales"]["sent"]
@@ -125,7 +125,7 @@ def get_overdue_recipients(force: bool = False) -> list[dict]:
                     "stage": "sales",
                     "capturedAt": captured_str,
                 })
-                print(f"  [QUEUE] {firstName} <{email}> → sales ({hours_since_capture:.1f}h)")
+                print(f"  [QUEUE] {firstName} <{email}> -> sales ({hours_since_capture:.1f}h)")
 
     return due
 

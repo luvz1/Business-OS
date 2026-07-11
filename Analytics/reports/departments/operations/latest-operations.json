@@ -1,0 +1,31 @@
+{
+  "report_type": "department_operations",
+  "department": "Operations",
+  "generated_at": "2026-07-10T05:28:25.959450+00:00",
+  "date": "2026-07-10",
+  "infrastructure_health": {
+    "mcp_servers": {
+      "mcp_client": {
+        "status": "unavailable",
+        "last_checked": ""
+      },
+      "content_engine": {
+        "status": "error",
+        "last_checked": ""
+      }
+    },
+    "automation_uptime_days": 10,
+    "queue_total": 38
+  },
+  "system_status": {
+    "orchestrator": "7/9 phases completed",
+    "last_run": "2026-07-07"
+  },
+  "operations_recommendations": [
+    {
+      "priority": "high",
+      "area": "infrastructure",
+      "action": "MCP servers down: mcp_client, content_engine. Restart required."
+    }
+  ]
+}

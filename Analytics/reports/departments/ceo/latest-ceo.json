@@ -1,0 +1,47 @@
+{
+  "report_type": "department_ceo",
+  "department": "CEO (Executive Intelligence)",
+  "generated_at": "2026-07-10T05:28:25.895645+00:00",
+  "date": "2026-07-10",
+  "executive_summary": {
+    "total_revenue": 0.0,
+    "today_revenue": 0,
+    "weekly_revenue": 0.0,
+    "monthly_revenue": 0.0,
+    "total_sales": 0,
+    "aov": 0,
+    "automation_days_run": 10,
+    "current_queue_items": 38
+  },
+  "revenue_health": {
+    "status": "inactive",
+    "revenue_trend": "flat",
+    "sales_pipeline": "needs_activation"
+  },
+  "platform_coverage": {
+    "bluesky": 6,
+    "instagram": 6,
+    "medium": 3,
+    "pinterest": 6,
+    "quora": 5,
+    "reddit": 6,
+    "tiktok": 6
+  },
+  "agent_memory_sections": [
+    "Business Snapshot",
+    "Current State",
+    "Key Decisions Log"
+  ],
+  "strategic_recommendations": [
+    {
+      "priority": "critical",
+      "area": "revenue",
+      "action": "No revenue detected. Verify Gumroad integration and publishing pipeline."
+    },
+    {
+      "priority": "medium",
+      "area": "growth",
+      "action": "Review content performance data and optimize top-performing formats."
+    }
+  ]
+}

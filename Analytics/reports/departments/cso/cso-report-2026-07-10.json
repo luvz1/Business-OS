@@ -1,0 +1,46 @@
+{
+  "report_type": "department_cso",
+  "department": "CSO (Strategy)",
+  "generated_at": "2026-07-10T05:28:25.907332+00:00",
+  "date": "2026-07-10",
+  "content_distribution": {
+    "by_platform": {
+      "bluesky": 6,
+      "instagram": 6,
+      "medium": 3,
+      "pinterest": 6,
+      "quora": 5,
+      "reddit": 6,
+      "tiktok": 6
+    },
+    "platform_share_pct": {
+      "bluesky": 15.8,
+      "instagram": 15.8,
+      "medium": 7.9,
+      "pinterest": 15.8,
+      "quora": 13.2,
+      "reddit": 15.8,
+      "tiktok": 15.8
+    }
+  },
+  "revenue_by_channel": {
+    "status": "no_channel_data"
+  },
+  "competitive_position": {
+    "total_market_reach": 38,
+    "revenue_generated": 0.0,
+    "channel_diversity": 7
+  },
+  "strategic_growth_areas": [
+    {
+      "priority": "medium",
+      "area": "medium",
+      "action": "Low share (7.9%). Increase content output for this channel."
+    },
+    {
+      "priority": "critical",
+      "area": "monetization",
+      "action": "No revenue generated. Review monetization strategy and product offers."
+    }
+  ]
+}
