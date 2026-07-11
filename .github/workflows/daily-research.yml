@@ -1,0 +1,53 @@
+name: Daily Research Pipeline
+
+on:
+  schedule:
+    # Run daily at 6:00 AM UTC
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+    # Allow manual trigger for testing
+
+jobs:
+  research:
+    name: Run Research Department Scheduler
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: Inject environment variables
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          # Write .env so load_dotenv() picks up the key
+          echo "NVIDIA_API_KEY=$NVIDIA_API_KEY" >> .env
+
+      - name: Run daily research scheduler
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          python Businesses/Digital-Products-Business/Research/daily_research_scheduler.py
+
+      - name: Upload reports and analytics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: research-outputs
+          path: |
+            Analytics/reports/
+            Analytics/revenue/
+            Analytics/kpi-history.json
+            Analytics/live-metrics.json
+          retention-days: 7
