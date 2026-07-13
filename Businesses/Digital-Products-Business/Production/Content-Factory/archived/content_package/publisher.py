@@ -50,7 +50,8 @@ from typing import Optional
 
 from dotenv import load_dotenv
 
-load_dotenv()
+_dpb_env = Path(__file__).resolve().parent.parent.parent.parent.parent / ".env"
+load_dotenv(_dpb_env, override=True)
 
 from .engine import ContentEngine
 from .media_executor import MediaExecutor, MediaResult

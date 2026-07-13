@@ -10,9 +10,10 @@ import os
 import sys
 from pathlib import Path
 
-# Load dotenv
+# Load dotenv from DPB .env
 from dotenv import load_dotenv
-load_dotenv()
+_dpb_env = Path(__file__).resolve().parent.parent / ".env"
+load_dotenv(_dpb_env, override=True)
 
 
 def main():

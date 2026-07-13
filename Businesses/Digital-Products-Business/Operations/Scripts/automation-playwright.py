@@ -24,7 +24,8 @@ from datetime import datetime
 from pathlib import Path
 from dotenv import load_dotenv
 
-load_dotenv()
+_dpb_env = Path(__file__).resolve().parent.parent.parent / ".env"
+load_dotenv(_dpb_env, override=True)
 
 CONTENT_DIR = Path("C:/Users/tnduk/Business-OS/Businesses/Digital-Products-Business")
 LOG_FILE = CONTENT_DIR / "automation-log.json"

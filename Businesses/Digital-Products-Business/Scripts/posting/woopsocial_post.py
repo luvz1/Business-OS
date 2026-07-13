@@ -20,8 +20,9 @@ from typing import Optional
 import requests
 from dotenv import load_dotenv
 
-# Load environment variables
-load_dotenv(Path(__file__).resolve().parent.parent.parent.parent / ".env")
+# Load environment variables from DPB .env
+_dpb_env = Path(__file__).resolve().parent.parent.parent / ".env"
+load_dotenv(_dpb_env, override=True)
 
 ROOT = Path(__file__).resolve().parent.parent.parent.parent
 QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"

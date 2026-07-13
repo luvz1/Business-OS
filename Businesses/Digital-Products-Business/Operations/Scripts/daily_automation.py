@@ -21,7 +21,8 @@ from pathlib import Path
 from dotenv import load_dotenv
 from playwright.async_api import async_playwright
 
-load_dotenv()
+_dpb_env = Path(__file__).resolve().parent.parent.parent / ".env"
+load_dotenv(_dpb_env, override=True)
 
 BASE = Path("C:/Users/tnduk/Business-OS/Businesses/Digital-Products-Business")
 LOG_FILE = BASE / "automation-log.json"

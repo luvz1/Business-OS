@@ -4,7 +4,9 @@
       "type": "stdio",
       "command": "npx",
       "args": ["@modelcontextprotocol/server-github"],
-      "env": {}
+      "env": {
+        "GITHUB_TOKEN": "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"
+      }
     },
     "playwright": {
       "type": "stdio",
@@ -68,6 +70,9 @@
       "url": "https://mcp.buffer.com/mcp",
       "headers": {
         "Authorization": "Bearer ${BUFFER_ACCESS_TOKEN}"
+      },
+      "env": {
+        "BUFFER_ACCESS_TOKEN": "ZrtrFEtMA4BdVpchNaY6mlAVcqecUchHFBmsdN1uFGs"
       }
     }
   }

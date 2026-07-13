@@ -31,7 +31,8 @@ from pathlib import Path
 # ---- Bootstrap: load .env and alias OpenRouter key to OPENAI_API_KEY ----
 try:
     from dotenv import load_dotenv
-    load_dotenv()
+    _dpb_env = Path(__file__).resolve().parent.parent.parent.parent / ".env"
+    load_dotenv(_dpb_env, override=True)
 except ImportError:
     pass
 
