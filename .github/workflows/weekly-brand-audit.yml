@@ -1,0 +1,157 @@
+name: Weekly Brand & Design Audit
+
+on:
+  schedule:
+    # Run every Saturday at 10:00 AM UTC
+    - cron: '0 10 * * 6'
+  workflow_dispatch:
+    # Allow manual trigger for testing
+
+jobs:
+  brand-quality-gates:
+    name: Quality Gates
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: Quality Gate #1 — Brand Color Validator
+        id: color-validator
+        continue-on-error: true
+        working-directory: Businesses/Digital-Products-Business
+        run: |
+          echo "::group::Color Validator Output"
+          python -X utf8 Brand/Quality-Gates/color_validator.py --json 2>&1 | tee /tmp/color-validator-output.json
+          echo "::endgroup::"
+          # Extract score from JSON output
+          SCORE=$(python -c "import json; d=json.load(open('/tmp/color-validator-output.json')); print(d.get('score', 0))")
+          VIOLATIONS=$(python -c "import json; d=json.load(open('/tmp/color-validator-output.json')); print(d.get('violations', 0))")
+          FILES=$(python -c "import json; d=json.load(open('/tmp/color-validator-output.json')); print(d.get('files_scanned', 0))")
+          echo "score=$SCORE" >> $GITHUB_OUTPUT
+          echo "violations=$VIOLATIONS" >> $GITHUB_OUTPUT
+          echo "files_scanned=$FILES" >> $GITHUB_OUTPUT
+          echo "Color Validator: Score=$SCORE, Violations=$VIOLATIONS, Files=$FILES"
+
+      - name: Quality Gate #2 — Brand Compliance Checker
+        id: brand-compliance
+        continue-on-error: true
+        working-directory: Businesses/Digital-Products-Business
+        run: |
+          echo "::group::Brand Compliance Output"
+          python -X utf8 Brand/Quality-Gates/brand_compliance.py --json 2>&1 | tee /tmp/brand-compliance-output.json
+          echo "::endgroup::"
+          SCORE=$(python -c "import json; d=json.load(open('/tmp/brand-compliance-output.json')); print(d.get('overall_score', 0))")
+          ERRORS=$(python -c "import json; d=json.load(open('/tmp/brand-compliance-output.json')); print(d.get('errors', 0))")
+          WARNINGS=$(python -c "import json; d=json.load(open('/tmp/brand-compliance-output.json')); print(d.get('warnings', 0))")
+          echo "score=$SCORE" >> $GITHUB_OUTPUT
+          echo "errors=$ERRORS" >> $GITHUB_OUTPUT
+          echo "warnings=$WARNINGS" >> $GITHUB_OUTPUT
+          echo "Brand Compliance: Score=$SCORE, Errors=$ERRORS, Warnings=$WARNINGS"
+
+      - name: Legacy consistency checks
+        id: legacy-checks
+        continue-on-error: true
+        working-directory: Businesses/Digital-Products-Business
+        run: |
+          echo "::group::Legacy Checks"
+          ERRORS=0
+          # brand_style.json validity
+          if python -c "import json; json.load(open('Design/brand_style.json'))" 2>/dev/null; then
+            echo "✅ brand_style.json: valid JSON"
+          else
+            echo "❌ brand_style.json: invalid or missing"
+            ERRORS=$((ERRORS+1))
+          fi
+
+          # Consolidated guidelines
+          if [ -f Brand/brand-guidelines-consolidated.md ]; then
+            SIZE=$(wc -c < Brand/brand-guidelines-consolidated.md)
+            echo "✅ Consolidated guidelines: $SIZE bytes"
+          else
+            echo "❌ Consolidated guidelines missing"
+            ERRORS=$((ERRORS+1))
+          fi
+
+          # Build script
+          if [ -f Operations/Deploy/build.py ]; then
+            echo "✅ Build script exists"
+          else
+            echo "❌ Build script missing"
+            ERRORS=$((ERRORS+1))
+          fi
+
+          echo "Legacy errors: $ERRORS"
+          echo "errors=$ERRORS" >> $GITHUB_OUTPUT
+          echo "::endgroup::"
+
+      - name: Run Brand Score Tracker
+        id: score-tracker
+        continue-on-error: true
+        working-directory: Businesses/Digital-Products-Business
+        run: |
+          echo "::group::Brand Score Tracker"
+          python -X utf8 Brand/Continuous-Learning/brand_score_tracker.py --record 2>&1
+          echo "::endgroup::"
+
+      - name: Generate audit report
+        if: always()
+        run: |
+          mkdir -p Analytics/reports
+          TIMESTAMP=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          python -c "
+          import json, os
+          report = {
+              'audit_date': '$TIMESTAMP',
+              'status': 'completed',
+              'automated': True,
+              'quality_gates': {
+                  'color_validator': {
+                      'score': int(os.environ.get('CV_SCORE', 0)),
+                      'violations': int(os.environ.get('CV_VIOLATIONS', 0)),
+                      'files_scanned': int(os.environ.get('CV_FILES', 0)),
+                  },
+                  'brand_compliance': {
+                      'score': int(os.environ.get('BC_SCORE', 0)),
+                      'errors': int(os.environ.get('BC_ERRORS', 0)),
+                      'warnings': int(os.environ.get('BC_WARNINGS', 0)),
+                  },
+              },
+              'legacy_errors': int(os.environ.get('LEGACY_ERRORS', 0)),
+              'version': '2.0',
+          }
+          with open('Analytics/reports/brand-audit-automated.json', 'w') as f:
+              json.dump(report, f, indent=2)
+          print('Audit report generated at Analytics/reports/brand-audit-automated.json')
+          " 2>&1
+        env:
+          CV_SCORE: ${{ steps.color-validator.outputs.score }}
+          CV_VIOLATIONS: ${{ steps.color-validator.outputs.violations }}
+          CV_FILES: ${{ steps.color-validator.outputs.files_scanned }}
+          BC_SCORE: ${{ steps.brand-compliance.outputs.score }}
+          BC_ERRORS: ${{ steps.brand-compliance.outputs.errors }}
+          BC_WARNINGS: ${{ steps.brand-compliance.outputs.warnings }}
+          LEGACY_ERRORS: ${{ steps.legacy-checks.outputs.errors }}
+
+      - name: Upload audit results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: brand-audit-results
+          path: |
+            Analytics/reports/brand-audit-automated.json
+            Analytics/brand-score-history.json
+          retention-days: 30
