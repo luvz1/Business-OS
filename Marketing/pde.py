@@ -425,24 +425,33 @@ def _resolve_publishing_format(platform_config: dict) -> str:
 
 def _build_content_angle(topic: str, target_audience: str, platform: str, content_type: str, product_brief: dict) -> str:
     """
-    Construct a descriptive content angle string from inputs.
+    Construct a concise, hook-worthy content angle string from inputs.
+
+    The output is a short angle phrase (not an instruction to the writer)
+    that the agent hook builders can use directly as a topic reference.
     """
     product_name = product_brief.get("product_name", "")
 
-    angle_prefixes = {
-        "discovery": "Explore",
-        "education": "Learn",
-        "product": "Discover how",
-        "trust": "Why",
-        "entertainment": "",
-        "community": "Join the conversation about",
+    angle_templates = {
+        "discovery": "A fresh perspective on {topic}: what most people miss",
+        "education": "{topic}: a practical approach that works",
+        "product": "How {topic} solves the problem",
+        "trust": "The real story behind {topic}",
+        "entertainment": "{topic} in a whole new light",
+        "community": "What {topic} means for the community",
     }
 
-    prefix = angle_prefixes.get(content_type, "Learn about")
-    audience_part = f" for {target_audience}" if target_audience else ""
-    product_part = f" — {product_name}" if product_name and content_type == "product" else ""
+    template = angle_templates.get(content_type, "{topic}: what you need to know")
 
-    return f"{prefix} {topic}{audience_part}{product_part}".strip()
+    # Use topic only — no audience string to avoid instructional bloat
+    resolved_topic = topic or "this topic"
+    angle = template.format(topic=resolved_topic)
+
+    # Append product name if relevant (short form)
+    if product_name and content_type == "product":
+        angle = f"{angle} — {product_name}"
+
+    return angle
 
 
 def _build_key_points(research: dict, product_brief: dict, platform: str, content_type: str) -> list[str]:

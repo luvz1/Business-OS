@@ -18,6 +18,8 @@
 
 | API | Status | Notes |
 |---|---|---|
+| Buffer API | 🟢 Connected | YouTube & Bluesky publishing via Buffer GraphQL API (`api.buffer.com/graphql`) |
+| **Cloudinary API** | **🟢 Connected** | **Video/image hosting for YouTube Buffer publishing — `api.cloudinary.com/v1_1/gt37ukat`** |
 | Shopify API | 🟡 Pending | Ecommerce integration |
 | YouTube Data API | 🟡 Pending | Content analytics |
 | Twitter/X API | 🟡 Pending | Social distribution |

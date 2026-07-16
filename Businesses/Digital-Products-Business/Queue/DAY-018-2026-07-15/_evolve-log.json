@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.012226",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.014433",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.016382",
+        "brief_id": "fa56f03b-02bc-4d98-a211-69e057048f9b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.152260",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-fa56f03b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.289229",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:08.012211"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.291160",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.292370",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.293389",
+        "brief_id": "63b34cb7-1cff-4191-a1c1-70bbe93df0b2"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.421197",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-63b34cb7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.550220",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:08.291150"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.553495",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.554400",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.554643",
+        "brief_id": "5b3357e3-a06a-4b11-8989-6b9ddee1685a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.686571",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-5b3357e3"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.814705",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:08.553489"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.816620",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.817295",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.817531",
+        "brief_id": "7ae5cac8-8f30-497b-b5f9-c56b0856cc94"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:08.945515",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-7ae5cac8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.075183",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:08.816614"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.077135",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.077849",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.078078",
+        "brief_id": "4758271e-48a3-4e9e-a306-be5fed2e9b10"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.203309",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-4758271e"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.331701",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:09.077129"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.333751",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.334431",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.334663",
+        "brief_id": "7f2daeeb-1c38-4c2c-bab6-4e604ebd8509"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.461934",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-7f2daeeb"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.595903",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:09.333746"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.599573",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.600313",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.600548",
+        "brief_id": "5ec89e56-5662-45d9-9fd7-9c3b6a4bbc0f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.725772",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-5ec89e56"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.852606",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:09.599566"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.854584",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.855317",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.855572",
+        "brief_id": "379787e5-de96-4e0d-aa3a-573273249614"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:09.980815",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-379787e5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.120309",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:09.854578"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.124657",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.125349",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.125582",
+        "brief_id": "6aed116d-39aa-4bcb-9684-fa6cb20e292e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.255181",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-6aed116d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.383194",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:10.124651"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.385248",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.385917",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.386148",
+        "brief_id": "f9fc7604-7ec7-45f3-ab76-b7e676cae79b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.516913",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-f9fc7604"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.651172",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:10.385242"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.653349",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.654068",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.654301",
+        "brief_id": "f1dc2274-14ad-4508-8105-314ef7714858"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.785034",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-f1dc2274"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.911250",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:10.653342"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.913518",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.914215",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:10.914448",
+        "brief_id": "fb3ce7c7-7f02-4b1e-8df3-a424e331e28a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.046101",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-fb3ce7c7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.172200",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:10.913511"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.175079",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.176143",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.176523",
+        "brief_id": "9528aa91-7765-4870-93f5-387087e884d6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.303515",
+        "writer": "Article-Writer",
+        "script_id": "art-9528aa91"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.430589",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:11.175063"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.433003",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.433749",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.433997",
+        "brief_id": "c7c31257-1d6b-4fea-9fc4-4ee087835508"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.568057",
+        "writer": "Article-Writer",
+        "script_id": "art-c7c31257"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.695729",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:11.432997"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.699989",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.700698",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.700934",
+        "brief_id": "811b4079-2d8a-4c56-a514-ec8a6c049062"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.831828",
+        "writer": "Article-Writer",
+        "script_id": "art-811b4079"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.961656",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:11.699984"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.964268",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.964964",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:11.965199",
+        "brief_id": "b21a53af-45dd-4a02-9075-97eff1643bbe"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.111168",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-b21a53af"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.238983",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:11.964261"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.241150",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.243253",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.243525",
+        "brief_id": "d95bbbc6-c1d7-4d80-b81b-fa6b4343c75d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.365930",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-d95bbbc6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.505063",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:12.241144"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.509113",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.510274",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.510662",
+        "brief_id": "a575cca3-e291-4b65-9112-0ccd3c6a45d8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.640539",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-a575cca3"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.778107",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:12.509106"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.780404",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.781131",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.781364",
+        "brief_id": "adced0f8-4b16-41ae-8267-e73526b3bb5f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:12.906417",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-adced0f8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.042851",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:12.780398"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.045399",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.046102",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.046336",
+        "brief_id": "e44a6b43-695c-4705-88c8-dfbbe942c99a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.169859",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-e44a6b43"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.301572",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:13.045392"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.304274",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.305657",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.305921",
+        "brief_id": "e629bb91-6e7a-47fe-be83-69847429c1f5"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.430784",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-e629bb91"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.562028",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:13.304264"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.564717",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.565425",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.565667",
+        "brief_id": "02684fa2-9393-4173-968e-622df00fd3da"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.698474",
+        "writer": "Article-Writer",
+        "script_id": "art-02684fa2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.837413",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:13.564709"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.839901",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.840622",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.840857",
+        "brief_id": "c4b2ff01-f7fe-4e13-8650-f3988289d330"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:13.965629",
+        "writer": "Article-Writer",
+        "script_id": "art-c4b2ff01"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.118812",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:13.839895"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.125134",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.126024",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.126283",
+        "brief_id": "3c88d8f0-73cc-4253-ae57-8c8a5b1d1ba3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.272967",
+        "writer": "Article-Writer",
+        "script_id": "art-3c88d8f0"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.433429",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:14.125127"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.436576",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.438479",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.438998",
+        "brief_id": "2c630181-0963-4954-ab22-730c92c8f0fb"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.594872",
+        "writer": "Article-Writer",
+        "script_id": "art-2c630181"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.755282",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:14.436560"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.758610",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.761016",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.761329",
+        "brief_id": "16e27f45-036f-4f5b-bab6-b2370d3b1746"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:14.918466",
+        "writer": "Article-Writer",
+        "script_id": "art-16e27f45"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.101356",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:14.758601"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.106336",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.107589",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.107990",
+        "brief_id": "5eccf803-3bce-4ff9-8569-fd8e966e1579"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.272080",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-5eccf803"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.428583",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:15.106324"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.430951",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.431649",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.431879",
+        "brief_id": "257e68a4-6341-4c57-b7a0-340bff04b3f1"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.564324",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-257e68a4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.696904",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:15.430945"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.699539",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.700311",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.700578",
+        "brief_id": "2aebb105-4a8e-45c6-ab52-5e4c3cdfbcc1"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.833443",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-2aebb105"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.962486",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:15.699533"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.965067",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.965971",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:15.966393",
+        "brief_id": "b40c5c5a-d595-432f-9a28-9fe6aee707d4"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.104239",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-b40c5c5a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.235691",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:15.965060"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.238221",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.239023",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.239265",
+        "brief_id": "cd4b0227-8e31-42ab-acdf-71b703b152e5"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.397030",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-cd4b0227"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.525956",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:16.238215"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.528860",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.529704",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.529962",
+        "brief_id": "f56d3791-8f2c-4db6-b9d2-54985a097baf"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.654408",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f56d3791"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.798892",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:16.528853"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.802372",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.803315",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.803599",
+        "brief_id": "ced1aaef-3e9c-4217-adf3-486980f2069d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:16.931090",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-ced1aaef"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.065269",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:16.802359"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.068297",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.070900",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.071290",
+        "brief_id": "e2506eb2-b80e-498c-8418-55968f5e5642"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.197206",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-e2506eb2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.328151",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:17.068289"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.332990",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.333797",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.334150",
+        "brief_id": "283631b9-634e-49e5-8fce-bbd61f7fe0e6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.455861",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-283631b9"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.584602",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:17.332983"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.587277",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.587998",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.588234",
+        "brief_id": "59966e16-0d87-4269-bf7d-59d36c7c675c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.712766",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-59966e16"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.852785",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:17.587270"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.856008",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.856800",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.857036",
+        "brief_id": "2505b6ff-0017-4ffb-a785-a3451b7bfa87"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:17.985022",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-2505b6ff"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:18.125563",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:17.856001"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Sleep & Recovery",
+    "day": 18,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:18.128214",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:18.128922",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-018-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:18.129157",
+        "brief_id": "2ad6a184-1c31-4c57-a2fd-95f9efd6c22b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:18.256783",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-2ad6a184"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T03:08:18.393580",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T03:08:18.128208"
+  }
+]

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <!-- Background gradient: charcoal to teal -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D2A26"/>
+      <stop offset="50%" stop-color="#3A3A38"/>
+      <stop offset="100%" stop-color="#4A9E8E"/>
+    </linearGradient>
+    <!-- Teal accent gradient -->
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4A9E8E"/>
+      <stop offset="100%" stop-color="#8CBEB2"/>
+    </linearGradient>
+    <!-- Logo glow -->
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#4A9E8E" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#4A9E8E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+
+  <!-- Subtle pattern overlay - geometric dots -->
+  <g opacity="0.04">
+    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="1" fill="#FFFFFF"/>
+    </pattern>
+    <rect width="1200" height="630" fill="url(#dots)"/>
+  </g>
+
+  <!-- Background glow circle -->
+  <circle cx="900" cy="315" r="300" fill="url(#glow)"/>
+
+  <!-- Accent line -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accentGrad)"/>
+
+  <!-- Zen circle symbol -->
+  <g transform="translate(240, 315)">
+    <circle cx="0" cy="0" r="52" stroke="#4A9E8E" stroke-width="3" fill="none" opacity="0.9"/>
+    <path d="M0 -32 C20 -22 30 0 0 32 C-30 0 -20 -22 0 -32Z" fill="#4A9E8E" opacity="0.7"/>
+    <circle cx="0" cy="0" r="18" stroke="#4A9E8E" stroke-width="1.5" fill="none" opacity="0.35"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(340, 280)">
+    <text x="0" y="0" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="58" font-weight="700" fill="#FFFFFF" letter-spacing="2">BLUEPRINT</text>
+    <text x="0" y="42" font-family="'Inter', -apple-system, sans-serif" font-size="20" font-weight="400" fill="#8CBEB2" letter-spacing="10">STUDIOS</text>
+  </g>
+
+  <!-- Tagline -->
+  <g transform="translate(340, 370)">
+    <text x="0" y="0" font-family="'Inter', -apple-system, sans-serif" font-size="18" font-weight="400" fill="#B5B0AB" letter-spacing="1">Calm, evidence-based tools for mental wellness</text>
+  </g>
+
+  <!-- Bottom accent bar -->
+  <rect x="0" y="626" width="1200" height="4" fill="url(#accentGrad)"/>
+</svg>

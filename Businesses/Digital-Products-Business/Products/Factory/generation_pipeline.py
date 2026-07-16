@@ -1,8 +1,8 @@
 """Product Generation Pipeline — Autonomous multi-stage product generator.
 
-Chains: Product Factory → Design Pipeline → Quality Gate → Dispatch
-to produce fully-designed, quality-checked, and dispatched products
-from a product queue or on-demand trigger.
+Chains: Product Factory → Design Pipeline → Quality Gate → Marketing Campaign
+→ Dispatch to produce fully-designed, quality-checked, marketed, and dispatched
+products from a product queue or on-demand trigger.
 
 Usage:
     from generation_pipeline import ProductGenerationPipeline
@@ -97,10 +97,11 @@ class ProductGenerationPipeline:
       1. PRODUCT_FACTORY — Generate product JSON via ProductFactory
       2. DESIGN — Generate cover design brief via DesignPipeline
       3. QUALITY — Verify product passes quality gate
-      4. DISPATCH — Send completed product + design to downstream departments
+      4. MARKETING — Generate full multi-platform campaign via CampaignEngine
+      5. DISPATCH — Send completed product + campaign to downstream departments
     """
 
-    STAGES = ["PRODUCT_FACTORY", "DESIGN", "QUALITY", "DISPATCH"]
+    STAGES = ["PRODUCT_FACTORY", "DESIGN", "QUALITY", "MARKETING", "DISPATCH"]
 
     def __init__(self):
         self.results: list[dict] = []
@@ -195,11 +196,35 @@ class ProductGenerationPipeline:
                 "error": str(exc),
             })
 
-        # ── Stage 4: Dispatch ─────────────────────────────────────────────
+        # ── Stage 4: Marketing Campaign ──────────────────────────────────────
         if manufacture:
             try:
-                stage4 = self._run_stage_dispatch(product, log.get("design_brief"))
+                stage4 = self._run_stage_marketing(product)
                 log["stages"].append(stage4)
+                log["campaign"] = stage4.get("campaign")
+            except Exception as exc:
+                log["stages"].append({
+                    "stage": "MARKETING",
+                    "status": "failed",
+                    "error": str(exc),
+                })
+        else:
+            log["stages"].append({
+                "stage": "MARKETING",
+                "status": "skipped",
+                "reason": "manufacture=False",
+            })
+
+        # ── Stage 5: Dispatch ────────────────────────────────────────────────
+        if manufacture:
+            try:
+                campaign = log.get("campaign")
+                stage5 = self._run_stage_dispatch(
+                    product,
+                    log.get("design_brief"),
+                    campaign_data=campaign,
+                )
+                log["stages"].append(stage5)
             except Exception as exc:
                 log["stages"].append({
                     "stage": "DISPATCH",
@@ -356,8 +381,52 @@ class ProductGenerationPipeline:
                 "brief": None,
             }
 
-    def _run_stage_dispatch(self, product: dict, design_brief: Optional[dict]) -> dict:
-        """Stage 4: Dispatch product + design to downstream departments."""
+    def _run_stage_marketing(self, product: dict) -> dict:
+        """Stage 4: Generate complete marketing campaign via CampaignEngine."""
+        try:
+            import importlib.util
+            campaign_path = BUSINESS_DIR / "Marketing" / "Campaign-Engine" / "campaign_generator.py"
+            spec = importlib.util.spec_from_file_location(
+                "campaign_generator",
+                str(campaign_path),
+            )
+            mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(mod)
+            engine = mod.MarketingCampaignEngine()
+        except Exception as exc:
+            return {
+                "stage": "MARKETING",
+                "status": "failed",
+                "error": f"MarketingCampaignEngine import failed: {exc}",
+            }
+
+        try:
+            campaign = engine.run(product)
+            post_count = campaign.get("summary", {}).get("total_posts", 0)
+            platform_count = len(campaign.get("posts", {}))
+            return {
+                "stage": "MARKETING",
+                "status": "completed",
+                "campaign_id": campaign.get("campaign_id", ""),
+                "total_posts": post_count,
+                "platforms": platform_count,
+                "campaign": campaign,
+            }
+        except Exception as exc:
+            return {
+                "stage": "MARKETING",
+                "status": "failed",
+                "error": str(exc),
+                "traceback": traceback.format_exc(),
+            }
+
+    def _run_stage_dispatch(
+        self,
+        product: dict,
+        design_brief: Optional[dict],
+        campaign_data: Optional[dict] = None,
+    ) -> dict:
+        """Stage 5: Dispatch product + design + campaign to downstream departments."""
         dispatched = []
 
         try:
@@ -379,6 +448,21 @@ class ProductGenerationPipeline:
         product_id = product.get("product_id", "unknown")
         product_title = product.get("title", "Unknown")
         product_type = product.get("type", "unknown")
+
+        # Write campaign to Queue/ if campaign data exists
+        if campaign_data:
+            try:
+                import importlib.util
+                writer_spec = importlib.util.spec_from_file_location(
+                    "campaign_writer",
+                    str(BUSINESS_DIR / "Marketing" / "Campaign-Engine" / "campaign_writer.py"),
+                )
+                writer_mod = importlib.util.module_from_spec(writer_spec)
+                writer_spec.loader.exec_module(writer_mod)
+                writer = writer_mod.CampaignWriter()
+                write_result = writer.write(campaign_data)
+            except Exception as exc:
+                write_result = {"error": str(exc), "success": False}
 
         # Build the product_create decision
         decision = {
@@ -419,13 +503,25 @@ class ProductGenerationPipeline:
                 "dispatched": dispatched,
             }
 
-        return {
+        response = {
             "stage": "DISPATCH",
             "status": "completed",
             "dispatch_id": result.get("dispatch_id", ""),
             "chain": result.get("chain", []),
             "dispatched": dispatched,
         }
+
+        if campaign_data:
+            response["campaign_id"] = campaign_data.get("campaign_id", "")
+            campaign_summary = campaign_data.get("summary", {})
+            response["total_posts"] = campaign_summary.get("total_posts", 0)
+            if write_result and write_result.get("success"):
+                response["queue_dir"] = write_result.get("queue_dir", "")
+                response["queue_name"] = write_result.get("queue_name", "")
+            elif write_result:
+                response["queue_write_error"] = write_result.get("error", "unknown")
+
+        return response
 
     # ── Persistence ────────────────────────────────────────────────────────
 
@@ -567,7 +663,12 @@ if __name__ == "__main__":
                     detail = f" (score: {s['score']}/10)"
                 elif "brief_id" in s:
                     detail = f" (brief: {s['brief_id']})"
+                elif "campaign_id" in s:
+                    detail = f" (campaign: {s['campaign_id']}, {s.get('total_posts', 0)} posts)"
                 elif "dispatch_id" in s:
-                    detail = f" (dispatch: {s.get('dispatch_id', '')})"
+                    detail = f" (dispatch: {s.get('dispatch_id', '')}"
+                    if s.get("queue_name"):
+                        detail += f", queue: {s['queue_name']}"
+                    detail += ")"
                 print(f"    [{s_status.upper()}] {s_name}{detail}")
             print(f"  Overall: {status}")

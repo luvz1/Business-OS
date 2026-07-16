@@ -18,6 +18,7 @@ import logging
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+import re
 from typing import Optional
 
 try:
@@ -87,13 +88,14 @@ def generate_script(brief: dict) -> dict:
     constraints = PLATFORM_CONSTRAINTS.get(platform, {"char_limit": 2200, "min_duration": 15, "max_duration": 60})
     content_type = brief.get("content_type", "education")
     core_angle = brief.get("core_angle", "")
+    topic = brief.get("topic", "")  # clean topic from brief
     key_points = brief.get("key_points", [])
     hook_direction = brief.get("hook_direction", "curiosity")
     cta_text = brief.get("cta_text", brief.get("cta", ""))
     tone = brief.get("tone", "conversational")
 
     # Build hook
-    hook = build_hook(hook_direction, core_angle, platform)
+    hook = build_hook(hook_direction, core_angle, platform, topic)
 
     # Build body sections (one per key point)
     body_sections = []
@@ -157,14 +159,53 @@ def generate_script(brief: dict) -> dict:
     return script
 
 
-def build_hook(direction: str, angle: str, platform: str) -> str:
-    """Build a hook following the specified direction."""
+def _summarize_angle(angle: str) -> str:
+    """Extract a hook-ready topic from a potentially instructional core_angle.
+
+    PDE briefs often contain instructional text like
+    'Teach People managing anxiety looking for practical, science-backed...'
+    as core_angle. This strips the instructional framing and returns
+    a short topic suitable for hook templates.
+    """
+    cleaned = angle.strip()
+
+    # Strip leading instructional verb phrases
+    for prefix in [r'^(Teach\s+\w+)', r'^(Help\s+\w+)', r'^(Guide\s+\w+)',
+                   r'^(Show\s+\w+)', r'^(Tell\s+\w+)', r'^(Introduce\s+\w+)',
+                   r'^(Walk\s+\w+\s+through)']:
+        m = re.match(prefix, cleaned, re.IGNORECASE)
+        if m:
+            cleaned = cleaned[m.end():]
+            break
+
+    # Cut at common transitional / instructional markers that aren't hooks
+    for marker in ['looking for', 'who want', 'who need', 'a specific', 'an actionable',
+                   'you can apply', 'they can', 'to help them', 'immediately',
+                   'through a', 'through ', 'that makes them', "that doesn't"]:
+        idx = cleaned.lower().find(marker)
+        if 10 < idx < len(cleaned) * 0.7:  # only cut mid-sentence, not at start
+            cleaned = cleaned[:idx].strip()
+
+    # Take the first 4-8 meaningful words as the topic
+    words = [w.strip('.,;:!?()[]') for w in cleaned.split() if len(w.strip('.,;:!?()[]')) > 1]
+    topic = ' '.join(words[:6]).rstrip('.,;:!?')
+
+    # Fallback: if we over-stripped, use the first few words of the raw angle
+    if len(topic) < 8:
+        topic = ' '.join(angle.split()[:5]).rstrip('.,;:!?')
+
+    return topic
+
+
+def build_hook(direction: str, angle: str, platform: str, topic_hint: str = "") -> str:
+    """Build a hook following the specified direction. Prefers topic_hint for hook content."""
+    topic = topic_hint if topic_hint else _summarize_angle(angle)
     template = HOOK_TEMPLATES.get(direction, HOOK_TEMPLATES["curiosity"])
-    hook = template.replace("[topic]", angle[:80] if len(angle) > 80 else angle)
-    hook = hook.replace("[common belief]", " ".join(angle.split(" ")[:5]))
+    hook = template.replace("[topic]", topic)
+    hook = hook.replace("[common belief]", topic[:40])
     # Ensure minimum hook length
     if len(hook) < 15:
-        hook = f"Here's what you need to know about {angle[:60]}"[:200]
+        hook = f"Here's what you need to know about {topic[:60]}"[:200]
     return hook[:200]
 
 

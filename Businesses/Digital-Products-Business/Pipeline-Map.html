@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Products Business — Complete Pipeline Map</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0d1117;
+    color: #e6edf3;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    padding: 32px 40px;
+  }
+
+  h1 { font-size: 28px; color: #f0f6fc; margin-bottom: 4px; }
+  .subtitle { color: #8b949e; font-size: 14px; margin-bottom: 32px; }
+  .confirm-banner {
+    background: #0d2818;
+    border: 1px solid #238636;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 32px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .confirm-banner strong { color: #7ee787; }
+
+  /* ─── TWO PIPELINE HEADERS ─── */
+  .pipeline-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1800px;
+    margin: 0 auto 40px;
+  }
+  .col h2 {
+    font-size: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .col-a h2 { border-color: #da3633; color: #ff7b72; }
+  .col-b h2 { border-color: #3fb950; color: #7ee787; }
+
+  .col-a .flow-node { border-color: #30363d; background: #161b22; }
+  .col-b .flow-node { border-color: #30363d; background: #161b22; }
+
+  /* ─── PIPELINE A (Content Marketing) ─── */
+  .flow-node {
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 0;
+    position: relative;
+  }
+  .flow-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+  .flow-title {
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .badge {
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .bg-green  { background: #1a3a1a; color: #7ee787; }
+  .bg-red    { background: #3a1a1a; color: #ff7b72; }
+  .bg-yellow { background: #3a3a1a; color: #d29922; }
+  .bg-gray   { background: #21262d; color: #8b949e; }
+  .bg-blue   { background: #1a2a3a; color: #79c0ff; }
+  .bg-orange { background: #3a2a1a; color: #f0883e; }
+
+  .flow-detail {
+    font-size: 11px;
+    color: #8b949e;
+    line-height: 1.5;
+  }
+  .flow-meta {
+    margin-top: 5px;
+    font-size: 11px;
+  }
+  .ck { color: #7ee787; }
+  .cx { color: #ff7b72; }
+  .cy { color: #d29922; }
+
+  .arrow-down {
+    text-align: center;
+    color: #30363d;
+    font-size: 14px;
+    padding: 2px 0;
+    line-height: 1;
+  }
+
+  .connector {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 22px;
+  }
+  .conn-line {
+    width: 2px;
+    flex: 1;
+  }
+  .col-a .conn-line { background: #da363355; }
+  .col-b .conn-line { background: #3fb95055; }
+
+  /* ─── 25-STAGE PRODUCT CREATION MAP ─── */
+  .section-title {
+    font-size: 22px;
+    color: #f0f6fc;
+    margin: 48px 0 4px;
+  }
+  .section-sub {
+    color: #8b949e;
+    font-size: 13px;
+    margin-bottom: 24px;
+  }
+
+  .stage-flow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    max-width: 100%;
+    margin-top: 24px;
+  }
+
+  .stage-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 140px;
+    flex-shrink: 0;
+    position: relative;
+  }
+
+  .stage-box {
+    width: 120px;
+    border-radius: 8px;
+    padding: 10px 8px;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.3;
+    border: 1px solid;
+    cursor: default;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .stage-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  }
+
+  .stage-box.green  { background: #0d2818; border-color: #238636; color: #7ee787; }
+  .stage-box.red    { background: #2d0a0a; border-color: #da3633; color: #ff7b72; }
+  .stage-box.yellow { background: #2d1f0a; border-color: #d29922; color: #d29922; }
+  .stage-box.blue   { background: #0a1a2d; border-color: #1f6feb; color: #79c0ff; }
+  .stage-box.gray   { background: #1a1a1a; border-color: #30363d; color: #8b949e; }
+
+  .stage-num {
+    font-size: 9px;
+    opacity: 0.7;
+    margin-bottom: 2px;
+  }
+  .stage-icon {
+    font-size: 16px;
+    margin-bottom: 2px;
+  }
+
+  .stage-arrow {
+    color: #30363d;
+    font-size: 18px;
+    padding: 6px 0 4px 0;
+    line-height: 1;
+  }
+
+  /* Stagger rows every 10 */
+  .stage-row {
+    display: flex;
+    gap: 0;
+    margin-bottom: 0;
+    width: 100%;
+  }
+  .stage-row .stage-card:last-child .stage-arrow { visibility: hidden; }
+
+  /* ─── LEGEND ─── */
+  .legend {
+    max-width: 1800px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #21262d;
+    font-size: 13px;
+    color: #8b949e;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .legend span { display: flex; align-items: center; gap: 6px; }
+  .lg-green  { color: #3fb950; }
+  .lg-red    { color: #da3633; }
+  .lg-yellow { color: #d29922; }
+  .lg-blue   { color: #79c0ff; }
+  .lg-gray   { color: #8b949e; }
+
+  /* ─── SUMMARY TABLE ─── */
+  .summary-table {
+    max-width: 1800px;
+    margin-top: 48px;
+  }
+  .summary-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  .summary-table th {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 2px solid #21262d;
+    color: #8b949e;
+    font-weight: 600;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .summary-table td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #21262d;
+    vertical-align: top;
+  }
+  .summary-table tr:hover td { background: #161b22; }
+  .status-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+  }
+  .sd-green  { background: #3fb950; }
+  .sd-red    { background: #da3633; }
+  .sd-yellow { background: #d29922; }
+  .sd-blue   { background: #79c0ff; }
+  .sd-gray   { background: #8b949e; }
+  .sd-orange { background: #f0883e; }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    .pipeline-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<h1>🗺️ Digital Products Business — Complete Pipeline Map</h1>
+<p class="subtitle">Two pipelines confirmed. 25-stage Product Creation Pipeline reality audit.</p>
+
+<div class="confirm-banner">
+  <strong>✅ ACTIVE PIPELINE — PRODUCT CREATION (25-STEP)</strong><br>
+  The Product Creation Pipeline is the standard and only operational pipeline. It runs through <code>pipeline.py</code> → <code>Products/Factory/generation_pipeline.py</code> → <code>product_factory.py</code> → <code>Design/Product-Factory</code> → Publishing. Produces digital products (workbooks, planners, journals, toolkits) for Gumroad.<br><br>
+  <strong>📦 ARCHIVED — Old Content Marketing Pipeline</strong><br>
+  The old <code>engine.py</code> (56.5% fabrication rate) has been archived to <code>Production/Content-Factory/archived/old-pipeline/</code>. Replaced by the Product Creation Pipeline above. Reference files retained for extracting past fixes.
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- TWO PIPELINES SIDE BY SIDE -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<div class="pipeline-grid">
+
+<!-- ─── COLUMN A: Content Marketing Pipeline ─── -->
+<div class="col col-a">
+  <h2>🎬 Pipeline A: Content Marketing</h2>
+  <p style="color:#8b949e;font-size:12px;margin-bottom:14px;">Produces TikTok/Reels/Shorts for audience growth & promotion</p>
+
+  <div class="flow-node" style="border-color:#da3633;">
+    <div class="flow-header">
+      <span class="flow-title">⚙️ engine.py <span style="color:#8b949e;font-weight:400;">(OLD)</span></span>
+      <span class="badge bg-red">DEPRECATED</span>
+    </div>
+    <div class="flow-detail">9-phase orchestrator, template-string generation<br>56.5% hallucination rate — fabricates studies & stats</div>
+  </div>
+  <div class="connector"><div class="conn-line"></div></div>
+
+  <div class="flow-node" style="border-color:#d29922;">
+    <div class="flow-header">
+      <span class="flow-title">🧬 PDE Evolve Mode <span style="color:#8b949e;font-weight:400;">(TRANSITION)</span></span>
+      <span class="badge bg-yellow">PARTIAL</span>
+    </div>
+    <div class="flow-detail">Content-Agent pipeline: Brief → Validated → Writer<br>Better than engine.py but still generic content</div>
+  </div>
+  <div class="connector"><div class="conn-line"></div></div>
+
+  <div class="flow-node" style="border-color:#3fb950;">
+    <div class="flow-header">
+      <span class="flow-title">🏭 Content-Factory/pipeline.py <span style="color:#8b949e;font-weight:400;">(NEW)</span></span>
+      <span class="badge bg-green">LIVE CODE</span>
+    </div>
+    <div class="flow-detail">15-step video pipeline: Research → Hook Director → Viral Script Writer → Scene Director → Renderer Router V2 → Video Merge → Upscaler → Quality Gate → Platform Optimizer → Publishing Bridge + WoopSocial</div>
+  </div>
+  <div class="connector"><div class="conn-line"></div></div>
+
+  <div class="flow-node" style="border-color:#3fb950;">
+    <div class="flow-header">
+      <span class="flow-title">📤 Publishing-Execution-Manager</span>
+      <span class="badge bg-green">OPERATIONAL</span>
+    </div>
+    <div class="flow-detail">executor.py (WoopSocial + Playwright)<br>scheduler.py (4-cycle daily schedule)<br>cli.py (batch/schedule/history/stats)</div>
+  </div>
+  <div class="connector"><div class="conn-line"></div></div>
+
+  <div class="flow-node" style="border-color:#79c0ff;">
+    <div class="flow-header">
+      <span class="flow-title">🌐 WoopSocial MCP</span>
+      <span class="badge bg-blue">INSTALLED</span>
+    </div>
+    <div class="flow-detail">TikTok | Instagram | Pinterest | X | LinkedIn | Facebook<br>OAuth connected, posts_create API ready</div>
+  </div>
+  <div class="connector"><div class="conn-line"></div></div>
+
+  <div class="flow-node pulse-node" style="border-color:#da3633;">
+    <div class="flow-header">
+      <span class="flow-title">💀 RESULT: $0 Revenue</span>
+      <span class="badge bg-red">NOT DELIVERING</span>
+    </div>
+    <div class="flow-detail">~700 content items in Queue/<br>0 items ever published<br>No media attached to any file<br>Gumroad page exists → no traffic</div>
+  </div>
+</div>
+
+<!-- ─── COLUMN B: Product Creation Pipeline ─── -->
+<div class="col col-b">
+  <h2>📦 Pipeline B: Product Creation</h2>
+  <p style="color:#8b949e;font-size:12px;margin-bottom:14px;">Produces workbooks, planners, journals, toolkits for Gumroad</p>
+
+  <div class="flow-node" style="border-color:#3fb950;">
+    <div class="flow-header">
+      <span class="flow-title">🏭 Products/Factory/product_factory.py</span>
+      <span class="badge bg-green">REAL CODE</span>
+    </div>
+    <div class="flow-detail">Autonomous engine — 16 product types, 12 quality checks, brand guidelines<br>Generates: outline → content sections → quality check → product record<br>27+ products already generated</div>
+  </div>
+  <div class="connector"><div class="conn-line"></div></div>
+
+  <div class="flow-node" style="border-color:#3fb950;">
+    <div class="flow-header">
+      <span class="flow-title">🔗 Products/Factory/generation_pipeline.py</span>
+      <span class="badge bg-green">REAL CODE</span>
+    </div>
+    <div class="flow-detail">5-stage pipeline:<br>1. ProductFactory → 2. Design Pipeline → 3. Quality Gate → 4. Marketing Campaign → 5. Dispatch<br>CLI: --mode run/pending/daily/list/stats</div>
+  </div>
+  <div class="connector"><div class="conn-line"></div></div>
+
+  <div class="flow-node" style="border-color:#3fb950;">
+    <div class="flow-header">
+      <span class="flow-title">🎨 Design/design_pipeline.py</span>
+      <span class="badge bg-green">REAL CODE</span>
+    </div>
+    <div class="flow-detail">Cover brief generator + Product-Factory for covers/interiors/exports<br>Brand colors: Calm Teal #4A9E8E, Warm Amber #E8A87C<br>Typography: Playfair Display + Inter</div>
+  </div>
+  <div class="connector"><div class="conn-line"></div></div>
+
+  <div class="flow-node" style="border-color:#d29922;">
+    <div class="flow-header">
+      <span class="flow-title">📤 Dispatch → Department Chain</span>
+      <span class="badge bg-yellow">WIRING GAP</span>
+    </div>
+    <div class="flow-detail">Decision-Executive/dispatch_engine.py routes product_create chain. But targets "Product-Factory-Decision-Engine" scaffold, not actual Products/Factory code. End-to-end automation incomplete.</div>
+  </div>
+  <div class="connector"><div class="conn-line"></div></div>
+
+  <div class="flow-node" style="border-color:#3fb950;">
+    <div class="flow-header">
+      <span class="flow-title">📂 25-Step Pipeline (below)</span>
+      <span class="badge bg-green">REALITY MAPPED</span>
+    </div>
+    <div class="flow-detail">See full 25-stage audit below. Green = real code. Red = missing. Yellow = scaffold. Summary: 10 green, 8 yellow, 3 red, 3 blue, 1 gray</div>
+  </div>
+</div>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- 25-STAGE PRODUCT CREATION PIPELINE — VISUAL FLOW -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<h2 class="section-title">📋 Product Creation Pipeline — 25-Stage Reality Audit</h2>
+<p class="section-sub">Color key: 🟢 Real working code • 🟡 Scaffold/docs • 🔴 Missing entirely • 🔵 MCP/installed but unwired • ⚪ Minimal/template</p>
+
+<!-- ROW 1: Stages 1-10 -->
+<div class="stage-row">
+  <div class="stage-card">
+    <div class="stage-box green">
+      <div class="stage-num">STAGE 1</div>
+      <div class="stage-icon">🔬</div>
+      <strong>Research</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#7ee787;margin-top:2px;">Research/agent_runner.py<br>25 research agents</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box yellow">
+      <div class="stage-num">STAGE 2</div>
+      <div class="stage-icon">📊</div>
+      <strong>Business<br>Intelligence</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#d29922;margin-top:2px;">Scaffold docs only<br>No agent.py</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box green">
+      <div class="stage-num">STAGE 3</div>
+      <div class="stage-icon">⚖️</div>
+      <strong>Executive<br>Decision</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#7ee787;margin-top:2px;">dispatch_engine.py<br>DECISION_CHAINS</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box yellow">
+      <div class="stage-num">STAGE 4</div>
+      <div class="stage-icon">🎯</div>
+      <strong>Opportunity<br>Score</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#d29922;margin-top:2px;">Scaffold: role.md, goals.md<br>memory.md, tools.md, workflows.md</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box yellow">
+      <div class="stage-num">STAGE 5</div>
+      <div class="stage-icon">✅</div>
+      <strong>Product<br>Approval</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#d29922;margin-top:2px;">Scaffold: 13-question<br>weighted scoring (30/25/25/20)</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box green">
+      <div class="stage-num">STAGE 6</div>
+      <div class="stage-icon">📝</div>
+      <strong>Outline</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#7ee787;margin-top:2px;">_generate_outline()<br>From PRODUCT_TYPES sections</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box yellow">
+      <div class="stage-num">STAGE 7</div>
+      <div class="stage-icon">✍️</div>
+      <strong>Writing</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#d29922;margin-top:2px;">_generate_content_sections()<br>Template specs, not full prose</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box red">
+      <div class="stage-num">STAGE 8</div>
+      <div class="stage-icon">🔍</div>
+      <strong>Editing</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#ff7b72;margin-top:2px;">❌ NO CODE EXISTS</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box red">
+      <div class="stage-num">STAGE 9</div>
+      <div class="stage-icon">📋</div>
+      <strong>Fact Check</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#ff7b72;margin-top:2px;">❌ NO CODE EXISTS</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box red">
+      <div class="stage-num">STAGE 10</div>
+      <div class="stage-icon">👁️</div>
+      <strong>Proofread</strong>
+    </div>
+    <div class="stage-arrow" style="visibility:hidden;">→</div>
+    <div style="font-size:9px;color:#ff7b72;margin-top:2px;">❌ NO CODE EXISTS</div>
+  </div>
+</div>
+
+<div style="max-width:1800px;height:30px;display:flex;align-items:center;justify-content:center;color:#30363d;font-size:20px;letter-spacing:8px;margin:4px 0;">
+  ╱╲╱╲╱╲╱╲╱╲ CONTINUED ╱╲╱╲╱╲╱╲╱╲
+</div>
+
+<!-- ROW 2: Stages 11-20 -->
+<div class="stage-row">
+  <div class="stage-card">
+    <div class="stage-box yellow">
+      <div class="stage-num">STAGE 11</div>
+      <div class="stage-icon">🛡️</div>
+      <strong>Brand<br>Guardian</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#d29922;margin-top:2px;">Brand/ guidelines exist<br>Quality gate checks basics</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box green">
+      <div class="stage-num">STAGE 12</div>
+      <div class="stage-icon">🎨</div>
+      <strong>Design<br>Department</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#7ee787;margin-top:2px;">design_pipeline.py +<br>Design/Product-Factory</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box blue">
+      <div class="stage-num">STAGE 13</div>
+      <div class="stage-icon">🖼️</div>
+      <strong>Pollinations<br>Image Gen</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#79c0ff;margin-top:2px;">MCP installed but<br>not wired into pipeline</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box green">
+      <div class="stage-num">STAGE 14</div>
+      <div class="stage-icon">🎬</div>
+      <strong>Motion<br>Assets</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#7ee787;margin-top:2px;">Content-Factory scene<br>→ renderer → merge → upscale</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box yellow">
+      <div class="stage-num">STAGE 15</div>
+      <div class="stage-icon">📦</div>
+      <strong>Export</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#d29922;margin-top:2px;">Design/Product-Factory<br>Export Engine exists</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box green">
+      <div class="stage-num">STAGE 16</div>
+      <div class="stage-icon">✅</div>
+      <strong>QA / Quality<br>Gate</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#7ee787;margin-top:2px;">12-check quality gate<br>Score ≥ 8.0 = pass</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box green">
+      <div class="stage-num">STAGE 17</div>
+      <div class="stage-icon">📦</div>
+      <strong>Packaging</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#7ee787;margin-top:2px;">Full product record:<br>metadata, brand, formats, tags</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box yellow">
+      <div class="stage-num">STAGE 18</div>
+      <div class="stage-icon">🌐</div>
+      <strong>Landing Page<br>Assets</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#d29922;margin-top:2px;">Scaffold: role.md, goals.md<br>tools.md, workflows.md, schemas/</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box yellow">
+      <div class="stage-num">STAGE 19</div>
+      <div class="stage-icon">🛒</div>
+      <strong>Gumroad<br>Package</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#d29922;margin-top:2px;">Scaffold + Gumroad dir<br>No automated listing</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box green">
+      <div class="stage-num">STAGE 20</div>
+      <div class="stage-icon">📤</div>
+      <strong>Publishing</strong>
+    </div>
+    <div class="stage-arrow" style="visibility:hidden;">→</div>
+    <div style="font-size:9px;color:#7ee787;margin-top:2px;">Publishing-Execution-Mgr<br>WoopSocial MCP ready</div>
+  </div>
+</div>
+
+<div style="max-width:1800px;height:30px;display:flex;align-items:center;justify-content:center;color:#30363d;font-size:20px;letter-spacing:8px;margin:4px 0;">
+  ╱╲╱╲╱╲╱╲╱╲ CONTINUED ╱╲╱╲╱╲╱╲╱╲
+</div>
+
+<!-- ROW 3: Stages 21-25 -->
+<div class="stage-row">
+  <div class="stage-card">
+    <div class="stage-box green">
+      <div class="stage-num">STAGE 21</div>
+      <div class="stage-icon">📊</div>
+      <strong>Analytics</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#7ee787;margin-top:2px;">KPIs, revenue tracking<br>posting logs directory</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box blue">
+      <div class="stage-num">STAGE 22</div>
+      <div class="stage-icon">🔄</div>
+      <strong>Continuous<br>Learning</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#79c0ff;margin-top:2px;">Brand/Continuous-Learning/<br>exists but not wired</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box green">
+      <div class="stage-num">STAGE 23</div>
+      <div class="stage-icon">🧠</div>
+      <strong>Business<br>Memory</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#7ee787;margin-top:2px;">Memory/state/:<br>business-memory, decisions, config</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box green">
+      <div class="stage-num">STAGE 24</div>
+      <div class="stage-icon">🕸️</div>
+      <strong>Knowledge<br>Graph</strong>
+    </div>
+    <div class="stage-arrow">→</div>
+    <div style="font-size:9px;color:#7ee787;margin-top:2px;">knowledge-graph.json<br>exists on disk</div>
+  </div>
+
+  <div class="stage-card">
+    <div class="stage-box gray">
+      <div class="stage-num">STAGE 25</div>
+      <div class="stage-icon">👑</div>
+      <strong>CEO<br>Dashboard</strong>
+    </div>
+    <div class="stage-arrow" style="visibility:hidden;">→</div>
+    <div style="font-size:9px;color:#8b949e;margin-top:2px;">Template exists<br>No real-time intelligence</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- DETAILED SUMMARY TABLE -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<div class="summary-table">
+  <h3 style="color:#f0f6fc;margin-bottom:12px;">Complete Stage-by-Stage Reality Audit</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Stage</th>
+        <th>Status</th>
+        <th>File / Location</th>
+        <th>Notes</th>
+        <th>Priority</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>🔬 Research</td>
+        <td><span class="status-dot sd-green"></span>REAL CODE</td>
+        <td>Research/agent_runner.py</td>
+        <td>25 research agents, Firecrawl + NotebookLM MCP</td>
+        <td>✅ Working</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>📊 Business Intelligence</td>
+        <td><span class="status-dot sd-yellow"></span>SCAFFOLD</td>
+        <td>Products/Business-Intelligence/</td>
+        <td>role.md, goals.md, tools.md only. No agent.py</td>
+        <td>🟡 Medium</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>⚖️ Executive Decision</td>
+        <td><span class="status-dot sd-green"></span>REAL CODE</td>
+        <td>Decision-Executive/dispatch_engine.py</td>
+        <td>DECISION_CHAINS for product_create, content_priority. Real routing logic.</td>
+        <td>✅ Working</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>🎯 Opportunity Score</td>
+        <td><span class="status-dot sd-yellow"></span>SCAFFOLD</td>
+        <td>Product-Opportunity-Agent/</td>
+        <td>Full 5-file scaffold (role, goals, memory, tools, workflows). Marketplace scan workflows defined.</td>
+        <td>🟡 Medium</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>✅ Product Approval</td>
+        <td><span class="status-dot sd-yellow"></span>SCAFFOLD</td>
+        <td>Product-Factory-Decision-Engine/</td>
+        <td>13-question weighted scoring documented (Market 30%, Audience 25%, Business 25%, Risk 20%). Not executed.</td>
+        <td>🟡 Medium</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>📝 Outline</td>
+        <td><span class="status-dot sd-green"></span>REAL CODE</td>
+        <td>product_factory.py → _generate_outline()</td>
+        <td>Creates structured outline from PRODUCT_TYPES section templates. Section number + title + description.</td>
+        <td>✅ Working</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>✍️ Writing</td>
+        <td><span class="status-dot sd-yellow"></span>TEMPLATE-BASED</td>
+        <td>product_factory.py → _generate_content_sections()</td>
+        <td>Generates section specs with key_points, estimated_pages, brand_voice. NOT full prose. Needs LLM upgrade.</td>
+        <td>🔴 High</td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td>🔍 Editing</td>
+        <td><span class="status-dot sd-red"></span>MISSING</td>
+        <td>—</td>
+        <td>No editing pass exists. Content generated → directly stored. No human/LLM review pass.</td>
+        <td>🔴 High</td>
+      </tr>
+      <tr>
+        <td>9</td>
+        <td>📋 Fact Check</td>
+        <td><span class="status-dot sd-red"></span>MISSING</td>
+        <td>—</td>
+        <td>No fact-checking pass. Medical claims blocked in quality gate but no citation verification.</td>
+        <td>🔴 High</td>
+      </tr>
+      <tr>
+        <td>10</td>
+        <td>👁️ Proofreading</td>
+        <td><span class="status-dot sd-red"></span>MISSING</td>
+        <td>—</td>
+        <td>No proofreading pass. No grammar/spelling/consistency check.</td>
+        <td>🔴 High</td>
+      </tr>
+      <tr>
+        <td>11</td>
+        <td>🛡️ Brand Guardian</td>
+        <td><span class="status-dot sd-yellow"></span>GUIDELINES ONLY</td>
+        <td>Brand/ + quality gate checks</td>
+        <td>Voice/colors/typography documented. Quality gate checks brand voice do/dont lists. No dedicated agent.</td>
+        <td>🟡 Medium</td>
+      </tr>
+      <tr>
+        <td>12</td>
+        <td>🎨 Design Department</td>
+        <td><span class="status-dot sd-green"></span>REAL CODE</td>
+        <td>Design/design_pipeline.py + Design/Product-Factory/</td>
+        <td>Cover briefs, interior layout, template engine, mockup engine, export engine. Full orchestrator.</td>
+        <td>✅ Working</td>
+      </tr>
+      <tr>
+        <td>13</td>
+        <td>🖼️ Pollinations Image Gen</td>
+        <td><span class="status-dot sd-blue"></span>MCP INSTALLED</td>
+        <td>Pollinations MCP server</td>
+        <td>MCP configured. generateImage/generateImageUrl available. NOT wired into Products pipeline.</td>
+        <td>🟡 Medium</td>
+      </tr>
+      <tr>
+        <td>14</td>
+        <td>🎬 Motion Assets</td>
+        <td><span class="status-dot sd-green"></span>REAL CODE</td>
+        <td>Content-Factory/pipeline.py</td>
+        <td>Scene Director → Renderer Router V2 → Video Merge → Upscaler. For video content (Pipeline A), not product motion.</td>
+        <td>✅ Working</td>
+      </tr>
+      <tr>
+        <td>15</td>
+        <td>📦 Export</td>
+        <td><span class="status-dot sd-yellow"></span>CODE EXISTS</td>
+        <td>Design/Product-Factory/ Export Engine</td>
+        <td>Exists in Design pipeline. Integration with Products pipeline needs verification.</td>
+        <td>🟡 Medium</td>
+      </tr>
+      <tr>
+        <td>16</td>
+        <td>✅ QA / Quality Gate</td>
+        <td><span class="status-dot sd-green"></span>REAL CODE</td>
+        <td>product_factory.py → _quality_check()</td>
+        <td>12 checks: valid type, non-empty, brand voice, no medical claims, 3+ sections. Score ≥ 8.0 = pass.</td>
+        <td>✅ Working</td>
+      </tr>
+      <tr>
+        <td>17</td>
+        <td>📦 Packaging</td>
+        <td><span class="status-dot sd-green"></span>REAL CODE</td>
+        <td>product_factory.py → generate() step 8</td>
+        <td>Full product record assembled: ID, metadata, brand, quality gate, gumroad_listing, all specs.</td>
+        <td>✅ Working</td>
+      </tr>
+      <tr>
+        <td>18</td>
+        <td>🌐 Landing Page Assets</td>
+        <td><span class="status-dot sd-yellow"></span>SCAFFOLD</td>
+        <td>Landing-Page-Intelligence/</td>
+        <td>role.md, goals.md, memory.md, tools.md, workflows.md, schemas/ all present.</td>
+        <td>🟡 Medium</td>
+      </tr>
+      <tr>
+        <td>19</td>
+        <td>🛒 Gumroad Package</td>
+        <td><span class="status-dot sd-yellow"></span>SCAFFOLD</td>
+        <td>Gumroad-Intelligence/ + Gumroad/ dir</td>
+        <td>Scaffold docs + Gumroad directory. No automated listing/publishing to Gumroad API.</td>
+        <td>🔴 High</td>
+      </tr>
+      <tr>
+        <td>20</td>
+        <td>📤 Publishing</td>
+        <td><span class="status-dot sd-green"></span>REAL CODE</td>
+        <td>Publishing-Execution-Manager/</td>
+        <td>executor.py, scheduler.py, cli.py. WoopSocial MCP. Full batch/schedule/history/stats.</td>
+        <td>✅ Working</td>
+      </tr>
+      <tr>
+        <td>21</td>
+        <td>📊 Analytics</td>
+        <td><span class="status-dot sd-green"></span>REAL CODE</td>
+        <td>Analytics/</td>
+        <td>KPI dashboards, revenue tracking, posting logs directory structure.</td>
+        <td>✅ Working</td>
+      </tr>
+      <tr>
+        <td>22</td>
+        <td>🔄 Continuous Learning</td>
+        <td><span class="status-dot sd-blue"></span>EXISTS NOT WIRED</td>
+        <td>Brand/Continuous-Learning/</td>
+        <td>Directory exists. Not connected to pipeline output feedback loop.</td>
+        <td>🟡 Low</td>
+      </tr>
+      <tr>
+        <td>23</td>
+        <td>🧠 Business Memory</td>
+        <td><span class="status-dot sd-green"></span>REAL CODE</td>
+        <td>Memory/state/</td>
+        <td>business-memory.json, decisions.md, active-projects.md, config.md. Persistent.</td>
+        <td>✅ Working</td>
+      </tr>
+      <tr>
+        <td>24</td>
+        <td>🕸️ Knowledge Graph</td>
+        <td><span class="status-dot sd-green"></span>CODE EXISTS</td>
+        <td>knowledge-graph.json</td>
+        <td>JSON knowledge graph on disk.</td>
+        <td>✅ Working</td>
+      </tr>
+      <tr>
+        <td>25</td>
+        <td>👑 CEO Dashboard</td>
+        <td><span class="status-dot sd-gray"></span>TEMPLATE ONLY</td>
+        <td>Dashboard/system-overview.md</td>
+        <td>Static markdown template. No real-time KPI aggregation or live intelligence.</td>
+        <td>🟡 Low</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- GAP ANALYSIS & NEXT STEPS -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<div style="max-width:1800px;margin-top:48px;">
+  <h3 style="color:#f0f6fc;margin-bottom:12px;">Gap Analysis — What to Fix First</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;">
+
+    <div style="background:#2d0a0a;border:1px solid #da3633;border-radius:10px;padding:16px;">
+      <h4 style="color:#ff7b72;margin-bottom:8px;">🔴 CRITICAL GAPS (Block pipeline completion)</h4>
+      <ul style="font-size:13px;line-height:1.7;list-style:none;padding-left:0;color:#e6edf3;">
+        <li style="margin-bottom:4px;">1. <strong>Stages 8-10 (Edit → Fact Check → Proofread)</strong> — Entire quality content chain missing. Content generated but never refined.</li>
+        <li style="margin-bottom:4px;">2. <strong>Stage 7 (Writing)</strong> — Template-based, not LLM quality. Generates specs/keypoints, not publishable prose.</li>
+        <li style="margin-bottom:4px;">3. <strong>Stage 19 (Gumroad Package)</strong> — Products generated but never listed on Gumroad. No end-to-end publishing.</li>
+      </ul>
+    </div>
+
+    <div style="background:#1a1a1a;border:1px solid #30363d;border-radius:10px;padding:16px;">
+      <h4 style="color:#d29922;margin-bottom:8px;">🟡 WIRING GAPS (Unconnected modules)</h4>
+      <ul style="font-size:13px;line-height:1.7;list-style:none;padding-left:0;color:#e6edf3;">
+        <li style="margin-bottom:4px;">1. <strong>Dispatch misrouting</strong> — dispatch_engine chains to "Product-Factory-Decision-Engine" scaffold instead of real Products/Factory code.</li>
+        <li style="margin-bottom:4px;">2. <strong>Pollinations not wired</strong> — Image generation MCP available but never called from Products pipeline.</li>
+        <li style="margin-bottom:4px;">3. <strong>Scaffolds need code</strong> — BI, Opportunity Score, Product Approval, Landing Page, Gumroad Package all have docs but no executable agents.</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- LEGEND -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<div class="legend">
+  <span><span class="lg-green">●</span> Real working code</span>
+  <span><span class="lg-yellow">●</span> Scaffold / docs only / partial</span>
+  <span><span class="lg-red">●</span> Missing entirely</span>
+  <span><span class="lg-blue">●</span> MCP installed / code exists but not wired</span>
+  <span><span class="lg-gray">●</span> Minimal / template only</span>
+</div>
+
+</body>
+</html>

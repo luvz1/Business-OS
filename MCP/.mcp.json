@@ -74,6 +74,14 @@
       "env": {
         "BUFFER_ACCESS_TOKEN": "ZrtrFEtMA4BdVpchNaY6mlAVcqecUchHFBmsdN1uFGs"
       }
+    },
+    "pollinations": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["@pollinations/mcp"],
+      "env": {
+        "POLLINATIONS_API_KEY": "${POLLINATIONS_API_KEY}"
+      }
     }
   }
 }

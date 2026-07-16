@@ -21,7 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
-POSTING_DIR = ROOT / "Scripts" / "posting"
+POSTING_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Scripts" / "posting"
 QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 LOG_DIR = ROOT / "Analytics" / "publishing-logs"
 

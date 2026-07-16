@@ -82,21 +82,17 @@ def _derive_angle(content_type: str, platform: str, audience: str,
                   topic: str = "") -> str:
     """Build a strategic core angle from PDE content_type, topic, and audience signals."""
     angle_templates = {
-        "discovery": "Introduce {audience} to {topic} through a fresh, curiosity-driven lens "
-                     "that makes them want to learn more.",
-        "education": "Teach {audience} a specific, actionable {topic} skill or framework "
-                     "they can apply immediately.",
-        "product": "Show {audience} how {topic} solves their specific pain point "
-                   "with clear, benefit-focused messaging.",
-        "trust": "Build {audience}'s confidence in {topic} through transparent, "
-                 "relatable storytelling that aligns with their values.",
+        "discovery": "A fresh, surprising angle on {topic} that changes how you see it.",
+        "education": "{topic}: a practical, science-backed approach that delivers real results.",
+        "product": "How {topic} solves a real problem — a clear, benefit-focused breakdown.",
+        "trust": "The honest story behind {topic} and why it genuinely matters.",
     }
     template = angle_templates.get(content_type, angle_templates["education"])
     resolved_topic = topic or "this topic"
-    angle = template.format(audience=audience or "the target audience", topic=resolved_topic)
+    angle = template.format(topic=resolved_topic)
 
     if research and research.get("trending_angle"):
-        angle = f"{angle} Leverage trending angle: {research['trending_angle']}"
+        angle = f"{angle}\nTrend: {research['trending_angle']}"
 
     return angle
 

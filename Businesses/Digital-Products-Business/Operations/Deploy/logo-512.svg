@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="logoGrad512" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A9E8E"/>
+      <stop offset="100%" stop-color="#8CBEB2"/>
+    </linearGradient>
+  </defs>
+  <!-- Transparent square canvas -->
+  <g transform="translate(256, 256)">
+    <!-- Outer circle -->
+    <circle cx="0" cy="0" r="120" stroke="url(#logoGrad512)" stroke-width="6" fill="none" opacity="0.9"/>
+    <!-- Inner calm leaf shape -->
+    <path d="M0 -72 C44 -44 66 0 0 72 C-66 0 -44 -44 0 -72Z" fill="url(#logoGrad512)" opacity="0.75"/>
+    <!-- Subtle inner circle -->
+    <circle cx="0" cy="0" r="40" stroke="#4A9E8E" stroke-width="3" fill="none" opacity="0.3"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-47287745",
+  "brief_id": "47287745-d88a-4fcd-b866-4b1ce08406e5",
+  "source_brief": "47287745-d88a-4fcd-b866-4b1ce08406e5",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "The truth about Relapse Prevention that nobody talks about.\n\nRelapse Prevention is one of the most effective tools for calming an overactive nervous system\n\nShare this with someone who needs to hear it",
+  "hook": "The truth about Relapse Prevention that nobody talks about.",
+  "cta": "Share this with someone who needs to hear it",
+  "references": [],
+  "content_type": "discovery",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "The truth about Relapse Prevention that nobody talks about."
+    },
+    {
+      "type": "body",
+      "text": "Relapse Prevention is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Share this with someone who needs to hear it"
+    }
+  ],
+  "character_count": 201,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-15T14:00:02.789566+00:00"
+}

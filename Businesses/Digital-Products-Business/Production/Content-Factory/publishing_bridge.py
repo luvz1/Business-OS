@@ -36,6 +36,10 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent.parent.parent))
 from config import OUTPUT_DIR, now_iso, short_id, safe
 
+# Cloudinary upload integration
+CLOUDINARY_UPLOAD_DIR = Path(__file__).resolve().parent.parent.parent / "Scripts" / "posting"
+sys.path.insert(0, str(CLOUDINARY_UPLOAD_DIR))
+
 # ── WoopSocial API Config ──────────────────────────────────────────────────────
 WOOP_BASE_URL = "https://api.woopsocial.com/v1"
 WOOP_MEDIA_SESSIONS_URL = f"{WOOP_BASE_URL}/media/upload-sessions"
@@ -569,17 +573,38 @@ class PublishingBridge:
             outbox_entry["content"]["tags"] = cfg.get("tags", []) + hashtags
             outbox_entry["content"]["description"] = text
 
-            if file_path and os.path.isfile(file_path):
-                outbox_entry["media"]["video_path"] = file_path
-                # Buffer needs a public URL, so we note the local path
-                outbox_entry["media"]["local_path"] = file_path
-                outbox_entry["media"]["needs_upload"] = True
+            # Auto-upload video to Cloudinary for a public URL
+            public_video_url = ""
+            if file_path and os.path.isfile(file_path) and not dry_run:
+                try:
+                    from cloudinary_upload import upload_to_cloudinary
+                    public_video_url = upload_to_cloudinary(
+                        file_path=str(file_path),
+                        folder="youtube-shorts",
+                    ) or ""
+                except Exception as exc:
+                    print(f"[PUBLISH] Cloudinary upload failed: {exc}")
 
-            outbox_entry["buffer_mcp"] = {
-                "action": "createPost",
-                "hint": "Use Buffer MCP createPost with video asset, "
-                        "metadata.youtube={{title, categoryId, privacy}}",
-            }
+            outbox_entry["media"]["video_path"] = str(file_path) if file_path else ""
+            outbox_entry["media"]["local_path"] = str(file_path) if file_path else ""
+
+            if public_video_url:
+                outbox_entry["media"]["public_url"] = public_video_url
+                outbox_entry["media"]["needs_upload"] = False
+                outbox_entry["buffer_mcp"] = {
+                    "action": "createPost",
+                    "assets": [{"video": {"url": public_video_url}}],
+                    "hint": "Use Buffer MCP createPost with video asset, "
+                            "metadata.youtube={{title, categoryId, privacy}}",
+                }
+            else:
+                outbox_entry["media"]["needs_upload"] = True
+                outbox_entry["buffer_mcp"] = {
+                    "action": "createPost",
+                    "assets": [{"video": {"url": "<PUBLIC_URL_REQUIRED>"}}],
+                    "hint": "Use Buffer MCP createPost with video asset, "
+                            "metadata.youtube={{title, categoryId, privacy}}",
+                }
 
         # ── Bluesky-specific ──────────────────────────────────────────────
         elif platform == "bluesky":

@@ -32,7 +32,7 @@ try:
 except ImportError:
     pass
 
-ROOT = Path(__file__).resolve().parent.parent.parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent.parent.parent
 POSTER = ROOT / "Businesses" / "Digital-Products-Business" / "Scripts" / "posting" / "daily_poster.py"
 CYCLE_LOG = ROOT / "Businesses" / "Digital-Products-Business" / "Analytics" / "posting-logs" / "cycles.jsonl"
 

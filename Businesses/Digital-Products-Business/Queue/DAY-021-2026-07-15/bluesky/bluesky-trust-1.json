@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-b8e6bedb",
+  "brief_id": "b8e6bedb-a25f-4654-9ca2-954d61c66d2d",
+  "source_brief": "b8e6bedb-a25f-4654-9ca2-954d61c66d2d",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "I learned this about Relapse Prevention the hard way.\n\nRelapse Prevention is one of the most effective tools for calming an overactive nervous system\n\nFollow @thecalmmindz for daily anxiety relief tips",
+  "hook": "I learned this about Relapse Prevention the hard way.",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "references": [],
+  "content_type": "trust",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "I learned this about Relapse Prevention the hard way."
+    },
+    {
+      "type": "body",
+      "text": "Relapse Prevention is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Follow @thecalmmindz for daily anxiety relief tips"
+    }
+  ],
+  "character_count": 201,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-15T14:00:03.051423+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-19",
+  "decision_id": "ddc-019-pinterest-c6aeddf7",
+  "platform": "pinterest",
+  "topic": "Digital Boundaries",
+  "format": "pinterest_pin",
+  "content_type": "product",
+  "cta": "Get The Calm Mind Blueprint \u2014 329 pages, 4.8/5 \u2605, 10K+ downloads \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=pinterest&utm_medium=social&utm_campaign=day-19&utm_content=product-1",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "persuasive, benefit-focused",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Digital Boundaries \u2014 and how The Calm Mind Blueprint makes it actionable and effective.",
+  "key_points": [
+    "How Digital Boundaries addresses the root of your anxiety",
+    "The Calm Mind Blueprint's approach to Digital Boundaries",
+    "What makes Digital Boundaries different from other techniques",
+    "Results that show Digital Boundaries really works",
+    "Your next step: master Digital Boundaries with a complete system"
+  ],
+  "hook_direction": "problem",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 500,
+    "media_type": "image"
+  }
+}

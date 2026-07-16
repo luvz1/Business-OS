@@ -1,0 +1,36 @@
+{
+  "platform": "youtube",
+  "timestamp": "2026-07-11T19-00-02Z",
+  "bridger_id": "06ce833a7768",
+  "dry_run": false,
+  "content": {
+    "text": "",
+    "hashtags": [],
+    "title": "",
+    "privacy": "public",
+    "category": "22",
+    "tags": [
+      "mindfulness",
+      "anxiety relief",
+      "nervous system"
+    ],
+    "description": ""
+  },
+  "media": {
+    "video_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\videos\\final-1.mp4",
+    "local_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\videos\\final-1.mp4",
+    "needs_upload": false,
+    "public_url": "https://res.cloudinary.com/gt37ukat/video/upload/v1784171544/youtube-shorts/youtube-short-01.mp4"
+  },
+  "buffer_mcp": {
+    "action": "createPost",
+    "assets": [
+      {
+        "video": {
+          "url": "https://res.cloudinary.com/gt37ukat/video/upload/v1784171544/youtube-shorts/youtube-short-01.mp4"
+        }
+      }
+    ],
+    "hint": "Use Buffer MCP createPost with video asset (video.url must be a public URL, not a local path), metadata.youtube={{title, categoryId, privacy}}"
+  }
+}

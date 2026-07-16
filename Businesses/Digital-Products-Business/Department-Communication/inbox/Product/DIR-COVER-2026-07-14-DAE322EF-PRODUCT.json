@@ -1,0 +1,19 @@
+{
+  "directive_id": "DIR-COVER-2026-07-14-DAE322EF-PRODUCT",
+  "issued_at": "2026-07-14T07:18:18Z",
+  "priority": "normal",
+  "action": "Design brief 'COVER-2026-07-14-DAE322EF' for 'Daily Calm Routine: The Ultimate Step-by-Step Checklist' is complete. Specifications: 1200x1800px, ratio 2:3, safe zone 60px. Ready for product integration.",
+  "recipient_department": "Product",
+  "department_label": "Product",
+  "reasoning": "Design pipeline completed brief 'COVER-2026-07-14-DAE322EF' for 'Daily Calm Routine: The Ultimate Step-by-Step Checklist'",
+  "evidence_sources": [],
+  "source_decision_id": "COVER-2026-07-14-DAE322EF",
+  "dispatch_id": "DSN-4A243112",
+  "due_by": "",
+  "metadata": {
+    "brief_id": "COVER-2026-07-14-DAE322EF",
+    "brief_type": "product_cover",
+    "product_title": "Daily Calm Routine: The Ultimate Step-by-Step Checklist",
+    "dimensions": "1200x1800px"
+  }
+}

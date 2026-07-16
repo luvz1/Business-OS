@@ -15,6 +15,7 @@ Usage:
 import argparse
 import json
 import logging
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -81,17 +82,44 @@ def find_latest_brief() -> Optional[Path]:
     return briefs[-1]
 
 
+def _summarize_angle(angle: str) -> str:
+    """Extract a title-ready topic from a potentially instructional core_angle."""
+    cleaned = angle.strip()
+    for prefix in [r'^(Teach\s+\w+)', r'^(Help\s+\w+)', r'^(Guide\s+\w+)',
+                   r'^(Show\s+\w+)', r'^(Tell\s+\w+)', r'^(Introduce\s+\w+)',
+                   r'^(Walk\s+\w+\s+through)']:
+        m = re.match(prefix, cleaned, re.IGNORECASE)
+        if m:
+            cleaned = cleaned[m.end():]
+            break
+    for marker in ['looking for', 'who want', 'who need', 'a specific', 'an actionable',
+                   'you can apply', 'they can', 'to help them', 'immediately',
+                   'through a', 'through ', 'that makes them', "that doesn't",
+                   ': how to', ': what you need', ': a practical', ' — and how']:
+        idx = cleaned.lower().find(marker)
+        if 10 < idx < len(cleaned) * 0.7:
+            cleaned = cleaned[:idx].strip()
+            break
+    words = [w.strip('.,;:!?()[]') for w in cleaned.split() if len(w.strip('.,;:!?()[]')) > 1]
+    topic = ' '.join(words[:6]).rstrip('.,;:!?')
+    if len(topic) < 8:
+        topic = ' '.join(angle.split()[:5]).rstrip('.,;:!?')
+    return topic.capitalize()
+
+
 def generate_script(brief: dict) -> dict:
     """Generate a carousel script from a content brief."""
     platform = brief["platform"]
     constraints = PLATFORM_CONSTRAINTS.get(platform, {"char_limit_per_slide": 2200, "ideal_slides": (5, 10)})
     content_type = brief.get("content_type", "education")
     core_angle = brief.get("core_angle", "")
+    topic = brief.get("topic", "")  # clean topic from brief
     key_points = brief.get("key_points", [])
     cta_text = brief.get("cta_text", brief.get("cta", ""))
     hook_direction = brief.get("hook_direction", "curiosity")
     brand_voice = brief.get("brand_voice", "professional, approachable")
     visual_notes = brief.get("visual_notes", "")
+    tone = brief.get("tone", "educational, inspirational")
 
     # Determine slide count: cover + body + CTA
     slide_count = 2 + len(key_points)  # cover + key_points + cta
@@ -107,8 +135,9 @@ def generate_script(brief: dict) -> dict:
     # Build slides
     slides = []
 
-    # Cover slide
-    cover_text = f"{core_angle[:100]}\n\n{brief.get('target_audience', '')}"
+    # Cover slide — use clean topic instead of raw core_angle
+    cover_headline = topic if topic else core_angle[:80]
+    cover_text = f"{cover_headline}\n\n{brief.get('target_audience', '')}"
     slides.append({
         "slide_number": 1,
         "type": "cover",
@@ -151,11 +180,21 @@ def generate_script(brief: dict) -> dict:
         "character_count": len(cta_slide_text),
     })
 
+    # Build script_body from slides (for engine.py _script_to_markdown compatibility)
+    slide_texts = []
+    for s in slides:
+        slide_texts.append(f"**Slide {s['slide_number']} ({s['type']}):**\n{s['text']}")
+    script_body = "\n\n".join(slide_texts)
+    hook = topic if topic else _summarize_angle(core_angle)
+
     script = {
         "script_id": f"car-{brief.get('brief_id', 'unknown')[:8]}",
         "brief_id": brief.get("brief_id", ""),
         "platform": platform,
         "content_type": content_type,
+        "title": hook,
+        "hook": hook,
+        "script_body": script_body,
         "slides": slides,
         "total_slides": len(slides),
         "status": "completed",

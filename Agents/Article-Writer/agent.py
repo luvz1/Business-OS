@@ -15,6 +15,7 @@ Usage:
 import argparse
 import json
 import logging
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -77,22 +78,63 @@ def find_latest_brief() -> Optional[Path]:
     return briefs[-1]
 
 
+def _summarize_angle(angle: str) -> str:
+    """Extract a title-ready topic from a potentially instructional core_angle.
+
+    Strips leading instructional verb phrases and transitional markers,
+    returning the first 4-8 meaningful words as a coherent topic phrase.
+    """
+    cleaned = angle.strip()
+
+    # Strip leading instructional verb phrases (e.g. "Teach people...", "Introduce people...")
+    for prefix in [r'^(Teach\s+\w+)', r'^(Help\s+\w+)', r'^(Guide\s+\w+)',
+                   r'^(Show\s+\w+)', r'^(Tell\s+\w+)', r'^(Introduce\s+\w+)',
+                   r'^(Walk\s+\w+\s+through)']:
+        m = re.match(prefix, cleaned, re.IGNORECASE)
+        if m:
+            cleaned = cleaned[m.end():]
+            break
+
+    # Cut at common transitional markers that separate instruction from topic
+    for marker in ['looking for', 'who want', 'who need', 'a specific', 'an actionable',
+                   'you can apply', 'they can', 'to help them', 'immediately',
+                   'through a', 'through ', 'that makes them', "that doesn't",
+                   # Additional article-specific markers
+                   ': how to', ': what you need', ': a practical',
+                   ' — and how']:
+        idx = cleaned.lower().find(marker)
+        if 10 < idx < len(cleaned) * 0.7:
+            cleaned = cleaned[:idx].strip()
+            break
+
+    # Take 4-8 meaningful words, stripping punctuation
+    words = [w.strip('.,;:!?()[]') for w in cleaned.split() if len(w.strip('.,;:!?()[]')) > 1]
+    topic = ' '.join(words[:6]).rstrip('.,;:!?')
+
+    # Fallback: keep first 5 raw words if summarization yielded nothing
+    if len(topic) < 8:
+        topic = ' '.join(angle.split()[:5]).rstrip('.,;:!?')
+
+    return topic.capitalize()
+
+
 def generate_script(brief: dict) -> dict:
     """Generate an article/blog post from a content brief."""
     platform = brief["platform"]
     constraints = PLATFORM_CONSTRAINTS.get(platform, {"char_limit": 99999, "min_chars": 800})
     content_type = brief.get("content_type", "education")
     core_angle = brief.get("core_angle", "")
+    topic_field = brief.get("topic", "")  # clean topic from the brief's topic field
     key_points = brief.get("key_points", [])
     cta_text = brief.get("cta_text", brief.get("cta", ""))
     tone = brief.get("tone", PLATFORM_TONE.get(platform, "conversational"))
     brand_voice = brief.get("brand_voice", "professional, approachable")
 
-    # Build title
-    title = _build_title(core_angle, platform, content_type)
+    # Build title — prefer explicit topic field over angle summarization
+    title = _build_title(core_angle, platform, content_type, topic_field)
 
-    # Build introduction
-    intro = _build_introduction(core_angle, brief.get("target_audience", "readers"), content_type)
+    # Build introduction — pass topic hint for clean titles
+    intro = _build_introduction(core_angle, brief.get("target_audience", "readers"), content_type, topic_field)
 
     # Build body sections (one H2 per key point)
     body_sections = []
@@ -138,35 +180,40 @@ def generate_script(brief: dict) -> dict:
     return script
 
 
-def _build_title(angle: str, platform: str, content_type: str) -> str:
-    """Build an article title appropriate for the platform."""
+def _build_title(angle: str, platform: str, content_type: str, topic_hint: str = "") -> str:
+    """Build an article title appropriate for the platform.
+
+    Prefers topic_hint (clean topic from brief) over angle summarization.
+    """
+    topic = topic_hint if topic_hint else _summarize_angle(angle)
     title_templates = {
-        "discovery": f"The Truth About {angle[:80]}: What Nobody Tells You",
-        "education": f"The Complete Guide to {angle[:80]}",
-        "product": f"How {angle[:80]} Can Transform Your Results",
-        "trust": f"Why {angle[:80]} Matters More Than Ever",
+        "discovery": f"The Truth About {topic}: What Nobody Tells You",
+        "education": f"The Complete Guide to {topic}",
+        "product": f"How {topic} Can Transform Your Results",
+        "trust": f"Why {topic} Matters More Than Ever",
     }
-    title = title_templates.get(content_type, f"The Essential Guide to {angle[:80]}")
+    title = title_templates.get(content_type, f"The Essential Guide to {topic}")
     if len(title) > 120:
         title = title[:117] + "..."
     return title
 
 
-def _build_introduction(angle: str, audience: str, content_type: str) -> str:
-    """Build an engaging introduction paragraph."""
+def _build_introduction(angle: str, audience: str, content_type: str, topic_hint: str = "") -> str:
+    """Build an engaging introduction paragraph. Prefers topic_hint for topic insertion."""
+    topic = topic_hint if topic_hint else _summarize_angle(angle)
     templates = {
-        "discovery": f"If you're like most people, you've probably heard about {angle[:60]}. "
+        "discovery": f"If you're like most people, you've probably heard about {topic}. "
                      f"But what if everything you thought you knew was wrong? "
                      f"In this article, we'll uncover the reality that most people miss.",
-        "education": f"Whether you're a beginner or looking to level up, understanding {angle[:60]} "
+        "education": f"Whether you're a beginner or looking to level up, understanding {topic} "
                      f"is crucial for success in today's landscape. "
                      f"This guide will walk you through everything you need to know.",
-        "product": f"If you're looking for a better way to {angle[:60]}, you're not alone. "
+        "product": f"If you're looking for a better way to approach {topic}, you're not alone. "
                    f"In this post, we'll explore how the right approach can make all the difference.",
-        "trust": f"Over the years, I've come to realize that {angle[:60]} is one of the most important "
+        "trust": f"Over the years, I've come to realize that {topic} is one of the most important "
                  f"factors in achieving lasting results. Here's why it matters for you.",
     }
-    intro = templates.get(content_type, f"Welcome. Today we're diving deep into {angle[:60]}.")
+    intro = templates.get(content_type, f"Welcome. Today we're diving deep into {topic}.")
     return f"{intro}\n\nIf that sounds valuable, keep reading."
 
 

@@ -1,0 +1,513 @@
+/* ==========================================================================
+   Blueprint Studios — Design System Tokens
+
+   Canonical CSS custom properties for all Blueprint Studios products.
+   This is THE single source of truth for design tokens. All code, components,
+   and AI-generated output MUST reference these variables — never raw values.
+
+   Token pattern:  --bp-{category}-{property}-{variant}
+   Product scope:  [data-product="<name>"] for product-specific overrides
+
+   Usage:
+     @import url("tokens/_variables.css");
+
+     Or reference the compiled file:
+     <link rel="stylesheet" href="/dist/bp-design-tokens.css" />
+
+   Version: 2.0.0
+   ========================================================================== */
+
+/* ========================================================================
+   1. BASE TOKENS (Blueprint Studios Brand)
+   These apply to ALL products under Blueprint Studios.
+   ======================================================================== */
+:root {
+  /* --------------------------------------------------------------------
+     1a. Brand Colors
+     -------------------------------------------------------------------- */
+  --bp-color-brand-primary: #4A9E8E;        /* Calm Teal — primary brand color */
+  --bp-color-brand-primary-hover: #3D8A7C;  /* Calm Teal Dark */
+  --bp-color-brand-primary-active: #357A6E; /* Calm Teal Darker */
+  --bp-color-brand-secondary: #8CBEB2;      /* Soft Sage — secondary brand */
+  --bp-color-brand-accent: #E8A87C;         /* Warm Amber — CTAs, highlights */
+  --bp-color-brand-accent-hover: #D4946A;   /* Warm Amber Dark */
+  --bp-color-brand-coral: #D98A7A;          /* Gentle Coral — alt accent */
+  --bp-color-brand-charcoal: #2D2A26;       /* Deep Charcoal — text, dark bg */
+  --bp-color-brand-warm-gray: #8C8A86;      /* Warm Gray — secondary text */
+  --bp-color-brand-off-white: #F7F5F0;      /* Off White — page backgrounds */
+  --bp-color-brand-white: #FFFFFF;          /* White — surfaces, cards */
+
+  /* --------------------------------------------------------------------
+     1b. Semantic Colors
+     -------------------------------------------------------------------- */
+  --bp-color-success: #2E7D6F;
+  --bp-color-success-bg: #E8F5F1;
+  --bp-color-warning: #D4946A;
+  --bp-color-warning-bg: #FFF4EC;
+  --bp-color-danger: #C45A4A;
+  --bp-color-danger-bg: #FDEEEC;
+  --bp-color-info: #5A9EB2;
+  --bp-color-info-bg: #EEF6F9;
+
+  /* --------------------------------------------------------------------
+     1c. Surface & Border Colors (Light Mode)
+     -------------------------------------------------------------------- */
+  --bp-color-surface-primary: #FFFFFF;
+  --bp-color-surface-secondary: #F7F5F0;
+  --bp-color-surface-tertiary: #EDEAE4;
+  --bp-color-surface-dark: #2D2A26;
+  --bp-color-surface-dark-alt: #3A3632;
+
+  --bp-color-border: #E0DDD8;
+  --bp-color-border-light: #EDEAE4;
+  --bp-color-border-dark: #8C8A86;
+
+  /* --------------------------------------------------------------------
+     1d. Text Colors (Light Mode)
+     -------------------------------------------------------------------- */
+  --bp-color-text-primary: #2D2A26;
+  --bp-color-text-secondary: #8C8A86;
+  --bp-color-text-tertiary: #B5B3AD;
+  --bp-color-text-inverse: #FFFFFF;
+  --bp-color-text-inverse-secondary: #E8E4DF;
+  --bp-color-text-link: #4A9E8E;
+  --bp-color-text-link-hover: #3D8A7C;
+  --bp-color-text-accent: #E8A87C;
+
+  /* --------------------------------------------------------------------
+     2. Typography — Font Families
+     -------------------------------------------------------------------- */
+  --bp-font-family-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --bp-font-family-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --bp-font-family-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace;
+
+  /* --------------------------------------------------------------------
+     3. Typography — Font Sizes (Desktop)
+     -------------------------------------------------------------------- */
+  --bp-font-size-display: clamp(42px, 6vw, 72px);
+  --bp-font-size-h1: clamp(32px, 5vw, 52px);
+  --bp-font-size-h2: clamp(28px, 4vw, 38px);
+  --bp-font-size-h3: clamp(22px, 3vw, 28px);
+  --bp-font-size-h4: clamp(18px, 2.5vw, 22px);
+  --bp-font-size-h5: 16px;
+  --bp-font-size-h6: 14px;
+  --bp-font-size-body-lg: 18px;
+  --bp-font-size-body: 16px;
+  --bp-font-size-body-sm: 14px;
+  --bp-font-size-body-xs: 13px;
+  --bp-font-size-button: 13px;
+  --bp-font-size-button-lg: 15px;
+  --bp-font-size-label: 13px;
+  --bp-font-size-caption: 12px;
+  --bp-font-size-overline: 11px;
+  --bp-font-size-tiny: 10px;
+
+  /* --------------------------------------------------------------------
+     4. Typography — Line Heights
+     -------------------------------------------------------------------- */
+  --bp-font-lineheight-display: 1.1;
+  --bp-font-lineheight-heading: 1.25;
+  --bp-font-lineheight-body: 1.7;
+  --bp-font-lineheight-body-sm: 1.6;
+  --bp-font-lineheight-button: 1;
+  --bp-font-lineheight-label: 1;
+
+  /* --------------------------------------------------------------------
+     5. Font Weights
+     -------------------------------------------------------------------- */
+  --bp-font-weight-light: 300;
+  --bp-font-weight-regular: 400;
+  --bp-font-weight-medium: 500;
+  --bp-font-weight-semibold: 600;
+  --bp-font-weight-bold: 700;
+  --bp-font-weight-extrabold: 800;
+
+  /* --------------------------------------------------------------------
+     6. Letter Spacing (Tracking)
+     -------------------------------------------------------------------- */
+  --bp-font-tracking-tight: -0.02em;
+  --bp-font-tracking-normal: 0;
+  --bp-font-tracking-wide: 0.02em;
+  --bp-font-tracking-wider: 0.05em;
+  --bp-font-tracking-widest: 0.1em;
+
+  /* --------------------------------------------------------------------
+     7. Spacing Scale (4px / 8px hybrid)
+     -------------------------------------------------------------------- */
+  --bp-space-0: 0;
+  --bp-space-1: 2px;
+  --bp-space-2: 4px;
+  --bp-space-3: 6px;
+  --bp-space-4: 8px;
+  --bp-space-5: 12px;
+  --bp-space-6: 16px;
+  --bp-space-7: 20px;
+  --bp-space-8: 24px;
+  --bp-space-9: 32px;
+  --bp-space-10: 40px;
+  --bp-space-11: 48px;
+  --bp-space-12: 64px;
+  --bp-space-13: 80px;
+  --bp-space-14: 96px;
+  --bp-space-15: 120px;
+
+  /* --------------------------------------------------------------------
+     8. Border Radius
+     -------------------------------------------------------------------- */
+  --bp-radius-none: 0;
+  --bp-radius-sm: 6px;
+  --bp-radius-md: 8px;
+  --bp-radius-lg: 12px;
+  --bp-radius-xl: 16px;
+  --bp-radius-full: 9999px;
+
+  /* --------------------------------------------------------------------
+     9. Shadows
+     -------------------------------------------------------------------- */
+  --bp-shadow-none: none;
+  --bp-shadow-xs: 0 1px 3px rgba(45, 42, 38, 0.06);
+  --bp-shadow-sm: 0 2px 8px rgba(45, 42, 38, 0.06);
+  --bp-shadow-md: 0 4px 12px rgba(45, 42, 38, 0.08);
+  --bp-shadow-lg: 0 8px 24px rgba(45, 42, 38, 0.1);
+  --bp-shadow-xl: 0 12px 36px rgba(45, 42, 38, 0.12);
+  --bp-shadow-2xl: 0 20px 60px rgba(45, 42, 38, 0.15);
+  --bp-shadow-glow: 0 0 20px rgba(74, 158, 142, 0.2);
+  --bp-shadow-glow-accent: 0 0 20px rgba(232, 168, 124, 0.3);
+
+  /* --------------------------------------------------------------------
+     10. Elevation (z-index + shadow pairing)
+     -------------------------------------------------------------------- */
+  --bp-elevation-base: 1;
+  --bp-elevation-raised: 10;
+  --bp-elevation-sticky: 100;
+  --bp-elevation-overlay: 100;
+  --bp-elevation-drawer: 200;
+  --bp-elevation-modal: 300;
+  --bp-elevation-backdrop: 250;
+  --bp-elevation-toast: 400;
+  --bp-elevation-tooltip: 500;
+
+  /* Z-index (raw, for direct use in CSS) */
+  --bp-z-base: 1;
+  --bp-z-sticky: 100;
+  --bp-z-dropdown: 200;
+  --bp-z-header: 300;
+  --bp-z-backdrop: 400;
+  --bp-z-drawer: 500;
+  --bp-z-modal: 600;
+  --bp-z-toast: 700;
+  --bp-z-tooltip: 800;
+
+  /* --------------------------------------------------------------------
+     11. Opacity
+     -------------------------------------------------------------------- */
+  --bp-opacity-invisible: 0;
+  --bp-opacity-subtle: 0.3;
+  --bp-opacity-overlay: 0.5;
+  --bp-opacity-muted: 0.6;
+  --bp-opacity-disabled: 0.4;
+  --bp-opacity-heavy: 0.8;
+  --bp-opacity-visible: 1;
+
+  /* --------------------------------------------------------------------
+     12. Motion — Durations
+     -------------------------------------------------------------------- */
+  --bp-motion-duration-instant: 100ms;
+  --bp-motion-duration-fast: 150ms;
+  --bp-motion-duration-normal: 200ms;
+  --bp-motion-duration-slow: 300ms;
+  --bp-motion-duration-reveal: 400ms;
+  --bp-motion-duration-scroll: 600ms;
+  --bp-motion-duration-page: 800ms;
+
+  /* --------------------------------------------------------------------
+     13. Motion — Easing Curves
+     -------------------------------------------------------------------- */
+  --bp-motion-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --bp-motion-ease-in: cubic-bezier(0.4, 0, 0.68, 0.06);
+  --bp-motion-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --bp-motion-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --bp-motion-ease-linear: linear;
+
+  /* --------------------------------------------------------------------
+     14. Responsive Breakpoints (for reference — not usable in CSS @media)
+     -------------------------------------------------------------------- */
+  --bp-breakpoint-xs: 0;
+  --bp-breakpoint-sm: 480px;
+  --bp-breakpoint-md: 768px;
+  --bp-breakpoint-lg: 1024px;
+  --bp-breakpoint-xl: 1200px;
+  --bp-breakpoint-2xl: 1440px;
+  --bp-breakpoint-3xl: 1920px;
+
+  /* --------------------------------------------------------------------
+     15. Grid System
+     -------------------------------------------------------------------- */
+  --bp-grid-columns: 12;
+  --bp-grid-gutter: 24px;
+  --bp-grid-gutter-sm: 16px;
+  --bp-grid-margin: 24px;
+  --bp-grid-margin-sm: 20px;
+  --bp-grid-max-width: 1200px;
+  --bp-grid-max-width-wide: 1400px;
+  --bp-container-content: 720px;
+  --bp-container-reading: 640px;
+
+  /* --------------------------------------------------------------------
+     16. Gradients
+     -------------------------------------------------------------------- */
+  --bp-gradient-hero: linear-gradient(135deg, #4A9E8E, #2D2A26);
+  --bp-gradient-cta: linear-gradient(135deg, #E8A87C, #D4946A);
+  --bp-gradient-accent: linear-gradient(135deg, #E8A87C, #4A9E8E);
+  --bp-gradient-teal: linear-gradient(135deg, #4A9E8E, #8CBEB2);
+  --bp-gradient-charcoal: linear-gradient(135deg, #2D2A26, #3A3632);
+}
+
+/* ========================================================================
+   2. DARK MODE OVERRIDES
+   Applied via prefers-color-scheme or manual [data-theme="dark"] attribute.
+   ======================================================================== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bp-color-surface-primary: #1A1A18;
+    --bp-color-surface-secondary: #242220;
+    --bp-color-surface-tertiary: #2D2A26;
+    --bp-color-text-primary: #E8E4DF;
+    --bp-color-text-secondary: #B5B3AD;
+    --bp-color-text-tertiary: #8C8A86;
+    --bp-color-text-inverse: #2D2A26;
+    --bp-color-text-inverse-secondary: #8C8A86;
+    --bp-color-border: #3A3632;
+    --bp-color-border-light: #2D2A26;
+    --bp-color-border-dark: #8C8A86;
+    --bp-shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.3);
+    --bp-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --bp-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --bp-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+    --bp-shadow-xl: 0 12px 36px rgba(0, 0, 0, 0.5);
+    --bp-shadow-2xl: 0 20px 60px rgba(0, 0, 0, 0.6);
+  }
+}
+
+[data-theme="dark"] {
+  --bp-color-surface-primary: #1A1A18;
+  --bp-color-surface-secondary: #242220;
+  --bp-color-surface-tertiary: #2D2A26;
+  --bp-color-text-primary: #E8E4DF;
+  --bp-color-text-secondary: #B5B3AD;
+  --bp-color-text-tertiary: #8C8A86;
+  --bp-color-text-inverse: #2D2A26;
+  --bp-color-text-inverse-secondary: #8C8A86;
+  --bp-color-border: #3A3632;
+  --bp-color-border-light: #2D2A26;
+  --bp-color-border-dark: #8C8A86;
+  --bp-shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --bp-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --bp-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --bp-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --bp-shadow-xl: 0 12px 36px rgba(0, 0, 0, 0.5);
+  --bp-shadow-2xl: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* ========================================================================
+   3. PRODUCT-SCOPED TOKENS
+
+   Future products inherit ALL base tokens above and override selectively
+   using [data-product="<name>"] selectors. This ensures every product
+   shares the brand DNA while owning its personality.
+
+   Example:
+     [data-product="calm-mind"] { ... }
+     [data-product="future-product"] { ... }
+   ======================================================================== */
+
+/* ========================================================================
+   4. ANIMATION KEYFRAMES
+   ======================================================================== */
+@keyframes bp-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes bp-fade-out {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
+
+@keyframes bp-slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bp-slide-down {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bp-scale-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes bp-scale-out {
+  from { opacity: 1; transform: scale(1); }
+  to   { opacity: 0; transform: scale(0.95); }
+}
+
+@keyframes bp-slide-left {
+  from { opacity: 0; transform: translateX(20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes bp-slide-right {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes bp-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes bp-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.5; }
+}
+
+@keyframes bp-shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* ========================================================================
+   5. UTILITY CLASSES
+   ======================================================================== */
+
+/* ---- Animations ---- */
+.bp-animate-fade-in      { animation: bp-fade-in var(--bp-motion-duration-slow) var(--bp-motion-ease-out) both; }
+.bp-animate-slide-up     { animation: bp-slide-up var(--bp-motion-duration-reveal) var(--bp-motion-ease-out) both; }
+.bp-animate-slide-down   { animation: bp-slide-down var(--bp-motion-duration-slow) var(--bp-motion-ease-out) both; }
+.bp-animate-slide-left   { animation: bp-slide-left var(--bp-motion-duration-reveal) var(--bp-motion-ease-out) both; }
+.bp-animate-slide-right  { animation: bp-slide-right var(--bp-motion-duration-reveal) var(--bp-motion-ease-out) both; }
+.bp-animate-scale-in     { animation: bp-scale-in var(--bp-motion-duration-slow) var(--bp-motion-ease-out) both; }
+
+/* ---- Stagger (use on children) ---- */
+.bp-stagger > * { animation: bp-slide-up var(--bp-motion-duration-reveal) var(--bp-motion-ease-out) both; }
+.bp-stagger > *:nth-child(1)  { animation-delay: 0ms; }
+.bp-stagger > *:nth-child(2)  { animation-delay: 100ms; }
+.bp-stagger > *:nth-child(3)  { animation-delay: 200ms; }
+.bp-stagger > *:nth-child(4)  { animation-delay: 300ms; }
+.bp-stagger > *:nth-child(5)  { animation-delay: 400ms; }
+.bp-stagger > *:nth-child(6)  { animation-delay: 500ms; }
+.bp-stagger > *:nth-child(7)  { animation-delay: 600ms; }
+.bp-stagger > *:nth-child(8)  { animation-delay: 700ms; }
+.bp-stagger > *:nth-child(9)  { animation-delay: 800ms; }
+.bp-stagger > *:nth-child(10) { animation-delay: 900ms; }
+
+/* ---- Layout ---- */
+.bp-container { max-width: var(--bp-grid-max-width); margin: 0 auto; padding: 0 var(--bp-grid-margin); }
+.bp-container--wide { max-width: var(--bp-grid-max-width-wide); }
+.bp-container--reading { max-width: var(--bp-container-reading); }
+
+.bp-grid { display: grid; grid-template-columns: repeat(var(--bp-grid-columns), 1fr); gap: var(--bp-grid-gutter); }
+.bp-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--bp-grid-gutter); }
+.bp-grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--bp-grid-gutter); }
+.bp-grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--bp-grid-gutter); }
+
+/* ---- Spacing ---- */
+.bp-mt-0  { margin-top: 0; }
+.bp-mb-0  { margin-bottom: 0; }
+.bp-mt-6  { margin-top: var(--bp-space-6); }
+.bp-mb-6  { margin-bottom: var(--bp-space-6); }
+.bp-mt-8  { margin-top: var(--bp-space-8); }
+.bp-mb-8  { margin-bottom: var(--bp-space-8); }
+.bp-mt-10 { margin-top: var(--bp-space-10); }
+.bp-mb-10 { margin-bottom: var(--bp-space-10); }
+.bp-mt-12 { margin-top: var(--bp-space-12); }
+.bp-mb-12 { margin-bottom: var(--bp-space-12); }
+
+.bp-gap-2 { gap: var(--bp-space-2); }
+.bp-gap-4 { gap: var(--bp-space-4); }
+.bp-gap-6 { gap: var(--bp-space-6); }
+.bp-gap-8 { gap: var(--bp-space-8); }
+
+/* ---- Text ---- */
+.bp-text-center    { text-align: center; }
+.bp-text-left      { text-align: left; }
+.bp-text-balance   { text-wrap: balance; }
+.bp-font-heading   { font-family: var(--bp-font-family-heading); }
+.bp-font-body      { font-family: var(--bp-font-family-body); }
+.bp-text-primary   { color: var(--bp-color-text-primary); }
+.bp-text-secondary { color: var(--bp-color-text-secondary); }
+
+/* ---- Responsive ---- */
+.bp-hidden-mobile  { display: block; }
+.bp-hidden-tablet  { display: block; }
+.bp-hidden-desktop { display: none; }
+.bp-show-mobile    { display: none; }
+.bp-show-tablet    { display: none; }
+.bp-show-desktop   { display: block; }
+
+/* ---- Accessibility ---- */
+.bp-sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* ---- Interactive element baseline (touch targets) ---- */
+button, a, input, select, textarea, [role="button"] {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* ---- Focus indicator ---- */
+:focus-visible {
+  outline: 2px solid var(--bp-color-brand-primary);
+  outline-offset: 2px;
+  border-radius: var(--bp-radius-sm);
+}
+:focus:not(:focus-visible) { outline: none; }
+
+/* ========================================================================
+   6. REDUCED MOTION OVERRIDES
+   ======================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ========================================================================
+   7. MOBILE OVERRIDES
+   ======================================================================== */
+@media (max-width: 767px) {
+  .bp-grid { grid-template-columns: 1fr; gap: var(--bp-grid-gutter-sm); }
+  .bp-grid-2 { grid-template-columns: 1fr; }
+  .bp-grid-3 { grid-template-columns: 1fr; }
+  .bp-grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .bp-hidden-mobile  { display: none; }
+  .bp-show-mobile    { display: block; }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .bp-grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .bp-grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .bp-hidden-tablet  { display: none; }
+  .bp-show-tablet    { display: block; }
+}
+
+@media (min-width: 1024px) {
+  .bp-hidden-desktop { display: none; }
+  .bp-show-desktop   { display: block; }
+}
+
+/* ========================================================================
+   8. PRINT STYLES
+   ======================================================================== */
+@media print {
+  .nav-bar, .bp-hide-print { display: none !important; }
+  body { color: #000; background: #fff; }
+  a { text-decoration: underline; }
+}

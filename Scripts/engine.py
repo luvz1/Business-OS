@@ -394,12 +394,15 @@ def _build_pde(platform, cat_name, topic, day_num, cat_idx, slot_idx, cta_text):
         ],
     }
 
-    # Build a descriptive core angle from content_type + topic + audience
+    # Build a concise, hook-worthy core angle from content_type + topic + audience.
+    # NOTE: This is used by writers as the topic reference in their template strings.
+    # It must be a SHORT TOPIC PHRASE, not an instruction to the writer.
+    # Writers use {angle} directly in templates like "The truth about {angle} that nobody talks about."
     angle_templates = {
-        'discovery': f"Introduce people managing anxiety to {topic} through a fresh, curiosity-driven lens that makes them want to learn more.",
-        'education': f"Teach people managing anxiety how {topic} works as a practical skill they can apply immediately for relief.",
-        'product': f"Show people managing anxiety how {topic} — and The Calm Mind Blueprint — solves their specific pain point with clear, benefit-focused messaging.",
-        'trust': f"Build confidence in {topic} through transparent, relatable storytelling that aligns with shared values around mental health.",
+        'discovery': f"{topic}: a fresh, curiosity-driven perspective for anxiety relief.",
+        'education': f"How {topic} works as a practical, science-backed skill for anxiety relief.",
+        'product': f"{topic} — and how The Calm Mind Blueprint makes it actionable and effective.",
+        'trust': f"Building confidence through {topic}: a transparent, relatable approach to anxiety.",
     }
     core_angle = angle_templates.get(cat_name, angle_templates['education'])
 

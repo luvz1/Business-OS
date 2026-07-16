@@ -1,0 +1,32 @@
+{"timestamp": "2026-07-14T19:00:01Z", "cycle": 1, "platform": "tiktok", "status": "error", "detail": "Script not found: woopsocial_post.py"}
+{"timestamp": "2026-07-14T19:00:01Z", "cycle": 1, "platform": "instagram", "status": "error", "detail": "Script not found: woopsocial_post.py"}
+{"timestamp": "2026-07-14T19:00:01Z", "cycle": 1, "platform": "pinterest", "status": "error", "detail": "Script not found: woopsocial_post.py"}
+{"timestamp": "2026-07-14T19:00:01Z", "cycle": 1, "platform": "reddit", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-14T19:00:01Z", "cycle": 1, "platform": "quora", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-14T19:00:01Z", "cycle": 1, "platform": "medium", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-14T19:00:01Z", "cycle": 1, "platform": "bluesky", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-14T19:00:01Z", "cycle": 1, "platform": "system", "status": "warning", "detail": "Cycle #1 complete: 0 ok, 3 failed"}
+{"timestamp": "2026-07-14T22:00:01Z", "cycle": 2, "platform": "tiktok", "status": "error", "detail": "Script not found: woopsocial_post.py"}
+{"timestamp": "2026-07-14T22:00:01Z", "cycle": 2, "platform": "instagram", "status": "error", "detail": "Script not found: woopsocial_post.py"}
+{"timestamp": "2026-07-14T22:00:01Z", "cycle": 2, "platform": "pinterest", "status": "error", "detail": "Script not found: woopsocial_post.py"}
+{"timestamp": "2026-07-14T22:00:01Z", "cycle": 2, "platform": "reddit", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-14T22:00:01Z", "cycle": 2, "platform": "quora", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-14T22:00:01Z", "cycle": 2, "platform": "medium", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-14T22:00:01Z", "cycle": 2, "platform": "bluesky", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-14T22:00:01Z", "cycle": 2, "platform": "system", "status": "warning", "detail": "Cycle #2 complete: 0 ok, 3 failed"}
+{"timestamp": "2026-07-15T01:00:01Z", "cycle": 3, "platform": "tiktok", "status": "error", "detail": "Script not found: woopsocial_post.py"}
+{"timestamp": "2026-07-15T01:00:01Z", "cycle": 3, "platform": "instagram", "status": "error", "detail": "Script not found: woopsocial_post.py"}
+{"timestamp": "2026-07-15T01:00:01Z", "cycle": 3, "platform": "pinterest", "status": "error", "detail": "Script not found: woopsocial_post.py"}
+{"timestamp": "2026-07-15T01:00:01Z", "cycle": 3, "platform": "reddit", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-15T01:00:01Z", "cycle": 3, "platform": "quora", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-15T01:00:01Z", "cycle": 3, "platform": "medium", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-15T01:00:01Z", "cycle": 3, "platform": "bluesky", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-15T01:00:01Z", "cycle": 3, "platform": "system", "status": "warning", "detail": "Cycle #3 complete: 0 ok, 3 failed"}
+{"timestamp": "2026-07-15T04:00:01Z", "cycle": 4, "platform": "tiktok", "status": "success", "detail": "Posted OK"}
+{"timestamp": "2026-07-15T04:00:02Z", "cycle": 4, "platform": "instagram", "status": "success", "detail": "Posted OK"}
+{"timestamp": "2026-07-15T04:00:02Z", "cycle": 4, "platform": "pinterest", "status": "success", "detail": "Posted OK"}
+{"timestamp": "2026-07-15T04:00:02Z", "cycle": 4, "platform": "reddit", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-15T04:00:02Z", "cycle": 4, "platform": "quora", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-15T04:00:02Z", "cycle": 4, "platform": "medium", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-15T04:00:02Z", "cycle": 4, "platform": "bluesky", "status": "skipped", "detail": "Platform not yet enabled"}
+{"timestamp": "2026-07-15T04:00:02Z", "cycle": 4, "platform": "system", "status": "success", "detail": "Cycle #4 complete: 3 ok, 0 failed"}

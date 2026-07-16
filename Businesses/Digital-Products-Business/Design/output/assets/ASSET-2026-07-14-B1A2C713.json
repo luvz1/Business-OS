@@ -1,0 +1,61 @@
+{
+  "brief_id": "ASSET-2026-07-14-B1A2C713",
+  "brief_type": "brand_asset",
+  "created_at": "2026-07-14T07:37:17Z",
+  "asset_type": "email_header",
+  "name": "Daily Email Header",
+  "description": "",
+  "dimensions": {
+    "width": 600,
+    "height": 200,
+    "ratio": "3:1",
+    "dpi": 72,
+    "safe_zone": 20
+  },
+  "colors": {
+    "primary": "#4A9E8E",
+    "secondary": "#8CBEB2",
+    "bg": "#F7F5F0",
+    "text": "#2D2A26"
+  },
+  "typography": {
+    "family": "Playfair Display",
+    "weight": 700,
+    "fallback": "Georgia, serif"
+  },
+  "layout": {
+    "logo_position": "center",
+    "tagline_position": "below-logo-center",
+    "background_style": "transparent or solid_off_white",
+    "spacing_scale": "8px grid"
+  },
+  "brand_visuals": {
+    "gradients": {
+      "primary_hero": "linear-gradient(135deg, #4A9E8E 0%, #2D2A26 100%)",
+      "accent_glow": "linear-gradient(135deg, #E8A87C 0%, #D98A7A 100%)",
+      "card_light": "linear-gradient(135deg, #F7F5F0 0%, #FFFFFF 100%)",
+      "sage_to_teal": "linear-gradient(135deg, #8CBEB2 0%, #4A9E8E 100%)"
+    },
+    "spacing": {
+      "grid": 8,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64
+      ]
+    },
+    "border_radius": {
+      "small": 8,
+      "medium": 12,
+      "large": 16,
+      "pill": 999
+    }
+  },
+  "canva_instructions": "Canva Design Brief — Daily Email Header\n  Canvas: 600×200px (ratio 3:1)\n  Safe Zone: 20px from all edges\n  DPI: 72 (print) / 72 (digital)\n  Keep all critical content within the 20px safe zone.\n  Export as PNG at full resolution.",
+  "status": "brief_generated"
+}

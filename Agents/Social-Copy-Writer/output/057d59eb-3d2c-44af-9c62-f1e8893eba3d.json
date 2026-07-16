@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-057d59eb",
+  "brief_id": "057d59eb-3d2c-44af-9c62-f1e8893eba3d",
+  "source_brief": "057d59eb-3d2c-44af-9c62-f1e8893eba3d",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "I learned this about The honest story behind Sleep Recovery the hard way.\n\nSleep & Recovery is one of the most effective tools for calming an overactive nervous system\n\nFollow @thecalmmindz for daily anxiety relief tips",
+  "hook": "I learned this about The honest story behind Sleep Recovery the hard way.",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "references": [],
+  "content_type": "trust",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "I learned this about The honest story behind Sleep Recovery the hard way."
+    },
+    {
+      "type": "body",
+      "text": "Sleep & Recovery is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Follow @thecalmmindz for daily anxiety relief tips"
+    }
+  ],
+  "character_count": 219,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-15T09:58:12.425001+00:00"
+}

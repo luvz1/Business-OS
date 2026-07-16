@@ -1,0 +1,21 @@
+{
+  "topic": "Focus",
+  "generated": "2026-07-12T07:23:17.178096",
+  "platforms": {
+    "tiktok": 3,
+    "instagram": 3,
+    "facebook": 3,
+    "pinterest": 5,
+    "reddit": 1,
+    "bluesky": 5
+  },
+  "total_items": 20,
+  "files": {
+    "tiktok": "C:\\Users\\tnduk\\Business-OS\\Content\\llm-generated\\2026-07-12\\tiktok.json",
+    "instagram": "C:\\Users\\tnduk\\Business-OS\\Content\\llm-generated\\2026-07-12\\instagram.json",
+    "facebook": "C:\\Users\\tnduk\\Business-OS\\Content\\llm-generated\\2026-07-12\\facebook.json",
+    "pinterest": "C:\\Users\\tnduk\\Business-OS\\Content\\llm-generated\\2026-07-12\\pinterest.json",
+    "reddit": "C:\\Users\\tnduk\\Business-OS\\Content\\llm-generated\\2026-07-12\\reddit.json",
+    "bluesky": "C:\\Users\\tnduk\\Business-OS\\Content\\llm-generated\\2026-07-12\\bluesky.json"
+  }
+}

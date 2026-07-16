@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-18",
+  "decision_id": "ddc-018-bluesky-4bfd9b34",
+  "platform": "bluesky",
+  "topic": "Sleep & Recovery",
+  "format": "bluesky_text",
+  "content_type": "discovery",
+  "cta": "Share this with someone who needs to hear it",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "educational, inspirational",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Sleep & Recovery: a fresh, curiosity-driven perspective for anxiety relief.",
+  "key_points": [
+    "The surprising truth about Sleep & Recovery most people don't know",
+    "Why Sleep & Recovery matters for anxiety right now",
+    "The core insight that changes how you see Sleep & Recovery",
+    "A practical first step for exploring Sleep & Recovery",
+    "How Sleep & Recovery connects to bigger anxiety relief trends"
+  ],
+  "hook_direction": "curiosity",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 300,
+    "media_type": "text"
+  }
+}

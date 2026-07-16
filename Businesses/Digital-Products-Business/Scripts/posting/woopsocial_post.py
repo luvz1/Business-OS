@@ -24,7 +24,7 @@ from dotenv import load_dotenv
 _dpb_env = Path(__file__).resolve().parent.parent.parent / ".env"
 load_dotenv(_dpb_env, override=True)
 
-ROOT = Path(__file__).resolve().parent.parent.parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent.parent.parent
 QUEUE_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Queue"
 LOG_DIR = ROOT / "Businesses" / "Digital-Products-Business" / "Analytics" / "posting-logs"
 
@@ -242,10 +242,26 @@ def _log_post(platform: str, post_id: str, status: str, error: str = ""):
     print(f"  [LOG] Written to {log_file.name}")
 
 
-def post_story(text: str) -> bool:
-    """Post text to Instagram Story."""
+def post_story(text: str, media_id: str | None = None) -> bool:
+    """Post to Instagram Story — requires a media item (image or video).
+
+    Instagram Stories require at least one media item. The content's top-level
+    media array is used as the story asset; contentOverride and cover are not
+    needed for Stories (cover is Reels-only per the API).
+    """
+    mid = media_id or (FALLBACK_MEDIA_IDS[0] if FALLBACK_MEDIA_IDS else None)
+
+    if not mid:
+        print("  [!] Instagram Story requires a media item but none available in FALLBACK_MEDIA_IDS.")
+        return False
+
+    content: list[dict] = [{}]
+    if text:
+        content[0]["text"] = text
+    content[0]["media"] = [{"type": "MEDIA_LIBRARY", "mediaId": mid}]
+
     post_data = {
-        "content": [{"text": text}],
+        "content": content,
         "schedule": {"type": "PUBLISH_NOW"},
         "socialAccounts": [
             {

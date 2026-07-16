@@ -1,0 +1,41 @@
+{
+  "platform": "youtube",
+  "timestamp": "2026-07-16T03-14-26Z",
+  "bridger_id": "835d43bb93a7",
+  "dry_run": false,
+  "content": {
+    "text": "Try this 10-second anxiety reset.\n\nA quick nervous system reset technique.\n\n#anxietyrelief #nervoussystem",
+    "hashtags": [
+      "anxietyrelief",
+      "nervoussystem"
+    ],
+    "title": "Test Anxiety Reset Short",
+    "privacy": "public",
+    "category": "22",
+    "tags": [
+      "mindfulness",
+      "anxiety relief",
+      "nervous system",
+      "anxietyrelief",
+      "nervoussystem"
+    ],
+    "description": "Try this 10-second anxiety reset.\n\nA quick nervous system reset technique.\n\n#anxietyrelief #nervoussystem"
+  },
+  "media": {
+    "video_path": "Businesses/Digital-Products-Business/Production/Content-Factory/output/videos/final-1.mp4",
+    "local_path": "Businesses/Digital-Products-Business/Production/Content-Factory/output/videos/final-1.mp4",
+    "public_url": "https://res.cloudinary.com/gt37ukat/video/upload/v1784171670/youtube-shorts/wtg85rza8tm33cgto0nh.mp4",
+    "needs_upload": false
+  },
+  "buffer_mcp": {
+    "action": "createPost",
+    "assets": [
+      {
+        "video": {
+          "url": "https://res.cloudinary.com/gt37ukat/video/upload/v1784171670/youtube-shorts/wtg85rza8tm33cgto0nh.mp4"
+        }
+      }
+    ],
+    "hint": "Use Buffer MCP createPost with video asset, metadata.youtube={{title, categoryId, privacy}}"
+  }
+}

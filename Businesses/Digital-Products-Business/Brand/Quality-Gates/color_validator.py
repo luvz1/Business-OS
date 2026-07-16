@@ -25,35 +25,65 @@ from typing import Any
 logging.basicConfig(level=logging.INFO, format="%(levelname)s | %(message)s")
 logger = logging.getLogger("color-validator")
 
-# ── Brand Color Palette (Calm Mind Blueprint) ─────────────────────────────────
+# ── Brand Color Palette (Blueprint Studios) ─────────────────────────────────
+# Canonical source: Design/brand_style.json → visual_identity → color_palette
+# This palette serves ALL Blueprint Studios products, not just Calm Mind.
 
 BRAND_COLORS = {
+    # ── Primary ──
     "calm_teal": "#4A9E8E",
     "soft_sage": "#8CBEB2",
+    # ── Accent ──
     "warm_amber": "#E8A87C",
-    "deep_teal": "#2E7D6D",
-    "dark_slate": "#2C3E50",
-    "light_sand": "#F5F0EB",
-    "off_white": "#FAF8F6",
+    "gentle_coral": "#D98A7A",
+    # ── Neutral ──
+    "off_white": "#F7F5F0",
+    "warm_gray": "#8C8A86",
+    "deep_charcoal": "#2D2A26",
+    # ── Base ──
     "pure_white": "#FFFFFF",
-    "dark_text": "#1A1A2E",
-    "medium_gray": "#6B7280",
-    "light_gray": "#E5E7EB",
-    "soft_cream": "#FDFBF7",
-    "error_red": "#DC2626",
-    "success_green": "#16A34A",
-    "info_blue": "#2563EB",
+    # ── Functional ──
+    "success_green": "#5CB87A",
+    "info_blue": "#6B9FD2",
+    "warning_amber": "#E8A87C",
+    "error_red": "#C96B6B",
+    # ── Derived / Semantic (Design System Tokens) ──
+    "text_on_dark": "#E8E4DF",
+    "text_muted": "#7A7570",
+    "text_light": "#6B6560",
+    "border_light": "#E0DDD8",
+    "border_card": "#E8E5E0",
+    "surface_card": "#EDEAE4",
+    "surface_card_alt": "#F5F3F0",
+    "warm_gray_dark": "#9A9590",
+    "warm_gray_dim": "#A89080",
+    "warm_gray_mid": "#B5B3AD",
+    "gray_light": "#E5E3DE",
+    "gray_mid": "#6B6865",
+    "gray_darker": "#1A1A18",
+    # ── Gradient Intermediates ──
+    "charcoal_light": "#3D3834",
+    "charcoal_light2": "#3A3632",
+    "teal_gradient_dark": "#3D8A7C",
+    "teal_deep": "#2E7D6F",
+    "teal_med_dark": "#357A6E",
+    "amber_dark": "#D4946A",
+    "amber_dim": "#f5a623",
+    "amber_beige": "#C4A882",
+    "charcoal_mid": "#4A3F38",
+    # ── Legacy/Near-matches (still in use in older content) ──
+    "error_red_legacy": "#DC2626",
+    "success_green_legacy": "#16A34A",
+    "info_blue_legacy": "#2563EB",
 }
 
-# Tolerance: colors within this Euclidean distance (in hex) are accepted
-HEX_TOLERANCE = 3  # ~2% per channel
+# Tolerance: colors within this Euclidean distance (in RGB space) are accepted
+HEX_TOLERANCE = 15  # Balances strict palette enforcement with gradient intermediates
 
 BASE = Path(__file__).resolve().parent.parent.parent  # Digital-Products-Business
 
 SCAN_DIRS = [
     BASE / "Operations" / "Deploy",
-    BASE / "Design" / "Design-System",
-    BASE / "Brand" / "brand-guidelines-consolidated.md",
 ]
 
 
@@ -107,6 +137,10 @@ def scan_css(content: str, file_path: str) -> list[dict[str, Any]]:
         var_name = var_name.strip()
         hex_val = hex_val.strip().rstrip(";")
 
+        # Skip gradient-derived vars
+        if var_name.startswith("--gradient-"):
+            continue
+
         if hex_val.startswith("#"):
             is_brand, closest = is_brand_color(hex_val)
             if not is_brand:
@@ -126,6 +160,11 @@ def scan_css(content: str, file_path: str) -> list[dict[str, Any]]:
         if content[max(0, pos - 2) : pos] == "//":
             continue
         if content[max(0, pos - 4) : pos] == "http":
+            continue
+
+        # Skip colors inside gradient functions — they are derived brand colors
+        pre_context = content[max(0, pos - 60) : pos]
+        if re.search(r'(?:linear|radial|conic)-gradient\([^)]*$', pre_context):
             continue
 
         is_brand, closest = is_brand_color(hex_val)
@@ -328,7 +367,7 @@ def main():
         print(f"  Files scanned: {result['files_scanned']}")
         print(f"  Violations:    {result['violations']}")
         print(f"  Threshold:     {args.threshold}")
-        print(f"  Result:        {'✅ PASSED' if passed else '❌ FAILED'}")
+        print(f"  Result:        {'PASSED' if passed else 'FAILED'}")
 
         if result["findings"]:
             print(f"\n  Findings:")

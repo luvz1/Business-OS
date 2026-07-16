@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-324b4017",
+  "brief_id": "324b4017-2ead-4b5b-aaab-cc60062621e5",
+  "source_brief": "324b4017-2ead-4b5b-aaab-cc60062621e5",
+  "platform": "reddit",
+  "format": "reddit_post",
+  "script_body": "The truth about Sleep & Recovery that nobody talks about.\n\n\u2022 Sleep & Recovery is one of the most effective tools for calming an overactive nervous system\n\u2022 Most people overcomplicate Sleep & Recovery \u2014 the real power is in consistency, not intensity\n\u2022 Research shows Sleep & Recovery activates the parasympathetic nervous system within 2-5 minutes\n\u2022 Sleep & Recovery works best when integrated into a complete anxiety management system\n\u2022 The problem this solves\n\n\n\nFollow @thecalmmindz for more science-backed calm tips",
+  "hook": "The truth about Sleep & Recovery that nobody talks about.",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips",
+  "references": [],
+  "content_type": "education",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "The truth about Sleep & Recovery that nobody talks about."
+    },
+    {
+      "type": "body",
+      "text": "\u2022 Sleep & Recovery is one of the most effective tools for calming an overactive nervous system\n\u2022 Most people overcomplicate Sleep & Recovery \u2014 the real power is in consistency, not intensity\n\u2022 Research shows Sleep & Recovery activates the parasympathetic nervous system within 2-5 minutes\n\u2022 Sleep & Recovery works best when integrated into a complete anxiety management system\n\u2022 The problem this solves"
+    },
+    {
+      "type": "cta",
+      "text": "\n\nFollow @thecalmmindz for more science-backed calm tips"
+    }
+  ],
+  "character_count": 519,
+  "formatting_notes": "Story format with paragraphs. Subreddit-specific tone. Value-first.",
+  "status": "completed",
+  "created_at": "2026-07-15T10:03:54.098645+00:00"
+}

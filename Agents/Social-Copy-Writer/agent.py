@@ -18,6 +18,7 @@ import logging
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+import re
 from typing import Optional
 
 try:
@@ -102,13 +103,14 @@ def generate_script(brief: dict) -> dict:
     constraints = PLATFORM_CONSTRAINTS.get(format_key, {"char_limit": 280})
     content_type = brief.get("content_type", "education")
     core_angle = brief.get("core_angle", "")
+    topic = brief.get("topic", "")  # clean topic from brief
     key_points = brief.get("key_points", [])
     hook_direction = brief.get("hook_direction", "curiosity")
     cta_text = brief.get("cta_text", brief.get("cta", ""))
     tone = brief.get("tone", PLATFORM_TONE.get(format_key, "conversational"))
 
     # Build hook
-    hook = _build_platform_hook(hook_direction, core_angle, format_key)
+    hook = _build_platform_hook(hook_direction, core_angle, format_key, topic)
 
     # Build body
     body = _build_body(key_points, content_type, format_key)
@@ -161,8 +163,41 @@ def generate_script(brief: dict) -> dict:
     return script
 
 
-def _build_platform_hook(direction: str, angle: str, platform: str) -> str:
-    """Build a platform-appropriate hook."""
+def _summarize_angle(angle: str) -> str:
+    """Extract a hook-ready topic from a potentially instructional core_angle."""
+    cleaned = angle.strip()
+
+    # Strip leading instructional verb phrases
+    for prefix in [r'^(Teach\s+\w+)', r'^(Help\s+\w+)', r'^(Guide\s+\w+)',
+                   r'^(Show\s+\w+)', r'^(Tell\s+\w+)', r'^(Introduce\s+\w+)',
+                   r'^(Walk\s+\w+\s+through)']:
+        m = re.match(prefix, cleaned, re.IGNORECASE)
+        if m:
+            cleaned = cleaned[m.end():]
+            break
+
+    # Cut at common transitional / instructional markers
+    for marker in ['looking for', 'who want', 'who need', 'a specific', 'an actionable',
+                   'you can apply', 'they can', 'to help them', 'immediately',
+                   'through a', 'through ', 'that makes them', "that doesn't"]:
+        idx = cleaned.lower().find(marker)
+        if 10 < idx < len(cleaned) * 0.7:
+            cleaned = cleaned[:idx].strip()
+
+    # Take the first 4-8 meaningful words
+    words = [w.strip('.,;:!?()[]') for w in cleaned.split() if len(w.strip('.,;:!?()[]')) > 1]
+    topic = ' '.join(words[:6]).rstrip('.,;:!?')
+
+    # Fallback
+    if len(topic) < 8:
+        topic = ' '.join(angle.split()[:5]).rstrip('.,;:!?')
+
+    return topic
+
+
+def _build_platform_hook(direction: str, angle: str, platform: str, topic_hint: str = "") -> str:
+    """Build a platform-appropriate hook. Prefers topic_hint for hook content."""
+    topic = topic_hint if topic_hint else _summarize_angle(angle)
     max_hook = {
         "x_post": 100,
         "bluesky_text": 100,
@@ -173,12 +208,12 @@ def _build_platform_hook(direction: str, angle: str, platform: str) -> str:
     }.get(platform, 200)
 
     hooks = {
-        "curiosity": f"The truth about {angle[:max_hook-20]} that nobody talks about.",
-        "problem": f"Stop doing this with {angle[:max_hook-30]} if you want better results.",
-        "bold_statement": f"Everything you know about {angle[:max_hook-30]} is wrong. Here's why.",
-        "question": f"Want to master {angle[:max_hook-30]}? Start here.",
-        "story": f"I learned this about {angle[:max_hook-30]} the hard way.",
-        "data": f"Here's what the data says about {angle[:max_hook-30]}.",
+        "curiosity": f"The truth about {topic[:max_hook-20]} that nobody talks about.",
+        "problem": f"Stop doing this with {topic[:max_hook-30]} if you want better results.",
+        "bold_statement": f"Everything you know about {topic[:max_hook-30]} is wrong. Here's why.",
+        "question": f"Want to master {topic[:max_hook-30]}? Start here.",
+        "story": f"I learned this about {topic[:max_hook-30]} the hard way.",
+        "data": f"Here's what the data says about {topic[:max_hook-30]}.",
     }
     hook = hooks.get(direction, hooks["curiosity"])
     return hook[:max_hook]

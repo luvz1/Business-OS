@@ -1,0 +1,87 @@
+name: Daily MCP Health Check
+
+on:
+  schedule:
+    # Run daily at 7:00 AM UTC (2:00 AM EST / 3:00 AM EDT)
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+    # Allow manual trigger for ad-hoc checks
+
+jobs:
+  health-check:
+    name: MCP Connectivity Test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run MCP health check
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          WOOP_API_KEY: ${{ secrets.WOOP_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "=== MCP Health Check ==="
+          echo "Time: $(date -u)"
+
+          # Skip if no API keys configured in secrets
+          if [ -z "$FIRECRAWL_API_KEY" ] && [ -z "$WOOP_API_KEY" ] && [ -z "$GITHUB_TOKEN" ]; then
+            echo "⚠️ No MCP API keys configured as GitHub Secrets."
+            echo "   Add these secrets to your repo:"
+            echo "   - FIRECRAWL_API_KEY"
+            echo "   - WOOP_API_KEY"
+            echo "   - GITHUB_TOKEN"
+            echo ""
+            echo "Until then, this check runs in dry-run mode."
+          fi
+
+          python Scripts/check_mcp_health.py || true
+
+      - name: Save health check report
+        if: always()
+        run: |
+          mkdir -p Analytics/reports
+          TIMESTAMP=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          python Scripts/check_mcp_health.py --json 2>/dev/null > "Analytics/reports/mcp-health-$(date -u +%Y-%m-%d).json" || echo '{"error":"check_failed"}' > "Analytics/reports/mcp-health-$(date -u +%Y-%m-%d).json"
+          echo "Report saved to Analytics/reports/"
+
+      - name: Upload health check results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mcp-health-report
+          path: Analytics/reports/mcp-health-*.json
+          retention-days: 30
+
+      - name: Report status
+        if: always()
+        run: |
+          REPORT=$(cat Analytics/reports/mcp-health-$(date -u +%Y-%m-%d).json 2>/dev/null)
+          if echo "$REPORT" | python3 -c "
+import sys, json
+try:
+    data = json.load(sys.stdin)
+    s = data.get('summary', {})
+    w = s.get('working', 0)
+    b = s.get('broken', 0)
+    t = s.get('total', 0)
+    print(f'Summary: {w}/{t} working, {b} broken')
+    if b > 0:
+        print('FAILURE: Some MCPs are down')
+        sys.exit(1)
+    else:
+        print('SUCCESS: All MCPs operational')
+except Exception as e:
+    print(f'Error parsing report: {e}')
+    sys.exit(0)
+" 2>&1; then
+    echo "✅ MCP Health Check passed"
+  else
+    echo "❌ MCP Health Check failed — review artifacts"
+  fi

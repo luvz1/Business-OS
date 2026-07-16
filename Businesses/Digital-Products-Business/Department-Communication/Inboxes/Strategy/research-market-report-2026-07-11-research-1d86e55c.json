@@ -1,0 +1,17 @@
+{
+  "id": "research-1d86e55c",
+  "type": "research_dispatch",
+  "report_type": "market-report",
+  "title": "Market Report for 2026-07-11",
+  "summary": "Market Report for 2026-07-11 \u2014 0 observations",
+  "body": "{\n  \"report_type\": \"market-report\",\n  \"topic\": \"nervous system regulation\",\n  \"generated_at\": \"2026-07-11T16:05:12Z\",\n  \"observations_count\": 0,\n  \"competitors_count\": 0,\n  \"summary\": \"Market Report for 2026-07-11\",\n  \"data_sources\": [],\n  \"findings\": []\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Strategy",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-11T16:05:12Z",
+  "processed_at": null
+}

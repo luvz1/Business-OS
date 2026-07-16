@@ -17,7 +17,8 @@
 | 7 | `gsc` | 2.2.2 | Google Search Console — SEO analysis, quick wins, traffic drops, content decay, indexing | ✅ | 🔴 Needs Google Cloud OAuth | 🟡 Server starts | 🔴 Needs GCP project |
 | 8 | `claude-peers` | 0.8.3 | Claude Code peer discovery & messaging — multi-agent collaboration, LAN/WAN federation | ✅ | 🟡 Needs broker init | 🟡 CLI works | 🟡 Needs `rotate-token` |
 | 9 | `woopsocial` | Latest | Social media publishing & scheduling — 13 tools across 7 platforms (Facebook, Instagram, LinkedIn, Pinterest, YouTube, TikTok, X/Twitter) | ✅ (Remote HTTP) | ✅ API key configured | ✅ Remote server | ✅ **READY** |
-| 10 | `buffer` | Latest | Buffer social media publishing — schedule and manage posts across social platforms via Buffer API | ✅ npm: @damusix/buffer-mcp | ✅ Access token configured | ✅ Server added to `.mcp.json` | ✅ **READY** |
+| 10 | `buffer` | Latest | Buffer social media publishing — YouTube & Bluesky via HTTP API (https://mcp.buffer.com/mcp) | ✅ HTTP (remote) | ✅ BUFFER_ACCESS_TOKEN configured in `.mcp.json` | ✅ Server added to `.mcp.json` | ✅ **READY** |
+| 11 | `pollinations` | Latest | Multimodal generative AI — images, video, text, audio, speech via pollinations.ai | ✅ npx: @pollinations/mcp | ✅ Key configured in DPB.env | ✅ npm installed globally | 🟡 Needs session restart |
 
 ---
 
@@ -41,6 +42,7 @@ MCP servers are now configured via **portable `.mcp.json`** at `Business-OS/.mcp
 | Claude Peers | Token-based | 🟡 Pending | `npx claude-peers rotate-token` |
 | WoopSocial | API Key | ✅ Configured | Key set in `.env` and registered via `claude mcp add` |
 | Buffer | API Token | ✅ Configured | `BUFFER_ACCESS_TOKEN` set in `.env` |
+| Pollinations | API Key | ✅ Configured | `POLLINATIONS_API_KEY` in DPB's `.env` |
 
 ---
 
@@ -66,7 +68,7 @@ After migration, the global config is clean:
   "enabledMcpjsonServers": [
     "playwright", "github", "chrome-devtools", "notebooklm",
     "firecrawl", "muapi", "claude-peers", "gsc", "woopsocial",
-    "buffer"
+    "buffer", "pollinations"
   ]
 }
 ```
@@ -88,8 +90,11 @@ claude-peers@0.8.3                             ✅ Claude Peers MCP
 suganthan-gsc-mcp@2.2.2                        ✅ Google Search Console MCP
 @gkzhb/crawl4ai-mcp@0.2.2                      ⏸️ Crawl4AI (non-functional, needs Docker)
 @woopsocial/mcp                                 ✅ WoopSocial Social Media MCP
-@damusix/buffer-mcp                             ✅ Buffer Social Media Publishing MCP
+@pollinations/mcp                                ✅ Pollinations AI MCP
+buffer (HTTP)                                    ✅ Buffer Social Media Publishing (YouTube + Bluesky)
 ```
+
+> **Note:** Buffer uses remote HTTP MCP (`https://mcp.buffer.com/mcp`), not the npm package. The `@damusix/buffer-mcp` npm package is listed in the global prefix for reference but is unused.
 
 ---
 

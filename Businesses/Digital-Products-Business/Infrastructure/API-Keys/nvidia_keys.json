@@ -1,0 +1,16 @@
+[
+  {
+    "department": "Research",
+    "key_name": "NVIDIA_API_KEY_RESEARCH",
+    "api_key": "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",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "used_by": ["Research/agents_shared.py", "Research/research_base.py"]
+  },
+  {
+    "department": "Content",
+    "key_name": "NVIDIA_API_KEY_CONTENT",
+    "api_key": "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",
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "used_by": ["Creative/provider.py", "Creative/video_director.py", "Creative/hook_director.py", "Production/Renderer-Router/router_v2.py", "Production/MoneyPrinterTurbo/"]
+  }
+]

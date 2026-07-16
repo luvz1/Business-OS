@@ -1,0 +1,17 @@
+{
+  "id": "research-fbb46839",
+  "type": "research_dispatch",
+  "report_type": "reddit-insight",
+  "title": "Reddit Insight for 2026-07-11",
+  "summary": "Reddit Insight for 2026-07-11 \u2014 0 observations",
+  "body": "{\n  \"report_type\": \"reddit-insight\",\n  \"topic\": \"nervous system regulation\",\n  \"generated_at\": \"2026-07-11T16:05:12Z\",\n  \"observations_count\": 0,\n  \"competitors_count\": 0,\n  \"summary\": \"Reddit Insight for 2026-07-11\",\n  \"data_sources\": [],\n  \"findings\": []\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Content-Factory",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-11T16:05:12Z",
+  "processed_at": null
+}

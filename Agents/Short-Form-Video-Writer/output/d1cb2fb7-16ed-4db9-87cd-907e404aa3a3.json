@@ -1,0 +1,97 @@
+{
+  "script_id": "sfv-d1cb2fb7",
+  "brief_id": "d1cb2fb7-16ed-4db9-87cd-907e404aa3a3",
+  "platform": "tiktok",
+  "content_type": "education",
+  "script_body": "Most people think Sleep & Recovery, but here's what actually happens...\n\nSleep & Recovery is one of the most effective tools for calming an overactive nervous system\n\nMost people overcomplicate Sleep & Recovery \u2014 the real power is in consistency, not intensity\n\nResearch shows Sleep & Recovery activates the parasympathetic nervous system within 2-5 minutes\n\nSleep & Recovery works best when integrated into a complete anxiety management system\n\nWant more techniques? 10K+ readers use The Calm Mind Blueprint \u2014 get it here \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=tiktok&utm_medium=social&utm_campaign=day-18&utm_content=education-2",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "Most people think Sleep & Recovery, but here's what actually happens...",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "Opening visual hook",
+        "Text overlay: Most people think Sleep & Recovery, but here's what actually"
+      ],
+      "audio_cues": [
+        "Hook music/beat drop",
+        "Voiceover: Most people think Sleep & Recovery, but here's what actually happens..."
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Sleep & Recovery is one of the most effective tools for calming an overactive nervous system",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Sleep & Recovery is one of the most effective tools for calming an overactive nervous system",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Sleep & Recovery is one of the most effective tools for calming an overactive nervous system"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Most people overcomplicate Sleep & Recovery \u2014 the real power is in consistency, not intensity",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Most people overcomplicate Sleep & Recovery \u2014 the real power is in consistency, not intensity",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Most people overcomplicate Sleep & Recovery \u2014 the real power is in consistency, not intensity"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Research shows Sleep & Recovery activates the parasympathetic nervous system within 2-5 minutes",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Research shows Sleep & Recovery activates the parasympathetic nervous system within 2-5 minutes",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Research shows Sleep & Recovery activates the parasympathetic nervous system within 2-5 minutes"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Sleep & Recovery works best when integrated into a complete anxiety management system",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Sleep & Recovery works best when integrated into a complete anxiety management system",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Sleep & Recovery works best when integrated into a complete anxiety management system"
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want more techniques? 10K+ readers use The Calm Mind Blueprint \u2014 get it here \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=tiktok&utm_medium=social&utm_campaign=day-18&utm_content=education-2",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "CTA overlay",
+        "Follow/comment animation"
+      ],
+      "audio_cues": [
+        "CTA voiceover",
+        "End screen music"
+      ]
+    }
+  ],
+  "visual_cues": [
+    "Visual: Sleep & Recovery is one of the most effective tools for calming an overactive nervous system",
+    "Visual: Most people overcomplicate Sleep & Recovery \u2014 the real power is in consistency, not intensity",
+    "Visual: Research shows Sleep & Recovery activates the parasympathetic nervous system within 2-5 minutes",
+    "Visual: Sleep & Recovery works best when integrated into a complete anxiety management system"
+  ],
+  "estimated_duration_seconds": 54,
+  "character_count": 667,
+  "status": "completed",
+  "created_at": "2026-07-15T10:03:55.956497+00:00"
+}

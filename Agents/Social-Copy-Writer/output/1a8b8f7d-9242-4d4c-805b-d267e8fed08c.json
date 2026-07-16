@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-1a8b8f7d",
+  "brief_id": "1a8b8f7d-9242-4d4c-805b-d267e8fed08c",
+  "source_brief": "1a8b8f7d-9242-4d4c-805b-d267e8fed08c",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "The truth about Sleep & Recovery that nobody talks about.\n\nSleep & Recovery is one of the most effective tools for calming an overactive nervous system\n\nFollow @thecalmmindz for more science-backed calm tips",
+  "hook": "The truth about Sleep & Recovery that nobody talks about.",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips",
+  "references": [],
+  "content_type": "education",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "The truth about Sleep & Recovery that nobody talks about."
+    },
+    {
+      "type": "body",
+      "text": "Sleep & Recovery is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Follow @thecalmmindz for more science-backed calm tips"
+    }
+  ],
+  "character_count": 207,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-15T10:03:47.194262+00:00"
+}

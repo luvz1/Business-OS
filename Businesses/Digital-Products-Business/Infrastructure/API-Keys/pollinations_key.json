@@ -1,0 +1,6 @@
+{
+  "service": "Pollinations.ai",
+  "api_key": "sk_HaAoHeOgIdSk5R8kEc5AYWYwcaaM7OJA",
+  "used_by": ["Production/MoneyPrinterTurbo/", "Design/Design-System/ai-design-rules.md"],
+  "notes": "Used for AI image generation. Configured in MoneyPrinterTurbo config.toml."
+}

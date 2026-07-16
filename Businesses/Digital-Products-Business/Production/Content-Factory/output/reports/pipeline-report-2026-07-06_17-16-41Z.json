@@ -1,6 +1,0 @@
-{
-  "report_type": "pipeline",
-  "timestamp": "2026-07-06T17:16:41Z",
-  "status": "no_data",
-  "message": "No data available for pipeline report. Pass data to generate_all() to populate."
-}

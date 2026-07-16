@@ -30,7 +30,7 @@
 | **Source** | https://github.com/motiondivision/motion |
 | **Purpose** | Professional web animations, micro-interactions, scroll animations, conversion-focused UI |
 | **Use Cases** | Landing page animations, product reveals, CTA animations, scroll-triggered reveals |
-| **Status** | ✅ Installed (via npm `motion` / `framer-motion`) |
+| **Status** | ✅ Installed (v1.x, `npm install motion` confirmed in `Operations/Deploy/`) |
 
 **Usage Guidelines:**
 - Use for fade-in animations on scroll (replacing current `IntersectionObserver` fade-in)
@@ -39,7 +39,39 @@
 - Trust badge and testimonial card entrance animations
 - Scroll-linked effects and layout transitions
 
-### 3. UI-UX-Pro-Max-Skill
+**Verification:** `npm install motion` ran successfully — 5 packages added, 0 vulnerabilities
+
+### 3. Claude Design Skill (jiji262/claude-design-skill)
+
+| Field | Value |
+|-------|-------|
+| **Type** | Claude Code HTML design skill |
+| **Source** | https://github.com/jiji262/claude-design-skill |
+| **Purpose** | Landing pages, slide decks, interactive prototypes, animated videos, posters, wireframes, visual explorations |
+| **Status** | ✅ Installed (`~/.claude/skills/claude-design/SKILL.md`) |
+
+**Integrated:**
+- ✅ Reference guides copied to `Design/References/claude-design-skill/` (brand-context, design-principles, design-styles, fact-verification, output-formats, workflow)
+- **Department:** Design — triggers on "design a landing page", "prototype this flow", "build a pitch deck" etc.
+
+### 4. Landing Page Skill (claude-skills)
+
+| Field | Value |
+|-------|-------|
+| **Type** | Claude Code HTML landing page skill |
+| **Source** | https://github.com/nextlevelbuilder/claude-skills (marketing/landing) |
+| **Purpose** | Premium single-page HTML landing page with 3D CSS animations, GSAP scroll effects, mouse-parallax depth |
+| **Status** | ✅ Installed (`~/.claude/skills/landing/SKILL.md`) |
+
+**Key Features:**
+- Configurable brand colors via CSS custom properties
+- Forcing intake (product + elevator pitch, audience register, brand overrides, tone)
+- Outputs single self-contained HTML file
+- GSAP scroll-triggered reveals, 3D CSS animations, mouse-parallax depth
+
+**References:** `Design/References/skills/landing/`
+
+### 5. UI-UX-Pro-Max-Skill
 
 | Field | Value |
 |-------|-------|
@@ -58,7 +90,7 @@
 - `ui-styling` — shadcn/ui + Tailwind CSS interface styling
 - `ui-ux-pro-max` — Full design intelligence (50+ styles, 161 color palettes, 57 font pairings)
 
-### 4. Brand Style Guide
+### 5. Brand Style Guide
 
 | Field | Value |
 |-------|-------|
@@ -67,7 +99,7 @@
 | **Status** | ✅ Active |
 | **Reference** | Single source of truth for all visual decisions |
 
-### 5. Brand-Building-Skills (arnabbagxd)
+### 6. Brand-Building-Skills (arnabbagxd)
 
 | Field | Value |
 |-------|-------|
@@ -78,14 +110,16 @@
 
 **Available Skills:** brand-audit, brand-messaging, brand-naming, brand-positioning, brand-strategy, brand-voice, brand-identity, brand-guidelines, brand-context, brand-story, brand-manifesto, brand-packaging, brand-partnerships, brand-launch, brand-measurement, brand-architecture, rebranding, personal-brand, competitor-branding, and more
 
-### 6. Claude SEO (AgriciDaniel/claude-seo)
+### 7. Claude SEO (AgriciDaniel/claude-seo)
 
 | Field | Value |
 |-------|-------|
 | **Type** | SEO analysis plugin for Claude Code |
 | **Source** | https://github.com/AgriciDaniel/claude-seo |
 | **Purpose** | SEO audits, schema markup, content quality, AI search optimization, backlink analysis |
-| **Status** | ✅ Installed (`.claude/skills/seo/` + `.claude/agents/`) |
+| **Status** | ✅ Installed (`.claude/skills/seo/` + `.claude/agents/` + Python venv at `.venv/`) |
+
+**Verification:** All 25 sub-skills copied, 17 agent defs installed, Python dependencies installed in `.venv/` (playwright, matplotlib, weasyprint, google-api-client, etc.)
 
 **Available Sub-Skills (25):** seo-audit, seo-page, seo-technical, seo-content, seo-schema, seo-sitemap, seo-geo, seo-local, seo-maps, seo-backlinks, seo-cluster, seo-drift, seo-ecommerce, seo-hreflang, and more
 
@@ -102,3 +136,5 @@
 | `Design/Department/` | Department structure and workflows |
 | `Assets/Creatives/` | Generated creative assets (organized by platform) |
 | `Products/Assets/` | Product-specific design files (covers, thumbnails) |
+| `Design/References/skills/landing/` | Landing Page skill guides (brand overrides, tone, positioning) |
+| `Design/References/skills/aeo/` | AEO skill references (AI/LLM citation optimization) |

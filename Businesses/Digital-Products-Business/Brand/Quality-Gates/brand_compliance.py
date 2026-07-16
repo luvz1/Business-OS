@@ -363,17 +363,17 @@ def main():
         print(f"{'='*60}")
         print(f"  Errors:   {result['errors']}")
         print(f"  Warnings: {result['warnings']}")
-        print(f"  Passed:   {'✅ YES' if result['passed'] else '❌ NO'}")
+        print(f"  Passed:   {'YES' if result['passed'] else 'NO'}")
 
         print(f"\n  Dimension Scores:")
         for check_name, score in sorted(result["checks"].items()):
-            icon = "✅" if score >= 100 else "⚠️" if score >= 70 else "❌"
+            icon = "[OK]" if score >= 100 else "[!]" if score >= 70 else "[NO]"
             print(f"    {icon} {check_name:<20} {score}/100")
 
         if result["findings"]:
             print(f"\n  Findings ({len(result['findings'])}):")
             for f in result["findings"]:
-                icon = "❌" if f["status"] == "error" else "⚠️"
+                icon = "[NO]" if f["status"] == "error" else "[!]"
                 print(f"    {icon} [{f['status'].upper()}] {f['message']}")
 
     if not result["passed"]:

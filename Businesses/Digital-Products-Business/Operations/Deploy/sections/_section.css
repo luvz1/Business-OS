@@ -379,7 +379,7 @@ section { padding: var(--section-padding); }
   overflow: hidden;
 }
 
-.case-score .bar-before { height: 100%; background: #e74c3c; border-radius: 3px; }
+.case-score .bar-before { height: 100%; background: #C96B6B; border-radius: 3px; }
 .case-score .bar-after { height: 100%; background: var(--brand-teal); border-radius: 3px; }
 
 .case-score .nums { font-size: 13px; font-weight: 600; }

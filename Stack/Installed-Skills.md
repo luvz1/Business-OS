@@ -1,6 +1,6 @@
 # 🧠 Installed Skills
 
-> **Owned By:** Infrastructure-Agent · **Last Updated:** 2026-06-10
+> **Owned By:** Infrastructure-Agent · **Last Updated:** 2026-07-14
 
 ---
 
@@ -20,6 +20,9 @@
 | Context Budget | context | Context window auditing (ECC) | Referenced |
 | Video Perception | context | Video frame/audio analysis (CVV) | Referenced |
 | Frame Describer | context | Frame-to-text descriptions (CVV) | Referenced |
+| Humanizer | `/humanizer` | Remove AI writing patterns (33 pattern rules) | ✅ Installed |
+| Claude Design | `/claude-design` | Design artifacts in HTML — landing pages, prototypes, visual explorations | ✅ Installed |
+| Claude SEO | `/seo` | Full SEO analysis — technical, content, schema, GEO, backlinks, local, cluster, sitemaps | ✅ Installed (25 sub-skills, 17 agents) |
 
 ---
 
@@ -67,6 +70,38 @@ Origin: https://github.com/affaan-m/ecc (MIT license)
 
 Origin: https://github.com/jordanrendric/claude-video-vision (MIT license)
 Requires: ffmpeg, yt-dlp (optional), Gemini/Whisper/OpenAI API key
+
+---
+
+## Humanizer (blader/humanizer)
+
+| Field | Value |
+|-------|-------|
+| **Source** | https://github.com/blader/humanizer |
+| **Department** | Content |
+| **Status** | ✅ Installed at `~/.claude/skills/humanizer/SKILL.md` |
+| **Version** | 2.8.2 |
+| **Purpose** | Remove signs of AI-generated writing — 33 pattern-detection rules (em dash overuse, AI vocabulary, promotional language, rule of three, etc.) |
+| **Usage** | Use via `/humanizer` in Claude Code, or invoke Skill tool with `name: "humanizer"` |
+
+---
+
+## Claude Skills — Marketing & Content Suite
+
+8 skills installed from [claude-skills](https://github.com/nextlevelbuilder/claude-skills) — standard library skills for marketing, content, and product operations.
+
+| Skill | Trigger | Department | Purpose |
+|-------|---------|------------|---------|
+| AEO | context | Marketing | Answer Engine Optimization — optimize content for AI/LLM citation (ChatGPT, Perplexity, Claude, Gemini) |
+| Content Strategy | context | Content / Marketing | Content planning, topic clusters, editorial strategy |
+| Copywriting | context | Content | Marketing copy — landing pages, pricing, CTAs, hooks, homepage |
+| Landing Page | context | Marketing / Design | Premium landing page with 3D CSS, GSAP scroll, mouse-parallax |
+| Marketing Strategy | context | Marketing | Product positioning, GTM, competitive intel, launch plans |
+| Pricing Strategist | context | Product | Pricing model design, Van Westendorp PSMA, Good/Better/Best tiers |
+| Revenue Operations | context | Operations | Sales pipeline health, forecasting accuracy, GTM efficiency |
+| Social Media Manager | context | Marketing | Social strategy, content calendars, community management |
+
+Source: https://github.com/nextlevelbuilder/claude-skills
 
 ---
 

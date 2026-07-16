@@ -1,0 +1,17 @@
+{
+  "id": "research-d335f025",
+  "type": "research_dispatch",
+  "report_type": "youtube-trend",
+  "title": "Youtube Trend for 2026-07-11",
+  "summary": "Youtube Trend for 2026-07-11 \u2014 1 observations",
+  "body": "{\n  \"report_type\": \"youtube-trend\",\n  \"topic\": \"nervous system regulation\",\n  \"generated_at\": \"2026-07-11T16:22:08Z\",\n  \"observations_count\": 1,\n  \"competitors_count\": 0,\n  \"summary\": \"Youtube Trend for 2026-07-11\",\n  \"data_sources\": [],\n  \"findings\": []\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Video-Production",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-11T16:22:08Z",
+  "processed_at": null
+}

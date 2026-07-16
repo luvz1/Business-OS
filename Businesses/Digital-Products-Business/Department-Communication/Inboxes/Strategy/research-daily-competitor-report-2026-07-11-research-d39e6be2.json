@@ -1,0 +1,17 @@
+{
+  "id": "research-d39e6be2",
+  "type": "research_dispatch",
+  "report_type": "daily-competitor-report",
+  "title": "Daily Competitor Report for 2026-07-11",
+  "summary": "Daily Competitor Report for 2026-07-11 \u2014 1 observations",
+  "body": "{\n  \"report_type\": \"daily-competitor-report\",\n  \"topic\": \"Nervous System Regulation\",\n  \"generated_at\": \"2026-07-11T17:01:37Z\",\n  \"observations_count\": 1,\n  \"competitors_count\": 0,\n  \"summary\": \"Daily Competitor Report for 2026-07-11\",\n  \"data_sources\": [],\n  \"findings\": []\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Strategy",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-11T17:01:37Z",
+  "processed_at": null
+}

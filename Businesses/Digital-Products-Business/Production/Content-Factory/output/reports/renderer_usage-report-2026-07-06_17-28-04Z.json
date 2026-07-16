@@ -1,6 +1,0 @@
-{
-  "report_type": "renderer_usage",
-  "timestamp": "2026-07-06T17:28:04Z",
-  "status": "no_data",
-  "message": "No data available for renderer_usage report. Pass data to generate_all() to populate."
-}

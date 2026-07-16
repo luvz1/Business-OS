@@ -90,7 +90,22 @@ def get_shell():
 <meta name="description" content="21 proven steps to overcome chronic anxiety, silence overthinking, and reclaim your peace. Evidence-based CBT, ACT, and nervous system regulation tools.">
 <meta name="keywords" content="anxiety relief,nervous system regulation,calm mind,CBT,ACT,panic attacks,stress reduction">
 <link rel="canonical" href="https://blueprintstudios.site/">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='28' font-size='26'%3E🧘%3C/text%3E%3C/svg%3E">
+
+<!-- Social Meta -->
+<meta property="og:title" content="The Calm Mind Blueprint — Reclaim Your Peace">
+<meta property="og:description" content="21 proven steps to overcome chronic anxiety, silence overthinking, and reclaim your peace. Evidence-based CBT, ACT, and nervous system regulation tools.">
+<meta property="og:image" content="https://blueprintstudios.site/og-image.png">
+<meta property="og:url" content="https://blueprintstudios.site/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Calm Mind Blueprint — Reclaim Your Peace">
+<meta name="twitter:description" content="21 proven steps to overcome chronic anxiety, silence overthinking, and reclaim your peace.">
+<meta name="twitter:image" content="https://blueprintstudios.site/og-image.png">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">

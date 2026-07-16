@@ -239,16 +239,16 @@ def main():
 
             # Recommendations
             if trend["trend"] == "declining":
-                print(f"\n  ⚠️  Score is declining. Recommended actions:")
+                print(f"\n  [!] Score is declining. Recommended actions:")
                 print(f"      - Review recent violations")
                 print(f"      - Check quality gates for regressions")
                 print(f"      - Run brand audit to identify root causes")
             elif trend["volatility"] > 10:
-                print(f"\n  ⚠️  High volatility detected. Recommended actions:")
+                print(f"\n  [!] High volatility detected. Recommended actions:")
                 print(f"      - Stabilize brand compliance processes")
                 print(f"      - Add pre-publish brand checks")
             else:
-                print(f"\n  ✅ Trend and volatility within acceptable range.")
+                print(f"\n  [OK] Trend and volatility within acceptable range.")
 
         return
 

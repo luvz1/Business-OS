@@ -1,6 +1,0 @@
-{
-  "report_type": "credit_tracking",
-  "timestamp": "2026-07-06T17:35:55Z",
-  "status": "no_data",
-  "message": "No data available for credit_tracking report. Pass data to generate_all() to populate."
-}

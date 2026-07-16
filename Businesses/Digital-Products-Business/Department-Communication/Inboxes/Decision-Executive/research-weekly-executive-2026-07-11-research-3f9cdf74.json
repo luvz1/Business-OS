@@ -1,0 +1,17 @@
+{
+  "id": "research-3f9cdf74",
+  "type": "research_dispatch",
+  "report_type": "weekly-executive",
+  "title": "Weekly Executive for 2026-07-11",
+  "summary": "Weekly Executive for 2026-07-11 \u2014 0 observations",
+  "body": "{\n  \"report_type\": \"weekly-executive\",\n  \"topic\": \"nervous system regulation\",\n  \"generated_at\": \"2026-07-11T16:05:12Z\",\n  \"observations_count\": 0,\n  \"competitors_count\": 0,\n  \"summary\": \"Weekly Executive for 2026-07-11\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"observations_count\": 0,\n      \"competitors_count\": 0,\n      \"report_date\": \"2026-07-11\"\n    }\n  ]\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Decision-Executive",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-11T16:05:12Z",
+  "processed_at": null
+}

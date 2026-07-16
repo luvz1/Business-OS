@@ -1,0 +1,82 @@
+{
+  "brief_id": "COVER-2026-07-12-2CC6AB3B",
+  "brief_type": "product_cover",
+  "created_at": "2026-07-12T15:32:46Z",
+  "title": "Daily Calm Routine: The Ultimate Step-by-Step Checklist",
+  "subtitle": "",
+  "product_type": "ebook",
+  "format": "PDF",
+  "dimensions": {
+    "width": 1200,
+    "height": 1800,
+    "ratio": "2:3",
+    "dpi": 300,
+    "safe_zone": 60
+  },
+  "colors": {
+    "background": "#F7F5F0",
+    "primary_text": "#2D2A26",
+    "secondary_text": "#8C8A86",
+    "cta": "#4A9E8E",
+    "accent": "#4A9E8E",
+    "background_gradient": "linear-gradient(135deg, #F7F5F0 0%, #FFFFFF 100%)"
+  },
+  "typography": {
+    "headings": {
+      "family": "Playfair Display",
+      "fallback": "Georgia, serif",
+      "weight": 700
+    },
+    "body": {
+      "family": "Inter",
+      "fallback": "-apple-system, sans-serif",
+      "weight": 400
+    },
+    "scale": {
+      "h1": "clamp(32px, 5vw, 52px)",
+      "h2": "clamp(26px, 3.5vw, 36px)",
+      "h3": "clamp(17px, 2vw, 20px)",
+      "body": "15-17px",
+      "small": "13-14px",
+      "caption": "11-12px"
+    }
+  },
+  "layout": {
+    "heading_position": "center-upper-third",
+    "subtitle_position": "center-middle",
+    "cta_position": "center-lower-third",
+    "background_style": "gradient_hero or solid_off_white",
+    "accent_element": "bottom-decorative-bar or circle-ornament",
+    "text_alignment": "center",
+    "max_text_width_pct": 80
+  },
+  "brand_guidelines": {
+    "spacing": {
+      "grid": 8,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64
+      ]
+    },
+    "border_radius": {
+      "small": 8,
+      "medium": 12,
+      "large": 16,
+      "pill": 999
+    },
+    "shadows": {
+      "card": "0 2px 8px rgba(45, 42, 38, 0.08)",
+      "elevated": "0 4px 16px rgba(45, 42, 38, 0.12)",
+      "modal": "0 8px 32px rgba(45, 42, 38, 0.16)"
+    },
+    "voice_personality": "Warm, science-literate, direct"
+  },
+  "canva_instructions": "Canva Design Brief — Daily Calm Routine: The Ultimate Step-by-Step Checklist\n  Canvas: 1200×1800px (ratio 2:3)\n  Safe Zone: 60px from all edges\n  DPI: 300 (print) / 72 (digital)\n  Keep all critical content within the 60px safe zone.\n  Export as PNG at full resolution.",
+  "status": "brief_generated"
+}

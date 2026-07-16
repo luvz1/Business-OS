@@ -1,0 +1,32 @@
+{
+  "brief_id": "b8e6bedb-a25f-4654-9ca2-954d61c66d2d",
+  "source_pde": "engine.py-day-21",
+  "topic": "Relapse Prevention",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "content_type": "trust",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "conversational, relatable",
+  "brand_voice": "professional, approachable",
+  "core_angle": "The honest story behind Relapse Prevention and why it genuinely matters.\nTrend: Relapse Prevention for anxiety relief \u2014 growing interest in nervous system regulation and somatic practices",
+  "key_points": [
+    "Relapse Prevention is one of the most effective tools for calming an overactive nervous system",
+    "Most people overcomplicate Relapse Prevention \u2014 the real power is in consistency, not intensity",
+    "Research shows Relapse Prevention activates the parasympathetic nervous system within 2-5 minutes",
+    "Relapse Prevention works best when integrated into a complete anxiety management system",
+    "Relatable opening scenario",
+    "Shared values or mission alignment",
+    "Behind-the-scenes or authentic moment"
+  ],
+  "hook_direction": "story",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 300,
+    "media_type": "image"
+  },
+  "cta_text": "Follow @thecalmmindz for daily anxiety relief tips",
+  "status": "draft",
+  "created_at": "2026-07-15T14:00:02.920895+00:00"
+}

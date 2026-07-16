@@ -1,0 +1,17 @@
+{
+  "id": "research-2b599344",
+  "type": "research_dispatch",
+  "report_type": "seo-report",
+  "title": "Seo Report for 2026-07-11",
+  "summary": "Seo Report for 2026-07-11 \u2014 1 observations",
+  "body": "{\n  \"report_type\": \"seo-report\",\n  \"topic\": \"Nervous System Regulation\",\n  \"generated_at\": \"2026-07-11T17:01:37Z\",\n  \"observations_count\": 1,\n  \"competitors_count\": 0,\n  \"summary\": \"Seo Report for 2026-07-11\",\n  \"data_sources\": [],\n  \"findings\": []\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "SEO",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-11T17:01:37Z",
+  "processed_at": null
+}

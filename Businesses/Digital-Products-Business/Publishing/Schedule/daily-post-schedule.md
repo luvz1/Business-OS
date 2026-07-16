@@ -2,37 +2,48 @@
 
 > **Purpose:** Standard daily posting schedule for all platforms.
 > **Owner:** Automation Agent
-> **Status:** 🟡 Need to configure cron triggers
+> **Status:** 🟢 Operational
 
 ---
 
 ## Schedule Matrix
 
-| Time (UTC) | Platform | Content Type | Tool | Cadence |
-|------------|----------|-------------|------|---------|
-| 07:00 | TikTok | Anxiety tip (15-30s) | WoopSocial | Daily |
-| 08:00 | Instagram | Reel / Carousel | WoopSocial | Daily |
-| 09:00 | Pinterest | Pin (infographic) | WoopSocial | Daily |
-| 10:00 | Reddit | Value post | Playwright | 3x/week |
-| 11:00 | Medium | Article | Playwright | 2x/week |
-| 12:00 | TikTok | Educational | WoopSocial | Daily |
-| 14:00 | Quora | In-depth answer | Playwright | 2x/week |
-| 15:00 | Bluesky | Micro-content | Playwright | Daily |
-| 18:00 | TikTok | Trend/engagement | WoopSocial | Daily |
-| 20:00 | Pinterest | Product pin | WoopSocial | Daily |
+| Time (UTC) | Platform(s) | Content Type | Tool |
+|------------|-------------|-------------|------|
+| 06:30 | Medium / Reddit / Quora + Bluesky | Flex posting + Micro-content | Edge Playwright + **Buffer** |
+| 07:00 | TikTok + Instagram Story | Anxiety tip + Story | WoopSocial |
+| 09:00 | Medium / Reddit / Quora + Pinterest | Flex posting + Pin | Edge Playwright + WoopSocial |
+| 10:00 | **YouTube** | **Video / Short** | **Buffer** |
+| 11:00 | Medium / Reddit / Quora + Bluesky | Flex posting + Micro-content | Edge Playwright + **Buffer** |
+| 12:00 | Instagram Reel | Video post | WoopSocial |
+| 12:30 | TikTok #2 | Educational | WoopSocial |
+| 13:30 | Medium / Reddit / Quora + Pinterest | Flex posting + Pin | Edge Playwright + WoopSocial |
+| 15:00 | Medium / Reddit / Quora + Bluesky | Flex posting + Micro-content | Edge Playwright + **Buffer** |
+| 17:00 | TikTok #3 + Instagram Story | Trend + Story | WoopSocial |
+| 18:00 | **YouTube #2** | **Video / Short** | **Buffer** |
+| 18:30 | Medium / Reddit / Quora + Pinterest | Flex posting + Pin | Edge Playwright + WoopSocial |
+| 20:00 | TikTok #4 | Engagement | WoopSocial |
+| 21:00 | Instagram Story #4 | Story | WoopSocial |
+| 22:00 | Medium / Reddit / Quora + Bluesky | Flex posting + Micro-content | Edge Playwright + **Buffer** |
 
 ## Daily Post Count
 
 | Platform | Daily Posts |
 |----------|-------------|
-| TikTok | 3 |
-| Instagram | 1 |
-| Pinterest | 2 |
-| Reddit | 0.5 (3/week) |
-| Quora | 0.3 (2/week) |
-| Bluesky | 1 |
-| Medium | 0.3 (2/week) |
-| **Total** | **~8/day** |
+| TikTok | 4 |
+| Instagram (Reel) | 1 |
+| Instagram (Story) | 2 |
+| Pinterest | 3 |
+| **YouTube** | **2** |
+| Reddit | ~7 (included in flex slots) |
+| Quora | ~7 (included in flex slots) |
+| Medium | ~7 (included in flex slots) |
+| Bluesky | 4 |
+| **Total** | **~30/day** |
+
+## Flex Slot Summary
+
+Edge (Medium/Reddit/Quora) flex slots run at 06:30, 09:00, 11:00, 13:30, 15:00, 18:30, 22:00 — up to 7 posts each per day.
 
 ## Cron Schedule
 

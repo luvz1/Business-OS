@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:01.451187",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:01.452084",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:01.453131",
+        "brief_id": "53ac9311-aec3-4cd0-b512-bf7f1f222ef5"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:01.594390",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-53ac9311"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:01.728687",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:01.451177"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:01.730664",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:01.731428",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:01.731708",
+        "brief_id": "c05ab038-fc89-4cc0-b400-eb7b420a4c19"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:01.867961",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-c05ab038"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.178808",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:01.730657"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.183847",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.184848",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.185531",
+        "brief_id": "93a762e4-d264-4b18-bf9e-870f1f4ae44d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.409950",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-93a762e4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.538853",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:02.183839"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.540765",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.541460",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.541713",
+        "brief_id": "47287745-d88a-4fcd-b866-4b1ce08406e5"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.674941",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-47287745"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.804681",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:02.540759"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.806574",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.807281",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.807554",
+        "brief_id": "b8e6bedb-a25f-4654-9ca2-954d61c66d2d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:02.933963",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-b8e6bedb"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.065406",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:02.806569"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.067328",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.068192",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.068471",
+        "brief_id": "cbbb541d-867d-4b2b-829a-71ff8ee51cb2"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.188360",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-cbbb541d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.311360",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:03.067322"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.316670",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.317751",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.318090",
+        "brief_id": "0709d508-18ba-49cf-847e-5a03fe74daa7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.440007",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-0709d508"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.562217",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:03.316655"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.564192",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.564876",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.565132",
+        "brief_id": "f76dda7c-2142-40c3-b339-c7b0901ad1e3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.682357",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-f76dda7c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.803122",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:03.564186"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.808620",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.809308",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.809561",
+        "brief_id": "39fd85da-e381-4caf-aecc-2ab9e667591e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:03.927468",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-39fd85da"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.064145",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:03.808614"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.066295",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.067086",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.067459",
+        "brief_id": "e3a62031-8e88-4335-8bfe-88f031a64d0c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.185908",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-e3a62031"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.309025",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:04.066288"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.311056",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.311726",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.311978",
+        "brief_id": "15918bc8-29f4-4a4b-83f5-5b479ed83aa3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.433615",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-15918bc8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.554738",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:04.311050"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.556791",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.557449",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.557701",
+        "brief_id": "46b37ecc-42ab-4631-8ddf-21ca97dfd0e3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.677838",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-46b37ecc"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.799302",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:04.556784"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.802700",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.803582",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.803919",
+        "brief_id": "9557ba24-4e7f-431b-bb9d-6c80ed0a7a8a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:04.923099",
+        "writer": "Article-Writer",
+        "script_id": "art-9557ba24"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.053417",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:04.802691"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.055465",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.056122",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.056371",
+        "brief_id": "883e6ee6-97a9-411f-98f0-bfab0bcd8602"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.173664",
+        "writer": "Article-Writer",
+        "script_id": "art-883e6ee6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.299054",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:05.055459"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.304704",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.305387",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.305643",
+        "brief_id": "05e8cbbe-cfa3-41da-932c-965375284ba8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.425467",
+        "writer": "Article-Writer",
+        "script_id": "art-05e8cbbe"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.547048",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:05.304698"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.550400",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.551409",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.551750",
+        "brief_id": "6fb55bf8-e851-4939-86d3-96eb220955d8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.670472",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-6fb55bf8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.790928",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:05.550389"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.793103",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.797004",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.797418",
+        "brief_id": "2afdf967-40cc-4d6d-804e-9ee37ea57264"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:05.915124",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-2afdf967"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.054728",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:05.793097"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.060398",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.061064",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.061314",
+        "brief_id": "dfa3d770-3ef8-4939-af83-9712f68a3f19"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.180170",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-dfa3d770"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.310389",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:06.060391"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.312534",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.313239",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.313602",
+        "brief_id": "f2780135-4322-4105-bae6-fe590d98a2ac"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.430898",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f2780135"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.554869",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:06.312529"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.557225",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.558011",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.558282",
+        "brief_id": "d626ee20-36ef-4ce8-abc1-b59723aa5357"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.677498",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-d626ee20"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.801480",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:06.557218"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.803739",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.804447",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.804699",
+        "brief_id": "3cd953cf-ca74-4bbe-b062-00a7e0f34399"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:06.924419",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-3cd953cf"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.048170",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:06.803733"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.050698",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.051401",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.051651",
+        "brief_id": "cebb63c9-e46f-4db7-9f96-c4da35eb259f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.170530",
+        "writer": "Article-Writer",
+        "script_id": "art-cebb63c9"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.292620",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:07.050690"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.294942",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.295764",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.296043",
+        "brief_id": "64d1adff-1f24-4273-9879-45041765cb63"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.414774",
+        "writer": "Article-Writer",
+        "script_id": "art-64d1adff"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.542139",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:07.294936"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.544645",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.545349",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.545602",
+        "brief_id": "ac08099a-1e77-4a12-ad16-52b2218471b8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.662816",
+        "writer": "Article-Writer",
+        "script_id": "art-ac08099a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.783618",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:07.544639"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.786163",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.786934",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.787198",
+        "brief_id": "fa62f1b5-654d-4b7f-9b3f-170ae0c438b9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:07.904775",
+        "writer": "Article-Writer",
+        "script_id": "art-fa62f1b5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.038974",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:07.786156"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.042172",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.043371",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.043683",
+        "brief_id": "20e75166-c5ac-489e-b3f8-db3fe8abf036"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.164060",
+        "writer": "Article-Writer",
+        "script_id": "art-20e75166"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.290683",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:08.042164"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.293387",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.294106",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.294359",
+        "brief_id": "07bba68c-c193-471e-8673-1ca56bd64a00"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.413727",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-07bba68c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.534556",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:08.293379"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.536872",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.537545",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.537802",
+        "brief_id": "89ef18ed-fa10-421b-af94-ec8ee07b5f94"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.658809",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-89ef18ed"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.779235",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:08.536866"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.785142",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.785821",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.786074",
+        "brief_id": "cd958328-730e-4ebf-bab7-8e8d6b82cb90"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:08.903160",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-cd958328"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.028319",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:08.785136"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.031613",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.032305",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.032559",
+        "brief_id": "bd89eb45-f05d-49cf-a278-faca513a0002"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.151567",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-bd89eb45"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.276887",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:09.031607"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.279758",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.280612",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.280870",
+        "brief_id": "66cd46a6-023c-4099-98ff-90251882b4b7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.400230",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-66cd46a6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.521620",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:09.279752"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.524049",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.524735",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.524989",
+        "brief_id": "c03729f6-ba65-4566-bac0-0f7a78369ba1"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.643122",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-c03729f6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.763131",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:09.524042"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.765878",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.766539",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.766790",
+        "brief_id": "ec74945d-ea08-43b1-8d65-e5b3494ebacf"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:09.884368",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-ec74945d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.012652",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:09.765871"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.018880",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.023590",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.023989",
+        "brief_id": "17c9bfae-d677-45ce-9a8d-e13409f4141c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.145958",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-17c9bfae"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.276903",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:10.018866"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.280142",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.280845",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.281100",
+        "brief_id": "33f2b807-c311-4b87-ad4d-48a0d918557e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.400117",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-33f2b807"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.520787",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:10.280135"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.523888",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.524653",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.524913",
+        "brief_id": "f4f4aa11-8989-4784-b107-1bf6890e16e0"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.643835",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-f4f4aa11"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.767472",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:10.523881"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.770273",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.771004",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.771257",
+        "brief_id": "7699eb64-73ff-437e-b16e-abca5323866b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:10.890342",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-7699eb64"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:11.014976",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:10.770266"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Relapse Prevention",
+    "day": 21,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:11.017964",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:11.018778",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-021-2026-07-15\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:11.019058",
+        "brief_id": "1de06eeb-d95b-4b62-808e-4a62001eae8a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:11.137436",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-1de06eeb"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-15T07:00:11.259637",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-15T07:00:11.017957"
+  }
+]

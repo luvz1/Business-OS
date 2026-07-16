@@ -4,6 +4,7 @@
   "private": true,
   "description": "Landing page for The Calm Mind Blueprint",
   "dependencies": {
-    "@netlify/blobs": "^8.2.0"
+    "@netlify/blobs": "^8.2.0",
+    "motion": "^12.42.2"
   }
 }

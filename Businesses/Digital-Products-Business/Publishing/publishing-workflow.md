@@ -23,7 +23,16 @@ Before any post goes live:
 5. Confirm `schedule.type` is correct (PUBLISH_NOW or SCHEDULE_FOR_LATER)
 6. Log result to Publishing/Logs/publishing-log.md
 
-## Playwright Publishing (Reddit, Quora, Bluesky, Medium)
+## Buffer Publishing (YouTube, Bluesky)
+
+1. Publishing bridge generates outbox JSON in `Production/Content-Factory/output/buffer-outbox/`
+2. `slot_executor.py` reads the latest outbox file for the target platform
+3. Calls `buffer_poster.py --platform <platform> --text "<content>" [--title "<title>"] [--link "<url>"]`
+4. Buffer posts via GraphQL API (`api.buffer.com/graphql`)
+5. On success, outbox file is archived to `buffer-outbox/archived/`
+6. Log result to `Publishing/Logs/publishing-log.md`
+
+## Playwright Publishing (Reddit, Quora, Medium)
 
 1. Platform agent opens Playwright browser session
 2. Navigate to platform's post creation page

@@ -1,0 +1,7 @@
+{
+  "service": "Buffer (Social Media Publishing)",
+  "api_key": "ZrtrFEtMA4BdVpchNaY6mlAVcqecUchHFBmsdN1uFGs",
+  "used_by": ["Production/Publishing-Execution-Manager/", "Production/Content-Factory/publishing_bridge.py"],
+  "env_var": "BUFFER_ACCESS_TOKEN",
+  "notes": "For Bluesky, YouTube Shorts, YouTube Longform publishing."
+}

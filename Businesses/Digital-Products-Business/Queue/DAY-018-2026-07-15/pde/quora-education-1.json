@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-18",
+  "decision_id": "ddc-018-quora-5cde5132",
+  "platform": "quora",
+  "topic": "Sleep & Recovery",
+  "format": "quora_answer",
+  "content_type": "education",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "How Sleep & Recovery works as a practical, science-backed skill for anxiety relief.",
+  "key_points": [
+    "What Sleep & Recovery actually does to your nervous system",
+    "Step-by-step: How to practice Sleep & Recovery",
+    "Real example: Sleep & Recovery in action for anxiety relief",
+    "Common mistakes people make with Sleep & Recovery",
+    "Key takeaway: making Sleep & Recovery a daily habit"
+  ],
+  "hook_direction": "education",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 15000,
+    "media_type": "text"
+  }
+}

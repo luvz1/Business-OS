@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEO Quick Reference Guide — Product Display</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: #F7F5F0;
+    color: #2D2A26;
+  }
+  .hero {
+    background: linear-gradient(135deg, #4A9E8E 0%, #2D2A26 100%);
+    padding: 4em 2em; text-align: center; color: white;
+  }
+  .hero h1 {
+    font-family: 'Georgia', serif;
+    font-size: clamp(1.8em, 5vw, 3.2em);
+    max-width: 800px; margin: 0 auto 0.5em;
+    line-height: 1.2;
+  }
+  .hero .type {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    padding: 0.4em 1.2em; border-radius: 999px;
+    font-size: 0.85em; text-transform: uppercase;
+    letter-spacing: 1px; margin-bottom: 1.5em;
+  }
+  .cover-display {
+    margin: -3em auto 3em;
+    max-width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 12px 48px rgba(0,0,0,0.2);
+    overflow: hidden;
+  }
+  .cover-display img {
+    width: 100%; display: block;
+  }
+  .details { max-width: 800px; margin: 3em auto; padding: 0 2em; }
+  .details h2 { font-size: 1.3em; color: #4A9E8E; margin: 2em 0 0.5em; }
+  .details ul { padding-left: 1.2em; line-height: 1.8; color: #8C8A86; }
+  .details li { margin: 0.3em 0; }
+  .cta-box {
+    background: white; border-radius: 16px; padding: 2em;
+    text-align: center; margin: 3em auto; max-width: 500px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  }
+  .cta-box .price {
+    font-size: 2em; font-weight: 700; color: #2D2A26;
+    margin-bottom: 0.5em;
+  }
+  .cta-box .button {
+    display: inline-block;
+    background: #4A9E8E; color: white;
+    padding: 0.8em 2.5em; border-radius: 999px;
+    text-decoration: none; font-weight: 600;
+    transition: transform 0.2s;
+  }
+  .cta-box .button:hover { transform: scale(1.05); }
+  footer {
+    text-align: center; padding: 3em;
+    color: #8C8A86; font-size: 0.85em;
+  }
+</style>
+</head>
+<body>
+  <section class="hero">
+    <div class="type">Ebook</div>
+    <h1>SEO Quick Reference Guide</h1>
+    <p style="opacity:0.8;font-size:1.05em;">Blueprint Studios</p>
+  </section>
+  
+  <section class="details">
+    <h2>About This Product</h2>
+    <p style="line-height:1.7;color:#8C8A86;">Professionally designed and brand-consistent digital product created with Blueprint Studios' design system.</p>
+    <h2>What's Inside</h2>
+    <ul>
+      <li>Professionally designed interior layout</li>
+      <li>Brand-consistent typography and color</li>
+      <li>Multiple export formats</li>
+      <li>Print-ready option</li>
+    </ul>
+  </section>
+  <div class="cta-box">
+    <div class="price">$9.99</div>
+    <a href="#" class="button">Add to Cart</a>
+  </div>
+  <footer>
+    <p>Blueprint Studios &middot; Mockup Preview</p>
+  </footer>
+</body>
+</html>

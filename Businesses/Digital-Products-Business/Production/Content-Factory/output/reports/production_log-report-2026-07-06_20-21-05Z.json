@@ -1,6 +1,0 @@
-{
-  "report_type": "production_log",
-  "timestamp": "2026-07-06T20:21:05Z",
-  "status": "no_data",
-  "message": "No data available for production_log report. Pass data to generate_all() to populate."
-}

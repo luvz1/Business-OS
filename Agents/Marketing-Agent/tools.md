@@ -19,7 +19,24 @@
 | **TaskCreate / TaskUpdate** | Manage campaign tasks, cross-agent handoffs, launch checklists |
 | **Browser** | Inspect competitor ads, landing pages, campaign funnel flows |
 
-### WoopSocial MCP (Social Media Publishing)
+## 2. Claude Code Skills
+
+| Skill | Purpose | Status |
+|-------|---------|--------|
+| **SEO (claude-seo)** | Full SEO analysis: technical, content, schema, GEO/AI search, backlinks, local SEO, sitemaps, topic clustering | ✅ Installed (25 sub-skills, 17 agents) |
+| **AEO (Answer Engine Optimization)** | Optimize content for citation by ChatGPT, Perplexity, Claude, Gemini | ✅ Installed |
+| **Content Strategy** | Topic clusters, editorial planning, content architecture | ✅ Installed |
+| **Social Media Manager** | Social strategy, content calendars, platform selection, engagement | ✅ Installed |
+| **Copywriting** | Marketing copy for all channels — ads, landing pages, CTAs, hooks | ✅ Installed |
+| **Marketing Strategy** | Positioning, GTM, competitive analysis, ICP definition, launch plans | ✅ Installed |
+
+## 3. MCP Tools (Model Context Protocol)
+
+| Tool | Purpose |
+|---|---|
+| **WebSearch** | Ad platform research, competitor ad analysis, industry benchmarks, channel trends |
+
+### 3.1 WoopSocial MCP (Social Media Publishing)
 
 | Tool | Use Case |
 |------|----------|

@@ -7,9 +7,10 @@ import json
 from pathlib import Path
 from datetime import datetime
 
-ANALYTICS_DIR = Path("Analytics")
+DPB_ROOT = Path(__file__).resolve().parent.parent.parent
+ANALYTICS_DIR = DPB_ROOT / "Analytics"
 POSTING_LOGS_DIR = ANALYTICS_DIR / "posting-logs"
-LIVE_METRICS = ANALYTICS_DIR / "live-metrics.json"
+LIVE_METRICS = DPB_ROOT.parent.parent / "Analytics" / "live-metrics.json"
 PUBLISH_LOG = ANALYTICS_DIR / "publish-log.jsonl"
 
 def read_posting_logs():
