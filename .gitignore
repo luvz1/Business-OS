@@ -28,6 +28,20 @@ Desktop.ini
 
 # === IDE ===
 .idea/
+
+# === Auto-generated reports (CEO Dashboard, daily briefings) ===
+**/reports/
+**/latest-briefing.*
+**/performance-review.json
+
+# === Agent transient data (intake/output) ===
+Agents/*/intake/
+Agents/*/output/
+
+# === Runtime state ===
+**/.daemon-heartbeat.json
+**/.monitor-cache.json
+**/.orchestrator-state.json
 .vscode/
 *.swp
 *.swo
