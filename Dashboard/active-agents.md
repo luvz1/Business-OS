@@ -14,6 +14,8 @@
 | Content-Agent | :writing_hand: | `{{agent_status.content}}` | Content creation, editorial calendar, brand voice | `{{agent_workload_summary.content}}` | `{{agent_health.content}}` |
 | Content-Auditor | :white_check_mark: | `{{agent_status.auditor}}` | Content quality review, brand voice compliance | `{{agent_workload_summary.auditor}}` | `{{agent_health.auditor}}` |
 | Marketing-Agent | :loudspeaker: | `{{agent_status.marketing}}` | Campaign execution, channel management, analytics | `{{agent_workload_summary.marketing}}` | `{{agent_health.marketing}}` |
+| Product-Builder-Agent | :building_construction: | 🟢 Active | Product creation, content development, asset production | — | — |
+| Product-Opportunity-Agent | :bulb: | 🟢 Active | Product opportunity research, trend analysis, demand signals | — | — |
 | Operations-Agent | :gear: | `{{agent_status.operations}}` | Process management, task routing, compliance | `{{agent_workload_summary.operations}}` | `{{agent_health.operations}}` |
 | Automation-Agent | :robot: | `{{agent_status.automation}}` | Workflow automation, integrations, system health | `{{agent_workload_summary.automation}}` | `{{agent_health.automation}}` |
 | Launch-Agent | :rocket: | `{{agent_status.launch}}` | Product and campaign launch coordination | `{{agent_workload_summary.launch}}` | `{{agent_health.launch}}` |
@@ -24,6 +26,21 @@
 | Analytics-Agent | :chart_with_upwards_trend: | `{{agent_status.analytics}}` | Performance tracking, dashboards, data intelligence | `{{agent_workload_summary.analytics}}` | `{{agent_health.analytics}}` |
 | Education-Agent | :graduate: | `{{agent_status.education}}` | Course creation, curriculum design, lessons | `{{agent_workload_summary.education}}` | `{{agent_health.education}}` |
 | Ecommerce-Agent | :shopping_cart: | `{{agent_status.ecommerce}}` | Product listings, promotions, store optimization | `{{agent_workload_summary.ecommerce}}` | `{{agent_health.ecommerce}}` |
+| Brand-Guardian | :shield: | 🟢 Active | Brand consistency enforcement & auditing | — | — |
+| Image-Prompt-Engineer | :artist: | 🟢 Active | Structured AI image prompt creation | — | — |
+| UI-Designer | :pencil: | 🟢 Active | UI design & component architecture | — | — |
+| UX-Architect | :bricks: | 🟢 Active | Info architecture & user journeys | — | — |
+| UX-Researcher | :mag: | 🟢 Active | User research & insight synthesis | — | — |
+| Visual-Storyteller | :frame_photo: | 🟢 Active | Visual narrative & asset planning | — | — |
+| Whimsy-Injector | :sparkles: | 🟢 Active | Personality in brand touchpoints | — | — |
+| Accessibility-Auditor | :wheelchair: | 🟢 Active | WCAG compliance & accessibility review | — | — |
+| Performance-Benchmarker | :stopwatch: | 🟢 Active | Design performance benchmarking | — | — |
+| Persona-Walkthrough | :busts_in_silhouette: | 🟢 Active | Persona simulation & journey validation | — | — |
+| Reality-Checker | :hammer: | 🟢 Active | Design feasibility validation | — | — |
+| Test-Automation-Engineer | :test_tube: | 🟢 Active | Visual regression & test automation | — | — |
+| Inclusive-Visuals | :rainbow: | 🟢 Active | Inclusive design & representation | — | — |
+| Designer-Agent | :art: | 🟢 Active | Cover/Canva/Email social template design | — | — |
+| Creative-Agent | :paintbrush: | 🟢 Active | Visual creative & motion design | — | — |
 
 **Schema Definitions:**
 

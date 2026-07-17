@@ -45,6 +45,24 @@
 | Education-Agent | Course creation, curriculum design, lesson content | 🟢 Active | `Agents/Education-Agent/` |
 | Ecommerce-Agent | Product listings, promotions, store optimization | 🟢 Active | `Agents/Ecommerce-Agent/` |
 
+## Business-Level Agents (Brand & Design)
+
+| Agent | Role | Status | Home Directory |
+|---|---|---|---|
+| Brand-Guardian | Brand consistency enforcement & auditing | 🟢 Active | `Businesses/Digital-Products-Business/Brand/Brand-Guardian/` |
+| Image-Prompt-Engineer | Structured AI image prompt creation | 🟢 Active | `Businesses/Digital-Products-Business/Brand/Image-Prompt-Engineer/` |
+| UI-Designer | UI design & component architecture | 🟢 Active | `Businesses/Digital-Products-Business/Brand/UI-Designer/` |
+| UX-Architect | Info architecture & user journeys | 🟢 Active | `Businesses/Digital-Products-Business/Brand/UX-Architect/` |
+| UX-Researcher | User research & insight synthesis | 🟢 Active | `Businesses/Digital-Products-Business/Brand/UX-Researcher/` |
+| Visual-Storyteller | Visual narrative development | 🟢 Active | `Businesses/Digital-Products-Business/Brand/Visual-Storyteller/` |
+| Whimsy-Injector | Personality in brand touchpoints | 🟢 Active | `Businesses/Digital-Products-Business/Brand/Whimsy-Injector/` |
+| Accessibility-Auditor | WCAG compliance checking | 🟢 Active | `Businesses/Digital-Products-Business/Brand/Accessibility-Auditor/` |
+| Performance-Benchmarker | Design performance benchmarking | 🟢 Active | `Businesses/Digital-Products-Business/Brand/Performance-Benchmarker/` |
+| Persona-Walkthrough | Persona simulation & journey validation | 🟢 Active | `Businesses/Digital-Products-Business/Brand/Persona-Walkthrough/` |
+| Reality-Checker | Design feasibility validation | 🟢 Active | `Businesses/Digital-Products-Business/Brand/Reality-Checker/` |
+| Test-Automation-Engineer | Visual regression & test automation | 🟢 Active | `Businesses/Digital-Products-Business/Brand/Test-Automation-Engineer/` |
+| Inclusive-Visuals | Inclusive design & representation | 🟢 Active | `Businesses/Digital-Products-Business/Brand/Inclusive-Visuals/` |
+
 ---
 
 ## Agent Status Definitions

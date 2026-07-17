@@ -175,6 +175,7 @@ class CoverEngine:
         product_type: str = "ebook",
         author: str = "Blueprint Studios",
         output_dir: str | Path | None = None,
+        image_path: str | Path | None = None,
     ) -> dict:
         """Generate a complete cover (PNG + print-ready PDF + thumbnail).
 
@@ -194,14 +195,38 @@ class CoverEngine:
         safe = cfg["safe"]
         output_dir = Path(output_dir or PRODUCT_ASSETS_DIR)
 
+        # Try Pollinations background first, fall back to programmatic
+        if image_path is None:
+            try:
+                from pollinations_integration import generate_background
+                bg_path = generate_background(
+                    title=title,
+                    product_type=product_type,
+                    dimensions=(canvas_w, canvas_h),
+                )
+                if bg_path:
+                    image_path = bg_path
+            except Exception:
+                pass
+
         # Build the cover image using Pillow
         from PIL import Image, ImageDraw, ImageFont
 
         img = Image.new("RGB", (canvas_w, canvas_h), OFF_WHITE)
         draw = ImageDraw.Draw(img)
 
-        # Background treatment
-        self._draw_background(draw, canvas_w, canvas_h, product_type)
+        # If we have a Pollinations-generated background, paste it
+        if image_path:
+            try:
+                bg = Image.open(str(image_path)).resize((canvas_w, canvas_h), Image.LANCZOS)
+                img.paste(bg, (0, 0))
+                img = img.copy()
+                draw = ImageDraw.Draw(img)
+            except Exception:
+                image_path = None  # Fall through to programmatic background
+
+        if not image_path:
+            self._draw_background(draw, canvas_w, canvas_h, product_type)
 
         # Decorative bars
         self._draw_decorative_bars(draw, canvas_w, canvas_h)

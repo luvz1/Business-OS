@@ -568,6 +568,9 @@ class ProductFactory:
             "quality_status": product["quality_gate"].get("status"),
         })
 
+        # H7: Create/update cross-department asset manifest
+        self._create_asset_registry(product, rendering)
+
         self.generated.append(product)
 
         return product
@@ -928,13 +931,154 @@ class ProductFactory:
         with open(log_file, "a", encoding="utf-8") as f:
             f.write(json.dumps(entry, ensure_ascii=False, default=str) + "\n")
 
+    def _create_asset_registry(self, product: dict, rendering: dict | None = None):
+        """Create/update the asset registry — a cross-department manifest of
+        Design pipeline output that downstream systems (Content Factory,
+        Marketing, Social, Email) can query to find generated assets.
+
+        Written to Products/Factory/asset_registry.json.
+        """
+        registry_path = FACTORY_DIR / "asset_registry.json"
+        slug = _sanitize_filename(product.get("title", "unknown"))
+
+        # Gather asset paths
+        assets = {
+            "product_id": product.get("product_id", "unknown"),
+            "title": product.get("title", "unknown"),
+            "type": product.get("type", "unknown"),
+            "slug": slug,
+            "generated_at": _now_iso(),
+            "quality_score": product.get("quality_gate", {}).get("score"),
+        }
+
+        # Cover image paths
+        cover_png = next(iter(sorted((PRODUCTS_DIR / "Assets").glob(f"{slug}*cover*.png"))), None) if (PRODUCTS_DIR / "Assets").exists() else None
+        if cover_png:
+            assets["cover_png"] = str(cover_png)
+            assets["cover_thumbnail"] = str(cover_png).replace("-cover.png", "-thumbnail.png")
+
+        # Design output paths
+        DESIGN_DIR = BUSINESS_DIR / "Design"
+        covers_dir = DESIGN_DIR / "output" / "images" / "covers"
+        interiors_dir = DESIGN_DIR / "output" / "interiors"
+        templates_dir = DESIGN_DIR / "output" / "templates"
+        exports_dir = DESIGN_DIR / "output" / "exports"
+        mockups_dir = DESIGN_DIR / "output" / "mockups"
+
+        cover_html = covers_dir / f"{slug}-cover-preview.html"
+        if cover_html.exists():
+            assets["cover_html"] = str(cover_html)
+
+        interior_pdf = interiors_dir / f"{slug}.pdf"
+        if interior_pdf.exists():
+            assets["interior_pdf"] = str(interior_pdf)
+
+        template_md = templates_dir / f"{slug}.md"
+        if template_md.exists():
+            assets["template_md"] = str(template_md)
+        template_pdf = templates_dir / f"{slug}.pdf"
+        if template_pdf.exists():
+            assets["template_pdf"] = str(template_pdf)
+
+        # Export packages
+        export_dirs = list(exports_dir.iterdir()) if exports_dir.exists() else []
+        if export_dirs:
+            assets["export_package"] = str(export_dirs[-1])  # Most recent
+
+        # Mockups
+        mockup_files = list(mockups_dir.glob(f"*{slug}*")) if mockups_dir.exists() else []
+        mockup_images = list(mockups_dir.glob("*.png"))
+        if mockup_images:
+            assets["mockups"] = [str(m) for m in mockup_images[:5]]
+
+        # Rendering metadata from design pipeline
+        if rendering:
+            engines = rendering.get("engines", {})
+            assets["engines"] = {
+                name: {
+                    "status": eng.get("status", "unknown"),
+                    "error": eng.get("error"),
+                }
+                for name, eng in engines.items()
+            }
+
+        # Load existing registry and update/append
+        registry = {"products": [], "last_updated": _now_iso()}
+        if registry_path.exists():
+            try:
+                registry = json.loads(registry_path.read_text(encoding="utf-8"))
+            except (json.JSONDecodeError, OSError):
+                pass
+
+        # Update or append this product's entry
+        existing_idx = next(
+            (i for i, p in enumerate(registry.get("products", []))
+             if p.get("product_id") == assets["product_id"]),
+            None,
+        )
+        if existing_idx is not None:
+            registry["products"][existing_idx] = assets
+        else:
+            registry.setdefault("products", []).append(assets)
+
+        registry["last_updated"] = _now_iso()
+        registry["product_count"] = len(registry["products"])
+
+        registry_path.write_text(
+            json.dumps(registry, indent=2, ensure_ascii=False, default=str),
+            encoding="utf-8",
+        )
+        return assets
+
     # ── Gumroad Publishing (Phase 3) ────────────────────────────────────────
+
+    def _resolve_cover_url(self, product: dict) -> str | None:
+        """Resolve a publicly accessible URL for the product cover image.
+
+        Checks:
+        1. design_rendering for cover path from Cover Engine
+        2. Products/Assets/ for locally generated cover PNG
+        3. Falls back to the deployed site URL pattern
+
+        Returns:
+            Public URL string or None if not resolvable.
+        """
+        slug = _sanitize_filename(product.get("title", "product"))
+
+        # Check design_rendering metadata for cover paths
+        rendering = product.get("design_rendering", {})
+        engines = rendering.get("engines", {})
+        cover_result = engines.get("cover", {})
+        if isinstance(cover_result, dict):
+            fmts = cover_result.get("formats", {})
+            if isinstance(fmts, dict):
+                local_path = fmts.get("digital_png") or fmts.get("thumbnail") or ""
+                if local_path and os.path.exists(str(local_path)):
+                    # Copy cover to products assets dir for consistent access
+                    import shutil
+                    assets_dir = PRODUCTS_DIR / "Assets"
+                    assets_dir.mkdir(parents=True, exist_ok=True)
+                    dest = assets_dir / f"{slug}-cover.png"
+                    shutil.copy2(str(local_path), str(dest))
+                    return str(dest)
+
+        # Check if cover already exists in Products/Assets/
+        assets_dir = PRODUCTS_DIR / "Assets"
+        if assets_dir.exists():
+            for f in sorted(assets_dir.glob("*.png")):
+                if slug in f.stem.lower() and "cover" in f.stem.lower():
+                    return str(f)
+
+        return None
 
     def _publish_to_gumroad(self, product: dict) -> dict:
         """Publish product to Gumroad after successful quality gate pass.
 
         Uses GumroadManager to create or update the listing. On success,
         updates the product's gumroad_listing fields and re-saves.
+
+        Also attempts to set the product's cover/preview image via preview_url
+        if a cover image has been rendered.
         """
         try:
             sys.path.insert(0, str(BUSINESS_DIR / "Products"))
@@ -942,30 +1086,53 @@ class ProductFactory:
 
             manager = GumroadManager()
 
+            # Resolve cover preview URL
+            cover_url = self._resolve_cover_url(product)
+            # If we have a deployed site URL, construct the public URL
+            # Otherwise just reference the local path for manual upload
+            SITE_URL = os.getenv("SITE_URL", "https://blueprintstudios.site")
+            if cover_url and not cover_url.startswith("http"):
+                slug = _sanitize_filename(product.get("title", "product"))
+                cover_url = f"{SITE_URL}/images/{slug}-cover.png"
+
             # Check if product already exists on Gumroad (by name match)
             existing = manager.client.find_product_by_name(product["title"])
 
             if existing:
-                # Update existing listing
+                # Update existing listing with preview_url
                 price_cents = int(product["price"] * 100)
-                result = manager.client.update_product(
-                    existing["id"],
+                update_kwargs = dict(
                     name=product["title"],
                     description=product.get("description", ""),
                     price=price_cents,
                     tags=product.get("tags", [])[:5],
+                )
+                if cover_url:
+                    update_kwargs["preview_url"] = cover_url
+                result = manager.client.update_product(
+                    existing["id"],
+                    **update_kwargs,
                 )
                 product["gumroad_listing"]["url"] = result.get("short_url", existing.get("short_url"))
             else:
-                # Create new listing — need to call the API's create endpoint
+                # Create new listing with preview_url
                 price_cents = int(product["price"] * 100)
-                result = manager.client.create_product(
+                create_kwargs = dict(
                     name=product["title"],
                     description=product.get("description", ""),
                     price=price_cents,
                     tags=product.get("tags", [])[:5],
                 )
+                if cover_url:
+                    create_kwargs["preview_url"] = cover_url
+                result = manager.client.create_product(
+                    **create_kwargs,
+                )
                 product["gumroad_listing"]["url"] = result.get("short_url", "")
+
+            # Store cover URL metadata
+            if cover_url:
+                product["gumroad_listing"]["cover_url"] = cover_url
 
             product["gumroad_listing"]["published"] = True
             product["status"] = "published"
@@ -976,6 +1143,7 @@ class ProductFactory:
             return {
                 "status": "completed",
                 "url": product["gumroad_listing"]["url"],
+                "cover_url": cover_url,
             }
         except Exception as exc:
             return {

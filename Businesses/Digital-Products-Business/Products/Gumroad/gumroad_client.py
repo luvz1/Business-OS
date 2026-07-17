@@ -174,6 +174,7 @@ class GumroadClient:
         tags: Optional[list[str]] = None,
         custom_summary: Optional[str] = None,
         custom_receipt: Optional[str] = None,
+        preview_url: Optional[str] = None,
         **extra_fields,
     ) -> dict:
         """Update a product's properties on Gumroad.
@@ -187,6 +188,7 @@ class GumroadClient:
             tags: New list of tag strings (max 5).
             custom_summary: Short SEO summary.
             custom_receipt: Custom receipt note.
+            preview_url: Publicly accessible URL for the product cover/preview image.
             **extra_fields: Any other Gumroad API fields.
 
         Returns:
@@ -207,6 +209,8 @@ class GumroadClient:
             payload["custom_summary"] = custom_summary
         if custom_receipt is not None:
             payload["custom_receipt"] = custom_receipt
+        if preview_url is not None:
+            payload["preview_url"] = preview_url
         payload.update(extra_fields)
 
         body = self._request("PUT", f"/products/{product_id}", data=payload)
@@ -219,6 +223,7 @@ class GumroadClient:
         description: str = "",
         price: int = 0,
         tags: Optional[list[str]] = None,
+        preview_url: Optional[str] = None,
     ) -> dict:
         """Create a new product on Gumroad.
 
@@ -227,6 +232,7 @@ class GumroadClient:
             description: HTML product description.
             price: Price in cents (e.g. 1700 for $17.00).
             tags: Up to 5 tag strings.
+            preview_url: Publicly accessible URL for the product cover/preview image.
 
         Returns:
             Created product dict.
@@ -240,6 +246,8 @@ class GumroadClient:
             payload["price"] = price
         if tags:
             payload["tags"] = ",".join(tags[:5])
+        if preview_url:
+            payload["preview_url"] = preview_url
 
         body = self._request("POST", "/products", data=payload)
         return body.get("product", body)

@@ -20,6 +20,12 @@
   .endorsement-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
+/* ── Tablet (768–1023px) — Preview showcase ── */
+@media (max-width: 1023px) {
+  .preview-showcase { gap: 32px; }
+  .preview-cover { flex: 0 0 200px; }
+}
+
 /* ── Mobile (≤767px) ── */
 @media (max-width: 767px) {
   section { padding: 48px 0; }
@@ -50,7 +56,9 @@
   .inside-grid { grid-template-columns: 1fr; }
   .inside-card { padding: 18px; }
 
-  .preview-stats { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .preview-showcase { flex-direction: column; gap: 24px; }
+  .preview-cover { flex: 0 0 auto; width: 200px; }
+  .preview-stats { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .preview-stat { padding: 16px; }
 
   .endorsement-grid { grid-template-columns: 1fr; gap: 16px; }

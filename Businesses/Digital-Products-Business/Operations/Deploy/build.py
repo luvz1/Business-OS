@@ -12,13 +12,19 @@ import os
 import sys
 import glob
 import json
+import shutil
 from datetime import datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+BUSINESS_DIR = os.path.dirname(os.path.dirname(os.path.dirname(ROOT)))
+# Resolve: Deploy -> Operations -> Digital-Products-Business (the business root)
+DPB_DIR = os.path.dirname(os.path.dirname(ROOT))
+ASSETS_DIR = os.path.join(DPB_DIR, "Products", "Assets")
 COMPONENTS_DIR = os.path.join(ROOT, "components")
 SECTIONS_DIR = os.path.join(ROOT, "sections")
 TEMPLATES_DIR = os.path.join(ROOT, "templates")
 OUTPUT = os.path.join(ROOT, "index.html")
+IMAGES_DIR = os.path.join(ROOT, "images")
 
 # ── Component order (controls section sequence on the page) ──
 COMPONENT_ORDER = [
@@ -154,20 +160,6 @@ document.getElementById('email-form').addEventListener('submit', async function(
   } catch(e) { btn.textContent=bt; btn.disabled=false; alert('Connection error. Please try again.'); }
 });
 
-// Fade-in on scroll
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if(e.isIntersecting) {
-      if(e.target.classList.contains('fade-in-stagger')) {
-        e.target.classList.add('visible');
-      } else {
-        e.target.classList.add('visible');
-      }
-    }
-  });
-}, { threshold: 0.1 });
-document.querySelectorAll('.fade-in, .fade-in-stagger').forEach(el => observer.observe(el));
-
 // Cookie consent
 if(!localStorage.getItem('cookie_consent')){
   document.getElementById('cookie-banner').style.display='block';
@@ -176,8 +168,48 @@ if(!localStorage.getItem('cookie_consent')){
 }
 </script>
 
+<script src="js/motion.js"></script>
 </body>
 </html>"""
+
+
+def copy_cover_image():
+    """Copy the latest product cover PNG from Products/Assets/ into deploy images/.
+
+    The cover image is referenced by preview.html via <img src="images/...">.
+    This function finds the most recent cover PNG for the primary product
+    (The Calm Mind Blueprint) and copies it so the static site serves it.
+    """
+    os.makedirs(IMAGES_DIR, exist_ok=True)
+
+    if not os.path.isdir(ASSETS_DIR):
+        print(f"  ⚠ Assets dir not found: {ASSETS_DIR}")
+        return None
+
+    # Find cover PNG for The Calm Mind Blueprint — two possible naming patterns
+    candidates = []
+    for f in os.listdir(ASSETS_DIR):
+        if f.lower().endswith(".png") and "calm-mind" in f.lower():
+            candidates.append(os.path.join(ASSETS_DIR, f))
+
+    if not candidates:
+        # Fallback: just find any COVER png, prefer most recent
+        for f in os.listdir(ASSETS_DIR):
+            if "cover" in f.lower() and f.lower().endswith(".png"):
+                candidates.append(os.path.join(ASSETS_DIR, f))
+
+    if not candidates:
+        print("  ⚠ No cover PNG found in Products/Assets/")
+        return None
+
+    # Pick the most recently modified
+    latest = max(candidates, key=os.path.getmtime)
+    dest = os.path.join(IMAGES_DIR, "the-calm-mind-blueprint-cover.png")
+
+    shutil.copy2(latest, dest)
+    size_kb = os.path.getsize(dest) / 1024
+    print(f"  📦 Cover image: {os.path.basename(latest)} → images/ ({size_kb:.1f} KB)")
+    return dest
 
 
 def build():
@@ -201,6 +233,10 @@ def build():
     lines = html.count("\n")
     print(f"[done] Built: {OUTPUT}")
     print(f"  Size: {size / 1024:.1f} KB  |  Lines: {lines}")
+
+    # H7: Consume design pipeline output — copy cover image into deploy
+    copy_cover_image()
+
     return html
 
 

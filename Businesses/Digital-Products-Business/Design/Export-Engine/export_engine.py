@@ -49,14 +49,21 @@ INTERIORS_DIR = DESIGN_DIR / "output" / "interiors"
 TEMPLATES_DIR = DESIGN_DIR / "output" / "templates"
 ASSETS_DIR = DESIGN_DIR.parent / "Products" / "Assets"
 
-# ── Brand ──────────────────────────────────────────────────────────────────────
+# ── Brand (loaded from canonical brand_style.json) ─────────────────────────────
 
-TEAL = "#4A9E8E"
-TEAL_RGB = (74, 158, 142)
-CHARCOAL = "#2D2A26"
-CHARCOAL_RGB = (45, 42, 38)
-GRAY = "#8C8A86"
-OFF_WHITE = "#F7F5F0"
+import sys
+sys.path.insert(0, str(DESIGN_DIR))
+from brand import brand_colors as _brand_colors, brand_colors_rgb as _brand_colors_rgb
+
+_bc = _brand_colors()
+TEAL = _bc["TEAL"]
+CHARCOAL = _bc["CHARCOAL"]
+GRAY = _bc["GRAY"]
+OFF_WHITE = _bc["OFF_WHITE"]
+
+_bc_rgb = _brand_colors_rgb()
+TEAL_RGB = _bc_rgb["TEAL"]
+CHARCOAL_RGB = _bc_rgb["CHARCOAL"]
 
 # ── Helpers ─────────────────────────────────────────────────────────────────────
 

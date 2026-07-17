@@ -505,6 +505,90 @@ class GumroadManager:
         with open(log_path, "a", encoding="utf-8") as f:
             f.write(json.dumps(entry, ensure_ascii=False) + "\n")
 
+    # ── H7: Cover image integration ──────────────────────────────────────────
+
+    def upload_cover_image(
+        self,
+        product_id: str | None = None,
+        *,
+        name: str = "",
+        cover_path: str | Path | None = None,
+        cover_url: str | None = None,
+    ) -> dict:
+        """Associate a cover image with a Gumroad product listing.
+
+        Gumroad supports setting a preview image via the `preview_url` field
+        on product create/update. This method:
+
+        1. Resolves the product (by ID or name)
+        2. Sets the preview_url to the cover image URL
+        3. Returns the update result
+
+        Args:
+            product_id: Gumroad product ID (required if name not given).
+            name: Product name to look up by (required if product_id not given).
+            cover_path: Local path to the cover PNG (will be ignored if
+                        cover_url is provided — Gumroad needs a public URL).
+            cover_url: Publicly accessible URL for the cover image. Takes
+                       precedence over cover_path.
+
+        Returns:
+            Dict with status, product_id, and cover_url.
+        """
+        # If we have a local path but no public URL, we can't upload it via
+        # the Gumroad API — Gumroad requires a publicly accessible URL.
+        # Copying the cover to the deploy images dir and deploying it makes
+        # it available at https://blueprintstudios.site/images/....
+        if cover_path and not cover_url:
+            return {
+                "status": "skipped",
+                "note": "Local cover path provided but Gumroad API requires a public URL. "
+                        "Deploy the cover to the site (build.py copies it to images/) and "
+                        "pass the public URL as cover_url.",
+                "cover_path": str(cover_path) if cover_path else None,
+            }
+
+        if not cover_url:
+            return {"status": "skipped", "note": "No cover_url provided."}
+
+        try:
+            # Resolve which product to update
+            target_id = product_id
+            if not target_id and name:
+                found = self.client.find_product_by_name(name)
+                if found:
+                    target_id = found.get("id")
+            if not target_id:
+                return {
+                    "status": "failed",
+                    "error": "Could not resolve product — provide product_id or name.",
+                }
+
+            # Update the product with preview_url
+            result = self.client.update_product(
+                target_id,
+                preview_url=cover_url,
+            )
+
+            self._log_operation("upload_cover", {
+                "product_id": target_id,
+                "cover_url": cover_url,
+                "status": "completed",
+            })
+
+            return {
+                "status": "completed",
+                "product_id": target_id,
+                "cover_url": cover_url,
+                "result": result,
+            }
+
+        except Exception as exc:
+            return {
+                "status": "failed",
+                "error": str(exc),
+            }
+
 
 # ═══════════════════════════════════════════════════════════════════════════════
 # CLI
