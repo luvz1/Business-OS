@@ -1,7 +1,7 @@
-"""Publishing Bridge — Multi-Platform Publishing.
+"""Publishing Bridge — Multi-Platform Publishing (10 Platforms).
 
 Routes content to the correct publishing channel:
-  - WoopSocial (REST API): TikTok, Instagram, Pinterest
+  - WoopSocial (REST API): TikTok, Instagram, Pinterest, Facebook, X
   - Buffer (MCP outbox): YouTube Shorts, Bluesky
   - Disk save (manual): Reddit, Quora, Medium
 
@@ -54,6 +54,8 @@ WOOP_ACCOUNTS = {
     "tiktok":      "141093572425285632",   # thecalmmindz (verified live 2026-07-06)
     "instagram":   "141831129308069888",   # dcalmmind (verified live 2026-07-06)
     "pinterest":   "141088766566596608",   # thecalmmindz (verified live 2026-07-06)
+    "facebook":    "",                     # Needs OAuth — run WoopSocial connect
+    "x":           "",                     # Needs OAuth — run WoopSocial connect
 }
 
 # Media size limits per platform
@@ -61,9 +63,11 @@ MEDIA_MAX_SIZE = {
     "tiktok":       500 * 1024 * 1024,  # 500 MB
     "instagram":    250 * 1024 * 1024,  # 250 MB
     "pinterest":    100 * 1024 * 1024,  # 100 MB
+    "facebook":     250 * 1024 * 1024,  # 250 MB
+    "x":             64 * 1024 * 1024,  #  64 MB
 }
 
-SUPPORTED_WOOP_PLATFORMS = {"tiktok", "instagram", "pinterest"}
+SUPPORTED_WOOP_PLATFORMS = {"tiktok", "instagram", "pinterest", "facebook", "x"}
 
 # Buffer-routed platforms (content saved to outbox for MCP publishing)
 BUFFER_ROUTED_PLATFORMS = {"youtube", "bluesky"}
@@ -98,6 +102,12 @@ PLATFORM_CONFIG = {
         "max_chars": 300,
         "max_hashtags": 3,
         "link_support": "yes",
+    },
+    "facebook": {
+        "post_type": "REEL",
+    },
+    "x": {
+        "post_type": "VIDEO",
     },
     "reddit": {
         "subreddit": "r/AnxietyHelp",
@@ -140,7 +150,7 @@ class PublishingBridge:
         """Publish content to a social platform.
 
         Routes by platform:
-          - WoopSocial (REST API):  tiktok, instagram, pinterest
+          - WoopSocial (REST API):  tiktok, instagram, pinterest, facebook, x
           - Buffer (MCP outbox):    youtube, bluesky
           - Disk save (manual):     reddit, quora, medium
 
@@ -412,6 +422,29 @@ class PublishingBridge:
                 "socialAccountId": social_account_id,
                 "pinterestBoardId": board_id_str,
                 "title": content.get("title", "") or content.get("hook", ""),
+            }
+            if media_id:
+                social_account["contentOverride"] = [
+                    {"text": text, "media": [{"type": "MEDIA_LIBRARY", "mediaId": media_id}]}
+                ]
+
+        elif platform == "facebook":
+            cfg = PLATFORM_CONFIG["facebook"]
+            social_account = {
+                "platform": "FACEBOOK",
+                "socialAccountId": social_account_id,
+                "postType": cfg["post_type"],
+            }
+            if media_id:
+                social_account["contentOverride"] = [
+                    {"text": text, "media": [{"type": "MEDIA_LIBRARY", "mediaId": media_id}]}
+                ]
+
+        elif platform == "x":
+            cfg = PLATFORM_CONFIG["x"]
+            social_account = {
+                "platform": "X",
+                "socialAccountId": social_account_id,
             }
             if media_id:
                 social_account["contentOverride"] = [

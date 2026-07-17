@@ -80,3 +80,5 @@
 {"timestamp": "2026-07-17T04:00:17.284200Z", "platform": "Instagram Story", "postId": "151538601262317568", "status": "success", "error": ""}
 {"timestamp": "2026-07-17T04:00:19.099693Z", "platform": "Instagram Story", "postId": "151538608744955904", "status": "success", "error": ""}
 {"timestamp": "2026-07-17T04:00:21.141497Z", "platform": "Pinterest", "postId": "151538617364250624", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T05:00:32.241379Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Lifestyle & Nutrition that nobody "}
+{"timestamp": "2026-07-17T05:00:45.596912Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Lifestyle & Nutrition: What Nobody"}

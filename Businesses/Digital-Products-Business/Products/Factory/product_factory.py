@@ -31,9 +31,11 @@ Usage:
 
 from __future__ import annotations
 
+import importlib.util
 import json
 import os
 import sys
+import traceback
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
@@ -540,8 +542,29 @@ class ProductFactory:
             },
         }
 
-        # Persist
+        # Persist (must happen BEFORE rendering — Design factory reads the file)
         self._save_product(product)
+
+        # Phase 1: Render via Design engines (cover, interior, template, export, mockup)
+        rendering = self._render_design_files(product)
+        product["design_rendering"] = {
+            "status": rendering.get("status", "unknown"),
+            "engines": rendering.get("engines", {}),
+            "overall_result": rendering.get("overall_result", {}),
+        }
+        if rendering.get("status") == "completed":
+            product["status"] = "rendered"
+
+        # Phase 2: Update quality gate with file-existence checks
+        self._update_quality_gate_checks(product)
+
+        # Phase 7: Log dispatch event
+        self._log_dispatch("generate", product, {
+            "engines_rendered": rendering.get("status"),
+            "quality_score": product["quality_gate"].get("score"),
+            "quality_status": product["quality_gate"].get("status"),
+        })
+
         self.generated.append(product)
 
         return product
@@ -595,6 +618,8 @@ class ProductFactory:
                     "type": p["type"],
                     "price": p["price"],
                     "status": p["status"],
+                    "rendered": p.get("design_rendering", {}).get("status", "pending"),
+                    "quality_score": p.get("quality_gate", {}).get("score"),
                 }
                 for p in self.generated
             ],
@@ -770,6 +795,188 @@ class ProductFactory:
                 f, indent=2, ensure_ascii=False,
             )
 
+    # ── Design Engine Integration (Phase 1) ─────────────────────────────────
+
+    def _render_design_files(self, product: dict) -> dict:
+        """Call Design/Product-Factory to render cover, interior, templates, etc.
+
+        Must be called AFTER _save_product() so the PROD JSON file exists
+        on disk for the Design factory's load_product() to find it.
+
+        Uses importlib to avoid class-name collision — both factories
+        have a class called 'ProductFactory'.
+        """
+        DESIGN_DIR = BUSINESS_DIR / "Design"
+        design_factory_path = DESIGN_DIR / "Product-Factory" / "product_factory.py"
+
+        if not design_factory_path.exists():
+            return {
+                "status": "skipped",
+                "error": f"Design factory not found at {design_factory_path}",
+            }
+
+        try:
+            spec = importlib.util.spec_from_file_location(
+                "_design_product_factory", str(design_factory_path)
+            )
+            if spec is None or spec.loader is None:
+                return {"status": "skipped", "error": "Cannot load Design factory module"}
+            mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(mod)
+            factory = mod.ProductFactory()
+
+            # Run the full pipeline — this produces cover, interior, templates, exports, mockups
+            result = factory.run(product_id=product["product_id"])
+
+            return {
+                "status": "completed",
+                "overall_result": result,
+                "engines": result.get("engines", {}),
+                "design_quality_gate": result.get("quality_gate", {}),
+                "overall_status": result.get("status", "unknown"),
+            }
+        except Exception as exc:
+            return {
+                "status": "failed",
+                "error": str(exc),
+                "traceback": traceback.format_exc(),
+            }
+
+    # ── Post-Render Quality Gate Update (Phase 2) ───────────────────────────
+
+    def _update_quality_gate_checks(self, product: dict):
+        """Add file-existence checks to the quality gate after rendering.
+
+        Checks 8-12 verify that Design engines actually produced files:
+          8. Cover image exists on disk
+          9. Interior PDF exists on disk
+         10. Export package has files
+         11. Interior PDF file size < 10 MB
+         12. Gumroad listing not yet published
+        """
+        gate = product.get("quality_gate", {})
+        if not gate:
+            return
+
+        rendering = product.get("design_rendering", {})
+        slug = _sanitize_filename(product["title"])
+
+        DESIGN_DIR = BUSINESS_DIR / "Design"
+        covers_dir = DESIGN_DIR / "output" / "images" / "covers"
+        interiors_dir = DESIGN_DIR / "output" / "interiors"
+        exports_dir = DESIGN_DIR / "output" / "exports"
+
+        cover_path = covers_dir / f"{slug}.png"
+        interior_path = interiors_dir / f"{slug}.pdf"
+
+        cover_exists = cover_path.exists()
+        interior_exists = interior_path.exists()
+        exports_have_content = any(exports_dir.iterdir()) if exports_dir.exists() else False
+        interior_under_10mb = (
+            interior_exists and interior_path.stat().st_size < 10 * 1024 * 1024
+        )
+        not_published = not product.get("gumroad_listing", {}).get("published", False)
+
+        new_checks = [
+            {"check": "Cover image file exists", "pass": cover_exists},
+            {"check": "Interior PDF file exists", "pass": interior_exists},
+            {"check": "Export package has files", "pass": exports_have_content},
+            {"check": "Interior PDF size < 10MB", "pass": interior_under_10mb},
+            {"check": "Gumroad listing not yet published", "pass": not_published},
+        ]
+
+        # Append to existing checks and recalculate score
+        checks = gate.get("checks", [])
+        checks.extend(new_checks)
+        gate["checks"] = checks
+
+        total = len(checks)
+        passed = sum(1 for c in checks if c["pass"])
+        failures = [c["check"] for c in checks if not c["pass"]]
+        score = round(passed / total * 10, 1)
+        status = "pass" if score >= 8.0 else ("minor" if score >= 6.0 else "fail")
+
+        gate["score"] = score
+        gate["status"] = status
+        gate["passed"] = passed
+        gate["total"] = total
+        gate["failures"] = failures
+
+    # ── Dispatch Log (Phase 7) ──────────────────────────────────────────────
+
+    def _log_dispatch(self, event: str, product: dict, details: dict | None = None):
+        """Record a PIPE dispatch event to the JSONL log.
+
+        Events: generate, render_design, quality_gate, publish, manufacture
+        """
+        log_file = FACTORY_DIR / "dispatch_log.jsonl"
+        entry = {
+            "timestamp": _now_iso(),
+            "event": event,
+            "product_id": product.get("product_id", "unknown"),
+            "product_title": product.get("title", "unknown"),
+            "product_type": product.get("type", "unknown"),
+            "quality_score": product.get("quality_gate", {}).get("score"),
+            **(details or {}),
+        }
+        with open(log_file, "a", encoding="utf-8") as f:
+            f.write(json.dumps(entry, ensure_ascii=False, default=str) + "\n")
+
+    # ── Gumroad Publishing (Phase 3) ────────────────────────────────────────
+
+    def _publish_to_gumroad(self, product: dict) -> dict:
+        """Publish product to Gumroad after successful quality gate pass.
+
+        Uses GumroadManager to create or update the listing. On success,
+        updates the product's gumroad_listing fields and re-saves.
+        """
+        try:
+            sys.path.insert(0, str(BUSINESS_DIR / "Products"))
+            from Gumroad.gumroad_manager import GumroadManager
+
+            manager = GumroadManager()
+
+            # Check if product already exists on Gumroad (by name match)
+            existing = manager.client.find_product_by_name(product["title"])
+
+            if existing:
+                # Update existing listing
+                price_cents = int(product["price"] * 100)
+                result = manager.client.update_product(
+                    existing["id"],
+                    name=product["title"],
+                    description=product.get("description", ""),
+                    price=price_cents,
+                    tags=product.get("tags", [])[:5],
+                )
+                product["gumroad_listing"]["url"] = result.get("short_url", existing.get("short_url"))
+            else:
+                # Create new listing — need to call the API's create endpoint
+                price_cents = int(product["price"] * 100)
+                result = manager.client.create_product(
+                    name=product["title"],
+                    description=product.get("description", ""),
+                    price=price_cents,
+                    tags=product.get("tags", [])[:5],
+                )
+                product["gumroad_listing"]["url"] = result.get("short_url", "")
+
+            product["gumroad_listing"]["published"] = True
+            product["status"] = "published"
+
+            # Re-save with updated fields
+            self._save_product(product)
+
+            return {
+                "status": "completed",
+                "url": product["gumroad_listing"]["url"],
+            }
+        except Exception as exc:
+            return {
+                "status": "failed",
+                "error": str(exc),
+            }
+
     def get_product(self, product_id: str) -> Optional[dict]:
         """Retrieve a generated product by ID."""
         for p in self.generated:
@@ -815,20 +1022,22 @@ class ProductFactory:
         format: Optional[str] = None,
         tags: Optional[list[str]] = None,
         dispatch: bool = False,
+        auto_publish: bool = False,
     ) -> dict:
-        """Generate a product AND optionally dispatch directives to departments.
+        """Generate a product AND optionally publish to Gumroad.
 
         Steps:
             1. Generate the product via self.generate()
-            2. If dispatch=True, notify downstream departments via dictator engine
-               - Design → create cover art
-               - Content-Factory → prepare marketing copy
-               - Marketing → platform packaging
-               - Multi-Platform-Publishing → Gumroad listing prep
-            3. Return the product with dispatch evidence
+               (which also renders Design files and runs quality gate)
+            2. If quality gate passes (score >= 8.0) and auto_publish=True,
+               publish to Gumroad
+            3. Return the product with step evidence
+
+        Args:
+            auto_publish: If True, publish to Gumroad when quality gate passes.
 
         Returns:
-            Product dict with dispatch_evidence if dispatched.
+            Product dict with _steps tracking what happened.
         """
         product = self.generate(
             product_type=product_type,
@@ -843,10 +1052,35 @@ class ProductFactory:
         result = product
         result["_steps"] = []
 
-        if dispatch:
-            steps = self._dispatch_product(product)
-            result["_steps"] = steps
-            result["dispatched"] = True
+        # Phase 3: Auto-publish to Gumroad if quality gate passes
+        if auto_publish:
+            qg = product.get("quality_gate", {})
+            if qg.get("score", 0) >= 8.0 and qg.get("status") == "pass":
+                publish_result = self._publish_to_gumroad(product)
+                result["_steps"].append({
+                    "step": "gumroad_publish",
+                    "status": publish_result.get("status", "unknown"),
+                    "url": publish_result.get("url"),
+                    "error": publish_result.get("error"),
+                })
+                self._log_dispatch("publish", product, {
+                    "publish_status": publish_result.get("status"),
+                    "publish_url": publish_result.get("url"),
+                })
+            else:
+                result["_steps"].append({
+                    "step": "gumroad_publish",
+                    "status": "skipped",
+                    "error": f"Quality gate score {qg.get('score', 0)} below 8.0 threshold",
+                })
+
+        result["_steps"].append({
+            "step": "design_render",
+            "status": product.get("design_rendering", {}).get("status", "unknown"),
+            "engines": list(product.get("design_rendering", {}).get("engines", {}).keys()),
+        })
+
+        result["dispatched"] = len(result["_steps"]) > 0
 
         return result
 
@@ -984,7 +1218,9 @@ if __name__ == "__main__":
     parser.add_argument("--stats", action="store_true",
                         help="Show factory statistics")
     parser.add_argument("--manufacture", action="store_true",
-                        help="Generate AND dispatch to downstream departments")
+                        help="Generate, render design files, and run quality gate")
+    parser.add_argument("--auto-publish", action="store_true",
+                        help="Auto-publish to Gumroad when quality gate passes")
     parser.add_argument("--json", action="store_true",
                         help="Output as JSON")
 
@@ -1066,7 +1302,7 @@ if __name__ == "__main__":
             description=args.description,
             price=args.price,
             format=args.format,
-            dispatch=True,
+            auto_publish=args.auto_publish,
         )
     else:
         result = factory.generate(
@@ -1094,9 +1330,18 @@ if __name__ == "__main__":
         print(f"  Tags: {', '.join(result['tags'])}")
         print(f"  Status: {result['status']}")
 
+        # Show design rendering status
+        dr = result.get("design_rendering", {})
+        if dr.get("status"):
+            print(f"  Design Rendering: {dr['status'].upper()}")
+            for ename, eresult in dr.get("engines", {}).items():
+                eicon = "✅" if eresult.get("status") == "completed" else "❌"
+                print(f"    {eicon} {ename} — {eresult.get('status', 'unknown')}")
+
         if result.get("_steps"):
-            print(f"\n  Dispatch Steps ({len(result['_steps'])}):")
+            print(f"\n  Manufacture Steps ({len(result['_steps'])}):")
             for step in result["_steps"]:
                 icon = "[OK]" if step["status"] == "completed" else "[SKIP]"
-                print(f"    {icon} {step['step']} — {step.get('department', 'N/A')}")
+                detail = step.get("url", step.get("error", ""))
+                print(f"    {icon} {step['step']}" + (f" — {detail}" if detail else ""))
         print()

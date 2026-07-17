@@ -154,6 +154,13 @@ class ContentPipeline:
         """
         run_id = short_id()
         start_time = now_iso()
+
+        # Auto-detect text-only platforms — skip video rendering
+        platform_cfg = PLATFORM_CONFIGS.get(platform, {})
+        if platform_cfg.get("format") in ("text", "article"):
+            generate_video = False
+            print(f"  [INFO] Text-only platform ({platform}) — video rendering skipped")
+
         print(f"\n{'='*60}")
         print(f"CONTENT FACTORY PIPELINE 2.0 — Phase 1.6 — RUN {run_id}")
         print(f"{'='*60}")
@@ -297,15 +304,19 @@ class ContentPipeline:
                 _merge_mod = importlib.util.module_from_spec(_merge_spec)
                 _merge_spec.loader.exec_module(_merge_mod)
                 merger = _merge_mod.VideoMergeAgent()
-                merged_video_path = merger.merge(
-                    input_paths=raw_video_paths,
+                merged_result = merger.merge(
+                    segments=raw_video_paths,
                     output_name=f"{run_id}_merged.mp4",
-                    transition_duration=0.3,
+                    transitions=[{"type": "crossfade", "duration_s": 0.3}],
                 )
-                if merged_video_path:
+                if merged_result.get("success") and merged_result.get("path"):
+                    merged_video_path = merged_result["path"]
                     print(f"  Merged: {merged_video_path}")
                     dest = VIDEOS_DIR / Path(merged_video_path).name
                     shutil.copy2(merged_video_path, str(dest))
+                else:
+                    print(f"  Merge returned: {merged_result}")
+                    merged_video_path = None
                 logger.info("Step 8/15 Merge complete", extra={
                     "run_id": run_id, "step": 8,
                     "n_segments": len(raw_video_paths),
@@ -333,15 +344,19 @@ class ContentPipeline:
                 _upscale_mod = importlib.util.module_from_spec(_upscale_spec)
                 _upscale_spec.loader.exec_module(_upscale_mod)
                 upscaler = _upscale_mod.UpscalerAgent()
-                final_video_path = upscaler.upscale(
+                upscale_result = upscaler.upscale(
                     input_path=merged_video_path,
                     output_name=f"{run_id}_final.mp4",
-                    source_renderer=selected,
+                    renderer=selected,
                 )
-                if final_video_path:
+                if upscale_result.get("success") and upscale_result.get("path"):
+                    final_video_path = upscale_result["path"]
                     print(f"  Upscaled: {final_video_path}")
                     dest = VIDEOS_DIR / Path(final_video_path).name
                     shutil.copy2(final_video_path, str(dest))
+                else:
+                    print(f"  Upscale returned: {upscale_result}")
+                    final_video_path = None
                 logger.info("Step 9/15 Upscale complete", extra={
                     "run_id": run_id, "step": 9,
                     "source": selected,
@@ -1173,7 +1188,7 @@ def main():
     parser = argparse.ArgumentParser(description="Revenue-First Content Factory Pipeline 2.0")
     parser.add_argument("--topic", required=True, help="Video topic")
     parser.add_argument("--platform", default="tiktok",
-                        choices=["tiktok", "youtube_short", "instagram_reel", "pinterest"])
+                        choices=list(PLATFORM_CONFIGS.keys()))
     parser.add_argument("--audience", default="", help="Target audience")
     parser.add_argument("--hook", default="", help="Custom hook (optional)")
     parser.add_argument("--duration", type=int, default=30, help="Video duration in seconds")
@@ -1184,7 +1199,7 @@ def main():
     parser.add_argument("--schedule", default="", help="ISO 8601 schedule for publishing")
     parser.add_argument("--dry-run-publish", action="store_true", help="Validate publish without sending")
     parser.add_argument("--multi-platform", nargs="*",
-                        choices=["tiktok", "youtube_short", "instagram_reel", "pinterest"],
+                        choices=list(PLATFORM_CONFIGS.keys()),
                         help="Run across multiple platforms")
     parser.add_argument("--cleanup", action="store_true", help="Run cleanup after generation")
     parser.add_argument("--dry-run-cleanup", action="store_true", help="Show what cleanup would delete")

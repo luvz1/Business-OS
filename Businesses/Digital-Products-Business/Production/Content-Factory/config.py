@@ -146,6 +146,57 @@ PLATFORM_CONFIGS = {
         "concat_mode": "sequential",
         "clip_duration": 3,
     },
+    # ── Expanded platforms (Phase C) ─────────────────────────────────────────
+    "facebook": {
+        "aspect": "9:16",
+        "max_duration_s": 60,
+        "voice_name": "en-US-JennyNeural",
+        "subtitle_position": "bottom",
+        "offer_types": ["gumroad_cta", "newsletter_cta", "toolkit_cta"],
+        "concat_mode": "sequential",
+        "clip_duration": 3,
+    },
+    "x": {
+        "aspect": "9:16",
+        "max_duration_s": 30,
+        "voice_name": "en-US-JennyNeural",
+        "subtitle_position": "bottom",
+        "offer_types": ["gumroad_cta", "newsletter_cta"],
+        "concat_mode": "sequential",
+        "clip_duration": 3,
+    },
+    "reddit": {
+        "aspect": "1:1",
+        "max_duration_s": 0,
+        "voice_name": "",
+        "subtitle_position": "",
+        "offer_types": ["resource_link"],
+        "format": "text",
+    },
+    "quora": {
+        "aspect": "1:1",
+        "max_duration_s": 0,
+        "voice_name": "",
+        "subtitle_position": "",
+        "offer_types": ["resource_link"],
+        "format": "text",
+    },
+    "bluesky": {
+        "aspect": "1:1",
+        "max_duration_s": 0,
+        "voice_name": "",
+        "subtitle_position": "",
+        "offer_types": ["newsletter_cta"],
+        "format": "text",
+    },
+    "medium": {
+        "aspect": "1:1",
+        "max_duration_s": 0,
+        "voice_name": "",
+        "subtitle_position": "",
+        "offer_types": ["newsletter_cta", "gumroad_cta"],
+        "format": "article",
+    },
 }
 
 # ── Quality Gate Thresholds ────────────────────────────────────────────────
@@ -236,7 +287,7 @@ LIVE_METRICS_JSON = ANALYTICS_DIR / "live-metrics.json"
 # ── Platform Optimizer ───────────────────────────────────────────────────────
 
 # Which platforms get WoopSocial publishing (others saved for manual dispatch)
-WOOP_PLATFORMS = {"tiktok", "instagram", "pinterest"}
+WOOP_PLATFORMS = {"tiktok", "instagram", "pinterest", "facebook", "x"}
 
 # Default schedule: stagger posts across [best_times]
 DEFAULT_SCHEDULE_OFFSET_HOURS = 4  # Space multi-platform posts by 4 hours

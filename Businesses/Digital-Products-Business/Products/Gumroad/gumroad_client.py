@@ -212,6 +212,38 @@ class GumroadClient:
         body = self._request("PUT", f"/products/{product_id}", data=payload)
         return body.get("product", body)
 
+    def create_product(
+        self,
+        *,
+        name: str,
+        description: str = "",
+        price: int = 0,
+        tags: Optional[list[str]] = None,
+    ) -> dict:
+        """Create a new product on Gumroad.
+
+        Args:
+            name: Product title (required).
+            description: HTML product description.
+            price: Price in cents (e.g. 1700 for $17.00).
+            tags: Up to 5 tag strings.
+
+        Returns:
+            Created product dict.
+        """
+        payload: dict[str, Any] = {
+            "name": name,
+        }
+        if description:
+            payload["description"] = description
+        if price > 0:
+            payload["price"] = price
+        if tags:
+            payload["tags"] = ",".join(tags[:5])
+
+        body = self._request("POST", "/products", data=payload)
+        return body.get("product", body)
+
     # ── Sales & Subscribers ─────────────────────────────────────────────────
 
     def list_sales(

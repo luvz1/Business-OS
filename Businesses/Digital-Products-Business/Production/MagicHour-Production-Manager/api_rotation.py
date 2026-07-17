@@ -59,6 +59,19 @@ PLATFORM_ROTATION = {
         "total_s": 8,
         "segment_s": 4,
     },
+    # ── Expanded platforms (Phase C) ─────────────────────────────────────────
+    "facebook": {
+        "segments": 2,
+        "accounts": ["9", "10"],
+        "total_s": 8,
+        "segment_s": 4,
+    },
+    "x": {
+        "segments": 1,
+        "accounts": ["11"],
+        "total_s": 4,
+        "segment_s": 4,
+    },
 }
 
 SEGMENT_LABELS = ["Segment-A", "Segment-B", "Segment-C", "Segment-D", "Segment-E"]

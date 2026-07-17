@@ -44,13 +44,18 @@ PRODUCT_ASSETS_DIR.mkdir(parents=True, exist_ok=True)
 
 # ── Brand Colors (RGB) ─────────────────────────────────────────────────────────
 
-TEAL = (74, 158, 142)
-SAGE = (140, 190, 178)
-AMBER = (232, 168, 124)
-CORAL = (217, 138, 122)
-OFF_WHITE = (247, 245, 240)
-WARM_GRAY = (140, 138, 134)
-CHARCOAL = (45, 42, 38)
+import sys
+sys.path.insert(0, str(DESIGN_DIR))
+from brand import brand_colors_rgb as _brand_colors_rgb
+
+_bc = _brand_colors_rgb()
+TEAL = _bc["TEAL"]
+SAGE = _bc["SAGE"]
+AMBER = _bc["AMBER"]
+CORAL = _bc["CORAL"]
+OFF_WHITE = _bc["OFF_WHITE"]
+WARM_GRAY = _bc["GRAY"]
+CHARCOAL = _bc["CHARCOAL"]
 WHITE = (255, 255, 255)
 GRADIENT_TOP = TEAL
 GRADIENT_BOTTOM = CHARCOAL

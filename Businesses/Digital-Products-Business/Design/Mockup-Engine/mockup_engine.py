@@ -41,19 +41,25 @@ PRODUCTS_DIR = DESIGN_DIR.parent / "Products"
 
 # ── Brand Colors ────────────────────────────────────────────────────────────────
 
-TEAL = "#4A9E8E"
-SAGE = "#8CBEB2"
-AMBER = "#E8A87C"
-CORAL = "#D98A7A"
-OFF_WHITE = "#F7F5F0"
-GRAY = "#8C8A86"
-CHARCOAL = "#2D2A26"
+import sys
+sys.path.insert(0, str(DESIGN_DIR))
+from brand import brand_colors as _brand_colors, brand_colors_rgb as _brand_colors_rgb
+
+_bc = _brand_colors()
+TEAL = _bc["TEAL"]
+SAGE = _bc["SAGE"]
+AMBER = _bc["AMBER"]
+CORAL = _bc["CORAL"]
+OFF_WHITE = _bc["OFF_WHITE"]
+GRAY = _bc["GRAY"]
+CHARCOAL = _bc["CHARCOAL"]
 WHITE = "#FFFFFF"
 
-TEAL_RGB = (74, 158, 142)
-CHARCOAL_RGB = (45, 42, 38)
-GRAY_RGB = (140, 138, 134)
-OFF_WHITE_RGB = (247, 245, 240)
+_bc_rgb = _brand_colors_rgb()
+TEAL_RGB = _bc_rgb["TEAL"]
+CHARCOAL_RGB = _bc_rgb["CHARCOAL"]
+GRAY_RGB = _bc_rgb["GRAY"]
+OFF_WHITE_RGB = _bc_rgb["OFF_WHITE"]
 
 
 # ── Helpers ─────────────────────────────────────────────────────────────────────

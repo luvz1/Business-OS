@@ -54,6 +54,8 @@ PLATFORM_CREDITS = {
     "instagram_reel":  CREDITS_PER_SEGMENT * 2,    # 2 segments
     "youtube_short":   CREDITS_PER_SEGMENT * 3,    # 3 segments
     "pinterest":       CREDITS_PER_SEGMENT * 2,    # 2 segments
+    "facebook":        CREDITS_PER_SEGMENT * 2,    # 2 segments
+    "x":               CREDITS_PER_SEGMENT * 1,    # 1 segment
 }
 
 
@@ -97,8 +99,8 @@ class CreditManager:
             return self._check_single_account(account_id, credits, today)
 
         # Check all accounts for this platform
-        from .production_manager import PLATFORM_CONFIG
-        config = PLATFORM_CONFIG.get(platform, {})
+        from .api_rotation import PLATFORM_ROTATION
+        config = PLATFORM_ROTATION.get(platform, {})
         accounts = config.get("accounts", [])
 
         warnings = []

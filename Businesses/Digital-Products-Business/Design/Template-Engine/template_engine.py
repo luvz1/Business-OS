@@ -437,9 +437,13 @@ class TemplateEngine:
         pw, ph = 210, 297  # A4 mm
         m = {"top": 18, "bottom": 20, "left": 20, "right": 20}
 
-        teal = (74, 158, 142)
-        charcoal = (45, 42, 38)
-        gray = (140, 138, 134)
+        import sys
+        sys.path.insert(0, str(DESIGN_DIR))
+        from brand import brand_colors_rgb as _bcr
+        _teal = _bcr()
+        teal = _teal["TEAL"]
+        charcoal = _teal["CHARCOAL"]
+        gray = _teal["GRAY"]
 
         _san = _sanitize
 
@@ -623,7 +627,7 @@ class TemplateEngine:
                     pdf.ln()
                 pdf.ln(2)
 
-        out_path = TEMPLATES_DIR / f"{slug}-template.pdf"
+        out_path = TEMPLATES_DIR / f"{slug}.pdf"
         pdf.output(str(out_path))
         return out_path
 
@@ -685,7 +689,7 @@ class TemplateEngine:
                 lines.append("")
             elif bt == "page_break":
                 lines.extend(["", "---", ""])
-        out_path = TEMPLATES_DIR / f"{slug}-template.md"
+        out_path = TEMPLATES_DIR / f"{slug}.md"
         out_path.write_text("\n".join(lines), encoding="utf-8")
         return out_path
 

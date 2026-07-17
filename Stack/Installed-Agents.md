@@ -31,6 +31,8 @@
 | Content-Agent | Content creation, SEO optimization, editorial planning | 🟢 Active | `Agents/Content-Agent/` |
 | Content-Auditor | Content quality and brand voice compliance review | 🟢 Active | `Agents/Content-Auditor/` |
 | Product-Agent | Product strategy, validation, feature prioritization | 🟢 Active | `Agents/Product-Agent/` |
+| Product-Builder-Agent | Product creation, content development, asset production | 🟢 Active | `Agents/Product-Builder-Agent/` |
+| Product-Opportunity-Agent | Product opportunity research, trend analysis, demand signals | 🟢 Active | `Agents/Product-Opportunity-Agent/` |
 | Marketing-Agent | Campaign execution, channel management, email | 🟢 Active | `Agents/Marketing-Agent/` |
 | Operations-Agent | Process audits, compliance, resource management | 🟢 Active | `Agents/Operations-Agent/` |
 | Automation-Agent | Workflow automation, integrations, system health | 🟢 Active | `Agents/Automation-Agent/` |

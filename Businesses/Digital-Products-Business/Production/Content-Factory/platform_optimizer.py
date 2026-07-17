@@ -117,6 +117,28 @@ PLATFORM_CONSTRAINTS = {
         "format": "article",
         "notes": "Title + subtitle format. Read time 4-7 min ideal.",
     },
+    "facebook": {
+        "caption_max_chars": 63206,
+        "ideal_caption_length": 150,
+        "max_hashtags": 30,
+        "emoji_ok": True,
+        "link_support": "post_body",
+        "cta_style": "bio_link",
+        "best_times": ["07:00", "12:00", "15:00", "20:00"],
+        "format": "reel",
+        "notes": "Vertical video. First 3 seconds critical for retention. Facebook Groups cross-post potential.",
+    },
+    "x": {
+        "caption_max_chars": 4000,
+        "ideal_caption_length": 200,
+        "max_hashtags": 3,
+        "emoji_ok": True,
+        "link_support": "inline",
+        "cta_style": "thread_link",
+        "best_times": ["07:00", "12:00", "17:00", "20:00"],
+        "format": "short_video",
+        "notes": "Short video + text thread. Hashtags help discoverability. Quote tweets amplify reach.",
+    },
 }
 
 # ── Trending/Industry Hashtags (refreshed periodically) ─────────────────────────
