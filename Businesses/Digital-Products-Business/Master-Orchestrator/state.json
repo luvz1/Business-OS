@@ -18,7 +18,7 @@
     }
   },
   "metrics": {
-    "total_runs": 0,
+    "total_runs": 2,
     "total_successes": 0,
     "total_failures": 0,
     "total_recoveries": 0,
@@ -42,5 +42,5 @@
     "ceo-intelligence": 0
   },
   "health_score": 0,
-  "last_updated": "2026-07-17T03:58:06Z"
+  "last_updated": "2026-07-17T05:06:06Z"
 }

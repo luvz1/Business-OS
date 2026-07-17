@@ -1,0 +1,17 @@
+{
+  "id": "research-9feb0dd2",
+  "type": "research_dispatch",
+  "report_type": "keyword-report",
+  "title": "Keyword Report for 2026-07-17",
+  "summary": "Keyword Report for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"keyword-report\",\n  \"topic\": \"nervous system regulation anxiety relief\",\n  \"generated_at\": \"2026-07-17T04:58:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 7,\n  \"summary\": \"Keyword Report for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"keyword\": \"vagus nerve exercises for anxiety\",\n      \"search_intent\": \"informational\",\n      \"estimated_difficulty\": \"MEDIUM\",\n      \"related_questions\": [\n        \"What are the best somatic exercises to stimulate the vagus nerve?\",\n        \"How does vagus nerve toning reduce panic attacks?\",\n        \"Can breathing exercises alone heal the vagus nerve?\"\n      ]\n    },\n    {\n      \"keyword\": \"polyvagal theory explained for beginners\",\n      \"search_intent\": \"informational\",\n      \"estimated_difficulty\": \"LOW\",\n      \"related_questions\": [\n        \"What are the three states of the nervous system in polyvagal theory?\",\n        \"How does understanding polyvagal theory help with trauma recovery?\",\n        \"Is polyvagal theory evidence-based for anxiety treatment?\"\n      ]\n    },\n    {\n      \"keyword\": \"best nervous system regulation app\",\n      \"search_intent\": \"commercial\",\n      \"estimated_difficulty\": \"HIGH\",\n      \"related_questions\": [\n        \"Which app is better for anxiety: Calm or Apollo Neuro?\",\n        \"Are there free apps specifically for nervous system regulation?\",\n        \"Do nervous system apps work for chronic stress?\"\n      ]\n    },\n    {\n      \"keyword\": \"somatic exercises for panic attacks\",\n      \"search_intent\": \"informational\",\n      \"estimated_difficulty\": \"MEDIUM\",\n      \"related_questions\": [\n        \"What immediate somatic moves stop a panic attack?\",\n        \"How do I ground myself during sensory overload?\",\n        \"Can shaking exercises help release trapped trauma energy?\"\n      ]\n    },\n    {\n      \"keyword\": \"guided meditation for nervous system healing\",\n      \"search_intent\": \"transactional\",\n      \"estimated_difficulty\": \"HIGH\",\n      \"related_questions\": [",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "SEO",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:58:30Z",
+  "processed_at": null
+}

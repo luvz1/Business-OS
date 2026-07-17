@@ -1,0 +1,17 @@
+{
+  "id": "research-850f42b7",
+  "type": "research_dispatch",
+  "report_type": "keyword-report",
+  "title": "Keyword Report for 2026-07-17",
+  "summary": "Keyword Report for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"keyword-report\",\n  \"topic\": \"nervous system regulation\",\n  \"generated_at\": \"2026-07-17T04:48:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 5,\n  \"summary\": \"Keyword Report for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"keyword\": \"vagus nerve exercises\",\n      \"search_intent\": \"informational\",\n      \"estimated_difficulty\": \"MEDIUM\",\n      \"related_questions\": [\n        \"What are the best exercises to stimulate the vagus nerve?\",\n        \"How does humming tone the vagus nerve?\",\n        \"Can vagus nerve exercises help with anxiety?\"\n      ]\n    },\n    {\n      \"keyword\": \"polyvagal theory explained\",\n      \"search_intent\": \"informational\",\n      \"estimated_difficulty\": \"MEDIUM\",\n      \"related_questions\": [\n        \"What are the three states of the polyvagal theory?\",\n        \"How does polyvagal theory relate to trauma?\",\n        \"Is polyvagal theory evidence-based?\"\n      ]\n    },\n    {\n      \"keyword\": \"somatic exercises for anxiety\",\n      \"search_intent\": \"commercial\",\n      \"estimated_difficulty\": \"MEDIUM\",\n      \"related_questions\": [\n        \"What are quick somatic exercises for panic attacks?\",\n        \"Are there free somatic exercise videos for beginners?\",\n        \"How do somatic exercises differ from meditation?\"\n      ]\n    },\n    {\n      \"keyword\": \"nervous system regulation techniques\",\n      \"search_intent\": \"informational\",\n      \"estimated_difficulty\": \"HIGH\",\n      \"related_questions\": [\n        \"What are the fastest ways to regulate an overactive nervous system?\",\n        \"How do I know if my nervous system is dysregulated?\",\n        \"What is the difference between regulation and suppression?\"\n      ]\n    },\n    {\n      \"keyword\": \"guided meditation for panic attacks\",\n      \"search_intent\": \"transactional\",\n      \"estimated_difficulty\": \"HIGH\",\n      \"related_questions\": [\n        \"Where can I find free guided meditations for panic?\",\n        \"Which apps have the best panic attack meditations?\",\n   ",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "SEO",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:48:30Z",
+  "processed_at": null
+}

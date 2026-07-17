@@ -1,0 +1,155 @@
+{
+  "nodes": [
+    {
+      "entity": "Nervous System Regulation",
+      "type": "domain",
+      "properties": {
+        "products": [
+          "The Calm Mind Blueprint"
+        ]
+      },
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "entity": "Calm",
+      "type": "competitor",
+      "properties": {
+        "price": "$69.99/year or $14.99/month (Individual); $199.99/year (Family)",
+        "positioning": "The world's leading app for mental fitness, emphasizing 'sleep first' and accessible mindfulness for everyone."
+      },
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "entity": "Headspace",
+      "type": "competitor",
+      "properties": {
+        "price": "$69.99/year or $12.99/month (Individual); $95.99/year (Student)",
+        "positioning": "Meditation made simple and fun; focuses on teaching the 'how-to' of mindfulness with a friendly, approachable brand voice."
+      },
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "entity": "Apollo Neuro",
+      "type": "competitor",
+      "properties": {
+        "price": "$349 (One-time hardware purchase); optional $9.99/month app subscription for advanced features",
+        "positioning": "The first wearable that uses science-backed touch therapy to regulate the nervous system in real-time, bridging the gap between therapy and daily life."
+      },
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "entity": "Sensate",
+      "type": "competitor",
+      "properties": {
+        "price": "$299 (One-time hardware purchase) + optional subscription",
+        "positioning": "The first wearable device clinically proven to lower cortisol and regulate the nervous system, bridging the gap between therapy and daily life."
+      },
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "entity": "The Anxiety & Worry Workbook (Clark & Beck)",
+      "type": "competitor",
+      "properties": {
+        "price": "$19.99 (Physical/Digital Book)",
+        "positioning": "A clinical, evidence-based self-help resource grounded in Cognitive Behavioral Therapy (CBT) for managing chronic worry and anxiety."
+      },
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "entity": "The Anxiety & Worry Workbook",
+      "type": "competitor",
+      "properties": {
+        "price": "$19.99 (Paperback/eBook); often bundled with online courses or coaching",
+        "positioning": "A clinical, practical, and actionable guide based on proven psychological therapies (CBT/ACT) to take control of anxiety without medication."
+      },
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "entity": "DARE (Response to Anxiety)",
+      "type": "competitor",
+      "properties": {
+        "price": "$11.99/month or $59.99/year (App); $497 (Full Course)",
+        "positioning": "The antidote to anxiety that teaches users to stop fighting fear and instead use a specific, active response protocol to neutralize panic."
+      },
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "entity": "market_research_agent",
+      "type": "theme",
+      "properties": {},
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "entity": "pain_point",
+      "type": "theme",
+      "properties": {},
+      "added": "2026-07-17T04:58:29Z"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Nervous System Regulation",
+      "target": "Calm",
+      "relationship": "competes_in",
+      "weight": 0.7,
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "source": "Nervous System Regulation",
+      "target": "Headspace",
+      "relationship": "competes_in",
+      "weight": 0.7,
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "source": "Nervous System Regulation",
+      "target": "Apollo Neuro",
+      "relationship": "competes_in",
+      "weight": 0.7,
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "source": "Nervous System Regulation",
+      "target": "Sensate",
+      "relationship": "competes_in",
+      "weight": 0.7,
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "source": "Nervous System Regulation",
+      "target": "The Anxiety & Worry Workbook (Clark & Beck)",
+      "relationship": "competes_in",
+      "weight": 0.7,
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "source": "Nervous System Regulation",
+      "target": "The Anxiety & Worry Workbook",
+      "relationship": "competes_in",
+      "weight": 0.7,
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "source": "Nervous System Regulation",
+      "target": "DARE (Response to Anxiety)",
+      "relationship": "competes_in",
+      "weight": 0.7,
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "source": "Nervous System Regulation",
+      "target": "market_research_agent",
+      "relationship": "has_theme",
+      "weight": 0.5,
+      "added": "2026-07-17T04:58:29Z"
+    },
+    {
+      "source": "Nervous System Regulation",
+      "target": "pain_point",
+      "relationship": "has_theme",
+      "weight": 0.5,
+      "added": "2026-07-17T04:58:29Z"
+    }
+  ],
+  "last_updated": "2026-07-17T04:58:29Z"
+}

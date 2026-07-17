@@ -22,5 +22,21 @@
         "description": "Analyze revenue spike"
       }
     }
+  },
+  {
+    "id": "TL-2026-07-17-0002",
+    "timestamp": "2026-07-17T04:54:50Z",
+    "type": "failure",
+    "department": "research",
+    "description": "Manual dispatch failed",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-17-0003",
+    "timestamp": "2026-07-17T05:06:06Z",
+    "type": "dispatch",
+    "department": "research",
+    "description": "Manual dispatch completed",
+    "metadata": {}
   }
 ]

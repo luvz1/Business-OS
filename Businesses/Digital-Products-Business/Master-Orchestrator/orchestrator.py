@@ -827,6 +827,7 @@ def _run_department(department_key: str) -> dict:
         "research": {
             "script": BUSINESS_DIR / "Research" / "daily_research_scheduler.py",
             "args": ["--quick"],
+            "timeout": 900,
         },
         "ceo-intelligence": {
             "script": BUSINESS_DIR / "CEO-Dashboard" / "ceo_dashboard.py",
@@ -838,7 +839,7 @@ def _run_department(department_key: str) -> dict:
         return {"success": False, "error": f"{department_key}: no dispatch handler (department is {status} -- manual)"}
 
     config = dispatch_map[department_key]
-    result = _run_script(config["script"], config["args"])
+    result = _run_script(config["script"], config["args"], timeout=config.get("timeout", 300))
 
     # Update registry
     DepartmentRegistry.update_health(department_key, "healthy" if result["success"] else "failed")

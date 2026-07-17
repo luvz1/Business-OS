@@ -1,0 +1,60 @@
+[
+  {
+    "timestamp": "2026-07-16T21:48:31Z",
+    "date": "2026-07-16",
+    "topic": "nervous system regulation",
+    "total_elapsed_seconds": 448.3,
+    "observations_before": 15,
+    "observations_after": 22,
+    "new_observations": 7,
+    "errors": 0,
+    "error_details": [],
+    "results": {
+      "pipeline": {
+        "status": "ok",
+        "elapsed": 434.96989822387695,
+        "returncode": 0,
+        "output_snippet": "============================================================\n  Research Pipeline \u2014 nervous system regulation\n  Mode: Quick Daily\n  Started: 2026-07-17T04:41:16Z\n============================================================\n  [NICHE] Context active (935 chars) \u2014 tuning all LLM calls for nervous system regulation niche\n\n  +- [6/19] Classification\n  +------------------------\n  No unclassified observations\n\n  +- [7/19] Trend Analysis\n  +------------------------\n  Tracked 5 trends\n\n  +- [8/19] Opportunity Detection\n  +-------------------------------\n  Found 5 opportunities\n\n  +- [9/19] Competitor Analysis\n  +-----------------------------\n  Updated 5 competitor profiles\n\n  +- [10/19] Customer Analysis\n  +---------------------------\n  Defined 3 customer personas\n\n  +- [11/19] Keyword Extraction\n  +----------------------------\n  Extracted 10 keywords\n\n  +- [12/19] Question Extraction\n  +-----------------------------\n  Extracted 12 questions\n\n  +- [13/19] Pain Point Extraction\n  +-------------------------------\n  Extracted 7 pain points\n\n  +- [14/19] Content Ideas\n  +-----------------------\n  Generated 10 content ideas\n\n  +- [15/19] Product Ideas\n  +-----------------------\n  Generated 5 product ideas\n\n  +- [16/19] Decision Engine\n  +-------------------------\n  Decision engine: 22 observations, 5 competitors\n\n  +- [17/19] Knowledge Graph\n  +-------------------------\n  Graph: 8 nodes, 7 edges\n\n  +- [18/19] Business Memory\n  +-------------------------\n  Updated business memory with 1 learnings\n\n  +- [19/19] Reports\n  +-----------------\n  Generated 17 reports\n\n============================================================\n  Pipeline Complete \u2014 2026-07-17T04:48:30Z\n  Stages executed: 14/19\n============================================================\n"
+      },
+      "agents": null,
+      "stores": {
+        "status": "ok",
+        "action": "backup"
+      },
+      "web_context": {
+        "status": "ok",
+        "chars": 5260
+      }
+    },
+    "status": "ok"
+  },
+  {
+    "timestamp": "2026-07-16T22:06:06Z",
+    "date": "2026-07-16",
+    "topic": "nervous system regulation anxiety relief",
+    "total_elapsed_seconds": 606.8,
+    "observations_before": 22,
+    "observations_after": 22,
+    "new_observations": 0,
+    "errors": 1,
+    "error_details": [
+      "pipeline: timeout"
+    ],
+    "results": {
+      "pipeline": {
+        "status": "timeout",
+        "elapsed": 600.0230116844177
+      },
+      "agents": null,
+      "stores": {
+        "status": "ok",
+        "action": "backup"
+      },
+      "web_context": {
+        "status": "ok",
+        "chars": 5352
+      }
+    },
+    "status": "partial"
+  }
+]

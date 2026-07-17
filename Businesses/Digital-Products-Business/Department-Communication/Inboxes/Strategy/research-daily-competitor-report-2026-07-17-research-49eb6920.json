@@ -1,0 +1,17 @@
+{
+  "id": "research-49eb6920",
+  "type": "research_dispatch",
+  "report_type": "daily-competitor-report",
+  "title": "Daily Competitor Report for 2026-07-17",
+  "summary": "Daily Competitor Report for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"daily-competitor-report\",\n  \"topic\": \"nervous system regulation anxiety relief\",\n  \"generated_at\": \"2026-07-17T04:58:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 7,\n  \"summary\": \"Daily Competitor Report for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"name\": \"Calm\",\n      \"price\": \"$69.99/year or $14.99/month (Individual); $199.99/year (Family)\",\n      \"offer\": \"Meditation library, Sleep Stories, breathing exercises, masterclasses, and nature sounds focused on stress reduction and sleep improvement.\",\n      \"audience\": \"General population seeking stress relief, better sleep, and mindfulness; includes high-stress professionals and insomniacs.\",\n      \"positioning\": \"The world's leading app for mental fitness, emphasizing 'sleep first' and accessible mindfulness for everyone.\",\n      \"url\": \"https://www.calm.com\",\n      \"confidence\": \"MEDIUM\",\n      \"source\": \"pipeline_orchestrator\",\n      \"last_verified\": \"2026-07-17\",\n      \"status\": \"HYPOTHESIS\"\n    },\n    {\n      \"name\": \"Headspace\",\n      \"price\": \"$69.99/year or $12.99/month (Individual); $95.99/year (Student)\",\n      \"offer\": \"Guided meditations, sleepcasts, focus music, and 'Move Mode' (mindful movement) with structured courses on anxiety, stress, and focus.\",\n      \"audience\": \"Beginners to meditation, corporate wellness programs, and individuals looking for structured, educational approaches to mental health.\",\n      \"positioning\": \"Meditation made simple and fun; focuses on teaching the 'how-to' of mindfulness with a friendly, approachable brand voice.\",\n      \"url\": \"https://www.headspace.com\",\n      \"confidence\": \"MEDIUM\",\n      \"source\": \"pipeline_orchestrator\",\n      \"last_verified\": \"2026-07-17\",\n      \"status\": \"HYPOTHESIS\"\n    },\n    {\n      \"name\": \"Apollo Neuro\",\n      \"price\": \"$349 (One-time hardware purchase); optional $9.99/month app subscription for advanced features\",\n      \"offer\": \"Wearable device using gentle haptic vibrations to stimulate",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Strategy",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:58:30Z",
+  "processed_at": null
+}

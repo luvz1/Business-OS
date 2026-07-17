@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-07-17T04:58:28Z",
+  "observations_scored": 22,
+  "competitors_tracked": 7,
+  "priorities": [
+    {
+      "rank": 1,
+      "area": "Content Production",
+      "reason": "22 observations ready to fuel content"
+    },
+    {
+      "rank": 2,
+      "area": "Competitor Monitoring",
+      "reason": "7 competitors tracked"
+    },
+    {
+      "rank": 3,
+      "area": "Knowledge Store Sync",
+      "reason": "All 8 stores initialized"
+    }
+  ]
+}

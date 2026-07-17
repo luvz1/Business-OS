@@ -1,0 +1,17 @@
+{
+  "id": "research-8dda4af9",
+  "type": "research_dispatch",
+  "report_type": "emerging-products",
+  "title": "Emerging Products for 2026-07-17",
+  "summary": "Emerging Products for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"emerging-products\",\n  \"topic\": \"nervous system regulation anxiety relief\",\n  \"generated_at\": \"2026-07-17T04:58:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 7,\n  \"summary\": \"Emerging Products for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"name\": \"The Anxiety & Worry Workbook (Clark & Beck)\",\n      \"price\": \"$19.99 (Physical/Digital Book)\",\n      \"offer\": \"A comprehensive CBT-based workbook containing exercises, worksheets, and strategies to identify, challenge, and change anxious thought patterns.\",\n      \"audience\": \"Individuals seeking self-help tools for generalized anxiety, health anxiety, and overthinking who prefer a structured, cognitive-behavioral approach.\",\n      \"positioning\": \"A clinical, evidence-based self-help resource grounded in Cognitive Behavioral Therapy (CBT) for managing chronic worry and anxiety.\",\n      \"url\": \"https://www.guilford.com/books/The-Anxiety-and-Worry-Workbook/Clark-Beck/9781462528870\",\n      \"confidence\": \"MEDIUM\",\n      \"source\": \"pipeline_orchestrator\",\n      \"last_verified\": \"2026-07-17\",\n      \"status\": \"HYPOTHESIS\"\n    },\n    {\n      \"name\": \"The Anxiety & Worry Workbook\",\n      \"price\": \"$19.99 (Paperback/eBook); often bundled with online courses or coaching\",\n      \"offer\": \"Evidence-based CBT and ACT workbook containing exercises, worksheets, and step-by-step guides to identify and manage anxiety triggers.\",\n      \"audience\": \"Individuals seeking self-help tools, those in therapy looking for homework, and people who prefer a structured, cognitive-behavioral approach over meditation.\",\n      \"positioning\": \"A clinical, practical, and actionable guide based on proven psychological therapies (CBT/ACT) to take control of anxiety without medication.\",\n      \"url\": \"https://www.guilford.com/books/The-Anxiety-and-Worry-Workbook/Steven-Taylor/9781462532860\",\n      \"confidence\": \"MEDIUM\",\n      \"source\": \"pipeline_orchestrator\",\n      \"last_verified\": \"2026-07-17\",\n      \"status\"",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Product-Factory",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:58:30Z",
+  "processed_at": null
+}

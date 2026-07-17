@@ -1,0 +1,35 @@
+{
+  "personas": [
+    {
+      "name": "The Burned-Out High Performer",
+      "last_updated": "2026-07-17T04:45:27Z",
+      "demographics": "Age 30-45, urban professional, mid-to-high income, works in tech, finance, or corporate leadership. Often experiences chronic insomnia and 'tired but wired' states.",
+      "goals": "Restore focus and cognitive clarity, improve sleep quality to sustain career performance, quickly manage acute stress spikes without losing productivity, and prevent total burnout.",
+      "pain_points": "Chronic overthinking, inability to 'switch off' after work, physical tension (jaw, shoulders), panic attacks before high-stakes meetings, and feeling emotionally numb yet physically exhausted.",
+      "preferred_platforms": "Mobile apps (for on-the-go access), short-form audio tracks (10-15 mins), productivity-integrated tools, LinkedIn and niche business newsletters.",
+      "buying_motivations": "Efficiency and ROI on time; seeks 'high-performance calm' and science-backed methods (polyvagal theory) that offer immediate, tangible results for career longevity.",
+      "objections": "Fear that the product is 'too woo-woo' or lacks scientific rigor; concern that it will take too much time away from work; skepticism about whether it can work in a busy schedule."
+    },
+    {
+      "name": "The Overwhelmed Caregiver & Parent",
+      "last_updated": "2026-07-17T04:45:27Z",
+      "demographics": "Age 28-40, often a stay-at-home parent or working parent juggling childcare, lower-to-mid disposable income, high sensory load environment (kids, noise, constant demands).",
+      "goals": "Find moments of peace amidst chaos, regulate emotional reactions to children, improve sleep to cope with exhaustion, and reduce feelings of being constantly 'on edge'.",
+      "pain_points": "Sensory overload, frequent panic attacks triggered by noise or chaos, guilt over losing temper, chronic fatigue, and feeling disconnected from their own body.",
+      "preferred_platforms": "Podcasts, Instagram/TikTok (short educational reels), workbooks (for offline reflection), and mobile apps with 'quick fix' features for immediate soothing.",
+      "buying_motivations": "Desire to be a better, calmer parent; need for accessible, low-cost self-care that fits into fragmented time; seeking community and validation that they aren't alone.",
+      "objections": "Price sensitivity; lack of time to commit to long courses; fear that they won't have the energy to complete a program; worry that the exercises are too complex to do while managing kids."
+    },
+    {
+      "name": "The Trauma Survivor & Health Anxious",
+      "last_updated": "2026-07-17T04:45:27Z",
+      "demographics": "Age 25-50, mixed income levels, often has a history of CPTSD, chronic illness, or severe health anxiety. May be currently in therapy or seeking to supplement it.",
+      "goals": "Heal deep-seated nervous system dysregulation, reduce hypervigilance and somatic symptoms, learn to self-soothe during flashbacks or panic, and regain a sense of safety in their body.",
+      "pain_points": "Chronic dissociation, severe insomnia, health anxiety spirals, feeling unsafe in their own skin, difficulty trusting their body's signals, and feeling misunderstood by general wellness products.",
+      "preferred_platforms": "Specialized digital courses, guided somatic audio programs, detailed workbooks, private coaching communities, and trauma-informed content on YouTube or specialized forums.",
+      "buying_motivations": "Deep need for safety and healing; attracted to specific terminology like 'vagus nerve toning' and 'polyvagal theory'; seeks a gentle, non-triggering approach to regulation.",
+      "objections": "Fear of re-traumatization if exercises are too intense; skepticism about digital products replacing human connection; concern that the content isn't specifically trauma-informed."
+    }
+  ],
+  "segments": []
+}

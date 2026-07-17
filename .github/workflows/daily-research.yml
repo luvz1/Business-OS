@@ -29,14 +29,18 @@ jobs:
 
       - name: Inject environment variables
         env:
-          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          NVIDIA_API_KEY_RESEARCH: ${{ secrets.NVIDIA_API_KEY_RESEARCH }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
         run: |
-          # Write .env so load_dotenv() picks up the key
-          echo "NVIDIA_API_KEY=$NVIDIA_API_KEY" >> .env
+          echo "NVIDIA_API_KEY_RESEARCH=$NVIDIA_API_KEY_RESEARCH" >> .env
+          echo "FIRECRAWL_API_KEY=$FIRECRAWL_API_KEY" >> .env
+          # Fallback for agents that use the shared Content key
+          echo "NVIDIA_API_KEY=$NVIDIA_API_KEY_RESEARCH" >> .env
 
       - name: Run daily research scheduler
         env:
-          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          NVIDIA_API_KEY_RESEARCH: ${{ secrets.NVIDIA_API_KEY_RESEARCH }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
         run: |
           python Businesses/Digital-Products-Business/Research/daily_research_scheduler.py
 

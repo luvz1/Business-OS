@@ -1,0 +1,17 @@
+{
+  "id": "research-2ac2d708",
+  "type": "research_dispatch",
+  "report_type": "daily-product-opportunities",
+  "title": "Daily Product Opportunities for 2026-07-17",
+  "summary": "Daily Product Opportunities for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"daily-product-opportunities\",\n  \"topic\": \"nervous system regulation anxiety relief\",\n  \"generated_at\": \"2026-07-17T04:58:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 7,\n  \"summary\": \"Daily Product Opportunities for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": []\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Product-Factory",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:58:30Z",
+  "processed_at": null
+}

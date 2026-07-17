@@ -1,0 +1,17 @@
+{
+  "id": "research-7d1b3e6d",
+  "type": "research_dispatch",
+  "report_type": "daily-product-opportunities",
+  "title": "Daily Product Opportunities for 2026-07-17",
+  "summary": "Daily Product Opportunities for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"daily-product-opportunities\",\n  \"topic\": \"nervous system regulation\",\n  \"generated_at\": \"2026-07-17T04:48:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 5,\n  \"summary\": \"Daily Product Opportunities for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"name\": \"VagusNerve Reset: The 5-Minute Somatic Audio Library\",\n      \"description\": \"A categorized library of short, on-demand audio tracks designed for immediate nervous system regulation. Tracks are segmented by specific states (e.g., 'Panic Attack', 'Insomnia', 'Post-Meal Overload') and utilize polyvagal theory principles, combining breathwork, humming, and bilateral stimulation instructions to rapidly shift the user from sympathetic to ventral vagal states.\",\n      \"target_audience\": \"Individuals experiencing acute panic attacks, sudden overwhelm, or sensory overload who need immediate, non-pharmaceutical relief tools.\",\n      \"price_point\": 29,\n      \"differentiation\": \"Unlike general meditation apps (Calm, Headspace) that focus on long sessions, this product is strictly 'micro-dosed' for emergency regulation and explicitly teaches the 'why' behind each somatic exercise based on polyvagal theory.\",\n      \"feasibility\": \"HIGH\"\n    },\n    {\n      \"name\": \"The Overthinker's Workbook: From Rumination to Regulation\",\n      \"description\": \"An interactive PDF workbook and video course hybrid that guides users through a 4-week cognitive-somatic journey. It combines CBT techniques for stopping rumination loops with somatic exercises to release the physical tension caused by chronic overthinking. Includes daily journaling prompts, 'body scan' checklists, and a 'worry containment' protocol.\",\n      \"target_audience\": \"Chronic overthinkers, health anxiety sufferers, and high-functioning individuals suffering from burnout and mental fatigue.\",\n      \"price_point\": 47,\n      \"differentiation\": \"Bridges the gap between purely cognitive workbooks (like 'The Anxiety & Worry Workbook') an",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Product-Factory",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:48:30Z",
+  "processed_at": null
+}

@@ -14,7 +14,7 @@
     "success_rate_health": {
       "score": 0,
       "successes": 0,
-      "total": 0
+      "total": 2
     },
     "queue_health": {
       "score": 95,
@@ -26,10 +26,18 @@
       "failed": 0
     }
   },
-  "last_updated": "2026-07-17T03:58:06Z",
+  "last_updated": "2026-07-17T05:11:48Z",
   "history": [
     {
       "timestamp": "2026-07-17T03:58:06Z",
+      "overall": 49
+    },
+    {
+      "timestamp": "2026-07-17T05:10:55Z",
+      "overall": 49
+    },
+    {
+      "timestamp": "2026-07-17T05:11:48Z",
       "overall": 49
     }
   ]

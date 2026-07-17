@@ -1,0 +1,17 @@
+{
+  "id": "research-c65aea8a",
+  "type": "research_dispatch",
+  "report_type": "threat-report",
+  "title": "Threat Report for 2026-07-17",
+  "summary": "Threat Report for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"threat-report\",\n  \"topic\": \"nervous system regulation anxiety relief\",\n  \"generated_at\": \"2026-07-17T04:58:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 7,\n  \"summary\": \"Threat Report for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": []\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Decision-Executive",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:58:30Z",
+  "processed_at": null
+}

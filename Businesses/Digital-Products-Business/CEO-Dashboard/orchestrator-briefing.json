@@ -1,6 +1,6 @@
 {
-  "report_id": "CEO-REPORT-2026-07-17-1784260686",
-  "generated_at": "2026-07-17T03:58:06Z",
+  "report_id": "CEO-REPORT-2026-07-17-1784265108",
+  "generated_at": "2026-07-17T05:11:48Z",
   "company_state": "IDLE",
   "health_score": 49,
   "health_dimensions": {
@@ -17,7 +17,7 @@
     "success_rate_health": {
       "score": 0,
       "successes": 0,
-      "total": 0
+      "total": 2
     },
     "queue_health": {
       "score": 95,
@@ -41,9 +41,9 @@
     "pending": 1,
     "failed": 0
   },
-  "today_events": 1,
+  "today_events": 3,
   "metrics": {
-    "total_runs": 0,
+    "total_runs": 2,
     "total_successes": 0,
     "total_failures": 0,
     "total_recoveries": 0,

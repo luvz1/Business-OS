@@ -1,0 +1,17 @@
+{
+  "id": "research-5f0afeca",
+  "type": "research_dispatch",
+  "report_type": "pinterest-trend",
+  "title": "Pinterest Trend for 2026-07-17",
+  "summary": "Pinterest Trend for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"pinterest-trend\",\n  \"topic\": \"nervous system regulation anxiety relief\",\n  \"generated_at\": \"2026-07-17T04:58:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 7,\n  \"summary\": \"Pinterest Trend for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"topic\": \"Somatic 'Shaking' and Pendulation Exercises\",\n      \"platform\": \"TikTok\",\n      \"description\": \"Short-form videos demonstrating physical release techniques (shaking limbs, humming, eye movements) based on Polyvagal Theory to discharge trapped fight-or-flight energy. These often bypass cognitive processing to target the body directly.\",\n      \"velocity\": \"RISING\",\n      \"why it matters\": \"Users are increasingly fatigued by 'just think positive' advice and are seeking immediate, physical tools to stop panic attacks in real-time. This trend validates the somatic approach over purely cognitive behavioral methods, driving high engagement for digital audio guides and workout-style regulation programs.\"\n    },\n    {\n      \"topic\": \"Vagus Nerve 'Hacks' for Instant Calm\",\n      \"platform\": \"YouTube / Instagram Reels\",\n      \"description\": \"Specific, actionable tutorials on stimulating the vagus nerve through cold exposure, specific breathing ratios (e.g., 4-7-8), and vocal toning (humming/gargling). Content focuses on the 'science-backed' mechanism of resetting the nervous system quickly.\",\n      \"velocity\": \"HIGH\",\n      \"why it matters\": \"The term 'vagus nerve' has moved from clinical jargon to mainstream wellness vocabulary. Consumers are actively searching for specific protocols they can apply immediately, creating a high demand for structured digital courses and audio tracks that promise measurable physiological shifts.\"\n    }\n  ]\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Content-Factory",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:58:30Z",
+  "processed_at": null
+}

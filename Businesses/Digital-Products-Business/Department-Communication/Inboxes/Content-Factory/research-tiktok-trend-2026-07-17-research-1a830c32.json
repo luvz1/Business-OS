@@ -1,0 +1,17 @@
+{
+  "id": "research-1a830c32",
+  "type": "research_dispatch",
+  "report_type": "tiktok-trend",
+  "title": "Tiktok Trend for 2026-07-17",
+  "summary": "Tiktok Trend for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"tiktok-trend\",\n  \"topic\": \"nervous system regulation\",\n  \"generated_at\": \"2026-07-17T04:48:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 5,\n  \"summary\": \"Tiktok Trend for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"topic\": \"Somatic 'Shaking' and Tremoring for Trauma Release\",\n      \"platform\": \"TikTok\",\n      \"description\": \"Short-form videos demonstrating involuntary tremoring, shaking, or 'bouncing' exercises to discharge trapped fight-or-flight energy from the body, often citing Bruce Lee or trauma-informed somatic practices.\",\n      \"velocity\": \"RISING\",\n      \"why it matters\": \"This trend moves regulation away from purely cognitive 'thinking' strategies (which overthinkers struggle with) toward immediate, physical discharge. It offers a tangible, low-barrier entry point for users feeling 'stuck' in anxiety, making it highly viral and shareable for digital product hooks.\"\n    },\n    {\n      \"topic\": \"Vagus Nerve 'Hacks' and Quick Reset Techniques\",\n      \"platform\": \"YouTube / Instagram Reels\",\n      \"description\": \"Specific, actionable micro-exercises targeting the vagus nerve (e.g., humming, cold water splashes, specific eye movements, gargling) presented as instant fixes for panic attacks or overwhelm, often simplified from complex Polyvagal Theory.\",\n      \"velocity\": \"HIGH\",\n      \"why it matters\": \"Users are actively searching for 'on-demand' solutions to acute symptoms. This trend validates the biological mechanism of anxiety (the nervous system) rather than the psychological, reducing shame and increasing the perceived efficacy of audio guides or apps focused on breathwork and stimulation.\"\n    }\n  ]\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Content-Factory",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:48:30Z",
+  "processed_at": null
+}

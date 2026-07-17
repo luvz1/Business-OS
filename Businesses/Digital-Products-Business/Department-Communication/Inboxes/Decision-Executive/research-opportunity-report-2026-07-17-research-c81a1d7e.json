@@ -1,0 +1,17 @@
+{
+  "id": "research-c81a1d7e",
+  "type": "research_dispatch",
+  "report_type": "opportunity-report",
+  "title": "Opportunity Report for 2026-07-17",
+  "summary": "Opportunity Report for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"opportunity-report\",\n  \"topic\": \"nervous system regulation\",\n  \"generated_at\": \"2026-07-17T04:48:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 5,\n  \"summary\": \"Opportunity Report for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"title\": \"Somatic Micro-Habit Audio Series for Workplace Burnout\",\n      \"type\": \"product\",\n      \"description\": \"A library of 3-5 minute guided somatic exercises and breathwork tracks specifically designed for office environments. Unlike general meditation apps, these focus on 'stealth regulation'\\u2014techniques to downregulate the nervous system without leaving the desk or drawing attention, targeting the 'freeze' and 'fawn' responses common in high-stress corporate roles.\",\n      \"confidence\": \"HIGH\",\n      \"evidence\": [\n        \"Target customers include those with 'burnout' and 'overwhelm' who need immediate relief.\",\n        \"Competitors like Calm and Headspace offer long-form meditation, creating a gap for short, actionable somatic tools.\",\n        \"Key terminology 'somatic exercises' and 'nervous system regulation' are in high demand but often require long sessions; micro-dosing these skills addresses the 'overthinking' barrier to entry.\",\n        \"Market angle 'high-performance calm' suggests a professional demographic seeking efficiency.\"\n      ]\n    },\n    {\n      \"title\": \"Interactive Polyvagal Theory Workbook with Vagus Nerve Toning Tracker\",\n      \"type\": \"product\",\n      \"description\": \"A digital workbook combining psychoeducation on Polyvagal Theory with a gamified tracking system. Users log their daily 'state' (Safe/Social, Fight/Flight, Freeze/Collapse) and receive algorithmic recommendations for specific vagus nerve toning exercises (e.g., humming, cold exposure, eye movements) to shift their state. This bridges the gap between theoretical knowledge and practical application.\",\n      \"confidence\": \"HIGH\",\n      \"evidence\": [\n        \"Competitors like 'The Anxiety & Worry Work",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Decision-Executive",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:48:30Z",
+  "processed_at": null
+}

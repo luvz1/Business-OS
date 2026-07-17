@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "topic": "Somatic 'Shaking' and Tremoring for Nervous System Release",
+    "platform": "TikTok / Instagram Reels",
+    "description": "Short-form videos demonstrating involuntary or intentional body shaking (often called 'shaking it off' or 'tremoring') to discharge trapped fight-or-flight energy. This trend focuses on the physical release of trauma and stress rather than cognitive reframing, often using the hashtag #somaticexercises.",
+    "velocity": "RISING",
+    "evidence_url": "",
+    "first_seen": "2026-07-17T04:57:37Z",
+    "last_seen": "2026-07-17T04:57:37Z"
+  },
+  {
+    "topic": "Vagus Nerve 'Hacks' and Specific Breathwork Protocols",
+    "platform": "YouTube / TikTok",
+    "description": "Content moving beyond general 'deep breathing' to specific, named techniques targeting the vagus nerve (e.g., 'The Physiological Sigh', 'Humming Breath', 'Cold Water Splash'). Creators explain the polyvagal theory simply and provide 30-60 second actionable drills to instantly shift from sympathetic to parasympathetic states.",
+    "velocity": "HIGH",
+    "evidence_url": "",
+    "first_seen": "2026-07-17T04:57:37Z",
+    "last_seen": "2026-07-17T04:57:37Z"
+  },
+  {
+    "topic": "Nervous System Regulation for 'High-Functioning' Burnout & Overthinking",
+    "platform": "Reddit (r/anxiety, r/burnout) / LinkedIn",
+    "description": "A shift in narrative targeting high-achievers who appear functional but are internally dysregulated. Content focuses on 'quiet quitting' the stress response, managing 'overthinking loops,' and preventing burnout without taking time off. It frames regulation as a productivity and performance tool rather than just a health fix.",
+    "velocity": "RISING",
+    "evidence_url": "",
+    "first_seen": "2026-07-17T04:57:37Z",
+    "last_seen": "2026-07-17T04:57:37Z"
+  },
+  {
+    "topic": "Sensory-Based Regulation and 'Dopamine Detox' for Overload",
+    "platform": "TikTok / Pinterest",
+    "description": "Content focusing on managing sensory overload (noise, light, social input) through environmental changes and 'sensory diets.' This includes 'brown noise' for ADHD/anxiety, weighted blanket reviews, and strategies to reduce digital overstimulation. It often overlaps with neurodivergent (ADHD/Autism) communities.",
+    "velocity": "HIGH",
+    "evidence_url": "",
+    "first_seen": "2026-07-17T04:57:37Z",
+    "last_seen": "2026-07-17T04:57:37Z"
+  },
+  {
+    "topic": "Trauma-Informed Self-Soothing and 'Parts Work' Integration",
+    "platform": "Instagram / YouTube",
+    "description": "Moving away from generic 'self-care' to specific 'trauma-informed' practices. Content often blends Internal Family Systems (IFS) concepts with somatic regulation, teaching users how to 'soothe the inner child' or 'talk to the nervous system' during a panic attack. It emphasizes safety and consent in healing.",
+    "velocity": "MEDIUM",
+    "evidence_url": "",
+    "first_seen": "2026-07-17T04:57:37Z",
+    "last_seen": "2026-07-17T04:57:37Z"
+  }
+]

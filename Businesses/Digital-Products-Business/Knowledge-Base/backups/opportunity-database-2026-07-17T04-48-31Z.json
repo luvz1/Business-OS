@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Somatic Micro-Habit Audio Series for Workplace Burnout",
+    "type": "product",
+    "description": "A library of 3-5 minute guided somatic exercises and breathwork tracks specifically designed for office environments. Unlike general meditation apps, these focus on 'stealth regulation'—techniques to downregulate the nervous system without leaving the desk or drawing attention, targeting the 'freeze' and 'fawn' responses common in high-stress corporate roles.",
+    "confidence": "HIGH",
+    "evidence": [
+      "Target customers include those with 'burnout' and 'overwhelm' who need immediate relief.",
+      "Competitors like Calm and Headspace offer long-form meditation, creating a gap for short, actionable somatic tools.",
+      "Key terminology 'somatic exercises' and 'nervous system regulation' are in high demand but often require long sessions; micro-dosing these skills addresses the 'overthinking' barrier to entry.",
+      "Market angle 'high-performance calm' suggests a professional demographic seeking efficiency."
+    ],
+    "first_seen": "2026-07-17T04:42:40Z",
+    "last_seen": "2026-07-17T04:42:40Z"
+  },
+  {
+    "title": "Interactive Polyvagal Theory Workbook with Vagus Nerve Toning Tracker",
+    "type": "product",
+    "description": "A digital workbook combining psychoeducation on Polyvagal Theory with a gamified tracking system. Users log their daily 'state' (Safe/Social, Fight/Flight, Freeze/Collapse) and receive algorithmic recommendations for specific vagus nerve toning exercises (e.g., humming, cold exposure, eye movements) to shift their state. This bridges the gap between theoretical knowledge and practical application.",
+    "confidence": "HIGH",
+    "evidence": [
+      "Competitors like 'The Anxiety & Worry Workbook' are static; an interactive, theory-driven tool offers a modern upgrade.",
+      "Target audience struggles with 'overthinking' and needs to understand the 'why' behind their symptoms (health anxiety context).",
+      "Key terminology 'polyvagal theory' and 'vagus nerve toning' are specific, high-intent search terms indicating educated buyers.",
+      "Evidence theme 'market_research_agent' supports the trend of users seeking self-education alongside tools."
+    ],
+    "first_seen": "2026-07-17T04:42:40Z",
+    "last_seen": "2026-07-17T04:42:40Z"
+  },
+  {
+    "title": "Sleep-Specific Sensory Overload & Insomnia Protocol",
+    "type": "product",
+    "description": "A specialized digital course and audio bundle focused exclusively on the transition from hyperarousal to sleep. It integrates 'grounding techniques' and 'self-soothing' protocols designed for sensory processing sensitivity, addressing the specific inability to 'turn off' the brain that characterizes insomnia and health anxiety, distinct from general relaxation content.",
+    "confidence": "MEDIUM",
+    "evidence": [
+      "Target customers explicitly list 'insomnia' and 'sensory overload' as primary pain points.",
+      "Competitors like 'Sleep Story' and 'DARE' exist, but few focus specifically on the *physiological* mechanism of sensory overload preventing sleep.",
+      "Market angle 'better sleep' is a massive driver, but the 'nervous system healing' angle provides a unique differentiator from generic white noise apps.",
+      "Evidence theme 'market_research_agent' indicates a saturation of general sleep aids, suggesting a need for niche physiological solutions."
+    ],
+    "first_seen": "2026-07-17T04:42:40Z",
+    "last_seen": "2026-07-17T04:42:40Z"
+  },
+  {
+    "title": "Partnership with Wearable Tech for Real-Time Co-Regulation",
+    "type": "partnership",
+    "description": "A strategic integration or content partnership with hardware brands (like Apollo Neuro or Sensate) or fitness trackers (Oura/Whoop). The product would be a companion app that triggers specific 'regulation skills' or 'breathwork' sessions based on real-time biometric data (e.g., elevated HRV or stress scores), moving from reactive to proactive nervous system management.",
+    "confidence": "MEDIUM",
+    "evidence": [
+      "Competitors 'Apollo Neuro' and 'Sensate' already exist in the hardware space, indicating a market for bio-feedback.",
+      "Target customers with 'panic attacks' and 'chronic stress' benefit most from early detection and intervention.",
+      "Market angle 'high-performance calm' appeals to bio-hackers and data-driven users.",
+      "Evidence theme 'market_research_agent' suggests the convergence of digital content and hardware is a growing trend in the wellness sector."
+    ],
+    "first_seen": "2026-07-17T04:42:40Z",
+    "last_seen": "2026-07-17T04:42:40Z"
+  },
+  {
+    "title": "Social Anxiety 'In-The-Moment' Regulation App Module",
+    "type": "product",
+    "description": "A mobile app module or standalone micro-app designed for immediate use during social interactions. It features a discreet interface for rapid 'grounding techniques' and 'self-soothing' reminders to manage 'social anxiety' and 'panic attacks' in real-time. Unlike general mindfulness apps, this focuses on the specific physiological symptoms of social threat (shallow breathing, racing heart) using Polyvagal-informed interventions.",
+    "confidence": "HIGH",
+    "evidence": [
+      "Target customers specifically list 'social anxiety' and 'panic attacks' as key struggles.",
+      "Competitors like 'Finch' and 'Balance' offer general support but lack specific, discreet tools for *in-the-moment* social regulation.",
+      "Key terminology 'regulation skills' and 'grounding techniques' are essential for managing acute anxiety spikes.",
+      "Evidence theme 'market_research_agent' highlights the need for portable, on-demand solutions for specific phobias and social scenarios."
+    ],
+    "first_seen": "2026-07-17T04:42:40Z",
+    "last_seen": "2026-07-17T04:42:40Z"
+  }
+]

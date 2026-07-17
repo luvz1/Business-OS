@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "description": "Product category taxonomy for Digital-Products-Business",
+  "categories": {
+    "notion-templates": {
+      "label": "Notion Templates",
+      "description": "Notion dashboards, CRMs, project trackers, habit systems, OS templates",
+      "types": ["notion-template", "template", "dashboard", "tracker"]
+    },
+    "business-templates": {
+      "label": "Business Templates",
+      "description": "Planners, SOPs, business plans, financial sheets, contracts, resume/CV templates",
+      "types": ["template", "planner", "contract", "resume"]
+    },
+    "design-assets": {
+      "label": "Design Assets",
+      "description": "Canva templates, social media graphics, media kits, presentation slide decks, ebook layouts, brand kits",
+      "types": ["canva-template", "template", "presentation", "social-media-kit", "brand-kit"]
+    },
+    "educational-pdfs": {
+      "label": "Educational PDFs",
+      "description": "Guides, workbooks, cheat sheets, courses, technical manuals, self-help guides",
+      "types": ["guide", "workbook", "cheat-sheet", "course", "manual", "mini-guide"]
+    },
+    "software-tools": {
+      "label": "Software & Tools",
+      "description": "Scripts, automation tools, spreadsheets, calculators, templates",
+      "types": ["software", "spreadsheet", "script", "calculator", "tool"]
+    },
+    "planners-journals": {
+      "label": "Planners & Journals",
+      "description": "Goal trackers, habit journals, self-care workbooks, fitness trackers, manifestation guides, reflection prompts",
+      "types": ["planner", "journal", "workbook", "tracker", "prompt-journal", "mini-guide"]
+    },
+    "marketing-assets": {
+      "label": "Marketing Assets",
+      "description": "Swipe files, copy templates, email sequences, funnel templates",
+      "types": ["swipe-file", "template", "email-sequence", "copy-template"]
+    },
+    "ai-prompts": {
+      "label": "AI Prompts & Resources",
+      "description": "Prompt packs, GPT guides, AI workflow templates",
+      "types": ["prompt-pack", "guide", "workflow-template"]
+    },
+    "ebooks": {
+      "label": "eBooks",
+      "description": "Full-length books across any topic",
+      "types": ["ebook", "guide", "manual"]
+    },
+    "toolkits": {
+      "label": "Toolkits",
+      "description": "Multi-resource bundled packs combining templates, guides, and tools",
+      "types": ["toolkit", "bundle", "pack"]
+    }
+  },
+  "tags": {
+    "format": "Array of lowercase tags describing the product. Tags are used for filtering and search.",
+    "recommended_tags": [
+      "beginner", "intermediate", "advanced",
+      "digital", "printable", "fillable",
+      "self-care", "productivity", "business", "wellness",
+      "notion", "canva", "google-sheets", "notion",
+      "gumroad", "etsy", "creative-market"
+    ]
+  }
+}

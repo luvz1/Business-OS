@@ -1,0 +1,17 @@
+{
+  "id": "research-4df76f05",
+  "type": "research_dispatch",
+  "report_type": "emerging-products",
+  "title": "Emerging Products for 2026-07-17",
+  "summary": "Emerging Products for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"emerging-products\",\n  \"topic\": \"nervous system regulation\",\n  \"generated_at\": \"2026-07-17T04:48:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 5,\n  \"summary\": \"Emerging Products for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"name\": \"Apollo Neuro\",\n      \"price\": \"$349 (One-time hardware purchase) + optional subscription for app features\",\n      \"offer\": \"Wearable device using gentle haptic vibrations to stimulate the vagus nerve and shift the nervous system from 'fight or flight' to 'rest and digest', paired with a companion app.\",\n      \"audience\": \"Individuals with chronic stress, anxiety, burnout, or sensory processing issues who prefer non-invasive, hardware-based somatic regulation.\",\n      \"positioning\": \"Science-backed wearable technology for nervous system regulation, focusing on 'biohacking' stress relief through polyvagal theory principles.\",\n      \"url\": \"https://www.apolloneuro.com\",\n      \"confidence\": \"MEDIUM\",\n      \"source\": \"pipeline_orchestrator\",\n      \"last_verified\": \"2026-07-17\",\n      \"status\": \"HYPOTHESIS\"\n    },\n    {\n      \"name\": \"Sensate\",\n      \"price\": \"$299 (One-time hardware purchase) + optional subscription\",\n      \"offer\": \"Wearable device using resonant frequencies and vibrations to stimulate the vagus nerve, designed to reduce cortisol and induce deep relaxation.\",\n      \"audience\": \"People suffering from severe anxiety, PTSD, insomnia, and chronic stress who need immediate, physical regulation tools.\",\n      \"positioning\": \"The first wearable device clinically proven to lower cortisol and regulate the nervous system, bridging the gap between therapy and daily life.\",\n      \"url\": \"https://www.sensate.com\",\n      \"confidence\": \"MEDIUM\",\n      \"source\": \"pipeline_orchestrator\",\n      \"last_verified\": \"2026-07-17\",\n      \"status\": \"HYPOTHESIS\"\n    },\n    {\n      \"name\": \"The Anxiety & Worry Workbook (Clark & Beck)\",\n      \"price\": \"$19.99 (Physical/Digital Book)\",\n      \"offer\": \"A ",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Product-Factory",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:48:30Z",
+  "processed_at": null
+}

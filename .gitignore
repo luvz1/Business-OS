@@ -59,6 +59,7 @@ Agents/*/output/
 .chrome-debug/
 .chrome-permanent/
 .playwright-mcp/
+.edge-business-profile/
 
 # === Browser Auth Sessions ===
 .quora_auth/

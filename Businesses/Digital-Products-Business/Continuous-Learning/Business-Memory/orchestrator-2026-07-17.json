@@ -1,9 +1,9 @@
 {
-  "id": "BM-2026-07-17-1784260443",
-  "timestamp": "2026-07-17T03:54:03Z",
+  "id": "BM-2026-07-17-1784264090",
+  "timestamp": "2026-07-17T04:54:50Z",
   "source": "master-orchestrator",
   "event_type": "failure",
   "department": "research",
-  "description": "Orchestrated run failed",
+  "description": "Manual dispatch failed",
   "metadata": {}
 }

@@ -1,0 +1,17 @@
+{
+  "id": "research-fd5ea62a",
+  "type": "research_dispatch",
+  "report_type": "opportunity-report",
+  "title": "Opportunity Report for 2026-07-17",
+  "summary": "Opportunity Report for 2026-07-17 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"opportunity-report\",\n  \"topic\": \"nervous system regulation anxiety relief\",\n  \"generated_at\": \"2026-07-17T04:58:30Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 7,\n  \"summary\": \"Opportunity Report for 2026-07-17\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"title\": \"Somatic 'Micro-Hits' for Workplace Overwhelm\",\n      \"type\": \"product\",\n      \"description\": \"A library of 2-5 minute audio and video guides specifically designed for office or remote workers to reset during high-stress moments. Unlike long meditation sessions, these focus on rapid vagus nerve toning and somatic shaking exercises that can be done discreetly at a desk to stop a panic spiral before it escalates.\",\n      \"confidence\": \"HIGH\",\n      \"evidence\": \"Target audience includes 'overwhelm' and 'burnout' which often occur in work settings. Competitors like Calm and Headspace focus heavily on long-form meditation or sleep, leaving a gap for immediate, discreet, somatic-based regulation tools for the working professional. The terminology 'somatic exercises' and 'regulation skills' supports a shift from passive listening to active physical intervention.\"\n    },\n    {\n      \"title\": \"Interactive Polyvagal Theory Workbook for Trauma-Informed Journaling\",\n      \"type\": \"product\",\n      \"description\": \"A digital workbook that bridges the gap between clinical theory and daily practice. It uses interactive PDFs or app-integrated prompts to help users identify their current nervous system state (fight, flight, freeze, fawn) based on Polyvagal Theory, followed by specific, tailored somatic exercises to shift states. This moves beyond generic 'mindfulness' to targeted 'nervous system healing'.\",\n      \"confidence\": \"HIGH\",\n      \"evidence\": \"The market is saturated with generic 'Anxiety & Worry' workbooks and meditation apps. However, there is a rising demand for 'Polyvagal theory' and 'trauma recovery' specific content. Users seeking 'nervous system regulation' often feel gene",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Decision-Executive",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-17T04:58:30Z",
+  "processed_at": null
+}

@@ -164,14 +164,152 @@
       "evidence_snippet": "{\"opportunity_name\": \"Sustainable Supply Chain Transparency for Consumers\", \"evidence_gap\": \"Current sustainability reporting tools are B2B focused and complex. There is a gap in consumer-facing digit",
       "date_collected": "2026-07-17",
       "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Acute Panic and Overwhelm During Daily Tasks",
+      "theme": "pain_point",
+      "frequency": "Daily",
+      "source": "pipeline_analysis",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Immediate somatic intervention to downregulate the sympathetic nervous system and prevent panic spirals.",
+      "date_collected": "2026-07-17",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Chronic Insomnia and Hyperarousal at Night",
+      "theme": "pain_point",
+      "frequency": "Nightly",
+      "source": "pipeline_analysis",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Physiological shift from alertness to rest to break the cycle of sleeplessness and overthinking.",
+      "date_collected": "2026-07-17",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Sensory Overload and Burnout from Constant Connectivity",
+      "theme": "pain_point",
+      "frequency": "Weekly",
+      "source": "pipeline_analysis",
+      "source_url": "",
+      "confidence": "HIGH",
+      "evidence_snippet": "Tools to create boundaries, process sensory input, and recover from the exhaustion of high-stimulus environments.",
+      "date_collected": "2026-07-17",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Rumination and Health Anxiety Loops",
+      "theme": "pain_point",
+      "frequency": "Daily",
+      "source": "pipeline_analysis",
+      "source_url": "",
+      "confidence": "MEDIUM",
+      "evidence_snippet": "Cognitive reframing combined with somatic awareness to interrupt repetitive negative thought patterns.",
+      "date_collected": "2026-07-17",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Social Anxiety and Fear of Judgment in Interactions",
+      "theme": "pain_point",
+      "frequency": "Situational (Pre/Post events)",
+      "source": "pipeline_analysis",
+      "source_url": "",
+      "confidence": "MEDIUM",
+      "evidence_snippet": "Building a sense of safety and connection (ventral vagal state) before and after social engagement.",
+      "date_collected": "2026-07-17",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Lack of Personalized, Trauma-Informed Regulation Tools",
+      "theme": "pain_point",
+      "frequency": "Ongoing",
+      "source": "pipeline_analysis",
+      "source_url": "",
+      "confidence": "MEDIUM",
+      "evidence_snippet": "Safe, non-triggering resources that acknowledge individual trauma histories without requiring clinical therapy access.",
+      "date_collected": "2026-07-17",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "raw_quote": "Inability to Maintain Focus Due to Internal Chaos",
+      "theme": "pain_point",
+      "frequency": "Daily",
+      "source": "pipeline_analysis",
+      "source_url": "",
+      "confidence": "LOW",
+      "evidence_snippet": "Stabilization of the nervous system to enable cognitive clarity and sustained attention.",
+      "date_collected": "2026-07-17",
+      "status": "HYPOTHESIS"
     }
   ],
-  "competitors": [],
+  "competitors": [
+    {
+      "name": "Calm",
+      "price": "$14.99/month or $69.99/year",
+      "offer": "Meditation library, Sleep Stories, breathing exercises, masterclasses, and nature sounds focused on general stress reduction and sleep improvement.",
+      "audience": "General population seeking better sleep, stress relief, and mindfulness; broad appeal from beginners to experienced meditators.",
+      "positioning": "The leading app for mental fitness and sleep, emphasizing relaxation and 'calm' as a lifestyle state rather than clinical treatment.",
+      "url": "https://www.calm.com",
+      "confidence": "MEDIUM",
+      "source": "pipeline_orchestrator",
+      "last_verified": "2026-07-17",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "name": "Headspace",
+      "price": "$12.99/month or $69.99/year",
+      "offer": "Structured meditation courses, sleepcasts, focus music, and 'SOS' sessions for immediate anxiety management, with specific tracks for stress and anxiety.",
+      "audience": "Professionals, students, and individuals looking for structured, educational approaches to mindfulness and anxiety management.",
+      "positioning": "Friendly, accessible, and educational mindfulness training that demystifies meditation for everyday stress and anxiety.",
+      "url": "https://www.headspace.com",
+      "confidence": "MEDIUM",
+      "source": "pipeline_orchestrator",
+      "last_verified": "2026-07-17",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "name": "Apollo Neuro",
+      "price": "$349 (One-time hardware purchase) + optional subscription for app features",
+      "offer": "Wearable device using gentle haptic vibrations to stimulate the vagus nerve and shift the nervous system from 'fight or flight' to 'rest and digest', paired with a companion app.",
+      "audience": "Individuals with chronic stress, anxiety, burnout, or sensory processing issues who prefer non-invasive, hardware-based somatic regulation.",
+      "positioning": "Science-backed wearable technology for nervous system regulation, focusing on 'biohacking' stress relief through polyvagal theory principles.",
+      "url": "https://www.apolloneuro.com",
+      "confidence": "MEDIUM",
+      "source": "pipeline_orchestrator",
+      "last_verified": "2026-07-17",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "name": "Sensate",
+      "price": "$299 (One-time hardware purchase) + optional subscription",
+      "offer": "Wearable device using resonant frequencies and vibrations to stimulate the vagus nerve, designed to reduce cortisol and induce deep relaxation.",
+      "audience": "People suffering from severe anxiety, PTSD, insomnia, and chronic stress who need immediate, physical regulation tools.",
+      "positioning": "The first wearable device clinically proven to lower cortisol and regulate the nervous system, bridging the gap between therapy and daily life.",
+      "url": "https://www.sensate.com",
+      "confidence": "MEDIUM",
+      "source": "pipeline_orchestrator",
+      "last_verified": "2026-07-17",
+      "status": "HYPOTHESIS"
+    },
+    {
+      "name": "The Anxiety & Worry Workbook (Clark & Beck)",
+      "price": "$19.99 (Physical/Digital Book)",
+      "offer": "A comprehensive CBT-based workbook containing exercises, worksheets, and strategies to identify, challenge, and change anxious thought patterns.",
+      "audience": "Individuals seeking self-help tools for generalized anxiety, health anxiety, and overthinking who prefer a structured, cognitive-behavioral approach.",
+      "positioning": "A clinical, evidence-based self-help resource grounded in Cognitive Behavioral Therapy (CBT) for managing chronic worry and anxiety.",
+      "url": "https://www.guilford.com/books/The-Anxiety-and-Worry-Workbook/Clark-Beck/9781462528870",
+      "confidence": "MEDIUM",
+      "source": "pipeline_orchestrator",
+      "last_verified": "2026-07-17",
+      "status": "HYPOTHESIS"
+    }
+  ],
   "sources_consulted": [],
   "status": {
     "research_complete": false,
-    "observations_count": 15,
-    "last_updated": "2026-07-17T04:39:01Z"
+    "observations_count": 22,
+    "last_updated": "2026-07-17T05:11:21Z"
   },
-  "research_complete": false
+  "research_complete": true
 }
