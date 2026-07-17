@@ -869,10 +869,13 @@ class ProductFactory:
         interiors_dir = DESIGN_DIR / "output" / "interiors"
         exports_dir = DESIGN_DIR / "output" / "exports"
 
-        cover_path = covers_dir / f"{slug}.png"
-        interior_path = interiors_dir / f"{slug}.pdf"
+        # Cover engine saves {slug}-cover-preview.html (not .png)
+        cover_pattern = f"{slug}-cover-preview.html"
+        cover_exists = any(
+            f.name == cover_pattern for f in covers_dir.iterdir()
+        ) if covers_dir.exists() else False
 
-        cover_exists = cover_path.exists()
+        interior_path = interiors_dir / f"{slug}.pdf"
         interior_exists = interior_path.exists()
         exports_have_content = any(exports_dir.iterdir()) if exports_dir.exists() else False
         interior_under_10mb = (
