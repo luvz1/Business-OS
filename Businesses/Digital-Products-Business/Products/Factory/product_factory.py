@@ -558,6 +558,9 @@ class ProductFactory:
         # Phase 2: Update quality gate with file-existence checks
         self._update_quality_gate_checks(product)
 
+        # Re-save product JSON so the on-disk file reflects the real quality score
+        self._save_product(product)
+
         # Phase 7: Log dispatch event
         self._log_dispatch("generate", product, {
             "engines_rendered": rendering.get("status"),
