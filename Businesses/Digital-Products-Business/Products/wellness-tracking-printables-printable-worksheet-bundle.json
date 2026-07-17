@@ -4,5 +4,12 @@
   "title": "Wellness Tracking Printables Printable Worksheet Bundle",
   "type": "printable",
   "price": 5.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "toolkits",
+  "tags": [
+    "google-sheets",
+    "printable",
+    "wellness"
+  ],
+  "platform": "gumroad"
 }

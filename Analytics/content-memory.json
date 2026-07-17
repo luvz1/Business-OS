@@ -1,0 +1,65 @@
+{
+  "techniques_used": {
+    "tiktok": 20,
+    "unknown": 22
+  },
+  "hooks_used": [
+    "30-second breathing stops panic attacks?",
+    "Anxiety isn't mental — it's CO2 buildup",
+    "Anxiety isn't mindset — it's CO2, reset in 10 seconds",
+    "Anxiety isn't mindset — it's a gas problem",
+    "Calming down fails. This 10-second breath hacks panic.",
+    "Deep breaths fuel panic. The 4-second exhale works",
+    "Match panic's rhythm to stop it in 10s",
+    "One 3-second breath drops heart rate 20%",
+    "Stanford: 90% anxiety lives in body, not mind",
+    "Stop breathing exercises. Your body has a 3-second reset button.",
+    "Stop calming down. Purge CO2 in 10 seconds.",
+    "Stop calming down. This 10-second switch kills panic.",
+    "Stop calming down. Two breaths. Panic gone in 10s.",
+    "Stop panic NOW: The 2-breath hack science swears by 😮‍💨",
+    "That 'can't breathe' feeling? Proof the reset works.",
+    "The 30-sec breath hack therapists don't want you to miss",
+    "You sigh every 5 minutes — here's the hack",
+    "You're not 'too sensitive' — your body's just stuck in fight-or-flight",
+    "Your breath controls your nervous system in 10 seconds",
+    "Your lungs have a panic button. Press it."
+  ],
+  "angles_used": [],
+  "platforms_used": {},
+  "themes_covered": [
+    "nervous system regulation",
+    "the 10-second anxiety",
+    "the 3-second breathing",
+    "the 30-second breathing",
+    "the physiological sigh"
+  ],
+  "last_generated": "2026-07-16T14:00:02Z",
+  "quality_history": [
+    {
+      "iteration": 1,
+      "date": "2026-07-16",
+      "average_score": 0,
+      "total_runs": 0,
+      "trend": "no_data"
+    }
+  ],
+  "learning_iterations": 1,
+  "recommendations": [
+    {
+      "iteration": 1,
+      "date": "2026-07-16",
+      "recommendations": [
+        {
+          "priority": "info",
+          "action": "Run initial pipeline batch to establish quality baseline."
+        },
+        {
+          "priority": "info",
+          "action": "Initialize content memory with first batch of generated hooks and techniques."
+        }
+      ]
+    }
+  ],
+  "best_performers": {}
+}

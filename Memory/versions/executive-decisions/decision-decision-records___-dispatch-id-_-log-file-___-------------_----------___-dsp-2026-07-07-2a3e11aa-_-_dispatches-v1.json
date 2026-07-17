@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "entity_type": "executive_decisions",
+  "entity_id": "decision:decision-records\n\n|-dispatch-id-|-log-file-|\n|-------------|----------|\n|-dsp-2026-07-07-2a3e11aa-|-`dispatches/dsp-2026-07-07-2a3e11aa.json`-|\n|-dsp-2026-07-07-48709541-|-`dispatches/dsp-2026-07-07-48709541.json`-|\n|-dsp-2026-07-07-4ef304cd-|-`dispatches/dsp-2026-07-07-4ef304cd.json`-|\n|-dsp-2026-07-16-57d28372-|-`dispatches/dsp-2026-07-16-57d28372.json`-|\n\n---\n\n##-statistics\n\n|-metric-|-value-|\n|--------|-------|\n|-total-decisions-|-4-|\n|-active-|-4-|\n|-executed-|-4-|\n|-superseded-|-0-|\n|-reversed-|-0-|\n|-cancelled-|-0-|\n\n---\n\n##-changelog\n\n|-date-|-change-|\n|------|--------|\n|-2026-07-06-|-created-decision-log-\u2014-no-decisions-recorded-yet-|\n|-2026-07-16-|-backfilled-3-dispatches-from-july-7-+-wired-dispatch-engine-to-auto-log-every-dispatch-|\n|-2026-07-16-|-dsp-2026-07-16-98f97f12-|-daily_goal-|-standard-operating-day-for-digital-products-business.-focus-on-consistent-conten-|-completed-|-chain",
+  "snapshot": {
+    "id": "decision:decision-records\n\n|-dispatch-id-|-log-file-|\n|-------------|----------|\n|-dsp-2026-07-07-2a3e11aa-|-`dispatches/dsp-2026-07-07-2a3e11aa.json`-|\n|-dsp-2026-07-07-48709541-|-`dispatches/dsp-2026-07-07-48709541.json`-|\n|-dsp-2026-07-07-4ef304cd-|-`dispatches/dsp-2026-07-07-4ef304cd.json`-|\n|-dsp-2026-07-16-57d28372-|-`dispatches/dsp-2026-07-16-57d28372.json`-|\n\n---\n\n##-statistics\n\n|-metric-|-value-|\n|--------|-------|\n|-total-decisions-|-4-|\n|-active-|-4-|\n|-executed-|-4-|\n|-superseded-|-0-|\n|-reversed-|-0-|\n|-cancelled-|-0-|\n\n---\n\n##-changelog\n\n|-date-|-change-|\n|------|--------|\n|-2026-07-06-|-created-decision-log-\u2014-no-decisions-recorded-yet-|\n|-2026-07-16-|-backfilled-3-dispatches-from-july-7-+-wired-dispatch-engine-to-auto-log-every-dispatch-|\n|-2026-07-16-|-dsp-2026-07-16-98f97f12-|-daily_goal-|-standard-operating-day-for-digital-products-business.-focus-on-consistent-conten-|-completed-|-chain",
+    "title": "Product-Factory-Decision-Engine \u2192 Design \u2192 Content-Factory \u2192 Quality-Gate |",
+    "context": "| 2026-07-16 | BRD-2026-07-16 | daily_goal | Daily priorities for 2026-07-16: Execute content production pipeline \u2014 produce platform-nativ; Publish and distribute content across social platforms; Monitor today's business metrics and alert on anomalies | completed | Broadcast to 5 priorities, 8 departments |",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-17T01:47:42.355309+00:00"
+  },
+  "timestamp": "2026-07-17T01:47:42.385510+00:00"
+}

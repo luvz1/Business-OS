@@ -1,0 +1,210 @@
+{
+  "version": 2,
+  "last_updated": "2026-07-16",
+  "engine": {
+    "journal_file": "memory_journal.jsonl",
+    "store_file": "memory_store.json",
+    "search_index_file": "search_index.json",
+    "max_journal_entries_before_compact": 10000,
+    "auto_compact": true
+  },
+  "retention": {
+    "short-term": {
+      "days": 7,
+      "on_expire": "promote_if_valuable",
+      "evaluation": "check_working_promotion_criteria"
+    },
+    "working": {
+      "days": 90,
+      "on_expire": "promote_to_long_term",
+      "promotion_criteria": [
+        "entity has documented impact",
+        "entity completed its lifecycle",
+        "entity referenced by 2+ other entities",
+        "entity contains reusable knowledge"
+      ]
+    },
+    "long-term": {
+      "on_expire": "archive",
+      "archive_after_days_inactive": 365,
+      "archive_format": "compressed_summary"
+    },
+    "archive": {
+      "quarterly": true,
+      "summaries_only": true,
+      "retain_raw_in": "cold_storage_dir"
+    }
+  },
+  "sync_schedules": {
+    "realtime": {
+      "trigger": "event_driven",
+      "events": [
+        "new_product",
+        "price_change",
+        "decision_made",
+        "campaign_launched",
+        "sale_completed",
+        "significant_anomaly",
+        "system_failure",
+        "recovered_failure"
+      ]
+    },
+    "hourly": {
+      "minute": 5,
+      "operations": ["collect_operational_metrics", "refresh_performance_cache"]
+    },
+    "daily": {
+      "time": "23:00",
+      "operations": [
+        "full_scan_all_departments",
+        "validate_and_deduplicate",
+        "classify_and_store",
+        "rebuild_search_index",
+        "generate_daily_report",
+        "feed_subscribers"
+      ]
+    },
+    "weekly": {
+      "day": "sunday",
+      "time": "06:00",
+      "operations": [
+        "trend_consolidation",
+        "lessons_learned_review",
+        "pattern_promotion",
+        "archive_check",
+        "generate_weekly_report"
+      ]
+    },
+    "monthly": {
+      "day": 1,
+      "time": "02:00",
+      "operations": [
+        "executive_archive",
+        "prediction_outcome_review",
+        "full_retention_enforcement",
+        "knowledge_graph_snapshot",
+        "performance_trend_report",
+        "generate_monthly_report"
+      ]
+    }
+  },
+  "versioned_entities": [
+    "products",
+    "pricing_history",
+    "bundles",
+    "offers",
+    "landing_pages",
+    "workflows",
+    "prompts",
+    "campaigns",
+    "brand_assets",
+    "sops",
+    "executive_decisions",
+    "business_goals"
+  ],
+  "search": {
+    "index_fields": [
+      "id",
+      "type",
+      "category",
+      "name",
+      "description",
+      "tags",
+      "status",
+      "department",
+      "key_phrases"
+    ],
+    "max_results": 50,
+    "fuzzy_match": true
+  },
+  "departments": {
+    "scan_paths": {
+      "Business-Intelligence": {
+        "path": "Business-Intelligence",
+        "key_files": ["latest-intelligence.json", "master-intelligence.jsonl"],
+        "entity_types": ["products", "publishing_performance", "revenue_history", "platform_performance"]
+      },
+      "Analytics": {
+        "path": "Analytics",
+        "key_files": ["content-performance.csv", "post-performance.csv"],
+        "entity_types": ["content_performance", "publishing_performance"]
+      },
+      "Decision-Executive": {
+        "path": "Decision-Executive",
+        "key_files": ["dispatches/", "decisions-log.md", "broadcasts/"],
+        "entity_types": ["executive_decisions", "decision_history"]
+      },
+      "Content-Factory": {
+        "path": "Production/Content-Factory",
+        "key_files": ["output/", "audit-report.md", "content-memory.json"],
+        "entity_types": ["content_performance", "prompt_performance", "content_evolution"]
+      },
+      "Marketing": {
+        "path": "Marketing",
+        "key_files": [],
+        "entity_types": ["campaign_history", "marketing_performance", "marketing_evolution"]
+      },
+      "Sales": {
+        "path": "Sales",
+        "key_files": [],
+        "entity_types": ["sales_history"]
+      },
+      "Customer": {
+        "path": "Customer",
+        "key_files": [],
+        "entity_types": ["customer_feedback", "customer_journey"]
+      },
+      "Experiment-Department": {
+        "path": "Experiment-Department",
+        "key_files": [],
+        "entity_types": ["experiment_results", "lessons"]
+      },
+      "Brand": {
+        "path": "Brand",
+        "key_files": [],
+        "entity_types": ["brand_evolution"]
+      },
+      "Design": {
+        "path": "Design",
+        "key_files": [],
+        "entity_types": ["design_evolution"]
+      },
+      "Finance": {
+        "path": "Finance",
+        "key_files": [],
+        "entity_types": ["revenue_history"]
+      },
+      "Production": {
+        "path": "Production",
+        "key_files": [],
+        "entity_types": ["product_versions", "render_performance", "workflow_performance"]
+      },
+      "CEO-Dashboard": {
+        "path": "CEO-Dashboard",
+        "key_files": ["latest-briefing.json", "overview.md"],
+        "entity_types": ["department_health", "company_milestones"]
+      },
+      "Department-Communication": {
+        "path": "Department-Communication",
+        "key_files": ["inbox/", "outbox/"],
+        "entity_types": ["department_health"]
+      },
+      "Continuous-Learning": {
+        "path": "Continuous-Learning",
+        "key_files": ["Business-Memory/", "Knowledge-Graph/", "Pattern-Recognition/", "Improvement-Queue/", "Learning-Reports/", "Lessons-Learned/", "Predictions/"],
+        "entity_types": ["patterns", "predictions", "improvements", "lessons", "knowledge_graph", "opportunities", "risks"]
+      }
+    },
+    "base_path": "Businesses/Digital-Products-Business"
+  },
+  "reporting": {
+    "markdown_templates": {
+      "active-projects-md": "Memory/state/active-projects.md",
+      "decisions-md": "Memory/state/decisions.md",
+      "config-md": "Memory/state/config.md",
+      "dpb-state-md": "Businesses/Digital-Products-Business/Memory/state.md",
+      "dpb-decisions-md": "Businesses/Digital-Products-Business/Memory/decisions.md",
+      "dpb-business-memory": "Businesses/Digital-Products-Business/Memory/business-memory.md"
+    }
+  }
+}

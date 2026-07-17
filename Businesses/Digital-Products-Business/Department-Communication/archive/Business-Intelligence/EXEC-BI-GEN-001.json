@@ -1,0 +1,13 @@
+{
+  "directive_id": "EXEC-BI-GEN-001",
+  "dispatch_id": "DSP-TEST-006",
+  "action": "generate_report",
+  "recipient_department": "Business-Intelligence",
+  "priority": "high",
+  "issued_at": "2026-07-16T13:40:00Z",
+  "issued_by": "Decision-Executive",
+  "parameters": {
+    "date": "2026-07-16"
+  },
+  "context": "Request from Executive: generate daily intelligence report"
+}

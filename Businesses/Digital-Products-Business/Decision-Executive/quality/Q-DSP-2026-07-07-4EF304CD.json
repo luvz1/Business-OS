@@ -1,0 +1,45 @@
+{
+  "quality_id": "Q-DSP-2026-07-07-4EF304CD",
+  "dispatch_id": "DSP-2026-07-07-4EF304CD",
+  "decision_type": "publishing_priority",
+  "overall_score": 100.0,
+  "grade": "A",
+  "grade_description": "Excellent",
+  "dimensions": [
+    {
+      "dimension": "Evidence Sufficiency",
+      "score": 100.0,
+      "weight": 30,
+      "weighted": 30.0
+    },
+    {
+      "dimension": "Chain Completeness",
+      "score": 100.0,
+      "weight": 20,
+      "weighted": 20.0
+    },
+    {
+      "dimension": "Decision Clarity",
+      "score": 100.0,
+      "weight": 20,
+      "weighted": 20.0
+    },
+    {
+      "dimension": "Traceability",
+      "score": 100.0,
+      "weight": 15,
+      "weighted": 15.0
+    },
+    {
+      "dimension": "Timeliness",
+      "score": 100.0,
+      "weight": 15,
+      "weighted": 15.0
+    }
+  ],
+  "n_evidence": 2,
+  "chain_length": 2,
+  "failed_at": null,
+  "scored_at": "2026-07-16T12:35:20Z",
+  "status": "scored"
+}

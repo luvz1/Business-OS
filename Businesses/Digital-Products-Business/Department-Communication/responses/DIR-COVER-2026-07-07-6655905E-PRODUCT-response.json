@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-16-936C",
+  "directive_id": "DIR-COVER-2026-07-07-6655905E-PRODUCT",
+  "dispatch_id": "DSN-CAED4EB0",
+  "department": "Product",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-COVER-2026-07-07-6655905E-PRODUCT received by Product. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-69F1",
+    "directive_id": "DIR-COVER-2026-07-07-6655905E-PRODUCT",
+    "department": "Product",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T12:42:37Z",
+    "message": "Product has received directive DIR-COVER-2026-07-07-6655905E-PRODUCT"
+  },
+  "processing_started_at": "2026-07-16T12:42:37Z",
+  "processing_completed_at": "2026-07-16T12:42:37Z",
+  "department_status": {
+    "department": "Product",
+    "status": "operational",
+    "last_activity": "2026-07-16T12:42:37Z"
+  }
+}

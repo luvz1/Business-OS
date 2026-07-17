@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-be6b55c1",
+  "brief_id": "be6b55c1-2fde-4e0a-b7ae-62c1d3b6f0eb",
+  "source_brief": "be6b55c1-2fde-4e0a-b7ae-62c1d3b6f0eb",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "The truth about Lifestyle & Nutrition that nobody talks about.\n\nLifestyle & Nutrition is one of the most effective tools for calming an overactive nervous system\n\nFollow @thecalmmindz for more science-backed calm tips",
+  "hook": "The truth about Lifestyle & Nutrition that nobody talks about.",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips",
+  "references": [],
+  "content_type": "education",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "The truth about Lifestyle & Nutrition that nobody talks about."
+    },
+    {
+      "type": "body",
+      "text": "Lifestyle & Nutrition is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Follow @thecalmmindz for more science-backed calm tips"
+    }
+  ],
+  "character_count": 217,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-16T14:00:02.716642+00:00"
+}

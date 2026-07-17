@@ -1,0 +1,36 @@
+{
+  "overall": 49,
+  "dimensions": {
+    "department_health": {
+      "score": 67,
+      "healthy": 6,
+      "total": 9
+    },
+    "revenue_health": {
+      "score": 0,
+      "current": 0,
+      "target": 1000
+    },
+    "success_rate_health": {
+      "score": 0,
+      "successes": 0,
+      "total": 0
+    },
+    "queue_health": {
+      "score": 95,
+      "pending_tasks": 1
+    },
+    "task_health": {
+      "score": 100,
+      "completed": 0,
+      "failed": 0
+    }
+  },
+  "last_updated": "2026-07-17T03:58:06Z",
+  "history": [
+    {
+      "timestamp": "2026-07-17T03:58:06Z",
+      "overall": 49
+    }
+  ]
+}

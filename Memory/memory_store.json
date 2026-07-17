@@ -1,0 +1,891 @@
+{
+  "long-term": {
+    "products": {
+      "product:wellness-report-template": {
+        "id": "product:wellness-report-template",
+        "name": "Professional Wellness Report Canva Template",
+        "price": 10.0,
+        "status": "published",
+        "permalink": "wellness-report-template",
+        "sales_count": 0,
+        "platform": "gumroad",
+        "source": "Business-Intelligence",
+        "collected_at": "2026-07-16T14:35:20Z",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      },
+      "product:toolkit": {
+        "id": "product:toolkit",
+        "name": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+        "price": 17.0,
+        "status": "published",
+        "permalink": "toolkit",
+        "sales_count": 0,
+        "platform": "gumroad",
+        "source": "Business-Intelligence",
+        "collected_at": "2026-07-16T14:35:20Z",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      },
+      "product:the-calm-mind-blueprint": {
+        "id": "product:the-calm-mind-blueprint",
+        "name": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+        "price": 25.0,
+        "status": "published",
+        "permalink": "the-calm-mind-blueprint",
+        "sales_count": 0,
+        "platform": "gumroad",
+        "source": "Business-Intelligence",
+        "collected_at": "2026-07-16T14:35:20Z",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      },
+      "product:pic": {
+        "id": "product:pic",
+        "name": "pic",
+        "price": 15.0,
+        "status": "draft",
+        "permalink": null,
+        "sales_count": 0,
+        "platform": "gumroad",
+        "source": "Business-Intelligence",
+        "collected_at": "2026-07-16T14:35:20Z",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      }
+    },
+    "patterns": {
+      "pattern:pat:20260717022524:0002": {
+        "id": "pattern:pat:20260717022524:0002",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:03:06Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T02:25:24.525672+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717022524:0003": {
+        "id": "pattern:pat:20260717022524:0003",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:03:06Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T02:25:24.525672+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717022524:0004": {
+        "id": "pattern:pat:20260717022524:0004",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:05:52Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T02:25:24.525672+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717022524:0005": {
+        "id": "pattern:pat:20260717022524:0005",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:05:52Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T02:25:24.525672+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717022723:0002": {
+        "id": "pattern:pat:20260717022723:0002",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:03:06Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T02:27:23.072398+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717022723:0003": {
+        "id": "pattern:pat:20260717022723:0003",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:03:06Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T02:27:23.072398+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717022723:0004": {
+        "id": "pattern:pat:20260717022723:0004",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:05:52Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T02:27:23.072398+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717022723:0005": {
+        "id": "pattern:pat:20260717022723:0005",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:05:52Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T02:27:23.072398+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717022723:0006": {
+        "id": "pattern:pat:20260717022723:0006",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-17T02:27:22Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T02:27:23.072398+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717022723:0007": {
+        "id": "pattern:pat:20260717022723:0007",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-17T02:27:22Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T02:27:23.072398+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717035402:0002": {
+        "id": "pattern:pat:20260717035402:0002",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:03:06Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717035402:0003": {
+        "id": "pattern:pat:20260717035402:0003",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:03:06Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717035402:0004": {
+        "id": "pattern:pat:20260717035402:0004",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:05:52Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717035402:0005": {
+        "id": "pattern:pat:20260717035402:0005",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:05:52Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717035402:0006": {
+        "id": "pattern:pat:20260717035402:0006",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-17T02:27:22Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717035402:0007": {
+        "id": "pattern:pat:20260717035402:0007",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-17T02:27:22Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717035402:0008": {
+        "id": "pattern:pat:20260717035402:0008",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-17T03:54:02Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260717035402:0009": {
+        "id": "pattern:pat:20260717035402:0009",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-17T03:54:02Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "long-term"
+      }
+    }
+  },
+  "decision-history": {
+    "executive_decisions": {
+      "decision:dsp-2026-07-07-2a3e11aa": {
+        "id": "decision:dsp-2026-07-07-2a3e11aa",
+        "title": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2'...",
+        "decision_type": "product_create",
+        "decision_text": "Pipeline generated journal product 'The 90-Day Anxiety Journal v2'...",
+        "status": "completed",
+        "date": "2026-07-07",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-17T03:54:02.664854+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "decision-history"
+      },
+      "decision:dsp-2026-07-07-48709541": {
+        "id": "decision:dsp-2026-07-07-48709541",
+        "title": "product_create: Create Calm Mind Bundle",
+        "decision_type": "product_create",
+        "decision_text": "Create Calm Mind Bundle",
+        "status": "completed",
+        "date": "2026-07-07",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-17T03:54:02.664870+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "decision-history"
+      },
+      "decision:dsp-2026-07-07-4ef304cd": {
+        "id": "decision:dsp-2026-07-07-4ef304cd",
+        "title": "publishing_priority: Create Gumroad listing for Daily Calm Routine ($7.00)",
+        "decision_type": "publishing_priority",
+        "decision_text": "Create Gumroad listing for Daily Calm Routine ($7.00)",
+        "status": "completed",
+        "date": "2026-07-07",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-17T03:54:02.664880+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "decision-history"
+      },
+      "decision:dsp-2026-07-16-57d28372": {
+        "id": "decision:dsp-2026-07-16-57d28372",
+        "title": "daily_goal: Test auto-logging fix for decisions-log.md",
+        "decision_type": "daily_goal",
+        "decision_text": "Test auto-logging fix for decisions-log.md",
+        "status": "completed",
+        "date": "2026-07-16",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-17T03:54:02.664890+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "decision-history"
+      },
+      "decision:dsp-2026-07-16-98f97f12": {
+        "id": "decision:dsp-2026-07-16-98f97f12",
+        "title": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+        "decision_type": "daily_goal",
+        "decision_text": "Standard operating day for Digital-Products-Business. Focus on consistent conten",
+        "status": "completed",
+        "date": "2026-07-16",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-17T03:54:02.664920+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "decision-history"
+      },
+      "decision:brd-2026-07-16": {
+        "id": "decision:brd-2026-07-16",
+        "title": "daily_goal: Daily priorities for 2026-07-16: Execute content production pipeline \u2014 produce p",
+        "decision_type": "daily_goal",
+        "decision_text": "Daily priorities for 2026-07-16: Execute content production pipeline \u2014 produce platform-nativ; Publish and distribute content across social platforms; Monitor today's business metrics and alert on anomalies",
+        "status": "completed",
+        "date": "2026-07-16",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-17T03:54:02.664935+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "decision-history"
+      },
+      "dispatch:dsp-2026-07-07-2a3e11aa": {
+        "id": "dispatch:dsp-2026-07-07-2a3e11aa",
+        "title": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2' (ID: PROD-202",
+        "decision_type": "product_create",
+        "decision_text": "Pipeline generated journal product 'The 90-Day Anxiety Journal v2' (ID: PROD-2026-07-07-5C1131EA). Quality score: 10.0/10. Dispatch to all departments for review and publishing.",
+        "status": "completed",
+        "date": "",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-17T03:54:02.665941+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "decision-history"
+      },
+      "dispatch:dsp-2026-07-07-48709541": {
+        "id": "dispatch:dsp-2026-07-07-48709541",
+        "title": "product_create: Create Calm Mind Bundle",
+        "decision_type": "product_create",
+        "decision_text": "Create Calm Mind Bundle",
+        "status": "completed",
+        "date": "",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-17T03:54:02.666296+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "decision-history"
+      },
+      "dispatch:dsp-2026-07-07-4ef304cd": {
+        "id": "dispatch:dsp-2026-07-07-4ef304cd",
+        "title": "publishing_priority: Create Gumroad listing for Daily Calm Routine: The Ultimate Step-by-Step Checkli",
+        "decision_type": "publishing_priority",
+        "decision_text": "Create Gumroad listing for Daily Calm Routine: The Ultimate Step-by-Step Checklist ($7.00)",
+        "status": "completed",
+        "date": "",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-17T03:54:02.666534+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "decision-history"
+      },
+      "dispatch:dsp-2026-07-16-57d28372": {
+        "id": "dispatch:dsp-2026-07-16-57d28372",
+        "title": "daily_goal: Test auto-logging fix for decisions-log.md",
+        "decision_type": "daily_goal",
+        "decision_text": "Test auto-logging fix for decisions-log.md",
+        "status": "completed",
+        "date": "",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-17T03:54:02.666864+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "decision-history"
+      },
+      "dispatch:dsp-2026-07-16-98f97f12": {
+        "id": "dispatch:dsp-2026-07-16-98f97f12",
+        "title": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+        "decision_type": "daily_goal",
+        "decision_text": "Standard operating day for Digital-Products-Business. Focus on consistent content production and publishing. All products are in draft \u2014 continue pipeline execution.",
+        "status": "completed",
+        "date": "",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-17T03:54:02.667296+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "decision-history"
+      }
+    }
+  },
+  "performance": {
+    "content_performance": {
+      "gsc:2026-07-16": {
+        "id": "gsc:2026-07-16",
+        "date": "2026-07-16",
+        "type": "gsc",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "avg_position": 4,
+        "source": "Business-Intelligence",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "performance"
+      },
+      "content:prf:20260717022524:0001": {
+        "id": "content:prf:20260717022524:0001",
+        "type": "content",
+        "platform": "tiktok",
+        "content_type": "reel",
+        "hook": "Your brain at 3am has a name",
+        "technique": "NULL",
+        "views": 1000,
+        "saves": 0,
+        "ctr": 0.0,
+        "comments": 0,
+        "clicks": 25,
+        "source": "Analytics",
+        "collected_at": "2026-07-17T02:25:24.521672+00:00",
+        "last_updated": "2026-07-17T02:25:24.525672+00:00",
+        "memory_category": "performance"
+      },
+      "content:prf:20260717022723:0001": {
+        "id": "content:prf:20260717022723:0001",
+        "type": "content",
+        "platform": "tiktok",
+        "content_type": "reel",
+        "hook": "Your brain at 3am has a name",
+        "technique": "NULL",
+        "views": 1000,
+        "saves": 0,
+        "ctr": 0.0,
+        "comments": 0,
+        "clicks": 25,
+        "source": "Analytics",
+        "collected_at": "2026-07-17T02:27:23.068762+00:00",
+        "last_updated": "2026-07-17T02:27:23.072398+00:00",
+        "memory_category": "performance"
+      },
+      "content:prf:20260717035402:0001": {
+        "id": "content:prf:20260717035402:0001",
+        "type": "content",
+        "platform": "tiktok",
+        "content_type": "reel",
+        "hook": "Your brain at 3am has a name",
+        "technique": "NULL",
+        "views": 1000,
+        "saves": 0,
+        "ctr": 0.0,
+        "comments": 0,
+        "clicks": 25,
+        "source": "Analytics",
+        "collected_at": "2026-07-17T03:54:02.667738+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "performance"
+      }
+    },
+    "publishing_performance": {
+      "publishing:2026-07-16": {
+        "id": "publishing:2026-07-16",
+        "date": "2026-07-16",
+        "successful_posts": 313,
+        "total_attempts": 637,
+        "platforms": [
+          "Bluesky",
+          "Facebook",
+          "Instagram",
+          "Instagram Stories",
+          "Medium",
+          "Pinterest",
+          "Quora",
+          "Reddit",
+          "System",
+          "TikTok",
+          "YouTube",
+          "unknown"
+        ],
+        "days_since_last_post": 0,
+        "source": "Business-Intelligence",
+        "woopsocial_accounts": 3,
+        "woopsocial_recent_posts": 25,
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "performance"
+      }
+    },
+    "department_health": {
+      "dept-health:2026-07-16": {
+        "id": "dept-health:2026-07-16",
+        "date": "2026-07-16",
+        "departments_with_code": 8,
+        "departments_doc_only": 5,
+        "departments_total": 14,
+        "pending_directives": 0,
+        "acknowledgments": 89,
+        "source": "Business-Intelligence",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "performance"
+      },
+      "ceo:unknown": {
+        "id": "ceo:unknown",
+        "date": null,
+        "product_count": 0,
+        "revenue": 0,
+        "publishing_active": false,
+        "source": "CEO-Dashboard",
+        "collected_at": "2026-07-17T03:54:02.668139+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "performance"
+      }
+    }
+  },
+  "customer": {
+    "revenue_history": {
+      "revenue:2026-07-16": {
+        "id": "revenue:2026-07-16",
+        "date": "2026-07-16",
+        "revenue_today": 0.0,
+        "revenue_week": 0.0,
+        "revenue_month": 0.0,
+        "daily_target": 71.43,
+        "vs_target_pct": 0.0,
+        "products_sold": 0,
+        "source": "Business-Intelligence",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "customer"
+      }
+    }
+  },
+  "evolution": {
+    "brand_evolution": {
+      "brand:brand-guidelines-consolidated": {
+        "id": "brand:brand-guidelines-consolidated",
+        "file": "brand-guidelines-consolidated.md",
+        "content_snippet": "# Blueprint Studios \u2014 Consolidated Brand Guidelines\n\n> **Purpose:** Single authoritative source of truth for the Blueprint Studios brand identity. Supersedes individual guideline files when conflicts arise.\n> **Version:** 1.0.0 | **Last Updated:** 2026-07-13\n> **Owner:** Brand Guardian Agent\n> **Sou",
+        "source": "Brand",
+        "collected_at": "2026-07-17T03:54:02.670696+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "evolution"
+      },
+      "brand:comparison-all-5-repos": {
+        "id": "brand:comparison-all-5-repos",
+        "file": "comparison-all-5-repos.md",
+        "content_snippet": "# All 5 Repos \u2014 Detailed Comparison for Brand & Design Department\n\n> **Purpose:** Pick the BEST from each repo. We're not installing entire repos \u2014 we're cherry-picking the best components for each capability our department needs.\n\n---\n\n## How Each Repo's Content Looks\n\n### REPO 1: `open-design/` (4",
+        "source": "Brand",
+        "collected_at": "2026-07-17T03:54:02.670898+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "evolution"
+      },
+      "brand:goals": {
+        "id": "brand:goals",
+        "file": "goals.md",
+        "content_snippet": "# Brand Department Goals\n\n> **Purpose:** Measurable objectives for brand development and consistency.\n> **Owner:** Brand Department\n> **Last Updated:** 2026-07-14\n\n---\n\n## Goals\n\n| # | Objective | Target | Status | Notes |\n|---|-----------|--------|--------|-------|\n| 1 | Complete brand guidelines d",
+        "source": "Brand",
+        "collected_at": "2026-07-17T03:54:02.671061+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "evolution"
+      },
+      "brand:memory": {
+        "id": "brand:memory",
+        "file": "memory.md",
+        "content_snippet": "# Brand Memory\n\n> **Purpose:** Persistent state and decision log for brand operations.\n> **Owner:** Brand Department\n> **Last Updated:** 2026-07-14\n\n---\n\n## Current Brand State\n\n| Area | Status | Notes |\n|------|--------|-------|\n| Brand Style Guide | \u2705 Complete | `Design/brand_style.json` \u2014 compreh",
+        "source": "Brand",
+        "collected_at": "2026-07-17T03:54:02.671207+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "evolution"
+      },
+      "brand:repo-comparison-agents": {
+        "id": "brand:repo-comparison-agents",
+        "file": "repo-comparison-agents.md",
+        "content_snippet": "# AGENTS \u2014 What Each Repo Has for Brand & Design\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502       What W",
+        "source": "Brand",
+        "collected_at": "2026-07-17T03:54:02.671363+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "evolution"
+      }
+    },
+    "design_evolution": {
+      "design:PRODUCT-ENGINES-ARCHITECTURE": {
+        "id": "design:PRODUCT-ENGINES-ARCHITECTURE",
+        "file": "PRODUCT-ENGINES-ARCHITECTURE.md",
+        "content_snippet": "# Brand & Design \u2014 Product Engines Architecture\n\n> **Purpose:** Defines the internal pipeline architecture for the Brand & Design Department.\n> **Owner:** Brand & Design\n> **Version:** 1.0.0\n\n---\n\n## Division of Responsibility\n\n```\nContent Factory                         Brand & Design\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500",
+        "source": "Design",
+        "collected_at": "2026-07-17T03:54:02.671666+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "evolution"
+      }
+    }
+  },
+  "improvement-history": {
+    "improvements": {
+      "improvement:CL-IMP-1-2026-07-16": {
+        "id": "improvement:CL-IMP-1-2026-07-16",
+        "title": "Begin cross-departmental correlation analysis",
+        "type": "analysis",
+        "priority": "low",
+        "status": "open",
+        "department": "Continuous-Learning",
+        "detail": "Both BI and Analytics signals available. Ready for combined analysis.",
+        "source": "Continuous-Learning",
+        "generated_at": "2026-07-16T15:03:06Z",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "improvement-history"
+      },
+      "improvement:CL-IMP-2-2026-07-16": {
+        "id": "improvement:CL-IMP-2-2026-07-16",
+        "title": "Expand learning system \u2014 connect more departments",
+        "type": "system",
+        "priority": "info",
+        "status": "open",
+        "department": "Continuous-Learning",
+        "detail": "System is bootstrapping. Each new department connection increases intelligence depth.",
+        "source": "Continuous-Learning",
+        "generated_at": "2026-07-16T15:03:06Z",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "improvement-history"
+      },
+      "improvement:CL-IMP-1-2026-07-17": {
+        "id": "improvement:CL-IMP-1-2026-07-17",
+        "title": "Begin cross-departmental correlation analysis",
+        "type": "analysis",
+        "priority": "low",
+        "status": "open",
+        "department": "Continuous-Learning",
+        "detail": "Both BI and Analytics signals available. Ready for combined analysis.",
+        "source": "Continuous-Learning",
+        "generated_at": "2026-07-17T02:27:22Z",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "improvement-history"
+      },
+      "improvement:CL-IMP-2-2026-07-17": {
+        "id": "improvement:CL-IMP-2-2026-07-17",
+        "title": "Expand learning system \u2014 connect more departments",
+        "type": "system",
+        "priority": "info",
+        "status": "open",
+        "department": "Continuous-Learning",
+        "detail": "System is bootstrapping. Each new department connection increases intelligence depth.",
+        "source": "Continuous-Learning",
+        "generated_at": "2026-07-17T02:27:22Z",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "improvement-history"
+      },
+      "improvement:RECOVERY-ceo-intelligence-2026-07-17": {
+        "id": "improvement:RECOVERY-ceo-intelligence-2026-07-17",
+        "title": "Investigate and resolve failure in ceo-intelligence",
+        "type": "recovery",
+        "priority": "high",
+        "status": "open",
+        "department": "ceo-intelligence",
+        "detail": "ceo-intelligence: no dispatch handler (department is PARTIAL -- manual)",
+        "source": "Continuous-Learning",
+        "generated_at": "2026-07-17T03:54:02Z",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "improvement-history"
+      }
+    }
+  },
+  "working": {
+    "milestones": {
+      "milestone:ms:20260717022524:0010": {
+        "id": "milestone:ms:20260717022524:0010",
+        "title": "Business Memory Update",
+        "description": "{\"timestamp\": \"2026-07-16T15:05:52Z\", \"date\": \"2026-07-16\", \"cycle_type\": \"daily\", \"signals_collected\": [\"department_scan\", \"business_intelligence\", \"analytics\", \"ceo_dashboard\", \"decision_executive\"], \"signal_count\": 5, \"patterns_detected\": 2, \"memory_version\": 2}",
+        "date": "2026-07-16",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-17T02:25:24.523410+00:00",
+        "last_updated": "2026-07-17T02:25:24.525672+00:00",
+        "memory_category": "working"
+      },
+      "milestone:ms:20260717022723:0014": {
+        "id": "milestone:ms:20260717022723:0014",
+        "title": "Business Memory Update",
+        "description": "{\"timestamp\": \"2026-07-16T15:05:52Z\", \"date\": \"2026-07-16\", \"cycle_type\": \"daily\", \"signals_collected\": [\"department_scan\", \"business_intelligence\", \"analytics\", \"ceo_dashboard\", \"decision_executive\"], \"signal_count\": 5, \"patterns_detected\": 2, \"memory_version\": 2}",
+        "date": "2026-07-16",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-17T02:27:23.070377+00:00",
+        "last_updated": "2026-07-17T02:27:23.072398+00:00",
+        "memory_category": "working"
+      },
+      "milestone:ms:20260717022723:0015": {
+        "id": "milestone:ms:20260717022723:0015",
+        "title": "Business Memory Update",
+        "description": "{\"timestamp\": \"2026-07-17T02:27:22Z\", \"date\": \"2026-07-17\", \"cycle_type\": \"daily\", \"signals_collected\": [\"department_scan\", \"business_intelligence\", \"analytics\", \"ceo_dashboard\", \"decision_executive\"], \"signal_count\": 5, \"patterns_detected\": 2, \"memory_version\": 2}",
+        "date": "2026-07-17",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-17T02:27:23.070572+00:00",
+        "last_updated": "2026-07-17T02:27:23.072398+00:00",
+        "memory_category": "working"
+      },
+      "milestone:ms:20260717035402:0019": {
+        "id": "milestone:ms:20260717035402:0019",
+        "title": "Business Memory Update",
+        "description": "{\"timestamp\": \"2026-07-16T15:05:52Z\", \"date\": \"2026-07-16\", \"cycle_type\": \"daily\", \"signals_collected\": [\"department_scan\", \"business_intelligence\", \"analytics\", \"ceo_dashboard\", \"decision_executive\"], \"signal_count\": 5, \"patterns_detected\": 2, \"memory_version\": 2}",
+        "date": "2026-07-16",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-17T03:54:02.669515+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "working"
+      },
+      "milestone:ms:20260717035402:0020": {
+        "id": "milestone:ms:20260717035402:0020",
+        "title": "Business Memory Update",
+        "description": "{\"timestamp\": \"2026-07-17T03:54:02Z\", \"date\": \"2026-07-17\", \"cycle_type\": \"daily\", \"signals_collected\": [\"department_scan\", \"business_intelligence\", \"analytics\", \"ceo_dashboard\", \"decision_executive\"], \"signal_count\": 5, \"patterns_detected\": 2, \"memory_version\": 4}",
+        "date": "2026-07-17",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-17T03:54:02.669706+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "working"
+      },
+      "milestone:BM-2026-07-17-1784260442": {
+        "id": "milestone:BM-2026-07-17-1784260442",
+        "title": "Business Memory Update",
+        "description": "Recovery failed after 3 steps: ceo-intelligence: no dispatch handler (department is PARTIAL -- manual)",
+        "date": "2026-07-17T03:54:02Z",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-17T03:54:02.669879+00:00",
+        "last_updated": "2026-07-17T03:54:02.671738+00:00",
+        "memory_category": "working"
+      }
+    }
+  },
+  "knowledge-graph": {
+    "entities": [
+      {
+        "id": "entity:department:research",
+        "type": "department",
+        "name": "Research",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:product-factory",
+        "type": "department",
+        "name": "Product Factory",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:content-factory",
+        "type": "department",
+        "name": "Content Factory",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:ai-production",
+        "type": "department",
+        "name": "AI Production",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:brand-design",
+        "type": "department",
+        "name": "Brand Design",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:marketing",
+        "type": "department",
+        "name": "Marketing",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:publishing",
+        "type": "department",
+        "name": "Publishing",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:sales",
+        "type": "department",
+        "name": "Sales",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:customer-service",
+        "type": "department",
+        "name": "Customer Service",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:analytics",
+        "type": "department",
+        "name": "Analytics",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:business-intelligence",
+        "type": "department",
+        "name": "Business Intelligence",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:finance",
+        "type": "department",
+        "name": "Finance",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:operations",
+        "type": "department",
+        "name": "Operations",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:maintenance",
+        "type": "department",
+        "name": "Maintenance",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:decision-executive",
+        "type": "department",
+        "name": "Decision Executive",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:department-communication",
+        "type": "department",
+        "name": "Department Communication",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:department:ceo-dashboard",
+        "type": "department",
+        "name": "CEO Dashboard",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:signal:department_scan",
+        "type": "signal_source",
+        "name": "Department Scan",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:signal:business_intelligence",
+        "type": "signal_source",
+        "name": "Business Intelligence",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:signal:analytics",
+        "type": "signal_source",
+        "name": "Analytics",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:signal:ceo_dashboard",
+        "type": "signal_source",
+        "name": "Ceo Dashboard",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "id": "entity:signal:decision_executive",
+        "type": "signal_source",
+        "name": "Decision Executive",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      }
+    ],
+    "relationships": [
+      {
+        "source": "entity:signal:department_scan",
+        "target": "entity:department:continuous-learning",
+        "type": "collected_by",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "source": "entity:signal:business_intelligence",
+        "target": "entity:department:continuous-learning",
+        "type": "collected_by",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "source": "entity:signal:analytics",
+        "target": "entity:department:continuous-learning",
+        "type": "collected_by",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "source": "entity:signal:ceo_dashboard",
+        "target": "entity:department:continuous-learning",
+        "type": "collected_by",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      },
+      {
+        "source": "entity:signal:decision_executive",
+        "target": "entity:department:continuous-learning",
+        "type": "collected_by",
+        "discovered_at": "2026-07-17T03:54:02Z"
+      }
+    ],
+    "last_updated": "2026-07-17T03:54:02Z",
+    "entity_count": 22,
+    "relationship_count": 5
+  },
+  "_meta": {
+    "last_full_update": "2026-07-17T03:54:02.671738+00:00",
+    "last_source": "continuous-learning",
+    "entity_category_counts": {
+      "long-term": 12,
+      "decision-history": 11,
+      "performance": 5,
+      "customer": 1,
+      "evolution": 6,
+      "improvement-history": 5,
+      "working": 3
+    },
+    "total_entities": 43
+  }
+}

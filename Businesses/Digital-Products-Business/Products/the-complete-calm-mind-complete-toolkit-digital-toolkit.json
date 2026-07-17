@@ -4,5 +4,12 @@
   "title": "The Complete Calm Mind Complete Toolkit Digital Toolkit",
   "type": "digital_toolkit",
   "price": 27.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "toolkits",
+  "tags": [
+    "advanced",
+    "digital-toolkit",
+    "wellness"
+  ],
+  "platform": "gumroad"
 }

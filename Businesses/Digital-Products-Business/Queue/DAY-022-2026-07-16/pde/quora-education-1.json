@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-22",
+  "decision_id": "ddc-022-quora-8fa960d2",
+  "platform": "quora",
+  "topic": "Integration & Identity",
+  "format": "quora_answer",
+  "content_type": "education",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "How Integration & Identity works as a practical, science-backed skill for anxiety relief.",
+  "key_points": [
+    "What Integration & Identity actually does to your nervous system",
+    "Step-by-step: How to practice Integration & Identity",
+    "Real example: Integration & Identity in action for anxiety relief",
+    "Common mistakes people make with Integration & Identity",
+    "Key takeaway: making Integration & Identity a daily habit"
+  ],
+  "hook_direction": "education",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 15000,
+    "media_type": "text"
+  }
+}

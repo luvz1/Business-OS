@@ -1,0 +1,10 @@
+{
+  "directive_id": "EXEC-BI-GEN-002",
+  "action": "generate_report",
+  "recipient_department": "Business-Intelligence",
+  "priority": "high",
+  "issued_at": "2026-07-16T14:00:00Z",
+  "issued_by": "Decision-Executive",
+  "parameters": {},
+  "context": "Gen test"
+}

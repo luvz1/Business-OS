@@ -39,10 +39,12 @@ from typing import Any, Optional
 
 BUSINESS_DIR = Path(__file__).resolve().parent.parent
 DISPATCHES_DIR = Path(__file__).resolve().parent / "dispatches"
+EXEC_DIR = Path(__file__).resolve().parent
 COMMS_DIR = BUSINESS_DIR / "Department-Communication"
 INBOX_DIR = COMMS_DIR / "inbox"
 OUTBOX_DIR = COMMS_DIR / "outbox"
 EVIDENCE_DIR = DISPATCHES_DIR / "evidence"
+DECISIONS_LOG = EXEC_DIR / "decisions-log.md"
 
 for d in [DISPATCHES_DIR, INBOX_DIR, OUTBOX_DIR, EVIDENCE_DIR]:
     d.mkdir(parents=True, exist_ok=True)
@@ -306,6 +308,11 @@ class DispatchEngine:
         if not dry_run:
             self._save_dispatch_log(dispatch_log)
             self._save_evidence_files(dispatch_id, evidence, directives)
+            # Always log to decisions-log.md so no dispatch goes unrecorded
+            self._log_decision_to_file(
+                dispatch_id, decision_type, decision_text,
+                f"Chain: {' → '.join(chain)} | Status: {chain_status}"
+            )
 
         self.dispatches.append(dispatch_log)
 
@@ -586,6 +593,55 @@ class DispatchEngine:
             ev_path = EVIDENCE_DIR / f"{dispatch_id}-step-{i:02d}-{ev['step']}.json"
             with open(ev_path, "w", encoding="utf-8") as f:
                 json.dump({"evidence": ev, "directive": dr}, f, indent=2, ensure_ascii=False)
+
+    # ── Decision Logging ──────────────────────────────────────────────
+
+    def _log_decision_to_file(
+        self, decision_id: str, decision_type: str,
+        decision: str, evidence_summary: str
+    ):
+        """Append a decision entry to decisions-log.md.
+
+        Called automatically at the end of every dispatch so no decision
+        goes unrecorded, regardless of whether the caller is the
+        ExecutiveWorkflowRunner or a standalone script.
+        """
+        from datetime import datetime, timezone
+        _today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        _now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+        # Ensure file has a table header; if empty, seed it
+        log_path = DECISIONS_LOG
+        if not log_path.exists() or log_path.stat().st_size == 0:
+            self._init_decisions_log()
+
+        entry = (
+            f"| {_today} | {decision_id} | {decision_type} | "
+            f"{decision[:80].strip()} | completed |"
+            f" {evidence_summary[:80].strip()} |\n"
+        )
+        try:
+            with open(log_path, "a", encoding="utf-8") as f:
+                f.write(entry)
+        except OSError:
+            pass  # Non-critical — dispatch itself succeeded
+
+    @staticmethod
+    def _init_decisions_log():
+        """Create a fresh decisions-log.md with header if the file is missing/empty."""
+        header = (
+            "# Executive Decision Log\n\n"
+            "> **Purpose:** Chronological log of all executive decisions made for the Digital-Products-Business.\n"
+            "> **Owner:** Executive Decision Department\n\n"
+            "---\n\n"
+            "## Decision Index\n\n"
+            "| Date | ID | Type | Decision | Status | Evidence |\n"
+            "|------|-----|------|----------|--------|----------|\n"
+        )
+        try:
+            DECISIONS_LOG.write_text(header, encoding="utf-8")
+        except OSError:
+            pass
 
     # ── Utilities ────────────────────────────────────────────────────────
 

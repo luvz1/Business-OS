@@ -4,5 +4,13 @@
   "title": "5-Minute Anxiety Reset: Quick Start Guide (Free)",
   "type": "lead_magnet",
   "price": 0.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "educational-pdfs",
+  "tags": [
+    "beginner",
+    "educational",
+    "lead-magnet",
+    "wellness"
+  ],
+  "platform": "gumroad"
 }

@@ -1,0 +1,36 @@
+{
+  "entity_type": "campaign",
+  "description": "A marketing campaign — full lifecycle tracking",
+  "versioned": true,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "name": { "type": "string", "required": true },
+    "type": { "type": "string", "enum": ["launch", "promotional", "seasonal", "awareness", "retargeting", "email"] },
+    "status": { "type": "string", "enum": ["planning", "active", "paused", "completed", "archived"] },
+    "goal": { "type": "string" },
+    "target_audience": { "type": "string" },
+    "platforms": { "type": "array", "items": { "type": "string" } },
+    "start_date": { "type": "string" },
+    "end_date": { "type": "string" },
+    "budget": { "type": "number" },
+    "spend": { "type": "number" },
+    "metrics": {
+      "type": "object",
+      "properties": {
+        "impressions": { "type": "integer" },
+        "clicks": { "type": "integer" },
+        "ctr": { "type": "number" },
+        "conversions": { "type": "integer" },
+        "revenue": { "type": "number" },
+        "roi": { "type": "number" },
+        "engagement_rate": { "type": "number" }
+      }
+    },
+    "assets": { "type": "array", "items": { "type": "string" } },
+    "offers": { "type": "array", "items": { "type": "string" } },
+    "hooks_used": { "type": "array", "items": { "type": "string" } },
+    "versions": { "type": "array", "items": { "type": "object", "properties": { "version": { "type": "integer" }, "timestamp": { "type": "string" }, "changes": { "type": "array", "items": { "type": "string" } } } } },
+    "lessons": { "type": "array", "items": { "type": "string" }, "description": "IDs of lessons learned from this campaign" },
+    "created_at": { "type": "string", "required": true }
+  }
+}

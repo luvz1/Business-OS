@@ -1,0 +1,239 @@
+{
+  "date": "2026-07-16",
+  "generated_at": "2026-07-16T14:35:20Z",
+  "report_id": "INTEL-2026-07-16-008E446D",
+  "data_sources": [
+    {
+      "name": "CEO Dashboard",
+      "status": "collected",
+      "last_collected": "2026-07-16T14:35:20Z"
+    },
+    {
+      "name": "Decision Executive",
+      "status": "collected",
+      "last_collected": "2026-07-16T14:35:20Z"
+    },
+    {
+      "name": "Analytics",
+      "status": "collected",
+      "last_collected": "2026-07-16T14:35:20Z"
+    },
+    {
+      "name": "Department Communication",
+      "status": "collected",
+      "last_collected": "2026-07-16T14:35:20Z"
+    },
+    {
+      "name": "Google Search Console",
+      "status": "collected",
+      "last_collected": "2026-07-16T14:35:20Z"
+    },
+    {
+      "name": "Gumroad API",
+      "status": "collected",
+      "last_collected": "2026-07-16T14:35:20Z"
+    },
+    {
+      "name": "WoopSocial",
+      "status": "collected",
+      "last_collected": "2026-07-16T14:35:20Z"
+    },
+    {
+      "name": "Buffer",
+      "status": "collected",
+      "last_collected": "2026-07-16T14:35:20Z"
+    }
+  ],
+  "revenue": {
+    "today": 0.0,
+    "yesterday": 0.0,
+    "this_week": 0.0,
+    "this_month": 0.0,
+    "daily_target": 71.43,
+    "vs_target_pct": 0.0,
+    "vs_yesterday_pct": 0.0,
+    "products_sold_today": 0
+  },
+  "traffic": {
+    "total_visits": null,
+    "top_sources": [],
+    "gsc": {
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "avg_position": 4
+    }
+  },
+  "engagement": {
+    "total_social_engagement": null,
+    "top_platform": "Bluesky",
+    "content_published_today": 0,
+    "woopsocial": {
+      "connected_accounts": 3,
+      "accounts_by_platform": {
+        "instagram": {
+          "username": "dcalmmind"
+        },
+        "pinterest": {
+          "username": "thecalmmindz"
+        },
+        "tiktok": {
+          "username": "thecalmmindz"
+        }
+      },
+      "recent_posts": 25
+    },
+    "buffer": {
+      "organization": "My Organization",
+      "channels": [
+        {
+          "name": "CalmMind ",
+          "display_name": "CalmMind ",
+          "service": "youtube",
+          "type": "channel",
+          "status": "connected"
+        },
+        {
+          "name": "Calmmindz",
+          "display_name": "Calmmindz",
+          "service": "bluesky",
+          "type": "profile",
+          "status": "connected"
+        }
+      ]
+    },
+    "gumroad": {
+      "products": [
+        {
+          "name": "Professional Wellness Report Canva Template",
+          "price": 10.0,
+          "published": true,
+          "sales_count": 0,
+          "permalink": "wellness-report-template"
+        },
+        {
+          "name": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+          "price": 17.0,
+          "published": true,
+          "sales_count": 0,
+          "permalink": "toolkit"
+        },
+        {
+          "name": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+          "price": 25.0,
+          "published": true,
+          "sales_count": 0,
+          "permalink": "the-calm-mind-blueprint"
+        },
+        {
+          "name": "pic",
+          "price": 15.0,
+          "published": false,
+          "sales_count": 0,
+          "permalink": null
+        }
+      ]
+    }
+  },
+  "anomalies": [],
+  "opportunities": [],
+  "source_health": {
+    "CEO Dashboard": {
+      "status": "healthy",
+      "last_ok": "2026-07-16T14:35:20Z",
+      "error": null
+    },
+    "Decision Executive": {
+      "status": "healthy",
+      "last_ok": "2026-07-16T14:35:20Z",
+      "error": null
+    },
+    "Analytics": {
+      "status": "healthy",
+      "last_ok": "2026-07-16T14:35:20Z",
+      "error": null
+    },
+    "Department Communication": {
+      "status": "healthy",
+      "last_ok": "2026-07-16T14:35:20Z",
+      "error": null
+    },
+    "Gumroad API": {
+      "status": "healthy",
+      "last_ok": "2026-07-16T14:35:20Z",
+      "error": null
+    },
+    "WoopSocial": {
+      "status": "healthy",
+      "last_ok": "2026-07-16T14:35:20Z",
+      "error": null
+    },
+    "Buffer": {
+      "status": "healthy",
+      "last_ok": "2026-07-16T14:35:20Z",
+      "error": null
+    },
+    "Google Search Console": {
+      "status": "healthy",
+      "last_ok": "2026-07-16T14:35:20Z",
+      "error": null
+    }
+  },
+  "summary": "Daily Intelligence Report for 2026-07-16\nProducts: 23 total (263.0 catalog value)\nRevenue: $0.00 — Pre-revenue phase\nPublishing: 313 successful/637 total posts\nDispatches: 5 executed, avg quality 98.0/100\nPending Directives: 0\nDept Health: 8 with code / 14 total\nData Sources: 8/8 collected\nGumroad: 3 published products, $67.00 catalog value, $0.00 revenue, 0 sales\nGSC: 0 clicks, 3 impressions, position 4\nWoopSocial: 3 accounts connected\nBuffer: 2 channels connected\nAnomalies: 0 critical/high, 0 total",
+  "extended": {
+    "products_total": 23,
+    "products_by_status": {
+      "draft": 23
+    },
+    "products_total_value": 263.0,
+    "products_avg_price": 11.95,
+    "dispatches_total": 5,
+    "decisions_logged": 14,
+    "avg_decision_quality": 98.0,
+    "quality_scores_recorded": 5,
+    "latest_broadcast": "2026-07-16",
+    "publishing_successful": 313,
+    "publishing_total_attempts": 637,
+    "publishing_platforms": [
+      "Bluesky",
+      "Facebook",
+      "Instagram",
+      "Instagram Stories",
+      "Medium",
+      "Pinterest",
+      "Quora",
+      "Reddit",
+      "System",
+      "TikTok",
+      "YouTube",
+      "unknown"
+    ],
+    "publishing_days_since_post": 0,
+    "pending_directives": 0,
+    "acknowledgments": 89,
+    "department_responses": 89,
+    "day_directories": 23,
+    "estimated_content_items": 145,
+    "script_outputs": 20,
+    "pipeline_runs": 78,
+    "kpi_history_days": 1,
+    "departments_with_code": 8,
+    "departments_doc_only": 5,
+    "departments_missing": 1,
+    "departments_total": 14,
+    "bi_inbox_pending": 0,
+    "gumroad_total_products": 4,
+    "gumroad_published": 3,
+    "gumroad_catalog_value": 67.0,
+    "gumroad_total_sales": 0,
+    "gumroad_total_revenue": 0.0,
+    "woopsocial_accounts": 3,
+    "woopsocial_recent_posts": 25,
+    "buffer_channels": 2,
+    "buffer_organization": "My Organization",
+    "gsc_clicks": 0,
+    "gsc_impressions": 3,
+    "gsc_ctr": 0,
+    "gsc_avg_position": 4
+  }
+}

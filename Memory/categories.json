@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "last_updated": "2026-07-16",
+  "categories": {
+    "short-term": {
+      "name": "Short-Term Memory",
+      "description": "Current metrics, in-progress items, today's operational data",
+      "retention_days": 7,
+      "promote_to": "working",
+      "promote_after_hours": 24,
+      "sync_cadence": "realtime",
+      "entity_types": [
+        "current_metrics",
+        "in_progress_items",
+        "today_ops",
+        "recent_errors"
+      ]
+    },
+    "working": {
+      "name": "Working Memory",
+      "description": "Active projects, current campaigns, active experiments, in-progress work",
+      "retention_days": 90,
+      "promote_to": "long-term",
+      "promote_after_days": 30,
+      "promote_on_event": ["campaign_completed", "experiment_concluded", "project_launched"],
+      "sync_cadence": "hourly",
+      "entity_types": [
+        "active_projects",
+        "current_campaigns",
+        "active_experiments",
+        "in_progress_products",
+        "pending_decisions"
+      ]
+    },
+    "long-term": {
+      "name": "Long-Term Memory",
+      "description": "Products, decisions, patterns, permanent knowledge — the company's core memory",
+      "retention": "permanent",
+      "archive_after_days_inactive": 365,
+      "sync_cadence": "daily",
+      "entity_types": [
+        "products",
+        "product_versions",
+        "pricing_history",
+        "bundles",
+        "offers",
+        "executive_decisions",
+        "business_goals",
+        "patterns",
+        "predictions",
+        "company_milestones",
+        "knowledge_graph"
+      ]
+    },
+    "archive": {
+      "name": "Historical Archive",
+      "description": "Compressed summaries of aged-out long-term entries, organized by quarter",
+      "retention": "permanent",
+      "sync_cadence": "monthly",
+      "entity_types": [
+        "archived_products",
+        "archived_campaigns",
+        "archived_decisions",
+        "archived_predictions"
+      ]
+    },
+    "knowledge-graph": {
+      "name": "Knowledge Graph",
+      "description": "Entity-relationship map — departments, products, patterns, their connections",
+      "retention": "permanent",
+      "sync_cadence": "daily",
+      "entity_types": [
+        "entities",
+        "relationships",
+        "entity_versions"
+      ]
+    },
+    "lessons-learned": {
+      "name": "Lessons Learned",
+      "description": "Verified learnings from Continuous Learning, retrospectives, failures, recoveries",
+      "retention": "permanent",
+      "sync_cadence": "weekly",
+      "entity_types": [
+        "lessons",
+        "failures",
+        "recovered_failures",
+        "improvements",
+        "opportunities",
+        "risks"
+      ]
+    },
+    "decision-history": {
+      "name": "Decision History",
+      "description": "Every decision ever made with context, rationale, and outcome",
+      "retention": "permanent",
+      "sync_cadence": "realtime",
+      "entity_types": [
+        "decisions",
+        "decision_outcomes",
+        "rejected_options"
+      ]
+    },
+    "prediction-history": {
+      "name": "Prediction History",
+      "description": "Every prediction made, its accuracy, and actual outcome — enables learning",
+      "retention": "permanent",
+      "archive_after_years": 5,
+      "sync_cadence": "monthly",
+      "entity_types": [
+        "predictions",
+        "prediction_outcomes",
+        "accuracy_metrics"
+      ]
+    },
+    "improvement-history": {
+      "name": "Improvement History",
+      "description": "Every improvement ticket generated, deployed, measured, and its impact",
+      "retention": "permanent",
+      "archive_after_years": 3,
+      "sync_cadence": "daily",
+      "entity_types": [
+        "improvement_tickets",
+        "deployed_improvements",
+        "impact_metrics",
+        "sop_changes",
+        "policy_changes"
+      ]
+    },
+    "performance": {
+      "name": "Performance Memory",
+      "description": "All performance data across every department and dimension",
+      "retention_days": 90,
+      "promote_to": "long-term",
+      "promote_after_days": 30,
+      "sync_cadence": "hourly",
+      "entity_types": [
+        "content_performance",
+        "publishing_performance",
+        "video_performance",
+        "image_performance",
+        "prompt_performance",
+        "render_performance",
+        "platform_performance",
+        "campaign_performance",
+        "marketing_performance",
+        "sales_performance",
+        "seo_performance",
+        "website_performance",
+        "landing_page_performance",
+        "email_performance",
+        "workflow_performance",
+        "agent_health",
+        "department_health"
+      ]
+    },
+    "evolution": {
+      "name": "Evolution Memory",
+      "description": "How the company evolved — brand, design, content, products, marketing, website, decisions",
+      "retention": "permanent",
+      "sync_cadence": "monthly",
+      "entity_types": [
+        "brand_evolution",
+        "design_evolution",
+        "content_evolution",
+        "product_evolution",
+        "marketing_evolution",
+        "website_evolution",
+        "decision_evolution",
+        "sop_evolution",
+        "policy_evolution"
+      ]
+    },
+    "customer": {
+      "name": "Customer Memory",
+      "description": "Customer intelligence — journey, feedback, segments, behavior patterns",
+      "retention": "permanent",
+      "sync_cadence": "daily",
+      "entity_types": [
+        "customer_journey",
+        "customer_feedback",
+        "customer_segments",
+        "customer_insights",
+        "competitor_intelligence"
+      ]
+    }
+  },
+  "entity_catalog": {
+    "products": { "category": "long-term", "versioned": true },
+    "product_versions": { "category": "long-term", "versioned": false },
+    "pricing_history": { "category": "long-term", "versioned": true },
+    "bundles": { "category": "long-term", "versioned": true },
+    "offers": { "category": "long-term", "versioned": true },
+    "executive_decisions": { "category": "decision-history", "versioned": true },
+    "business_goals": { "category": "long-term", "versioned": true },
+    "patterns": { "category": "long-term", "versioned": false },
+    "predictions": { "category": "prediction-history", "versioned": false },
+    "company_milestones": { "category": "long-term", "versioned": false },
+    "knowledge_graph": { "category": "knowledge-graph", "versioned": false },
+    "campaign_history": { "category": "working", "versioned": true },
+    "campaign_performance": { "category": "performance", "versioned": false },
+    "marketing_performance": { "category": "performance", "versioned": false },
+    "content_performance": { "category": "performance", "versioned": false },
+    "publishing_performance": { "category": "performance", "versioned": false },
+    "video_performance": { "category": "performance", "versioned": false },
+    "image_performance": { "category": "performance", "versioned": false },
+    "prompt_performance": { "category": "performance", "versioned": true },
+    "render_performance": { "category": "performance", "versioned": false },
+    "platform_performance": { "category": "performance", "versioned": false },
+    "sales_history": { "category": "customer", "versioned": false },
+    "revenue_history": { "category": "customer", "versioned": false },
+    "customer_journey": { "category": "customer", "versioned": false },
+    "customer_feedback": { "category": "customer", "versioned": false },
+    "customer_segments": { "category": "customer", "versioned": false },
+    "competitor_intelligence": { "category": "customer", "versioned": false },
+    "seo_performance": { "category": "performance", "versioned": false },
+    "website_performance": { "category": "performance", "versioned": false },
+    "landing_page_performance": { "category": "performance", "versioned": true },
+    "email_performance": { "category": "performance", "versioned": false },
+    "experiment_results": { "category": "lessons-learned", "versioned": false },
+    "automation_history": { "category": "performance", "versioned": false },
+    "workflow_performance": { "category": "performance", "versioned": true },
+    "agent_health": { "category": "performance", "versioned": false },
+    "department_health": { "category": "performance", "versioned": false },
+    "failures": { "category": "lessons-learned", "versioned": false },
+    "recovered_failures": { "category": "lessons-learned", "versioned": false },
+    "lessons": { "category": "lessons-learned", "versioned": false },
+    "improvements": { "category": "improvement-history", "versioned": false },
+    "opportunities": { "category": "lessons-learned", "versioned": false },
+    "risks": { "category": "lessons-learned", "versioned": false },
+    "sop_changes": { "category": "improvement-history", "versioned": true },
+    "policy_changes": { "category": "improvement-history", "versioned": true },
+    "brand_evolution": { "category": "evolution", "versioned": false },
+    "design_evolution": { "category": "evolution", "versioned": false },
+    "content_evolution": { "category": "evolution", "versioned": false },
+    "product_evolution": { "category": "evolution", "versioned": false },
+    "marketing_evolution": { "category": "evolution", "versioned": false },
+    "website_evolution": { "category": "evolution", "versioned": false },
+    "decision_evolution": { "category": "evolution", "versioned": false }
+  }
+}

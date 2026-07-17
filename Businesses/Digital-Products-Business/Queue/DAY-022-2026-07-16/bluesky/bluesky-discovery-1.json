@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-a58ab5c2",
+  "brief_id": "a58ab5c2-edfc-44e9-af15-4062e25fb28a",
+  "source_brief": "a58ab5c2-edfc-44e9-af15-4062e25fb28a",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "The truth about Integration & Identity that nobody talks about.\n\nIntegration & Identity is one of the most effective tools for calming an overactive nervous system\n\nDrop a \ud83e\uddd8 if this resonates with you",
+  "hook": "The truth about Integration & Identity that nobody talks about.",
+  "cta": "Drop a \ud83e\uddd8 if this resonates with you",
+  "references": [],
+  "content_type": "discovery",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "The truth about Integration & Identity that nobody talks about."
+    },
+    {
+      "type": "body",
+      "text": "Integration & Identity is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Drop a \ud83e\uddd8 if this resonates with you"
+    }
+  ],
+  "character_count": 200,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-16T12:00:07.586931+00:00"
+}

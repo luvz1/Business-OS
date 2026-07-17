@@ -1,0 +1,34 @@
+{
+  "entity_type": "knowledge_graph",
+  "description": "Knowledge graph entities and relationships",
+  "versioned": false,
+  "fields": {
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "required": true },
+          "type": { "type": "string", "enum": ["department", "product", "campaign", "decision", "pattern", "signal_source", "person", "system", "event"] },
+          "name": { "type": "string", "required": true },
+          "attributes": { "type": "object" },
+          "discovered_at": { "type": "string" }
+        }
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": { "type": "string", "required": true },
+          "target": { "type": "string", "required": true },
+          "type": { "type": "string", "required": true },
+          "weight": { "type": "number", "min": 0, "max": 1 },
+          "discovered_at": { "type": "string" }
+        }
+      }
+    },
+    "last_updated": { "type": "string", "required": true }
+  }
+}

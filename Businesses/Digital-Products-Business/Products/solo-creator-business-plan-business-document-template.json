@@ -4,5 +4,12 @@
   "title": "Solo Creator Business Plan Business Document Template",
   "type": "business_template",
   "price": 12.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "business-templates",
+  "tags": [
+    "business",
+    "business-template",
+    "notion"
+  ],
+  "platform": "gumroad"
 }

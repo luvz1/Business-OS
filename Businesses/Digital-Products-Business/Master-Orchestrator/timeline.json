@@ -1,0 +1,26 @@
+[
+  {
+    "id": "TL-2026-07-17-0001",
+    "timestamp": "2026-07-17T03:58:06Z",
+    "type": "event",
+    "department": "analytics",
+    "description": "analyze: revenue-spike -- {'raw': '{amount:2500,source:gumroad}'}",
+    "metadata": {
+      "event": {
+        "id": "EVT-2026-07-17-0001",
+        "type": "revenue-spike",
+        "data": {
+          "raw": "{amount:2500,source:gumroad}"
+        },
+        "received_at": "2026-07-17T03:58:06Z",
+        "processed": false
+      },
+      "trigger": {
+        "event": "revenue-spike",
+        "action": "analyze",
+        "department": "analytics",
+        "description": "Analyze revenue spike"
+      }
+    }
+  }
+]

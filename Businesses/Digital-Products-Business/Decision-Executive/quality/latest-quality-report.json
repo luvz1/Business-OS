@@ -1,0 +1,60 @@
+{
+  "report_id": "QR-2026-07-16-B3FE",
+  "generated_at": "2026-07-16T12:49:09Z",
+  "date": "2026-07-16",
+  "kpis": {
+    "total_scored": 4,
+    "avg_score": 97.5,
+    "avg_grade": "A",
+    "correct_count": 0,
+    "incorrect_count": 0,
+    "pending_outcome": 4,
+    "correct_rate": 0,
+    "avg_evidence_per_decision": 9.5,
+    "dimension_averages": {
+      "evidence_sufficiency": 100.0,
+      "chain_completeness": 100.0,
+      "decision_clarity": 87.5,
+      "traceability": 100.0,
+      "timeliness": 100.0
+    }
+  },
+  "scored_decisions": [
+    {
+      "quality_id": "Q-DSP-2026-07-07-2A3E11AA",
+      "dispatch_id": "DSP-2026-07-07-2A3E11AA",
+      "decision_type": "product_create",
+      "overall_score": 100.0,
+      "grade": "A",
+      "n_evidence": 8,
+      "outcome": "pending"
+    },
+    {
+      "quality_id": "Q-DSP-2026-07-07-48709541",
+      "dispatch_id": "DSP-2026-07-07-48709541",
+      "decision_type": "product_create",
+      "overall_score": 95.0,
+      "grade": "A",
+      "n_evidence": 8,
+      "outcome": "pending"
+    },
+    {
+      "quality_id": "Q-DSP-2026-07-07-4EF304CD",
+      "dispatch_id": "DSP-2026-07-07-4EF304CD",
+      "decision_type": "publishing_priority",
+      "overall_score": 100.0,
+      "grade": "A",
+      "n_evidence": 2,
+      "outcome": "pending"
+    },
+    {
+      "quality_id": "Q-DSP-2026-07-16-57D28372",
+      "dispatch_id": "DSP-2026-07-16-57D28372",
+      "decision_type": "daily_goal",
+      "overall_score": 95.0,
+      "grade": "A",
+      "n_evidence": 20,
+      "outcome": "pending"
+    }
+  ]
+}

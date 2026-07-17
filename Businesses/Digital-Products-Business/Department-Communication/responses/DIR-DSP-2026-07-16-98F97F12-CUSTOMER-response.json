@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-16-40F1",
+  "directive_id": "DIR-DSP-2026-07-16-98F97F12-CUSTOMER",
+  "dispatch_id": "DSP-2026-07-16-98F97F12",
+  "department": "Customer-Journey",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-16-98F97F12-CUSTOMER received by Customer-Journey. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-BFF7",
+    "directive_id": "DIR-DSP-2026-07-16-98F97F12-CUSTOMER",
+    "department": "Customer-Journey",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T12:49:39Z",
+    "message": "Customer-Journey has received directive DIR-DSP-2026-07-16-98F97F12-CUSTOMER"
+  },
+  "processing_started_at": "2026-07-16T12:49:39Z",
+  "processing_completed_at": "2026-07-16T12:49:39Z",
+  "department_status": {
+    "department": "Customer-Journey",
+    "status": "operational",
+    "last_activity": "2026-07-16T12:49:39Z"
+  }
+}

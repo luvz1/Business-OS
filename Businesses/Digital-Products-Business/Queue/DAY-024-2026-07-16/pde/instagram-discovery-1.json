@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-24",
+  "decision_id": "ddc-024-instagram-44aad2c2",
+  "platform": "instagram",
+  "topic": "Lifestyle & Nutrition",
+  "format": "instagram_carousel",
+  "content_type": "discovery",
+  "cta": "Drop a \ud83e\uddd8 if this resonates with you",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "educational, inspirational",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Lifestyle & Nutrition: a fresh, curiosity-driven perspective for anxiety relief.",
+  "key_points": [
+    "The surprising truth about Lifestyle & Nutrition most people don't know",
+    "Why Lifestyle & Nutrition matters for anxiety right now",
+    "The core insight that changes how you see Lifestyle & Nutrition",
+    "A practical first step for exploring Lifestyle & Nutrition",
+    "How Lifestyle & Nutrition connects to bigger anxiety relief trends"
+  ],
+  "hook_direction": "curiosity",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image"
+  }
+}

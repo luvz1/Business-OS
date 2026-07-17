@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-24",
+  "decision_id": "ddc-024-bluesky-2a992313",
+  "platform": "bluesky",
+  "topic": "Lifestyle & Nutrition",
+  "format": "bluesky_text",
+  "content_type": "product",
+  "cta": "Get The Calm Mind Blueprint \u2014 329 pages, 4.8/5 \u2605, 10K+ downloads \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=bluesky&utm_medium=social&utm_campaign=day-24&utm_content=product-1",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "persuasive, benefit-focused",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Lifestyle & Nutrition \u2014 and how The Calm Mind Blueprint makes it actionable and effective.",
+  "key_points": [
+    "How Lifestyle & Nutrition addresses the root of your anxiety",
+    "The Calm Mind Blueprint's approach to Lifestyle & Nutrition",
+    "What makes Lifestyle & Nutrition different from other techniques",
+    "Results that show Lifestyle & Nutrition really works",
+    "Your next step: master Lifestyle & Nutrition with a complete system"
+  ],
+  "hook_direction": "problem",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 300,
+    "media_type": "text"
+  }
+}

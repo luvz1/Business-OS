@@ -1,8 +1,8 @@
 {
-  "dispatch_id": "DSP-2026-07-07-2A3E11AA",
+  "dispatch_id": "DSP-2026-07-16-98F97F12",
   "status": "completed",
-  "decision_type": "product_create",
-  "decision": "Pipeline generated journal product 'The 90-Day Anxiety Journal v2' (ID: PROD-2026-07-07-5C1131EA). Quality score: 10.0/10. Dispatch to all departments for review and publishing.",
+  "decision_type": "daily_goal",
+  "decision": "Standard operating day for Digital-Products-Business. Focus on consistent content production and publishing. All products are in draft \u2014 continue pipeline execution.",
   "chain": [
     "Product-Factory-Decision-Engine",
     "Design",
@@ -11,10 +11,22 @@
     "Sales",
     "Publishing",
     "Analytics",
+    "Business-Intelligence",
+    "Gumroad-Intelligence",
+    "Landing-Page-Intelligence",
+    "Competitor-Intelligence",
+    "Brand-Guardian",
+    "Customer-Journey",
+    "Experiment-Department",
+    "Profit-Optimizer",
+    "Testing-Department",
+    "Maintenance-Department",
+    "Department-Communication",
+    "Finance",
     "Reports"
   ],
   "failed_at": null,
-  "started_at": "2026-07-07T08:12:06Z",
-  "completed_at": "2026-07-07T08:12:06Z",
-  "n_evidence": 8
+  "started_at": "2026-07-16T12:45:08Z",
+  "completed_at": "2026-07-16T12:45:08Z",
+  "n_evidence": 20
 }

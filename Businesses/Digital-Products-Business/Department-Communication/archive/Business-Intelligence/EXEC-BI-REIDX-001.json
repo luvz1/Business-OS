@@ -1,0 +1,12 @@
+{
+  "directive_id": "EXEC-BI-REIDX-001",
+  "action": "reindex",
+  "recipient_department": "Business-Intelligence",
+  "priority": "low",
+  "issued_at": "2026-07-16T14:02:00Z",
+  "issued_by": "Decision-Executive",
+  "parameters": {
+    "full": true
+  },
+  "context": "Reindex test"
+}

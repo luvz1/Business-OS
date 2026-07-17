@@ -28,6 +28,14 @@ KNOWLEDGE_DIR = BUSINESS_DIR / "Knowledge-Base"
 ANALYTICS_DIR = BUSINESS_DIR / "Analytics"
 LLM_LOG_DIR = ANALYTICS_DIR / "research-logs"
 
+# ── Bootstrap: load DPB .env so all agents get API keys ──────────────────
+try:
+    from dotenv import load_dotenv
+    _dpb_env = BUSINESS_DIR / ".env"
+    load_dotenv(_dpb_env, override=True)
+except ImportError:
+    pass
+
 LLM_LOG_DIR.mkdir(parents=True, exist_ok=True)
 
 
@@ -338,15 +346,20 @@ def ensure_knowledge_stores():
 # ── LLM Provider Chain ──────────────────────────────────────────────────────
 
 def get_providers():
-    """Return the ordered LLM provider chain using NVIDIA NIM."""
+    """Return the ordered LLM provider chain using NVIDIA NIM.
+
+    Uses NVIDIA_API_KEY_RESEARCH (dedicated Research key) with fallback
+    to NVIDIA_API_KEY (shared Content dept key) for compatibility.
+    """
+    rkey = os.environ.get("NVIDIA_API_KEY_RESEARCH", "") or os.environ.get("NVIDIA_API_KEY", "")
     return [
-        {"name": "Qwen 3.5 122B", "api_key": os.environ.get("NVIDIA_API_KEY", ""),
+        {"name": "Qwen 3.5 122B", "api_key": rkey,
          "base_url": "https://integrate.api.nvidia.com/v1",
          "model": "qwen/qwen3.5-122b-a10b"},
-        {"name": "NVIDIA Llama 3.3 70B", "api_key": os.environ.get("NVIDIA_API_KEY", ""),
+        {"name": "NVIDIA Llama 3.3 70B", "api_key": rkey,
          "base_url": "https://integrate.api.nvidia.com/v1",
          "model": "meta/llama-3.3-70b-instruct"},
-        {"name": "NVIDIA Mixtral 8x7B", "api_key": os.environ.get("NVIDIA_API_KEY", ""),
+        {"name": "NVIDIA Mixtral 8x7B", "api_key": rkey,
          "base_url": "https://integrate.api.nvidia.com/v1",
          "model": "mistralai/mixtral-8x7b-instruct-v0.1"},
     ]

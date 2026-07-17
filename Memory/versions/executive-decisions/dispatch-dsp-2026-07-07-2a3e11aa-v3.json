@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "entity_type": "executive_decisions",
+  "entity_id": "dispatch:dsp-2026-07-07-2a3e11aa",
+  "snapshot": {
+    "id": "dispatch:dsp-2026-07-07-2a3e11aa",
+    "title": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2' (ID: PROD-202",
+    "decision_type": "product_create",
+    "decision_text": "Pipeline generated journal product 'The 90-Day Anxiety Journal v2' (ID: PROD-2026-07-07-5C1131EA). Quality score: 10.0/10. Dispatch to all departments for review and publishing.",
+    "status": "completed",
+    "date": "",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-17T02:25:24.520152+00:00"
+  },
+  "timestamp": "2026-07-17T02:25:24.563187+00:00"
+}

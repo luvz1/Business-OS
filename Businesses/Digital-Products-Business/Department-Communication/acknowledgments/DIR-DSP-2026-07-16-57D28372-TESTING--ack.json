@@ -1,0 +1,8 @@
+{
+  "acknowledgment_id": "ACK-2026-07-16-FCFA",
+  "directive_id": "DIR-DSP-2026-07-16-57D28372-TESTING-",
+  "department": "Testing-Department",
+  "status": "acknowledged",
+  "received_at": "2026-07-16T12:42:37Z",
+  "message": "Testing-Department has received directive DIR-DSP-2026-07-16-57D28372-TESTING-"
+}

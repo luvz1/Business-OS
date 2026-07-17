@@ -1,0 +1,13 @@
+[
+  {
+    "id": "EVT-2026-07-17-0001",
+    "type": "revenue-spike",
+    "data": {
+      "raw": "{amount:2500,source:gumroad}"
+    },
+    "received_at": "2026-07-17T03:58:06Z",
+    "processed": true,
+    "processed_at": "2026-07-17T03:58:06Z",
+    "trigger_action": "analyze"
+  }
+]

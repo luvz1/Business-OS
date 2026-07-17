@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-16-CC99",
+  "directive_id": "EXEC-BI-GEN-002",
+  "dispatch_id": "",
+  "department": "Business-Intelligence",
+  "status": "failed",
+  "output": null,
+  "message": "Exception during processing: detect_anomalies() got an unexpected keyword argument 'comms_data'",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-5952",
+    "directive_id": "EXEC-BI-GEN-002",
+    "department": "Business-Intelligence",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T13:17:33Z",
+    "message": "Business-Intelligence has received directive EXEC-BI-GEN-002"
+  },
+  "processing_started_at": "2026-07-16T13:17:33Z",
+  "processing_completed_at": "2026-07-16T13:17:33Z",
+  "department_status": {
+    "department": "Business-Intelligence",
+    "status": "operational",
+    "last_activity": "2026-07-16T13:17:33Z"
+  }
+}

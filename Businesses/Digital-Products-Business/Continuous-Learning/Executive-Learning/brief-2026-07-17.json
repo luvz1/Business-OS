@@ -1,0 +1,63 @@
+{
+  "brief_id": "EXEC-BRIEF-2026-07-17",
+  "generated_at": "2026-07-17T03:54:02Z",
+  "signals": {
+    "department_scan": {
+      "status": "unknown"
+    },
+    "business_intelligence": {
+      "status": "unknown"
+    },
+    "analytics": {
+      "status": "unknown"
+    },
+    "ceo_dashboard": {
+      "status": "unavailable"
+    },
+    "decision_executive": {
+      "status": "unknown"
+    }
+  },
+  "patterns_count": 2,
+  "improvements_count": 2,
+  "top_patterns": [
+    {
+      "type": "signal_coverage",
+      "description": "16 departments have available signals",
+      "total_enabled": 17,
+      "total_available": 16,
+      "confidence": "high",
+      "detected_at": "2026-07-17T03:54:02Z"
+    },
+    {
+      "type": "analytics_availability",
+      "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+      "has_kpi_history": true,
+      "has_content_memory": true,
+      "confidence": "high",
+      "detected_at": "2026-07-17T03:54:02Z"
+    }
+  ],
+  "top_improvements": [
+    {
+      "id": "CL-IMP-1-2026-07-17",
+      "type": "analysis",
+      "priority": "low",
+      "status": "open",
+      "department": "Continuous-Learning",
+      "action": "Begin cross-departmental correlation analysis",
+      "detail": "Both BI and Analytics signals available. Ready for combined analysis.",
+      "generated_at": "2026-07-17T03:54:02Z"
+    },
+    {
+      "id": "CL-IMP-2-2026-07-17",
+      "type": "system",
+      "priority": "info",
+      "status": "open",
+      "department": "Continuous-Learning",
+      "action": "Expand learning system — connect more departments",
+      "detail": "System is bootstrapping. Each new department connection increases intelligence depth.",
+      "generated_at": "2026-07-17T03:54:02Z"
+    }
+  ]
+}

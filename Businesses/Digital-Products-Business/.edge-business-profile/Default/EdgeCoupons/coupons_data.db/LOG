@@ -1,0 +1,15 @@
+2026/07/16-18:31:25.153 47b8 Reusing MANIFEST C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\.edge-business-profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/07/16-18:31:25.154 47b8 Recovering log #55
+2026/07/16-18:31:25.155 47b8 Reusing old log C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\.edge-business-profile\Default\EdgeCoupons/coupons_data.db/000055.log 
+2026/07/16-18:31:25.243 5144 Level-0 table #59: started
+2026/07/16-18:31:25.255 5144 Level-0 table #59: 683212 bytes OK
+2026/07/16-18:31:25.258 5144 Delete type=0 #55
+2026/07/16-18:31:25.259 6370 Compacting 4@0 + 1@1 files
+2026/07/16-18:31:25.271 6370 Generated table #60@0: 4 keys, 683119 bytes
+2026/07/16-18:31:25.271 6370 Compacted 4@0 + 1@1 files => 683119 bytes
+2026/07/16-18:31:25.280 6370 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/07/16-18:31:25.282 6370 Delete type=2 #47
+2026/07/16-18:31:25.282 6370 Delete type=2 #50
+2026/07/16-18:31:25.282 6370 Delete type=2 #53
+2026/07/16-18:31:25.282 6370 Delete type=2 #56
+2026/07/16-18:31:25.282 6370 Delete type=2 #59

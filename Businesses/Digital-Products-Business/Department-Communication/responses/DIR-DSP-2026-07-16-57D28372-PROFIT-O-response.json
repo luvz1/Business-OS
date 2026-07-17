@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-16-B692",
+  "directive_id": "DIR-DSP-2026-07-16-57D28372-PROFIT-O",
+  "dispatch_id": "DSP-2026-07-16-57D28372",
+  "department": "Profit-Optimizer",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-16-57D28372-PROFIT-O received by Profit-Optimizer. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-3808",
+    "directive_id": "DIR-DSP-2026-07-16-57D28372-PROFIT-O",
+    "department": "Profit-Optimizer",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T12:42:37Z",
+    "message": "Profit-Optimizer has received directive DIR-DSP-2026-07-16-57D28372-PROFIT-O"
+  },
+  "processing_started_at": "2026-07-16T12:42:37Z",
+  "processing_completed_at": "2026-07-16T12:42:37Z",
+  "department_status": {
+    "department": "Profit-Optimizer",
+    "status": "operational",
+    "last_activity": "2026-07-16T12:42:37Z"
+  }
+}

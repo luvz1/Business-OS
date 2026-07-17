@@ -1,0 +1,30 @@
+{
+  "response_id": "RSP-2026-07-16-5DBD",
+  "directive_id": "EXEC-BI-GEN-003",
+  "dispatch_id": "",
+  "department": "Business-Intelligence",
+  "status": "completed",
+  "output": {
+    "report_id": "INTEL-2026-07-16-DC167715",
+    "report_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Business-Intelligence\\reports\\INTEL-2026-07-16-DC167715.json",
+    "anomalies": 0,
+    "data_sources": 7
+  },
+  "message": "Intelligence report INTEL-2026-07-16-DC167715 generated on demand.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-DB34",
+    "directive_id": "EXEC-BI-GEN-003",
+    "department": "Business-Intelligence",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T13:18:22Z",
+    "message": "Business-Intelligence has received directive EXEC-BI-GEN-003"
+  },
+  "processing_started_at": "2026-07-16T13:18:22Z",
+  "processing_completed_at": "2026-07-16T13:18:22Z",
+  "department_status": {
+    "department": "Business-Intelligence",
+    "status": "operational",
+    "last_activity": "2026-07-16T13:18:22Z"
+  }
+}

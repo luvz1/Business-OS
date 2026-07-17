@@ -1,0 +1,16 @@
+{
+  "entity_type": "milestone",
+  "description": "A company milestone — significant events in the company's history",
+  "versioned": false,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "title": { "type": "string", "required": true },
+    "description": { "type": "string" },
+    "category": { "type": "string", "enum": ["launch", "revenue", "product", "team", "system", "partnership", "growth", "award", "other"] },
+    "impact": { "type": "string", "enum": ["critical", "high", "medium", "low", "informational"] },
+    "date": { "type": "string", "required": true },
+    "related_entities": { "type": "array", "items": { "type": "string" } },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "recorded_at": { "type": "string", "required": true }
+  }
+}

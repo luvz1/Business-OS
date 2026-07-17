@@ -1,0 +1,2029 @@
+{
+  "inbox": [
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.462508+00:00",
+      "summary": "Professional Wellness Report Canva Template",
+      "entity_id": "product:wellness-report-template",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.462524+00:00",
+      "summary": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+      "entity_id": "product:toolkit",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.462528+00:00",
+      "summary": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+      "entity_id": "product:the-calm-mind-blueprint",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.462532+00:00",
+      "summary": "pic",
+      "entity_id": "product:pic",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.462535+00:00",
+      "summary": "Professional Wellness Report Canva Template",
+      "entity_id": "product:wellness-report-template",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.462538+00:00",
+      "summary": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+      "entity_id": "product:toolkit",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.462541+00:00",
+      "summary": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+      "entity_id": "product:the-calm-mind-blueprint",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.462544+00:00",
+      "summary": "pic",
+      "entity_id": "product:pic",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491605+00:00",
+      "summary": "Product-Factory-Decision-Engine \u2192 Design \u2192 Content-Factory \u2192 Quality-Gate \u2192 Sales \u2192 Publishing \u2192 Analytics \u2192 Reports |",
+      "entity_id": "decision:decision-index\n\n|-date-|-id-|-type-|-decision-|-status-|-evidence-|\n|------|-----|------|----------|--------|----------|\n|-2026-07-07-|-dsp-2026-07-07-2a3e11aa-|-product_create-|-pipeline-generated-journal-product-'the-90-day-anxiety-journal-v2'...-|-completed-|-chain",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491618+00:00",
+      "summary": "Product-Factory-Decision-Engine \u2192 Design \u2192 Content-Factory \u2192 Quality-Gate |",
+      "entity_id": "decision:decision-records\n\n|-dispatch-id-|-log-file-|\n|-------------|----------|\n|-dsp-2026-07-07-2a3e11aa-|-`dispatches/dsp-2026-07-07-2a3e11aa.json`-|\n|-dsp-2026-07-07-48709541-|-`dispatches/dsp-2026-07-07-48709541.json`-|\n|-dsp-2026-07-07-4ef304cd-|-`dispatches/dsp-2026-07-07-4ef304cd.json`-|\n|-dsp-2026-07-16-57d28372-|-`dispatches/dsp-2026-07-16-57d28372.json`-|\n\n---\n\n##-statistics\n\n|-metric-|-value-|\n|--------|-------|\n|-total-decisions-|-4-|\n|-active-|-4-|\n|-executed-|-4-|\n|-superseded-|-0-|\n|-reversed-|-0-|\n|-cancelled-|-0-|\n\n---\n\n##-changelog\n\n|-date-|-change-|\n|------|--------|\n|-2026-07-06-|-created-decision-log-\u2014-no-decisions-recorded-yet-|\n|-2026-07-16-|-backfilled-3-dispatches-from-july-7-+-wired-dispatch-engine-to-auto-log-every-dispatch-|\n|-2026-07-16-|-dsp-2026-07-16-98f97f12-|-daily_goal-|-standard-operating-day-for-digital-products-business.-focus-on-consistent-conten-|-completed-|-chain",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491622+00:00",
+      "summary": "Dispatch",
+      "entity_id": "dispatch:dsp-2026-07-07-2a3e11aa",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491625+00:00",
+      "summary": "Dispatch",
+      "entity_id": "dispatch:dsp-2026-07-07-48709541",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491628+00:00",
+      "summary": "Dispatch",
+      "entity_id": "dispatch:dsp-2026-07-07-4ef304cd",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491631+00:00",
+      "summary": "Dispatch",
+      "entity_id": "dispatch:dsp-2026-07-16-57d28372",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491634+00:00",
+      "summary": "Dispatch",
+      "entity_id": "dispatch:dsp-2026-07-16-98f97f12",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491636+00:00",
+      "summary": "Product-Factory-Decision-Engine \u2192 Design \u2192 Content-Factory \u2192 Quality-Gate \u2192 Sales \u2192 Publishing \u2192 Analytics \u2192 Reports |",
+      "entity_id": "decision:decision-index\n\n|-date-|-id-|-type-|-decision-|-status-|-evidence-|\n|------|-----|------|----------|--------|----------|\n|-2026-07-07-|-dsp-2026-07-07-2a3e11aa-|-product_create-|-pipeline-generated-journal-product-'the-90-day-anxiety-journal-v2'...-|-completed-|-chain",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491639+00:00",
+      "summary": "Product-Factory-Decision-Engine \u2192 Design \u2192 Content-Factory \u2192 Quality-Gate |",
+      "entity_id": "decision:decision-records\n\n|-dispatch-id-|-log-file-|\n|-------------|----------|\n|-dsp-2026-07-07-2a3e11aa-|-`dispatches/dsp-2026-07-07-2a3e11aa.json`-|\n|-dsp-2026-07-07-48709541-|-`dispatches/dsp-2026-07-07-48709541.json`-|\n|-dsp-2026-07-07-4ef304cd-|-`dispatches/dsp-2026-07-07-4ef304cd.json`-|\n|-dsp-2026-07-16-57d28372-|-`dispatches/dsp-2026-07-16-57d28372.json`-|\n\n---\n\n##-statistics\n\n|-metric-|-value-|\n|--------|-------|\n|-total-decisions-|-4-|\n|-active-|-4-|\n|-executed-|-4-|\n|-superseded-|-0-|\n|-reversed-|-0-|\n|-cancelled-|-0-|\n\n---\n\n##-changelog\n\n|-date-|-change-|\n|------|--------|\n|-2026-07-06-|-created-decision-log-\u2014-no-decisions-recorded-yet-|\n|-2026-07-16-|-backfilled-3-dispatches-from-july-7-+-wired-dispatch-engine-to-auto-log-every-dispatch-|\n|-2026-07-16-|-dsp-2026-07-16-98f97f12-|-daily_goal-|-standard-operating-day-for-digital-products-business.-focus-on-consistent-conten-|-completed-|-chain",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491642+00:00",
+      "summary": "Dispatch",
+      "entity_id": "dispatch:dsp-2026-07-07-2a3e11aa",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491645+00:00",
+      "summary": "Dispatch",
+      "entity_id": "dispatch:dsp-2026-07-07-48709541",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491647+00:00",
+      "summary": "Dispatch",
+      "entity_id": "dispatch:dsp-2026-07-07-4ef304cd",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491650+00:00",
+      "summary": "Dispatch",
+      "entity_id": "dispatch:dsp-2026-07-16-57d28372",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T01:47:42.491653+00:00",
+      "summary": "Dispatch",
+      "entity_id": "dispatch:dsp-2026-07-16-98f97f12",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "content_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T01:47:42.520888+00:00",
+      "summary": "content_performance update",
+      "entity_id": "gsc:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "content_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T01:47:42.520901+00:00",
+      "summary": "content_performance update",
+      "entity_id": "content:prf:20260717014742:0001",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "publishing_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T01:47:42.549444+00:00",
+      "summary": "publishing_performance update",
+      "entity_id": "publishing:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "revenue_history",
+      "category": "customer",
+      "timestamp": "2026-07-17T01:47:42.584386+00:00",
+      "summary": "revenue_history update",
+      "entity_id": "revenue:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T01:47:42.613612+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:brand-guidelines-consolidated",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T01:47:42.613624+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:comparison-all-5-repos",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T01:47:42.613628+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:goals",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T01:47:42.613631+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:memory",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T01:47:42.613634+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:repo-comparison-agents",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "design_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T01:47:42.644231+00:00",
+      "summary": "design_evolution update",
+      "entity_id": "design:PRODUCT-ENGINES-ARCHITECTURE",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.677481+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717014742:0002",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.677496+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717014742:0003",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.677499+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717014742:0004",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T01:47:42.677502+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717014742:0005",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T01:47:42.711889+00:00",
+      "summary": "Begin cross-departmental correlation analysis",
+      "entity_id": "improvement:CL-IMP-1-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T01:47:42.711905+00:00",
+      "summary": "Expand learning system \u2014 connect more departments",
+      "entity_id": "improvement:CL-IMP-2-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T01:47:42.745011+00:00",
+      "summary": "department_health update",
+      "entity_id": "dept-health:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T01:47:42.745029+00:00",
+      "summary": "department_health update",
+      "entity_id": "ceo:unknown",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T01:47:42.778897+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:ms:20260717014742:0010",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "revenue_history",
+      "category": "customer",
+      "timestamp": "2026-07-17T02:24:55.547880+00:00",
+      "summary": "revenue_history update",
+      "entity_id": "revenue:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "revenue_history",
+      "category": "customer",
+      "timestamp": "2026-07-17T02:24:55.547892+00:00",
+      "summary": "revenue_history update",
+      "entity_id": "revenue:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.589186+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:brand-guidelines-consolidated",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.589199+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:comparison-all-5-repos",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.589203+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:goals",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.589207+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:memory",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.589210+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:repo-comparison-agents",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.589213+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:brand-guidelines-consolidated",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.589216+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:comparison-all-5-repos",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.589219+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:goals",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.589221+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:memory",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.589224+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:repo-comparison-agents",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "design_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.629440+00:00",
+      "summary": "design_evolution update",
+      "entity_id": "design:PRODUCT-ENGINES-ARCHITECTURE",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "design_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:24:55.629452+00:00",
+      "summary": "design_evolution update",
+      "entity_id": "design:PRODUCT-ENGINES-ARCHITECTURE",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.666570+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717014742:0002",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.666583+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717014742:0003",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.666587+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717014742:0004",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.666590+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717014742:0005",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.666593+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022455:0002",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.666596+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022455:0003",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.666599+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022455:0004",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.666602+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022455:0005",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:24:55.703968+00:00",
+      "summary": "Begin cross-departmental correlation analysis",
+      "entity_id": "improvement:CL-IMP-1-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:24:55.703982+00:00",
+      "summary": "Expand learning system \u2014 connect more departments",
+      "entity_id": "improvement:CL-IMP-2-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:24:55.703986+00:00",
+      "summary": "Begin cross-departmental correlation analysis",
+      "entity_id": "improvement:CL-IMP-1-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:24:55.703989+00:00",
+      "summary": "Expand learning system \u2014 connect more departments",
+      "entity_id": "improvement:CL-IMP-2-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:24:55.745336+00:00",
+      "summary": "department_health update",
+      "entity_id": "dept-health:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:24:55.745358+00:00",
+      "summary": "department_health update",
+      "entity_id": "ceo:unknown",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:24:55.745369+00:00",
+      "summary": "department_health update",
+      "entity_id": "dept-health:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:24:55.745378+00:00",
+      "summary": "department_health update",
+      "entity_id": "ceo:unknown",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T02:24:55.789130+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:ms:20260717014742:0010",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T02:24:55.789143+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:ms:20260717022455:0010",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.828032+00:00",
+      "summary": "Professional Wellness Report Canva Template",
+      "entity_id": "product:wellness-report-template",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.828044+00:00",
+      "summary": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+      "entity_id": "product:toolkit",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.828049+00:00",
+      "summary": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+      "entity_id": "product:the-calm-mind-blueprint",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:24:55.828052+00:00",
+      "summary": "pic",
+      "entity_id": "product:pic",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:24:55.872490+00:00",
+      "summary": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2'...",
+      "entity_id": "decision:dsp-2026-07-07-2a3e11aa",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:24:55.872503+00:00",
+      "summary": "product_create: Create Calm Mind Bundle",
+      "entity_id": "decision:dsp-2026-07-07-48709541",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:24:55.872507+00:00",
+      "summary": "publishing_priority: Create Gumroad listing for Daily Calm Routine ($7.00)",
+      "entity_id": "decision:dsp-2026-07-07-4ef304cd",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:24:55.872510+00:00",
+      "summary": "daily_goal: Test auto-logging fix for decisions-log.md",
+      "entity_id": "decision:dsp-2026-07-16-57d28372",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:24:55.872513+00:00",
+      "summary": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+      "entity_id": "decision:dsp-2026-07-16-98f97f12",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:24:55.872516+00:00",
+      "summary": "daily_goal: Daily priorities for 2026-07-16: Execute content production pipeline \u2014 produce p",
+      "entity_id": "decision:brd-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:24:55.872519+00:00",
+      "summary": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2' (ID: PROD-202",
+      "entity_id": "dispatch:dsp-2026-07-07-2a3e11aa",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:24:55.872522+00:00",
+      "summary": "product_create: Create Calm Mind Bundle",
+      "entity_id": "dispatch:dsp-2026-07-07-48709541",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:24:55.872525+00:00",
+      "summary": "publishing_priority: Create Gumroad listing for Daily Calm Routine: The Ultimate Step-by-Step Checkli",
+      "entity_id": "dispatch:dsp-2026-07-07-4ef304cd",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:24:55.872528+00:00",
+      "summary": "daily_goal: Test auto-logging fix for decisions-log.md",
+      "entity_id": "dispatch:dsp-2026-07-16-57d28372",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:24:55.872531+00:00",
+      "summary": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+      "entity_id": "dispatch:dsp-2026-07-16-98f97f12",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "content_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:24:55.916135+00:00",
+      "summary": "content_performance update",
+      "entity_id": "gsc:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "content_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:24:55.916150+00:00",
+      "summary": "content_performance update",
+      "entity_id": "content:prf:20260717022455:0001",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "publishing_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:24:55.959517+00:00",
+      "summary": "publishing_performance update",
+      "entity_id": "publishing:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:25:24.655185+00:00",
+      "summary": "Professional Wellness Report Canva Template",
+      "entity_id": "product:wellness-report-template",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:25:24.655199+00:00",
+      "summary": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+      "entity_id": "product:toolkit",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:25:24.655204+00:00",
+      "summary": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+      "entity_id": "product:the-calm-mind-blueprint",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:25:24.655207+00:00",
+      "summary": "pic",
+      "entity_id": "product:pic",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:25:24.717735+00:00",
+      "summary": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2'...",
+      "entity_id": "decision:dsp-2026-07-07-2a3e11aa",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:25:24.717750+00:00",
+      "summary": "product_create: Create Calm Mind Bundle",
+      "entity_id": "decision:dsp-2026-07-07-48709541",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:25:24.717754+00:00",
+      "summary": "publishing_priority: Create Gumroad listing for Daily Calm Routine ($7.00)",
+      "entity_id": "decision:dsp-2026-07-07-4ef304cd",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:25:24.717757+00:00",
+      "summary": "daily_goal: Test auto-logging fix for decisions-log.md",
+      "entity_id": "decision:dsp-2026-07-16-57d28372",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:25:24.717760+00:00",
+      "summary": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+      "entity_id": "decision:dsp-2026-07-16-98f97f12",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:25:24.717763+00:00",
+      "summary": "daily_goal: Daily priorities for 2026-07-16: Execute content production pipeline \u2014 produce p",
+      "entity_id": "decision:brd-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:25:24.717765+00:00",
+      "summary": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2' (ID: PROD-202",
+      "entity_id": "dispatch:dsp-2026-07-07-2a3e11aa",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:25:24.717768+00:00",
+      "summary": "product_create: Create Calm Mind Bundle",
+      "entity_id": "dispatch:dsp-2026-07-07-48709541",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:25:24.717771+00:00",
+      "summary": "publishing_priority: Create Gumroad listing for Daily Calm Routine: The Ultimate Step-by-Step Checkli",
+      "entity_id": "dispatch:dsp-2026-07-07-4ef304cd",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:25:24.717773+00:00",
+      "summary": "daily_goal: Test auto-logging fix for decisions-log.md",
+      "entity_id": "dispatch:dsp-2026-07-16-57d28372",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:25:24.717776+00:00",
+      "summary": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+      "entity_id": "dispatch:dsp-2026-07-16-98f97f12",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "content_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:25:24.781572+00:00",
+      "summary": "content_performance update",
+      "entity_id": "gsc:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "content_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:25:24.781590+00:00",
+      "summary": "content_performance update",
+      "entity_id": "content:prf:20260717022524:0001",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "publishing_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:25:24.835655+00:00",
+      "summary": "publishing_performance update",
+      "entity_id": "publishing:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "revenue_history",
+      "category": "customer",
+      "timestamp": "2026-07-17T02:25:24.901215+00:00",
+      "summary": "revenue_history update",
+      "entity_id": "revenue:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:25:24.960748+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:brand-guidelines-consolidated",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:25:24.960770+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:comparison-all-5-repos",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:25:24.960777+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:goals",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:25:24.960784+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:memory",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:25:24.960791+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:repo-comparison-agents",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "design_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:25:25.029975+00:00",
+      "summary": "design_evolution update",
+      "entity_id": "design:PRODUCT-ENGINES-ARCHITECTURE",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:25:25.095868+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022524:0002",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:25:25.095889+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022524:0003",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:25:25.095893+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022524:0004",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:25:25.095896+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022524:0005",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:25:25.150303+00:00",
+      "summary": "Begin cross-departmental correlation analysis",
+      "entity_id": "improvement:CL-IMP-1-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:25:25.150316+00:00",
+      "summary": "Expand learning system \u2014 connect more departments",
+      "entity_id": "improvement:CL-IMP-2-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:25:25.202787+00:00",
+      "summary": "department_health update",
+      "entity_id": "dept-health:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:25:25.202799+00:00",
+      "summary": "department_health update",
+      "entity_id": "ceo:unknown",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T02:25:25.272125+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:ms:20260717022524:0010",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:27:23.162500+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:repo-comparison-agents",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:27:23.162515+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:brand-guidelines-consolidated",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:27:23.162521+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:comparison-all-5-repos",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:27:23.162525+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:goals",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:27:23.162529+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:memory",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:27:23.162532+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:repo-comparison-agents",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "design_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:27:23.217666+00:00",
+      "summary": "design_evolution update",
+      "entity_id": "design:PRODUCT-ENGINES-ARCHITECTURE",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "design_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T02:27:23.217680+00:00",
+      "summary": "design_evolution update",
+      "entity_id": "design:PRODUCT-ENGINES-ARCHITECTURE",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.276531+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022524:0002",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.276544+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022524:0003",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.276549+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022524:0004",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.276552+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022524:0005",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.276555+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022723:0002",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.276558+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022723:0003",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.276561+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022723:0004",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.276564+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022723:0005",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.276566+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022723:0006",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.276569+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717022723:0007",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:27:23.336399+00:00",
+      "summary": "Begin cross-departmental correlation analysis",
+      "entity_id": "improvement:CL-IMP-1-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:27:23.336412+00:00",
+      "summary": "Expand learning system \u2014 connect more departments",
+      "entity_id": "improvement:CL-IMP-2-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:27:23.336416+00:00",
+      "summary": "Begin cross-departmental correlation analysis",
+      "entity_id": "improvement:CL-IMP-1-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:27:23.336419+00:00",
+      "summary": "Expand learning system \u2014 connect more departments",
+      "entity_id": "improvement:CL-IMP-2-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:27:23.336422+00:00",
+      "summary": "Begin cross-departmental correlation analysis",
+      "entity_id": "improvement:CL-IMP-1-2026-07-17",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T02:27:23.336425+00:00",
+      "summary": "Expand learning system \u2014 connect more departments",
+      "entity_id": "improvement:CL-IMP-2-2026-07-17",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:27:23.399098+00:00",
+      "summary": "department_health update",
+      "entity_id": "dept-health:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:27:23.399111+00:00",
+      "summary": "department_health update",
+      "entity_id": "ceo:unknown",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:27:23.399115+00:00",
+      "summary": "department_health update",
+      "entity_id": "dept-health:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:27:23.399118+00:00",
+      "summary": "department_health update",
+      "entity_id": "ceo:unknown",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T02:27:23.458550+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:ms:20260717022524:0010",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T02:27:23.458562+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:ms:20260717022723:0014",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T02:27:23.458566+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:ms:20260717022723:0015",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.518354+00:00",
+      "summary": "Professional Wellness Report Canva Template",
+      "entity_id": "product:wellness-report-template",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.518366+00:00",
+      "summary": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+      "entity_id": "product:toolkit",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.518369+00:00",
+      "summary": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+      "entity_id": "product:the-calm-mind-blueprint",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T02:27:23.518373+00:00",
+      "summary": "pic",
+      "entity_id": "product:pic",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:27:23.579794+00:00",
+      "summary": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2'...",
+      "entity_id": "decision:dsp-2026-07-07-2a3e11aa",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:27:23.579806+00:00",
+      "summary": "product_create: Create Calm Mind Bundle",
+      "entity_id": "decision:dsp-2026-07-07-48709541",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:27:23.579810+00:00",
+      "summary": "publishing_priority: Create Gumroad listing for Daily Calm Routine ($7.00)",
+      "entity_id": "decision:dsp-2026-07-07-4ef304cd",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:27:23.579813+00:00",
+      "summary": "daily_goal: Test auto-logging fix for decisions-log.md",
+      "entity_id": "decision:dsp-2026-07-16-57d28372",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:27:23.579816+00:00",
+      "summary": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+      "entity_id": "decision:dsp-2026-07-16-98f97f12",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:27:23.579819+00:00",
+      "summary": "daily_goal: Daily priorities for 2026-07-16: Execute content production pipeline \u2014 produce p",
+      "entity_id": "decision:brd-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:27:23.579822+00:00",
+      "summary": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2' (ID: PROD-202",
+      "entity_id": "dispatch:dsp-2026-07-07-2a3e11aa",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:27:23.579825+00:00",
+      "summary": "product_create: Create Calm Mind Bundle",
+      "entity_id": "dispatch:dsp-2026-07-07-48709541",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:27:23.579828+00:00",
+      "summary": "publishing_priority: Create Gumroad listing for Daily Calm Routine: The Ultimate Step-by-Step Checkli",
+      "entity_id": "dispatch:dsp-2026-07-07-4ef304cd",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:27:23.579830+00:00",
+      "summary": "daily_goal: Test auto-logging fix for decisions-log.md",
+      "entity_id": "dispatch:dsp-2026-07-16-57d28372",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T02:27:23.579833+00:00",
+      "summary": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+      "entity_id": "dispatch:dsp-2026-07-16-98f97f12",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "content_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:27:23.648445+00:00",
+      "summary": "content_performance update",
+      "entity_id": "gsc:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "content_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:27:23.648457+00:00",
+      "summary": "content_performance update",
+      "entity_id": "content:prf:20260717022723:0001",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "publishing_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T02:27:23.718534+00:00",
+      "summary": "publishing_performance update",
+      "entity_id": "publishing:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "revenue_history",
+      "category": "customer",
+      "timestamp": "2026-07-17T02:27:23.783860+00:00",
+      "summary": "revenue_history update",
+      "entity_id": "revenue:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T03:54:02.809413+00:00",
+      "summary": "Expand learning system \u2014 connect more departments",
+      "entity_id": "improvement:CL-IMP-2-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T03:54:02.809426+00:00",
+      "summary": "Begin cross-departmental correlation analysis",
+      "entity_id": "improvement:CL-IMP-1-2026-07-17",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T03:54:02.809430+00:00",
+      "summary": "Expand learning system \u2014 connect more departments",
+      "entity_id": "improvement:CL-IMP-2-2026-07-17",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T03:54:02.809433+00:00",
+      "summary": "Begin cross-departmental correlation analysis",
+      "entity_id": "improvement:CL-IMP-1-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T03:54:02.809436+00:00",
+      "summary": "Expand learning system \u2014 connect more departments",
+      "entity_id": "improvement:CL-IMP-2-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T03:54:02.809439+00:00",
+      "summary": "Begin cross-departmental correlation analysis",
+      "entity_id": "improvement:CL-IMP-1-2026-07-17",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T03:54:02.809441+00:00",
+      "summary": "Expand learning system \u2014 connect more departments",
+      "entity_id": "improvement:CL-IMP-2-2026-07-17",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "improvements",
+      "category": "improvement-history",
+      "timestamp": "2026-07-17T03:54:02.809444+00:00",
+      "summary": "Investigate and resolve failure in ceo-intelligence",
+      "entity_id": "improvement:RECOVERY-ceo-intelligence-2026-07-17",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T03:54:02.880672+00:00",
+      "summary": "department_health update",
+      "entity_id": "dept-health:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T03:54:02.880685+00:00",
+      "summary": "department_health update",
+      "entity_id": "ceo:unknown",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T03:54:02.880689+00:00",
+      "summary": "department_health update",
+      "entity_id": "dept-health:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "department_health",
+      "category": "performance",
+      "timestamp": "2026-07-17T03:54:02.880693+00:00",
+      "summary": "department_health update",
+      "entity_id": "ceo:unknown",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T03:54:02.957937+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:ms:20260717022723:0014",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T03:54:02.957951+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:ms:20260717022723:0015",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T03:54:02.957955+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:ms:20260717035402:0019",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T03:54:02.957958+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:ms:20260717035402:0020",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "milestones",
+      "category": "working",
+      "timestamp": "2026-07-17T03:54:02.957960+00:00",
+      "summary": "Business Memory Update",
+      "entity_id": "milestone:BM-2026-07-17-1784260442",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.026820+00:00",
+      "summary": "Professional Wellness Report Canva Template",
+      "entity_id": "product:wellness-report-template",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.026832+00:00",
+      "summary": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+      "entity_id": "product:toolkit",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.026836+00:00",
+      "summary": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+      "entity_id": "product:the-calm-mind-blueprint",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "products",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.026839+00:00",
+      "summary": "pic",
+      "entity_id": "product:pic",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T03:54:03.103889+00:00",
+      "summary": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2'...",
+      "entity_id": "decision:dsp-2026-07-07-2a3e11aa",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T03:54:03.103904+00:00",
+      "summary": "product_create: Create Calm Mind Bundle",
+      "entity_id": "decision:dsp-2026-07-07-48709541",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T03:54:03.103908+00:00",
+      "summary": "publishing_priority: Create Gumroad listing for Daily Calm Routine ($7.00)",
+      "entity_id": "decision:dsp-2026-07-07-4ef304cd",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T03:54:03.103911+00:00",
+      "summary": "daily_goal: Test auto-logging fix for decisions-log.md",
+      "entity_id": "decision:dsp-2026-07-16-57d28372",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T03:54:03.103914+00:00",
+      "summary": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+      "entity_id": "decision:dsp-2026-07-16-98f97f12",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T03:54:03.103917+00:00",
+      "summary": "daily_goal: Daily priorities for 2026-07-16: Execute content production pipeline \u2014 produce p",
+      "entity_id": "decision:brd-2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T03:54:03.103920+00:00",
+      "summary": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2' (ID: PROD-202",
+      "entity_id": "dispatch:dsp-2026-07-07-2a3e11aa",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T03:54:03.103923+00:00",
+      "summary": "product_create: Create Calm Mind Bundle",
+      "entity_id": "dispatch:dsp-2026-07-07-48709541",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T03:54:03.103926+00:00",
+      "summary": "publishing_priority: Create Gumroad listing for Daily Calm Routine: The Ultimate Step-by-Step Checkli",
+      "entity_id": "dispatch:dsp-2026-07-07-4ef304cd",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T03:54:03.103928+00:00",
+      "summary": "daily_goal: Test auto-logging fix for decisions-log.md",
+      "entity_id": "dispatch:dsp-2026-07-16-57d28372",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "executive_decisions",
+      "category": "decision-history",
+      "timestamp": "2026-07-17T03:54:03.103931+00:00",
+      "summary": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+      "entity_id": "dispatch:dsp-2026-07-16-98f97f12",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "content_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T03:54:03.178640+00:00",
+      "summary": "content_performance update",
+      "entity_id": "gsc:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "content_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T03:54:03.178652+00:00",
+      "summary": "content_performance update",
+      "entity_id": "content:prf:20260717035402:0001",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "publishing_performance",
+      "category": "performance",
+      "timestamp": "2026-07-17T03:54:03.255392+00:00",
+      "summary": "publishing_performance update",
+      "entity_id": "publishing:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "revenue_history",
+      "category": "customer",
+      "timestamp": "2026-07-17T03:54:03.328438+00:00",
+      "summary": "revenue_history update",
+      "entity_id": "revenue:2026-07-16",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T03:54:03.404738+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:brand-guidelines-consolidated",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T03:54:03.404753+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:comparison-all-5-repos",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T03:54:03.404756+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:goals",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T03:54:03.404759+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:memory",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "brand_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T03:54:03.404762+00:00",
+      "summary": "brand_evolution update",
+      "entity_id": "brand:repo-comparison-agents",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "design_evolution",
+      "category": "evolution",
+      "timestamp": "2026-07-17T03:54:03.478284+00:00",
+      "summary": "design_evolution update",
+      "entity_id": "design:PRODUCT-ENGINES-ARCHITECTURE",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.555340+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717035402:0002",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.555352+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717035402:0003",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.555356+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717035402:0004",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.555359+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717035402:0005",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.555362+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717035402:0006",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.555364+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717035402:0007",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.555367+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717035402:0008",
+      "read": false
+    },
+    {
+      "type": "memory_update",
+      "entity_type": "patterns",
+      "category": "long-term",
+      "timestamp": "2026-07-17T03:54:03.555369+00:00",
+      "summary": "patterns update",
+      "entity_id": "pattern:pat:20260717035402:0009",
+      "read": false
+    }
+  ]
+}

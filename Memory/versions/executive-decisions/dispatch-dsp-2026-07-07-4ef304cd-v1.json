@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "entity_type": "executive_decisions",
+  "entity_id": "dispatch:dsp-2026-07-07-4ef304cd",
+  "snapshot": {
+    "id": "dispatch:dsp-2026-07-07-4ef304cd",
+    "title": "Dispatch",
+    "context": "{\"dispatch_id\": \"DSP-2026-07-07-4EF304CD\", \"status\": \"completed\", \"decision_type\": \"publishing_priority\", \"decision\": \"Create Gumroad listing for Daily Calm Routine: The Ultimate Step-by-Step Checklist ($7.00)\", \"decision_id\": \"PROD-2026-07-07-812B148E-PUBLISH\", \"source\": \"DispatchEngine\", \"chain\": [\"Publishing\", \"Analytics\"], \"chain_length\": 2, \"failed_at\": null, \"directives\": [{\"department\": \"Publishing\", \"directive_id\": \"DIR-DSP-2026-07-07-4EF304CD-PUBLISHI\", \"status\": \"dispatched\", \"inbox_pa",
+    "status": "completed",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-17T01:47:42.356452+00:00"
+  },
+  "timestamp": "2026-07-17T01:47:42.402383+00:00"
+}

@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:06.867381",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:06.868681",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:06.869708",
+        "brief_id": "9a9c80e4-64d9-4c05-8401-8aec94044c5a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.000739",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-9a9c80e4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.122543",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:06.867370"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.124384",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.125157",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.125430",
+        "brief_id": "e585fb26-e098-4128-b40d-c3cc7098d450"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.239989",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-e585fb26"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.356279",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:07.124377"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.361179",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.362108",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.362343",
+        "brief_id": "a58ab5c2-edfc-44e9-af15-4062e25fb28a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.482434",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-a58ab5c2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.603267",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:07.361173"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.605261",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.606043",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.606284",
+        "brief_id": "ebc8bf81-a155-4dea-8b0e-4c9578247230"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.719246",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-ebc8bf81"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.835666",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:07.605255"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.837881",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.838691",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.838990",
+        "brief_id": "e5dd7711-834f-437a-aa18-e48351519420"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:07.953203",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-e5dd7711"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.122833",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:07.837874"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.125110",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.125899",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.126153",
+        "brief_id": "f2197d85-f679-4e01-a5be-eb5b482191fb"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.253732",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f2197d85"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.380016",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:08.125099"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.384396",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.385208",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.385449",
+        "brief_id": "cafd094d-3cbd-4ec4-a74a-2908f2a00933"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.500579",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-cafd094d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.624432",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:08.384383"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.626841",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.627624",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.627856",
+        "brief_id": "5f340e95-4f99-4ca1-ac4e-cedc36ee658c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.751268",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-5f340e95"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.912255",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:08.626834"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.915962",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.916898",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:08.917144",
+        "brief_id": "8b71c2c9-981d-4193-980d-93d3d9533160"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.065600",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-8b71c2c9"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.201736",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:08.915955"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.203937",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.204726",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.204972",
+        "brief_id": "e10b4c2f-f2f6-41a8-8ef3-c5a4a78facca"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.362033",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-e10b4c2f"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.504022",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:09.203930"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.506328",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.507653",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.507983",
+        "brief_id": "3806a993-39aa-4646-a7dd-6645b41c0b08"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.633945",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-3806a993"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.789494",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:09.506320"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.792092",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.793991",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.794339",
+        "brief_id": "2becb7af-0032-42fc-b53c-ea0b688b16e0"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:09.917683",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-2becb7af"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.050701",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:09.792086"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.053403",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.054179",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.054500",
+        "brief_id": "5dc3c1c7-8c35-492e-9472-57110a91c882"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.168713",
+        "writer": "Article-Writer",
+        "script_id": "art-5dc3c1c7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.296718",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:10.053394"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.299229",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.299952",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.300182",
+        "brief_id": "915a4a7f-c1f9-4519-9a59-4cc3db8fd579"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.414247",
+        "writer": "Article-Writer",
+        "script_id": "art-915a4a7f"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.531444",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:10.299223"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.535274",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.536036",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.536272",
+        "brief_id": "4b1f2407-08c3-42ac-bb83-8dd063d783c4"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.657378",
+        "writer": "Article-Writer",
+        "script_id": "art-4b1f2407"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.777901",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:10.535268"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.780589",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.781338",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.781604",
+        "brief_id": "41464971-94da-4513-8301-e83b8d186688"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:10.899523",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-41464971"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.027072",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:10.780581"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.029812",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.030865",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.031122",
+        "brief_id": "b923434b-bece-4893-b63a-f18d0ee2d439"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.147345",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-b923434b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.262786",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:11.029805"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.266634",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.267494",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.267725",
+        "brief_id": "f2dcbc4d-ebd8-4d7b-94fc-165d40aaae97"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.383639",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f2dcbc4d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.506152",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:11.266628"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.508478",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.509269",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.509506",
+        "brief_id": "f403c804-17ff-47d9-9453-bc8ea4f1fed4"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.635887",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f403c804"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.762643",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:11.508472"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.765041",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.765824",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.766070",
+        "brief_id": "32722d97-c53f-49e6-881e-36f88888eec5"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:11.891766",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-32722d97"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.023315",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:11.765035"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.025917",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.026779",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.027046",
+        "brief_id": "b8c33ff3-ea61-4c26-9efc-3921c445495b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.142779",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-b8c33ff3"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.260502",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:12.025911"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.263403",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.264291",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.264528",
+        "brief_id": "0711642d-59b7-4b2f-986f-35fee91f054e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.379670",
+        "writer": "Article-Writer",
+        "script_id": "art-0711642d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.502182",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:12.263393"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.504695",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.505485",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.505727",
+        "brief_id": "106c3e93-a70d-4e93-9811-3cc42af9a746"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.618067",
+        "writer": "Article-Writer",
+        "script_id": "art-106c3e93"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.767297",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:12.504689"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.770158",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.770950",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.771217",
+        "brief_id": "88dd1a9d-9fe1-4ecd-9c4f-9c2f2ebaa631"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:12.893581",
+        "writer": "Article-Writer",
+        "script_id": "art-88dd1a9d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.019522",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:12.770152"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.022355",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.023085",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.023310",
+        "brief_id": "e8730ddf-7e24-447e-b895-3c79e54d1e66"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.146962",
+        "writer": "Article-Writer",
+        "script_id": "art-e8730ddf"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.275372",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:13.022348"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.278163",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.280516",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.280840",
+        "brief_id": "996102c4-ef75-465a-a130-bd5385908f55"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.400130",
+        "writer": "Article-Writer",
+        "script_id": "art-996102c4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.529473",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:13.278157"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.532346",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.533150",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.533394",
+        "brief_id": "62eff396-d087-4e19-87b5-dc350995c6a5"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.663452",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-62eff396"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.781080",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:13.532336"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.783568",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.784498",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.784847",
+        "brief_id": "64d59b0c-ba2c-4866-af82-4d89ddba7e5e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:13.906969",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-64d59b0c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.036355",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:13.783562"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.041099",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.041934",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.042230",
+        "brief_id": "610d9f35-1fc8-457e-804e-df1d0955c16e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.155648",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-610d9f35"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.281039",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:14.041093"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.284782",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.285661",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.285915",
+        "brief_id": "dcbbfd92-0c09-40db-8c56-786a68328db0"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.405789",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-dcbbfd92"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.532853",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:14.284775"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.535442",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.537262",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.537673",
+        "brief_id": "13c3d17e-cacc-4791-93ea-933abb189e43"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.657218",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-13c3d17e"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.824256",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:14.535436"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.826758",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.827521",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.827751",
+        "brief_id": "4b62bf01-b331-4bad-aa82-d2b32bd9a88e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:14.938562",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-4b62bf01"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.063878",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:14.826752"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.066978",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.067746",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.067976",
+        "brief_id": "cbeea24c-dd9c-4657-a5d9-d38971866780"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.183731",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-cbeea24c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.309507",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:15.066969"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.312120",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.315896",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.316149",
+        "brief_id": "32494a15-84a8-41d3-86f9-537531413332"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.442751",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-32494a15"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.565395",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:15.312114"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.568573",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.569338",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.569587",
+        "brief_id": "f98e1d5a-5ddd-4679-8c2c-b65cad28a319"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.691698",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-f98e1d5a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.814228",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:15.568566"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.817124",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.817995",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.818253",
+        "brief_id": "c2a31fbb-1e03-4470-a88e-d31ed6f9259f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:15.931749",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-c2a31fbb"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:16.062566",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:15.817117"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:16.066182",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:16.067034",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:16.067322",
+        "brief_id": "c471562f-56cd-4feb-9035-ebfecffd3fe3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:16.180487",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-c471562f"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:16.303708",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:16.066174"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Integration & Identity",
+    "day": 22,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:16.306364",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:16.307159",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-022-2026-07-16\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:16.307478",
+        "brief_id": "ae3dff08-0593-4c53-9da5-80e345906c22"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:16.433851",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-ae3dff08"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-16T05:00:16.559069",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-16T05:00:16.306357"
+  }
+]

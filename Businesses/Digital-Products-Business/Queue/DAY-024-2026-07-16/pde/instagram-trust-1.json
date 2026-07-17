@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-24",
+  "decision_id": "ddc-024-instagram-9ef5f456",
+  "platform": "instagram",
+  "topic": "Lifestyle & Nutrition",
+  "format": "instagram_carousel",
+  "content_type": "trust",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "conversational, relatable",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Building confidence through Lifestyle & Nutrition: a transparent, relatable approach to anxiety.",
+  "key_points": [
+    "A relatable moment: when Lifestyle & Nutrition clicked for me",
+    "Why Lifestyle & Nutrition aligns with how we naturally heal",
+    "Behind the science: Lifestyle & Nutrition isn't as complicated as it sounds",
+    "Real stories from people who use Lifestyle & Nutrition for anxiety",
+    "An invitation to try Lifestyle & Nutrition at your own pace"
+  ],
+  "hook_direction": "story",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image"
+  }
+}

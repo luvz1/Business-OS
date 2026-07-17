@@ -1,0 +1,19 @@
+[
+  {
+    "id": "TASK-2026-07-17-0001",
+    "department": "continuous-learning",
+    "action": "root-cause-analysis",
+    "description": "Analyze recent failure patterns",
+    "priority": 5,
+    "status": "PENDING",
+    "created_at": "2026-07-17T03:58:06Z",
+    "deadline": null,
+    "started_at": null,
+    "completed_at": null,
+    "retry_count": 0,
+    "max_retries": 3,
+    "result": null,
+    "failure_reason": null,
+    "recovery_ticket": null
+  }
+]

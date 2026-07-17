@@ -1,0 +1,21 @@
+{
+  "entity_type": "goal",
+  "description": "A business goal — tracked with progress and history",
+  "versioned": true,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "name": { "type": "string", "required": true },
+    "description": { "type": "string" },
+    "category": { "type": "string", "enum": ["revenue", "growth", "product", "content", "marketing", "operations", "quality", "learning"] },
+    "metric": { "type": "string" },
+    "target": { "type": "number" },
+    "current": { "type": "number" },
+    "unit": { "type": "string" },
+    "deadline": { "type": "string" },
+    "status": { "type": "string", "enum": ["not_started", "on_track", "at_risk", "behind", "completed", "cancelled"] },
+    "progress_history": { "type": "array", "items": { "type": "object", "properties": { "date": { "type": "string" }, "value": { "type": "number" }, "note": { "type": "string" } } } },
+    "department": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "created_at": { "type": "string", "required": true }
+  }
+}

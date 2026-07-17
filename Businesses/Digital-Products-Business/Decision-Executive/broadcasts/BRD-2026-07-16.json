@@ -1,0 +1,112 @@
+{
+  "broadcast_id": "BRD-2026-07-16",
+  "date": "2026-07-16",
+  "issued_at": "2026-07-16T12:45:08Z",
+  "strategic_context": "Standard operating day for Digital-Products-Business. Focus on consistent content production and publishing. All products are in draft — continue pipeline execution.",
+  "revenue_target": 71.0,
+  "top_priorities": [
+    {
+      "priority": "Execute content production pipeline — produce platform-native content for today",
+      "department": "Content-Factory",
+      "action": "Produce minimum 2 content pieces for priority platforms (TikTok, Pinterest, Instagram)",
+      "deadline": "2026-07-16T16:00:00Z"
+    },
+    {
+      "priority": "Publish and distribute content across social platforms",
+      "department": "Publishing",
+      "action": "Schedule and publish produced content; verify delivery via dashboard",
+      "deadline": "2026-07-16T18:00:00Z"
+    },
+    {
+      "priority": "Monitor today's business metrics and alert on anomalies",
+      "department": "Business-Intelligence",
+      "action": "Check revenue, engagement, pipeline status; flag anything unusual",
+      "deadline": "2026-07-16T09:00:00Z"
+    },
+    {
+      "priority": "Process quality gate for any products completing production today",
+      "department": "Quality-Gate",
+      "action": "Review and approve/disapprove any products reaching quality gate",
+      "deadline": "2026-07-16T20:00:00Z"
+    },
+    {
+      "priority": "Update department inboxes — acknowledge and respond to pending directives",
+      "department": "Department-Communication",
+      "action": "Ensure all department inboxes are current and no directives are stale",
+      "deadline": "2026-07-16T12:00:00Z"
+    }
+  ],
+  "department_priorities": {
+    "Content-Factory": [
+      {
+        "action": "Produce 2+ native content pieces for priority platforms",
+        "priority": "high",
+        "reason": "Content pipeline feeds all publishing activity"
+      },
+      {
+        "action": "Verify content quality and platform suitability",
+        "priority": "medium",
+        "reason": "Avoid platform-specific rejection"
+      }
+    ],
+    "Publishing": [
+      {
+        "action": "Publish produced content to social platforms",
+        "priority": "high",
+        "reason": "Content delivery is the primary value-creation mechanism"
+      },
+      {
+        "action": "Verify delivery status and log results",
+        "priority": "medium",
+        "reason": "Track publishing reliability"
+      }
+    ],
+    "Design": [
+      {
+        "action": "Fulfill any pending design requests from active dispatches",
+        "priority": "medium",
+        "reason": "Design assets are needed for product launches"
+      }
+    ],
+    "Analytics": [
+      {
+        "action": "Compile daily performance snapshot",
+        "priority": "medium",
+        "reason": "Executive visibility into business health"
+      }
+    ],
+    "Business-Intelligence": [
+      {
+        "action": "Generate daily intelligence report",
+        "priority": "high",
+        "reason": "Morning data collection for executive awareness"
+      },
+      {
+        "action": "Check for anomalies in metrics",
+        "priority": "medium",
+        "reason": "Early detection of problems"
+      }
+    ],
+    "Product": [
+      {
+        "action": "Review product pipeline status for items nearing launch",
+        "priority": "medium",
+        "reason": "Ensure launch readiness"
+      }
+    ],
+    "Sales": [
+      {
+        "action": "Monitor sales channels for any orders or issues",
+        "priority": "low",
+        "reason": "Pre-revenue phase — maintain readiness"
+      }
+    ],
+    "Quality-Gate": [
+      {
+        "action": "Process any items awaiting quality review",
+        "priority": "high",
+        "reason": "Quality gate is a mandatory stage in every product dispatch"
+      }
+    ]
+  }
+}

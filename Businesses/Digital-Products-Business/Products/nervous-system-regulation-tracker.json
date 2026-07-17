@@ -4,5 +4,11 @@
   "title": "Nervous System Regulation Tracker",
   "type": "tracker",
   "price": 7.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "planners-journals",
+  "tags": [
+    "productivity",
+    "tracker"
+  ],
+  "platform": "gumroad"
 }

@@ -1,0 +1,542 @@
+{
+  "description": "Master Department Registry — every department in the company, its status, capabilities, dependencies, and health.",
+  "last_updated": "2026-07-17T03:54:03Z",
+  "departments": {
+    "master-orchestrator": {
+      "name": "Master Orchestrator",
+      "owner": "CEO",
+      "priority": 0,
+      "status": "ACTIVE",
+      "dependencies": [],
+      "health": "healthy",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 0,
+      "success_rate": 1.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "department-dispatch",
+        "health-monitoring",
+        "task-scheduling",
+        "failure-recovery",
+        "priority-management",
+        "event-processing",
+        "timeline-recording",
+        "ceo-intelligence-bridge"
+      ],
+      "inputs": [
+        "events",
+        "schedule",
+        "manual-command"
+      ],
+      "outputs": [
+        "department-tasks",
+        "health-reports",
+        "timeline-entries",
+        "ceo-briefings"
+      ],
+      "communication_channels": [
+        "file-system",
+        "event-inbox",
+        "cli"
+      ],
+      "recovery_strategy": "self-heal"
+    },
+    "continuous-learning": {
+      "name": "Continuous Learning",
+      "owner": "CL System",
+      "priority": 1,
+      "status": "ACTIVE",
+      "dependencies": [
+        "master-orchestrator"
+      ],
+      "health": "healthy",
+      "last_run": "2026-07-17T03:54:03Z",
+      "next_run": null,
+      "average_runtime_s": 60,
+      "success_rate": 1.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "signal-collection",
+        "pattern-detection",
+        "improvement-generation",
+        "learning-reports",
+        "business-memory-sync",
+        "knowledge-graph-sync",
+        "product-queue-processing"
+      ],
+      "inputs": [
+        "department-signals",
+        "bi-intelligence",
+        "analytics-data",
+        "ceo-briefing",
+        "decision-dispatch",
+        "orchestrator-execution-data"
+      ],
+      "outputs": [
+        "learning-reports",
+        "improvement-tickets",
+        "pattern-registry",
+        "business-memory",
+        "knowledge-graph",
+        "ceo-intelligence-feed"
+      ],
+      "communication_channels": [
+        "file-system",
+        "subprocess",
+        "memory-manager"
+      ],
+      "recovery_strategy": "retry-and-escalate"
+    },
+    "research": {
+      "name": "Research Department",
+      "owner": "Research Scheduler",
+      "priority": 2,
+      "status": "ACTIVE",
+      "dependencies": [
+        "master-orchestrator"
+      ],
+      "health": "healthy",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 300,
+      "success_rate": 1.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "daily-research-cron",
+        "agent-pipeline-execution",
+        "competitive-analysis",
+        "market-intelligence",
+        "opportunity-identification"
+      ],
+      "inputs": [
+        "orchestrator-dispatch",
+        "research-topics",
+        "business-intelligence-findings"
+      ],
+      "outputs": [
+        "research-findings",
+        "competitor-alerts",
+        "opportunity-reports",
+        "market-intelligence"
+      ],
+      "communication_channels": [
+        "file-system",
+        "subprocess",
+        "github-actions"
+      ],
+      "recovery_strategy": "retry-and-escalate"
+    },
+    "product-factory": {
+      "name": "Product Factory",
+      "owner": "Product System",
+      "priority": 2,
+      "status": "ACTIVE",
+      "dependencies": [
+        "master-orchestrator",
+        "research"
+      ],
+      "health": "healthy",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 45,
+      "success_rate": 1.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "product-idea-generation",
+        "product-file-creation",
+        "category-validation",
+        "batch-processing",
+        "knowledge-graph-integration"
+      ],
+      "inputs": [
+        "orchestrator-dispatch",
+        "product-queue",
+        "category-config"
+      ],
+      "outputs": [
+        "product-files",
+        "knowledge-graph-updates",
+        "product-health-report"
+      ],
+      "communication_channels": [
+        "file-system",
+        "subprocess"
+      ],
+      "recovery_strategy": "retry-and-escalate"
+    },
+    "content-factory": {
+      "name": "Content Factory",
+      "owner": "Content System",
+      "priority": 3,
+      "status": "PARTIAL",
+      "dependencies": [
+        "master-orchestrator",
+        "research"
+      ],
+      "health": "unknown",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 600,
+      "success_rate": 0.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "article-generation",
+        "content-planning",
+        "content-scheduling"
+      ],
+      "inputs": [
+        "orchestrator-dispatch",
+        "content-briefs",
+        "research-findings"
+      ],
+      "outputs": [
+        "content-drafts",
+        "published-content",
+        "content-analytics"
+      ],
+      "communication_channels": [
+        "file-system",
+        "subprocess"
+      ],
+      "recovery_strategy": "retry-and-escalate"
+    },
+    "brand-design": {
+      "name": "Brand & Design",
+      "owner": "Brand System",
+      "priority": 3,
+      "status": "ACTIVE",
+      "dependencies": [
+        "master-orchestrator"
+      ],
+      "health": "healthy",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 120,
+      "success_rate": 1.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "quality-gates",
+        "continuous-learning",
+        "certification",
+        "design-workflow",
+        "brand-standards-enforcement"
+      ],
+      "inputs": [
+        "orchestrator-dispatch",
+        "design-requests",
+        "quality-check-queue"
+      ],
+      "outputs": [
+        "quality-reports",
+        "design-assets",
+        "brand-certifications",
+        "learning-recommendations"
+      ],
+      "communication_channels": [
+        "file-system",
+        "subprocess"
+      ],
+      "recovery_strategy": "retry-and-escalate"
+    },
+    "publishing": {
+      "name": "Publishing Department",
+      "owner": "Publishing System",
+      "priority": 4,
+      "status": "PARTIAL",
+      "dependencies": [
+        "master-orchestrator",
+        "content-factory",
+        "brand-design"
+      ],
+      "health": "unknown",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 180,
+      "success_rate": 0.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "content-deployment",
+        "platform-distribution",
+        "publishing-scheduling",
+        "gumroad-integration"
+      ],
+      "inputs": [
+        "orchestrator-dispatch",
+        "content-ready-queue",
+        "publishing-calendar"
+      ],
+      "outputs": [
+        "published-content",
+        "publishing-reports",
+        "distribution-metrics"
+      ],
+      "communication_channels": [
+        "file-system",
+        "subprocess"
+      ],
+      "recovery_strategy": "escalate-immediately"
+    },
+    "marketing": {
+      "name": "Marketing Department",
+      "owner": "Marketing System",
+      "priority": 5,
+      "status": "PLANNED",
+      "dependencies": [
+        "master-orchestrator",
+        "content-factory",
+        "publishing"
+      ],
+      "health": "unknown",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 0,
+      "success_rate": 0.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "campaign-management",
+        "social-media-publishing",
+        "email-marketing",
+        "ad-management"
+      ],
+      "inputs": [
+        "orchestrator-dispatch",
+        "content-ready-queue"
+      ],
+      "outputs": [
+        "campaign-results",
+        "marketing-metrics",
+        "lead-reports"
+      ],
+      "communication_channels": [
+        "file-system",
+        "subprocess"
+      ],
+      "recovery_strategy": "escalate-immediately"
+    },
+    "sales": {
+      "name": "Sales Department",
+      "owner": "Sales System",
+      "priority": 5,
+      "status": "PLANNED",
+      "dependencies": [
+        "master-orchestrator",
+        "product-factory",
+        "marketing"
+      ],
+      "health": "unknown",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 0,
+      "success_rate": 0.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "lead-tracking",
+        "sales-pipeline",
+        "revenue-tracking",
+        "customer-acquisition"
+      ],
+      "inputs": [
+        "orchestrator-dispatch",
+        "marketing-leads"
+      ],
+      "outputs": [
+        "sales-reports",
+        "revenue-data",
+        "pipeline-metrics"
+      ],
+      "communication_channels": [
+        "file-system"
+      ],
+      "recovery_strategy": "escalate-immediately"
+    },
+    "analytics": {
+      "name": "Analytics Department",
+      "owner": "Analytics System",
+      "priority": 4,
+      "status": "PLANNED",
+      "dependencies": [
+        "master-orchestrator",
+        "continuous-learning"
+      ],
+      "health": "unknown",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 0,
+      "success_rate": 0.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "kpi-tracking",
+        "performance-analysis",
+        "trend-detection",
+        "report-generation"
+      ],
+      "inputs": [
+        "orchestrator-dispatch",
+        "department-metrics",
+        "revenue-data"
+      ],
+      "outputs": [
+        "kpi-reports",
+        "analytics-dashboards",
+        "trend-alerts"
+      ],
+      "communication_channels": [
+        "file-system"
+      ],
+      "recovery_strategy": "escalate-immediately"
+    },
+    "decision-executive": {
+      "name": "Decision Executive",
+      "owner": "Decision System",
+      "priority": 2,
+      "status": "ACTIVE",
+      "dependencies": [
+        "master-orchestrator",
+        "continuous-learning"
+      ],
+      "health": "healthy",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 30,
+      "success_rate": 1.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "cross-department-decisions",
+        "priority-adjustment",
+        "strategic-direction",
+        "department-communication"
+      ],
+      "inputs": [
+        "orchestrator-dispatch",
+        "cl-learning-reports",
+        "department-signals"
+      ],
+      "outputs": [
+        "decision-dispatches",
+        "priority-updates",
+        "strategic-directives"
+      ],
+      "communication_channels": [
+        "file-system",
+        "department-communication"
+      ],
+      "recovery_strategy": "retry-and-escalate"
+    },
+    "customer-service": {
+      "name": "Customer Service",
+      "owner": "Customer System",
+      "priority": 6,
+      "status": "PLANNED",
+      "dependencies": [
+        "master-orchestrator",
+        "product-factory"
+      ],
+      "health": "unknown",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 0,
+      "success_rate": 0.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "support-ticketing",
+        "customer-feedback-collection",
+        "response-automation"
+      ],
+      "inputs": [
+        "orchestrator-dispatch",
+        "customer-inquiries"
+      ],
+      "outputs": [
+        "support-metrics",
+        "feedback-reports",
+        "satisfaction-data"
+      ],
+      "communication_channels": [
+        "file-system"
+      ],
+      "recovery_strategy": "escalate-immediately"
+    },
+    "operations": {
+      "name": "Operations",
+      "owner": "Operations System",
+      "priority": 6,
+      "status": "PLANNED",
+      "dependencies": [
+        "master-orchestrator"
+      ],
+      "health": "unknown",
+      "last_run": null,
+      "next_run": null,
+      "average_runtime_s": 0,
+      "success_rate": 0.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "system-maintenance",
+        "infrastructure-monitoring",
+        "automation-management"
+      ],
+      "inputs": [
+        "orchestrator-dispatch",
+        "system-alerts"
+      ],
+      "outputs": [
+        "operations-reports",
+        "maintenance-logs"
+      ],
+      "communication_channels": [
+        "file-system"
+      ],
+      "recovery_strategy": "escalate-immediately"
+    },
+    "ceo-intelligence": {
+      "name": "CEO Intelligence",
+      "owner": "CEO Dashboard",
+      "priority": 0,
+      "status": "PARTIAL",
+      "dependencies": [
+        "master-orchestrator"
+      ],
+      "health": "failed",
+      "last_run": "2026-07-17T03:54:02Z",
+      "next_run": null,
+      "average_runtime_s": 10,
+      "success_rate": 0.0,
+      "failure_rate": 0.0,
+      "current_queue": 0,
+      "capabilities": [
+        "company-briefing",
+        "executive-summary",
+        "health-dashboard",
+        "milestone-tracking"
+      ],
+      "inputs": [
+        "orchestrator-status",
+        "department-reports",
+        "timeline-data"
+      ],
+      "outputs": [
+        "ceo-briefings",
+        "executive-reports",
+        "alert-notifications"
+      ],
+      "communication_channels": [
+        "file-system"
+      ],
+      "recovery_strategy": "escalate-immediately"
+    }
+  }
+}

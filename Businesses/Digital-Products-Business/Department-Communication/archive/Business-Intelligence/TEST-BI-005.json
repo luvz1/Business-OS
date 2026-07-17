@@ -1,0 +1,10 @@
+{
+  "directive_id": "TEST-BI-005",
+  "dispatch_id": "DSP-TEST-005",
+  "action": "check_health",
+  "recipient_department": "Business-Intelligence",
+  "priority": "medium",
+  "issued_at": "2026-07-16T13:35:00Z",
+  "issued_by": "Decision-Executive",
+  "parameters": {}
+}

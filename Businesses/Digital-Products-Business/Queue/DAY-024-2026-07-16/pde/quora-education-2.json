@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-24",
+  "decision_id": "ddc-024-quora-e22da8a6",
+  "platform": "quora",
+  "topic": "Lifestyle & Nutrition",
+  "format": "quora_answer",
+  "content_type": "education",
+  "cta": "Want more techniques? 10K+ readers use The Calm Mind Blueprint \u2014 get it here \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=quora&utm_medium=social&utm_campaign=day-24&utm_content=education-2",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "How Lifestyle & Nutrition works as a practical, science-backed skill for anxiety relief.",
+  "key_points": [
+    "What Lifestyle & Nutrition actually does to your nervous system",
+    "Step-by-step: How to practice Lifestyle & Nutrition",
+    "Real example: Lifestyle & Nutrition in action for anxiety relief",
+    "Common mistakes people make with Lifestyle & Nutrition",
+    "Key takeaway: making Lifestyle & Nutrition a daily habit"
+  ],
+  "hook_direction": "education",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 15000,
+    "media_type": "text"
+  }
+}

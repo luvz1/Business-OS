@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Finance",
+    "step_index": 18,
+    "status": "dispatched",
+    "timestamp": "2026-07-16T12:45:08Z",
+    "directive_id": "DIR-DSP-2026-07-16-98F97F12-FINANCE",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Finance\\DIR-DSP-2026-07-16-98F97F12-FINANCE.json"
+  },
+  "directive": {
+    "department": "Finance",
+    "directive_id": "DIR-DSP-2026-07-16-98F97F12-FINANCE",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Finance\\DIR-DSP-2026-07-16-98F97F12-FINANCE.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-16-98F97F12-FINANCE.json",
+    "dispatched_at": "2026-07-16T12:45:08Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-16-2155",
+  "directive_id": "EXEC-BI-REIDX-001",
+  "dispatch_id": "",
+  "department": "Business-Intelligence",
+  "status": "failed",
+  "output": null,
+  "message": "Exception during processing: generate_intelligence_report() missing 5 required positional arguments: 'ceo_data', 'exec_data', 'analytics_data', 'comms_data', and 'anomalies'",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-17AC",
+    "directive_id": "EXEC-BI-REIDX-001",
+    "department": "Business-Intelligence",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T13:17:33Z",
+    "message": "Business-Intelligence has received directive EXEC-BI-REIDX-001"
+  },
+  "processing_started_at": "2026-07-16T13:17:33Z",
+  "processing_completed_at": "2026-07-16T13:17:33Z",
+  "department_status": {
+    "department": "Business-Intelligence",
+    "status": "operational",
+    "last_activity": "2026-07-16T13:17:33Z"
+  }
+}

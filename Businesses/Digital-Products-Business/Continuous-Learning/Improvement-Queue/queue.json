@@ -1,0 +1,93 @@
+[
+  {
+    "id": "CL-IMP-1-2026-07-16",
+    "type": "analysis",
+    "priority": "low",
+    "status": "open",
+    "department": "Continuous-Learning",
+    "action": "Begin cross-departmental correlation analysis",
+    "detail": "Both BI and Analytics signals available. Ready for combined analysis.",
+    "generated_at": "2026-07-16T15:03:06Z"
+  },
+  {
+    "id": "CL-IMP-2-2026-07-16",
+    "type": "system",
+    "priority": "info",
+    "status": "open",
+    "department": "Continuous-Learning",
+    "action": "Expand learning system — connect more departments",
+    "detail": "System is bootstrapping. Each new department connection increases intelligence depth.",
+    "generated_at": "2026-07-16T15:03:06Z"
+  },
+  {
+    "id": "CL-IMP-1-2026-07-16",
+    "type": "analysis",
+    "priority": "low",
+    "status": "open",
+    "department": "Continuous-Learning",
+    "action": "Begin cross-departmental correlation analysis",
+    "detail": "Both BI and Analytics signals available. Ready for combined analysis.",
+    "generated_at": "2026-07-16T15:05:52Z"
+  },
+  {
+    "id": "CL-IMP-2-2026-07-16",
+    "type": "system",
+    "priority": "info",
+    "status": "open",
+    "department": "Continuous-Learning",
+    "action": "Expand learning system — connect more departments",
+    "detail": "System is bootstrapping. Each new department connection increases intelligence depth.",
+    "generated_at": "2026-07-16T15:05:52Z"
+  },
+  {
+    "id": "CL-IMP-1-2026-07-17",
+    "type": "analysis",
+    "priority": "low",
+    "status": "open",
+    "department": "Continuous-Learning",
+    "action": "Begin cross-departmental correlation analysis",
+    "detail": "Both BI and Analytics signals available. Ready for combined analysis.",
+    "generated_at": "2026-07-17T02:27:22Z"
+  },
+  {
+    "id": "CL-IMP-2-2026-07-17",
+    "type": "system",
+    "priority": "info",
+    "status": "open",
+    "department": "Continuous-Learning",
+    "action": "Expand learning system — connect more departments",
+    "detail": "System is bootstrapping. Each new department connection increases intelligence depth.",
+    "generated_at": "2026-07-17T02:27:22Z"
+  },
+  {
+    "id": "RECOVERY-ceo-intelligence-2026-07-17",
+    "type": "recovery",
+    "priority": "high",
+    "status": "open",
+    "department": "ceo-intelligence",
+    "action": "Investigate and resolve failure in ceo-intelligence",
+    "detail": "ceo-intelligence: no dispatch handler (department is PARTIAL -- manual)",
+    "generated_by": "master-orchestrator",
+    "generated_at": "2026-07-17T03:54:02Z"
+  },
+  {
+    "id": "CL-IMP-1-2026-07-17",
+    "type": "analysis",
+    "priority": "low",
+    "status": "open",
+    "department": "Continuous-Learning",
+    "action": "Begin cross-departmental correlation analysis",
+    "detail": "Both BI and Analytics signals available. Ready for combined analysis.",
+    "generated_at": "2026-07-17T03:54:02Z"
+  },
+  {
+    "id": "CL-IMP-2-2026-07-17",
+    "type": "system",
+    "priority": "info",
+    "status": "open",
+    "department": "Continuous-Learning",
+    "action": "Expand learning system — connect more departments",
+    "detail": "System is bootstrapping. Each new department connection increases intelligence depth.",
+    "generated_at": "2026-07-17T03:54:02Z"
+  }
+]

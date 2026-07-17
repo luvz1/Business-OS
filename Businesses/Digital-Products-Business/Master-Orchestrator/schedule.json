@@ -1,0 +1,44 @@
+{
+  "description": "Master Company Schedule — orchestrator drives the daily cadence.",
+  "version": "1.0",
+  "last_updated": null,
+  "daily_schedule": [
+    {"id": "company-wake",       "time": "06:00", "department": "master-orchestrator", "action": "wake",            "description": "Start the company day"},
+    {"id": "health-check",       "time": "06:05", "department": "master-orchestrator", "action": "health-check",   "description": "Check all systems"},
+    {"id": "bi-intelligence",    "time": "06:10", "department": "research",            "action": "collect-bi",     "description": "Business Intelligence collection"},
+    {"id": "continuous-learning","time": "06:20", "department": "continuous-learning", "action": "run-daily",      "description": "Daily learning cycle"},
+    {"id": "ceo-intelligence",   "time": "06:30", "department": "ceo-intelligence",    "action": "generate-brief", "description": "CEO morning briefing"},
+    {"id": "department-dispatch","time": "06:45", "department": "master-orchestrator", "action": "dispatch-all",   "description": "Dispatch department tasks"},
+    {"id": "morning-research",   "time": "07:00", "department": "research",            "action": "run-agents",     "description": "Run research agents"},
+    {"id": "morning-content",    "time": "08:00", "department": "content-factory",     "action": "generate",      "description": "Morning content batch"},
+    {"id": "brand-quality",      "time": "09:00", "department": "brand-design",        "action": "quality-gate",  "description": "Brand quality check"},
+    {"id": "midday-check",       "time": "12:00", "department": "master-orchestrator", "action": "health-check",   "description": "Midday health check"},
+    {"id": "afternoon-product",  "time": "13:00", "department": "product-factory",     "action": "generate",      "description": "Product creation batch"},
+    {"id": "afternoon-content",  "time": "14:00", "department": "content-factory",     "action": "generate",      "description": "Afternoon content batch"},
+    {"id": "publishing-batch",   "time": "15:00", "department": "publishing",          "action": "publish-queue", "description": "Publish ready content"},
+    {"id": "evening-learning",   "time": "17:00", "department": "continuous-learning", "action": "run-daily",      "description": "Evening learning cycle"},
+    {"id": "evening-report",     "time": "17:30", "department": "ceo-intelligence",    "action": "generate-brief", "description": "CEO evening summary"},
+    {"id": "company-sleep",      "time": "18:00", "department": "master-orchestrator", "action": "sleep",          "description": "End of business day"}
+  ],
+  "weekly_schedule": [
+    {"id": "weekly-review",     "day": "friday",   "time": "16:00", "department": "continuous-learning", "action": "run-weekly",  "description": "Weekly intelligence review"},
+    {"id": "weekly-report",     "day": "friday",   "time": "16:30", "department": "ceo-intelligence",    "action": "generate-brief","description": "Weekly CEO report"},
+    {"id": "weekly-maintenance","day": "saturday", "time": "02:00", "department": "operations",          "action": "maintenance",  "description": "System maintenance window"}
+  ],
+  "monthly_schedule": [
+    {"id": "monthly-evolution", "day": 1,          "time": "06:00", "department": "continuous-learning", "action": "run-monthly","description": "Monthly evolution cycle"},
+    {"id": "monthly-report",    "day": 1,          "time": "07:00", "department": "ceo-intelligence",   "action": "generate-brief","description": "Monthly CEO report"}
+  ],
+  "event_triggers": [
+    {"event": "new-sale",          "action": "dispatch",        "department": "analytics",          "description": "Record and analyze new sale"},
+    {"event": "publishing-failure","action": "recover",         "department": "publishing",         "description": "Recover publishing failure"},
+    {"event": "api-failure",       "action": "recover",         "department": "operations",         "description": "Recover API failure"},
+    {"event": "renderer-failure",  "action": "recover",         "department": "brand-design",       "description": "Recover renderer failure"},
+    {"event": "high-priority-alert","action": "escalate",       "department": "decision-executive", "description": "Escalate high-priority alert"},
+    {"event": "critical-learning", "action": "incorporate",     "department": "continuous-learning", "description": "Incorporate critical learning"},
+    {"event": "revenue-spike",     "action": "analyze",         "department": "analytics",          "description": "Analyze revenue spike"},
+    {"event": "competitor-alert",  "action": "dispatch",        "department": "research",           "description": "Dispatch competitor research"},
+    {"event": "customer-feedback", "action": "dispatch",        "department": "customer-service",   "description": "Process customer feedback"},
+    {"event": "product-queued",    "action": "dispatch",        "department": "product-factory",    "description": "Process product queue"}
+  ]
+}

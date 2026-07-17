@@ -119,6 +119,13 @@ def import_agent_module(agent_key: str):
 
 def run_template_agent(agent_key: str, topic: str, args) -> dict:
     """Run a template-style agent (synchronous, uses run() function)."""
+    # Inject live web context before agent runs — every LLM call gets enriched
+    try:
+        from research_base import set_web_context
+        set_web_context(topic)
+    except Exception:
+        pass
+
     mod = import_agent_module(agent_key)
     if mod is None:
         return {"status": "error", "agent": agent_key}
@@ -231,9 +238,9 @@ def main():
             print(f"[{i}/{len(run_list)}] SKIP: unknown agent '{agent_key}'")
             continue
 
-        print(f"\n{'─'*50}")
+        print(f"\n{'-'*50}")
         print(f"  [{i}/{len(run_list)}] {agent_key}")
-        print(f"{'─'*50}")
+        print(f"{'-'*50}")
 
         _, _, atype = AGENTS[agent_key]
 

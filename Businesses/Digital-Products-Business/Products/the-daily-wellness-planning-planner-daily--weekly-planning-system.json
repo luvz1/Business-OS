@@ -4,5 +4,15 @@
   "title": "The Daily Wellness Planning Planner: Daily & Weekly Planning System",
   "type": "planner",
   "price": 12.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "planners-journals",
+  "tags": [
+    "ai-prompts",
+    "business",
+    "planner",
+    "printable",
+    "productivity",
+    "wellness"
+  ],
+  "platform": "gumroad"
 }

@@ -1,0 +1,46 @@
+{
+  "company_status": "IDLE",
+  "last_wake": null,
+  "last_sleep": null,
+  "current_cycle_id": null,
+  "departments": {
+    "analytics": {
+      "last_event": "revenue-spike",
+      "last_event_at": "2026-07-17T03:58:06Z"
+    },
+    "research": {
+      "last_event": "competitor-alert",
+      "last_event_at": "2026-07-17T03:53:51Z"
+    },
+    "ceo-intelligence": {
+      "health": "failed",
+      "last_error": "ceo-intelligence: no dispatch handler (department is PARTIAL -- manual)"
+    }
+  },
+  "metrics": {
+    "total_runs": 0,
+    "total_successes": 0,
+    "total_failures": 0,
+    "total_recoveries": 0,
+    "uptime_percentage": 100.0,
+    "last_updated": null
+  },
+  "priorities": {
+    "master-orchestrator": 0,
+    "continuous-learning": 1,
+    "research": 2,
+    "product-factory": 2,
+    "content-factory": 3,
+    "brand-design": 3,
+    "publishing": 4,
+    "analytics": 4,
+    "marketing": 5,
+    "sales": 2,
+    "customer-service": 6,
+    "operations": 6,
+    "decision-executive": 2,
+    "ceo-intelligence": 0
+  },
+  "health_score": 0,
+  "last_updated": "2026-07-17T03:58:06Z"
+}

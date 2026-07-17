@@ -1,0 +1,14 @@
+{"report_id": "INTEL-2026-07-16-0EF8E3B5", "date": "2026-07-16", "generated_at": "2026-07-16T13:08:52Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 7, "status": "complete"}
+{"cycle": "full", "posting": 0, "monitoring": 0, "queue_days": 14, "queue_items": 38, "agents": 99, "insights": 5, "status": "complete", "timestamp": "2026-07-16T13:20:02Z"}
+{"cycle": "full", "posting": 0, "monitoring": 0, "queue_days": 14, "queue_items": 38, "agents": 99, "insights": 5, "status": "complete", "timestamp": "2026-07-16T13:20:02Z"}
+{"report_id": "INTEL-2026-07-16-78874BF9", "date": "2026-07-16", "generated_at": "2026-07-16T13:21:18Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 7, "status": "complete"}
+{"report_id": "INTEL-2026-07-16-91D70A22", "date": "2026-07-16", "generated_at": "2026-07-16T13:43:18Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 7, "status": "complete"}
+{"report_id": "INTEL-2026-07-16-F8BB7016", "date": "2026-07-16", "generated_at": "2026-07-16T13:52:40Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 8, "status": "complete"}
+{"report_id": "INTEL-2026-07-16-74CE16B5", "date": "2026-07-16", "generated_at": "2026-07-16T13:57:01Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 8, "status": "complete"}
+{"report_id": "INTEL-2026-07-16-8553625B", "date": "2026-07-16", "generated_at": "2026-07-16T14:02:01Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 8, "status": "complete"}
+{"report_id": "INTEL-2026-07-16-6E3D907E", "date": "2026-07-16", "generated_at": "2026-07-16T14:05:12Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 8, "status": "complete"}
+{"report_id": "INTEL-2026-07-16-E30F6365", "date": "2026-07-16", "generated_at": "2026-07-16T14:12:04Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 8, "status": "complete"}
+{"report_id": "INTEL-2026-07-16-6E474931", "date": "2026-07-16", "generated_at": "2026-07-16T14:27:05Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 8, "status": "complete"}
+{"report_id": "INTEL-2026-07-16-AAED572B", "date": "2026-07-16", "generated_at": "2026-07-16T14:28:44Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 8, "status": "complete"}
+{"report_id": "INTEL-2026-07-16-17F61452", "date": "2026-07-16", "generated_at": "2026-07-16T14:34:43Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 8, "status": "complete"}
+{"report_id": "INTEL-2026-07-16-008E446D", "date": "2026-07-16", "generated_at": "2026-07-16T14:35:20Z", "n_anomalies": 0, "n_opportunities": 0, "n_sources": 8, "status": "complete"}

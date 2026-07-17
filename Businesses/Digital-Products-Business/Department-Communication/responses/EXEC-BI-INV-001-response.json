@@ -1,0 +1,32 @@
+{
+  "response_id": "RSP-2026-07-16-953B",
+  "directive_id": "EXEC-BI-INV-001",
+  "dispatch_id": "DSP-TEST-007",
+  "department": "Business-Intelligence",
+  "status": "completed",
+  "output": {
+    "investigation_id": "INV-2026-07-16-D6627F",
+    "investigation_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Business-Intelligence\\investigations\\INV-2026-07-16-D6627F.json",
+    "target": "publishing",
+    "sources_consulted": [
+      "CEO Dashboard"
+    ]
+  },
+  "message": "Investigation of 'publishing' complete. 1 sources consulted.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-01BE",
+    "directive_id": "EXEC-BI-INV-001",
+    "department": "Business-Intelligence",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T13:16:06Z",
+    "message": "Business-Intelligence has received directive EXEC-BI-INV-001"
+  },
+  "processing_started_at": "2026-07-16T13:16:06Z",
+  "processing_completed_at": "2026-07-16T13:16:06Z",
+  "department_status": {
+    "department": "Business-Intelligence",
+    "status": "operational",
+    "last_activity": "2026-07-16T13:16:06Z"
+  }
+}

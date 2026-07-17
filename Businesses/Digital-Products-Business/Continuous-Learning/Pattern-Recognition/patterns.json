@@ -1,0 +1,70 @@
+{
+  "patterns": [
+    {
+      "type": "signal_coverage",
+      "description": "16 departments have available signals",
+      "total_enabled": 17,
+      "total_available": 16,
+      "confidence": "high",
+      "detected_at": "2026-07-16T15:03:06Z"
+    },
+    {
+      "type": "analytics_availability",
+      "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+      "has_kpi_history": true,
+      "has_content_memory": true,
+      "confidence": "high",
+      "detected_at": "2026-07-16T15:03:06Z"
+    },
+    {
+      "type": "signal_coverage",
+      "description": "16 departments have available signals",
+      "total_enabled": 17,
+      "total_available": 16,
+      "confidence": "high",
+      "detected_at": "2026-07-16T15:05:52Z"
+    },
+    {
+      "type": "analytics_availability",
+      "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+      "has_kpi_history": true,
+      "has_content_memory": true,
+      "confidence": "high",
+      "detected_at": "2026-07-16T15:05:52Z"
+    },
+    {
+      "type": "signal_coverage",
+      "description": "16 departments have available signals",
+      "total_enabled": 17,
+      "total_available": 16,
+      "confidence": "high",
+      "detected_at": "2026-07-17T02:27:22Z"
+    },
+    {
+      "type": "analytics_availability",
+      "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+      "has_kpi_history": true,
+      "has_content_memory": true,
+      "confidence": "high",
+      "detected_at": "2026-07-17T02:27:22Z"
+    },
+    {
+      "type": "signal_coverage",
+      "description": "16 departments have available signals",
+      "total_enabled": 17,
+      "total_available": 16,
+      "confidence": "high",
+      "detected_at": "2026-07-17T03:54:02Z"
+    },
+    {
+      "type": "analytics_availability",
+      "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+      "has_kpi_history": true,
+      "has_content_memory": true,
+      "confidence": "high",
+      "detected_at": "2026-07-17T03:54:02Z"
+    }
+  ],
+  "pattern_count": 8,
+  "last_updated": "2026-07-17T03:54:02Z"
+}

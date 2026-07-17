@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Product-Factory-Decision-Engine",
+    "step_index": 0,
+    "status": "dispatched",
+    "timestamp": "2026-07-16T12:32:59Z",
+    "directive_id": "DIR-DSP-2026-07-16-57D28372-PRODUCT-",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Product-Factory-Decision-Engine\\DIR-DSP-2026-07-16-57D28372-PRODUCT-.json"
+  },
+  "directive": {
+    "department": "Product-Factory-Decision-Engine",
+    "directive_id": "DIR-DSP-2026-07-16-57D28372-PRODUCT-",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Product-Factory-Decision-Engine\\DIR-DSP-2026-07-16-57D28372-PRODUCT-.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-16-57D28372-PRODUCT-.json",
+    "dispatched_at": "2026-07-16T12:32:59Z"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "entity_type": "offer",
+  "description": "An offer — pricing, bundling, discount, or promotional structure",
+  "versioned": true,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "name": { "type": "string", "required": true },
+    "type": { "type": "string", "enum": ["discount", "bundle", "tiered", "limited_time", "free_plus_shipping", "early_bird", "upsell", "cross_sell"] },
+    "status": { "type": "string", "enum": ["draft", "active", "expired", "archived"] },
+    "products_included": { "type": "array", "items": { "type": "string" } },
+    "price": { "type": "number" },
+    "original_price": { "type": "number" },
+    "discount_percentage": { "type": "number" },
+    "valid_from": { "type": "string" },
+    "valid_until": { "type": "string" },
+    "usage_limit": { "type": "integer" },
+    "times_used": { "type": "integer" },
+    "revenue_generated": { "type": "number" },
+    "conversion_rate": { "type": "number" },
+    "campaign": { "type": "string", "description": "ID of the campaign this offer belongs to" },
+    "hook": { "type": "string", "description": "The hook used to promote this offer" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "versions": { "type": "array", "items": { "type": "object", "properties": { "version": { "type": "integer" }, "timestamp": { "type": "string" }, "changes": { "type": "object" } } } },
+    "created_at": { "type": "string", "required": true }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": 4,
+  "entity_type": "products",
+  "entity_id": "product:toolkit",
+  "snapshot": {
+    "id": "product:toolkit",
+    "name": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+    "price": 17.0,
+    "status": "published",
+    "permalink": "toolkit",
+    "sales_count": 0,
+    "platform": "gumroad",
+    "source": "Business-Intelligence",
+    "collected_at": "2026-07-16T14:35:20Z"
+  },
+  "timestamp": "2026-07-17T02:25:24.534470+00:00"
+}

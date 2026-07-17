@@ -1,0 +1,70 @@
+{
+  "response_id": "RSP-2026-07-16-0453",
+  "directive_id": "TEST-BI-004",
+  "dispatch_id": "DSP-TEST-004",
+  "department": "Business-Intelligence",
+  "status": "completed",
+  "output": {
+    "health_check_id": "HC-2026-07-16-6121",
+    "timestamp": "2026-07-16T13:15:51Z",
+    "sources": {
+      "business_intelligence": {
+        "status": "ok",
+        "version": "1.0.0"
+      },
+      "timestamp": "2026-07-16T13:15:51Z",
+      "date": "2026-07-16",
+      "sources": {
+        "ceo_dashboard": {
+          "available": true,
+          "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\CEO-Dashboard\\latest-briefing.json",
+          "status": "healthy"
+        },
+        "decision_executive": {
+          "available": true,
+          "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Decision-Executive\\decisions-log.md",
+          "status": "healthy"
+        },
+        "analytics": {
+          "available": true,
+          "kpi_files": 2,
+          "path": "C:\\Users\\tnduk\\Business-OS\\Analytics",
+          "status": "healthy"
+        },
+        "department_communication": {
+          "available": true,
+          "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication",
+          "status": "healthy"
+        },
+        "reports": {
+          "available": true,
+          "existing_reports": 1,
+          "status": "healthy"
+        }
+      },
+      "overall_health": "healthy",
+      "sources_healthy": 5,
+      "sources_total": 5
+    },
+    "healthy_count": 5,
+    "total_count": 5,
+    "overall": "healthy"
+  },
+  "message": "Health check complete: 5/5 sources healthy.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-E483",
+    "directive_id": "TEST-BI-004",
+    "department": "Business-Intelligence",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T13:15:51Z",
+    "message": "Business-Intelligence has received directive TEST-BI-004"
+  },
+  "processing_started_at": "2026-07-16T13:15:51Z",
+  "processing_completed_at": "2026-07-16T13:15:51Z",
+  "department_status": {
+    "department": "Business-Intelligence",
+    "status": "operational",
+    "last_activity": "2026-07-16T13:15:51Z"
+  }
+}

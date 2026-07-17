@@ -1,0 +1,22 @@
+{
+  "entity_type": "improvement",
+  "description": "An improvement ticket — from detection through deployment to impact measurement",
+  "versioned": false,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "title": { "type": "string", "required": true },
+    "type": { "type": "string", "enum": ["analysis", "system", "process", "content", "marketing", "product", "automation", "optimization", "quality", "security"] },
+    "priority": { "type": "string", "enum": ["critical", "high", "medium", "low", "info"] },
+    "status": { "type": "string", "enum": ["open", "in_progress", "implemented", "verified", "deployed", "cancelled", "superseded"] },
+    "source": { "type": "string", "description": "Where this improvement was detected (CL, retrospective, audit, etc.)" },
+    "department": { "type": "string" },
+    "description": { "type": "string" },
+    "action": { "type": "string" },
+    "impact_metrics": { "type": "object", "description": "Measured before/after metrics" },
+    "verified_by": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "generated_at": { "type": "string", "required": true },
+    "implemented_at": { "type": "string" },
+    "verified_at": { "type": "string" }
+  }
+}

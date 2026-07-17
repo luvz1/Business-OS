@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-16-A614",
+  "directive_id": "TEST-BI-002",
+  "dispatch_id": "DSP-TEST-002",
+  "department": "Business-Intelligence",
+  "status": "failed",
+  "output": null,
+  "message": "Exception during processing: 'str' object has no attribute 'get'",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-8844",
+    "directive_id": "TEST-BI-002",
+    "department": "Business-Intelligence",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T13:12:40Z",
+    "message": "Business-Intelligence has received directive TEST-BI-002"
+  },
+  "processing_started_at": "2026-07-16T13:12:40Z",
+  "processing_completed_at": "2026-07-16T13:12:40Z",
+  "department_status": {
+    "department": "Business-Intelligence",
+    "status": "operational",
+    "last_activity": "2026-07-16T13:12:40Z"
+  }
+}

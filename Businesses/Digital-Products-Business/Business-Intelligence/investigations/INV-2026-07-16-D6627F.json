@@ -1,0 +1,19 @@
+{
+  "investigation_id": "INV-2026-07-16-D6627F",
+  "target": "publishing",
+  "metric": "publishing",
+  "date_range": "7d",
+  "commissioned_by": "EXEC-BI-INV-001",
+  "findings": {
+    "publishing": {
+      "successful": 0,
+      "total_attempts": 0,
+      "platforms": [],
+      "days_since_last_post": 0,
+      "content_engine_status": "unknown"
+    }
+  },
+  "sources_consulted": [
+    "CEO Dashboard"
+  ]
+}

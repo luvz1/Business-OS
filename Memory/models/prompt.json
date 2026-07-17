@@ -1,0 +1,18 @@
+{
+  "entity_type": "prompt",
+  "description": "A prompt used in production — tracked by performance and version",
+  "versioned": true,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "name": { "type": "string", "required": true },
+    "purpose": { "type": "string", "description": "What this prompt is for (article writing, image gen, video script, etc.)" },
+    "department": { "type": "string" },
+    "model": { "type": "string", "description": "The model this prompt targets" },
+    "prompt_text": { "type": "string", "required": true },
+    "version": { "type": "integer", "default": 1 },
+    "performance": { "type": "object", "properties": { "avg_quality_score": { "type": "number" }, "avg_output_time_ms": { "type": "number" }, "success_rate": { "type": "number" }, "uses": { "type": "integer" } } },
+    "versions": { "type": "array", "items": { "type": "object", "properties": { "version": { "type": "integer" }, "prompt_text": { "type": "string" }, "timestamp": { "type": "string" }, "reason": { "type": "string" }, "performance_delta": { "type": "object" } } } },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "created_at": { "type": "string", "required": true }
+  }
+}

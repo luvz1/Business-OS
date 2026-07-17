@@ -4,5 +4,12 @@
   "title": "Nervous System Regulation Tracker: 90-Day Progress System",
   "type": "tracker",
   "price": 7.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "planners-journals",
+  "tags": [
+    "advanced",
+    "productivity",
+    "tracker"
+  ],
+  "platform": "gumroad"
 }

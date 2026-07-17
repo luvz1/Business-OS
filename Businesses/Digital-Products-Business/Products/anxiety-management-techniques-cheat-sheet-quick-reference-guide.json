@@ -4,5 +4,13 @@
   "title": "Anxiety Management Techniques Cheat Sheet: Quick Reference Guide",
   "type": "cheat_sheet",
   "price": 5.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "educational-pdfs",
+  "tags": [
+    "cheat-sheet",
+    "educational",
+    "google-sheets",
+    "wellness"
+  ],
+  "platform": "gumroad"
 }

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "entity_type": "executive_decisions",
+  "entity_id": "dispatch:dsp-2026-07-16-57d28372",
+  "snapshot": {
+    "id": "dispatch:dsp-2026-07-16-57d28372",
+    "title": "Dispatch",
+    "context": "{\"dispatch_id\": \"DSP-2026-07-16-57D28372\", \"status\": \"completed\", \"decision_type\": \"daily_goal\", \"decision\": \"Test auto-logging fix for decisions-log.md\", \"decision_id\": \"TEST-DEC-001\", \"source\": \"DispatchEngine Test\", \"chain\": [\"Product-Factory-Decision-Engine\", \"Design\", \"Content-Factory\", \"Quality-Gate\", \"Sales\", \"Publishing\", \"Analytics\", \"Business-Intelligence\", \"Gumroad-Intelligence\", \"Landing-Page-Intelligence\", \"Competitor-Intelligence\", \"Brand-Guardian\", \"Customer-Journey\", \"Experiment-",
+    "status": "completed",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-17T01:47:42.356859+00:00"
+  },
+  "timestamp": "2026-07-17T01:47:42.404462+00:00"
+}

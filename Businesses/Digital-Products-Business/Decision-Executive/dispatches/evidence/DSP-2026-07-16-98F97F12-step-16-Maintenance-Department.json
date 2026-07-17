@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Maintenance-Department",
+    "step_index": 16,
+    "status": "dispatched",
+    "timestamp": "2026-07-16T12:45:08Z",
+    "directive_id": "DIR-DSP-2026-07-16-98F97F12-MAINTENA",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Maintenance-Department\\DIR-DSP-2026-07-16-98F97F12-MAINTENA.json"
+  },
+  "directive": {
+    "department": "Maintenance-Department",
+    "directive_id": "DIR-DSP-2026-07-16-98F97F12-MAINTENA",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Maintenance-Department\\DIR-DSP-2026-07-16-98F97F12-MAINTENA.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-16-98F97F12-MAINTENA.json",
+    "dispatched_at": "2026-07-16T12:45:08Z"
+  }
+}

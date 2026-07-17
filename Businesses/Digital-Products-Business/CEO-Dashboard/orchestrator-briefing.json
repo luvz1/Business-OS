@@ -1,0 +1,54 @@
+{
+  "report_id": "CEO-REPORT-2026-07-17-1784260686",
+  "generated_at": "2026-07-17T03:58:06Z",
+  "company_state": "IDLE",
+  "health_score": 49,
+  "health_dimensions": {
+    "department_health": {
+      "score": 67,
+      "healthy": 6,
+      "total": 9
+    },
+    "revenue_health": {
+      "score": 0,
+      "current": 0,
+      "target": 1000
+    },
+    "success_rate_health": {
+      "score": 0,
+      "successes": 0,
+      "total": 0
+    },
+    "queue_health": {
+      "score": 95,
+      "pending_tasks": 1
+    },
+    "task_health": {
+      "score": 100,
+      "completed": 0,
+      "failed": 0
+    }
+  },
+  "department_summary": {
+    "total": 14,
+    "active": 6,
+    "partial": 3,
+    "planned": 5,
+    "failed": 1
+  },
+  "task_summary": {
+    "total": 1,
+    "pending": 1,
+    "failed": 0
+  },
+  "today_events": 1,
+  "metrics": {
+    "total_runs": 0,
+    "total_successes": 0,
+    "total_failures": 0,
+    "total_recoveries": 0,
+    "uptime_percentage": 100.0,
+    "last_updated": null
+  },
+  "next_scheduled": "See schedule.json -- daily schedule starts at 06:00"
+}

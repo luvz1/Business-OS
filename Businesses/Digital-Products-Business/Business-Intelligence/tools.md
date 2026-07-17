@@ -11,7 +11,7 @@
 |--------|------|---------------|-----------|
 | Gumroad API | Sales & revenue data | API (token) | Daily |
 | Google Search Console | Search performance | MCP `gsc` | Daily |
-| Social Media Accounts | Engagement & reach | WoopSocial / Platform APIs | Daily |
+| Social Media Accounts | Engagement & reach | WoopSocial (IG/TikTok/Pinterest) + Buffer (YouTube/Bluesky) | Daily |
 | Content analytics | Content performance | Reports/Content- | Daily |
 | Product performance | Product metrics | Products/ directory | Daily |
 | Market research | Trends & competition | Web search, scraping | Weekly |

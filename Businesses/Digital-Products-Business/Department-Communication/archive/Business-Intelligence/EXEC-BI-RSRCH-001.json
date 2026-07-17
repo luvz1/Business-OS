@@ -1,0 +1,13 @@
+{
+  "directive_id": "EXEC-BI-RSRCH-001",
+  "action": "research",
+  "recipient_department": "Business-Intelligence",
+  "priority": "low",
+  "issued_at": "2026-07-16T14:01:00Z",
+  "issued_by": "Decision-Executive",
+  "parameters": {
+    "query": "revenue",
+    "scope": "internal"
+  },
+  "context": "Research query"
+}

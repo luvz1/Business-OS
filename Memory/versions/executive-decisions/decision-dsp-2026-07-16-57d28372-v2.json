@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "entity_type": "executive_decisions",
+  "entity_id": "decision:dsp-2026-07-16-57d28372",
+  "snapshot": {
+    "id": "decision:dsp-2026-07-16-57d28372",
+    "title": "daily_goal: Test auto-logging fix for decisions-log.md",
+    "decision_type": "daily_goal",
+    "decision_text": "Test auto-logging fix for decisions-log.md",
+    "status": "completed",
+    "date": "2026-07-16",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-17T02:25:24.519465+00:00"
+  },
+  "timestamp": "2026-07-17T02:25:24.555773+00:00"
+}

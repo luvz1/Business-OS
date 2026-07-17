@@ -1,0 +1,15 @@
+{
+  "directive_id": "EXEC-BI-INV-001",
+  "dispatch_id": "DSP-TEST-007",
+  "action": "investigate",
+  "recipient_department": "Business-Intelligence",
+  "priority": "medium",
+  "issued_at": "2026-07-16T13:42:00Z",
+  "issued_by": "Decision-Executive",
+  "parameters": {
+    "target": "publishing",
+    "metric": "publishing",
+    "date_range": "7d"
+  },
+  "context": "Check publishing status"
+}

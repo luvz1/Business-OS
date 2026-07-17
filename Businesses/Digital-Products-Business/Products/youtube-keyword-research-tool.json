@@ -1,0 +1,18 @@
+{
+  "product_id": "PROD-2026-07-17-461E6500",
+  "created_at": "2026-07-17T03:27:58Z",
+  "title": "YouTube Keyword Research Tool",
+  "type": "spreadsheet",
+  "category": "software-tools",
+  "price": 8.0,
+  "status": "draft",
+  "platform": "gumroad",
+  "description": "Automated keyword research spreadsheet for YouTube. Calculates search volume scores, competition analysis, and tag optimisation.",
+  "tags": [
+    "google-sheets",
+    "youtube",
+    "seo",
+    "tool",
+    "intermediate"
+  ]
+}

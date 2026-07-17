@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-16-2C52",
+  "directive_id": "DIR-DSP-2026-07-16-98F97F12-GUMROAD-",
+  "dispatch_id": "DSP-2026-07-16-98F97F12",
+  "department": "Gumroad-Intelligence",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-16-98F97F12-GUMROAD- received by Gumroad-Intelligence. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-05F5",
+    "directive_id": "DIR-DSP-2026-07-16-98F97F12-GUMROAD-",
+    "department": "Gumroad-Intelligence",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T12:49:39Z",
+    "message": "Gumroad-Intelligence has received directive DIR-DSP-2026-07-16-98F97F12-GUMROAD-"
+  },
+  "processing_started_at": "2026-07-16T12:49:39Z",
+  "processing_completed_at": "2026-07-16T12:49:39Z",
+  "department_status": {
+    "department": "Gumroad-Intelligence",
+    "status": "operational",
+    "last_activity": "2026-07-16T12:49:39Z"
+  }
+}

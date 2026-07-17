@@ -1,0 +1,47 @@
+{
+  "response_id": "RSP-2026-07-16-B7F6",
+  "directive_id": "EXEC-BI-RSRCH-001",
+  "dispatch_id": "",
+  "department": "Business-Intelligence",
+  "status": "completed",
+  "output": {
+    "research_id": "RSRCH-2026-07-16-A41EE6",
+    "query": "revenue",
+    "scope": "internal",
+    "findings_count": 2,
+    "findings": [
+      {
+        "source": "Latest Intelligence Report",
+        "finding": "Daily Intelligence Report for 2026-07-16\nProducts: 23 total (263.0 catalog value)\nRevenue: $0.00 — Pre-revenue phase\nPublishing: 313 successful/637 total posts\nDispatches: 5 executed, avg quality 98.0/100\nPending Directives: 0\nDept Health: 8 with code / 14 total\nData Sources: 4/7 collected\nAnomalies: 0 critical/high, 0 total",
+        "relevance": "direct"
+      },
+      {
+        "source": "INTEL-2026-07-16-0EF8E3B5.json",
+        "date": "2026-07-16",
+        "finding": "Daily Intelligence Report for 2026-07-16\nProducts: 23 total (263.0 catalog value)\nRevenue: $0.00 — Pre-revenue phase\nPublishing: 313 successful/637 total posts\nDispatches: 5 executed, avg quality 98.0/100\nPending Directives: 0\nDept Health: 8 with code / 14 total\nData Sources: 4/7 collected\nAnomalies",
+        "relevance": "keyword_match"
+      }
+    ],
+    "sources_searched": [
+      "Latest Intelligence",
+      "Historical Reports"
+    ]
+  },
+  "message": "Research on 'revenue' returned 2 findings across 2 sources.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-D586",
+    "directive_id": "EXEC-BI-RSRCH-001",
+    "department": "Business-Intelligence",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T13:17:33Z",
+    "message": "Business-Intelligence has received directive EXEC-BI-RSRCH-001"
+  },
+  "processing_started_at": "2026-07-16T13:17:33Z",
+  "processing_completed_at": "2026-07-16T13:17:33Z",
+  "department_status": {
+    "department": "Business-Intelligence",
+    "status": "operational",
+    "last_activity": "2026-07-16T13:17:33Z"
+  }
+}

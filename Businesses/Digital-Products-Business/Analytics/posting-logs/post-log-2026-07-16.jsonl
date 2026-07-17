@@ -1,0 +1,82 @@
+{"timestamp": "2026-07-16T13:30:18.266449Z", "platform": "medium", "status": "failed", "detail": "Page.evaluate: Execution context was destroyed, most likely because of a navigation."}
+{"timestamp": "2026-07-16T13:30:42.262545Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Integration & Identity that nobody"}
+{"timestamp": "2026-07-16T13:30:55.405292Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Integration & Identity: What Nobod"}
+{"timestamp": "2026-07-16T16:01:10.627390Z", "platform": "medium", "status": "failed", "detail": "Keyboard.press: Target page, context or browser has been closed"}
+{"timestamp": "2026-07-16T16:01:37.926993Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Lifestyle & Nutrition that nobody "}
+{"timestamp": "2026-07-16T16:01:50.806699Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Lifestyle & Nutrition: What Nobody"}
+{"timestamp": "2026-07-16T16:01:52.856684Z", "platform": "Pinterest", "postId": "151357808590192640", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T18:00:43.181109Z", "platform": "medium", "status": "failed", "detail": "Page.evaluate: Execution context was destroyed, most likely because of a navigation"}
+{"timestamp": "2026-07-16T18:01:12.394721Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Lifestyle & Nutrition that nobody "}
+{"timestamp": "2026-07-16T18:01:25.570921Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Lifestyle & Nutrition: What Nobody"}
+{"timestamp": "2026-07-16T19:00:04.281518Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-16T19:00:05.958048Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-16T19:00:07.645238Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-16T19:00:09.721406Z", "platform": "Instagram Story", "postId": "151402674254774272", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T19:00:11.485622Z", "platform": "Instagram Story", "postId": "151402681666109440", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T19:00:13.223902Z", "platform": "Instagram Story", "postId": "151402688980975616", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T19:00:14.954687Z", "platform": "Instagram Story", "postId": "151402696295841792", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T19:00:16.714305Z", "platform": "Instagram Story", "postId": "151402703686205440", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T19:00:18.460777Z", "platform": "Instagram Story", "postId": "151402710954934272", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T19:00:20.495130Z", "platform": "Pinterest", "postId": "151402719528091648", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T19:30:04.523968Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-16T19:30:06.200081Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-16T19:30:08.186154Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-16T20:30:49.202075Z", "platform": "medium", "status": "success", "detail": "The Truth About Lifestyle & Nutrition: What Nobody Tells You"}
+{"timestamp": "2026-07-16T20:31:15.965305Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Lifestyle & Nutrition that nobody "}
+{"timestamp": "2026-07-16T20:31:29.801326Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Lifestyle & Nutrition: What Nobody"}
+{"timestamp": "2026-07-16T20:31:33.138689Z", "platform": "Pinterest", "postId": "151425673280356352", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T22:00:04.194915Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-16T22:00:05.614085Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-16T22:00:06.848192Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-16T22:00:08.655681Z", "platform": "Instagram Story", "postId": "151447968308789248", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T22:00:09.945972Z", "platform": "Instagram Story", "postId": "151447973660721152", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T22:00:11.288284Z", "platform": "Instagram Story", "postId": "151447979213979648", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T22:00:12.606015Z", "platform": "Instagram Story", "postId": "151447984834347008", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T22:00:13.909161Z", "platform": "Instagram Story", "postId": "151447990341468160", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T22:00:15.263873Z", "platform": "Instagram Story", "postId": "151447995928281088", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T22:00:16.865394Z", "platform": "Pinterest", "postId": "151448002760802304", "status": "success", "error": ""}
+{"timestamp": "2026-07-16T22:00:46.491317Z", "platform": "medium", "status": "success", "detail": "The Complete Guide to Lifestyle & Nutrition"}
+{"timestamp": "2026-07-16T22:01:13.683353Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Lifestyle & Nutrition that nobody "}
+{"timestamp": "2026-07-16T22:01:26.567195Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Lifestyle & Nutrition: What Nobody"}
+{"timestamp": "2026-07-17T00:00:03.876287Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T00:00:05.202664Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T00:00:06.523114Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T00:00:08.349870Z", "platform": "Instagram Story", "postId": "151478165666004992", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T00:00:09.705935Z", "platform": "Instagram Story", "postId": "151478171676442624", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T00:00:11.093702Z", "platform": "Instagram Story", "postId": "151478177464582144", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T00:00:12.495052Z", "platform": "Instagram Story", "postId": "151478183294664704", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T00:00:13.873971Z", "platform": "Instagram Story", "postId": "151478189133135872", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T00:00:15.231830Z", "platform": "Instagram Story", "postId": "151478194862555136", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T01:00:05.246467Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T01:00:07.672171Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T01:00:09.451213Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T01:00:12.003882Z", "platform": "Instagram Story", "postId": "151493280641581056", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T01:00:13.801892Z", "platform": "Instagram Story", "postId": "151493288275214336", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T01:00:16.002203Z", "platform": "Instagram Story", "postId": "151493297288773632", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T01:00:18.134251Z", "platform": "Instagram Story", "postId": "151493306419773440", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T01:00:19.935834Z", "platform": "Instagram Story", "postId": "151493313931771904", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T01:00:21.778676Z", "platform": "Instagram Story", "postId": "151493321598959616", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T01:00:24.533117Z", "platform": "Pinterest", "postId": "151493333162655744", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T01:30:51.535979Z", "platform": "medium", "status": "success", "detail": "Why Lifestyle & Nutrition Matters More Than Ever"}
+{"timestamp": "2026-07-17T01:31:18.829954Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Lifestyle & Nutrition that nobody "}
+{"timestamp": "2026-07-17T01:31:32.401362Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Lifestyle & Nutrition: What Nobody"}
+{"timestamp": "2026-07-17T01:31:34.763522Z", "platform": "Pinterest", "postId": "151501177555517440", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T03:00:04.085635Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T03:00:06.099188Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T03:00:08.119595Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T04:00:04.056244Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T04:00:04.988404Z", "platform": "Instagram Story", "postId": "151538549475246080", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:05.774478Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T04:00:06.799391Z", "platform": "Instagram Story", "postId": "151538557285040128", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:08.187494Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-17T04:00:08.959489Z", "platform": "Instagram Story", "postId": "151538566176964608", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:10.220736Z", "platform": "Instagram Story", "postId": "151538571625365504", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:11.036104Z", "platform": "Instagram Story", "postId": "151538574943059968", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:12.027002Z", "platform": "Instagram Story", "postId": "151538579091226624", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:13.204427Z", "platform": "Instagram Story", "postId": "151538584141168640", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:13.806786Z", "platform": "Instagram Story", "postId": "151538586678722560", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:15.293360Z", "platform": "Instagram Story", "postId": "151538592831766528", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:15.551788Z", "platform": "Instagram Story", "postId": "151538593976811520", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:17.284200Z", "platform": "Instagram Story", "postId": "151538601262317568", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:19.099693Z", "platform": "Instagram Story", "postId": "151538608744955904", "status": "success", "error": ""}
+{"timestamp": "2026-07-17T04:00:21.141497Z", "platform": "Pinterest", "postId": "151538617364250624", "status": "success", "error": ""}

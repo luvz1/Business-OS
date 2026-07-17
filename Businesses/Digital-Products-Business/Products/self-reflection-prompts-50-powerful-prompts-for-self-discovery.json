@@ -4,5 +4,12 @@
   "title": "Self-Reflection Prompts: 50 Powerful Prompts for Self-Discovery",
   "type": "prompt_pack",
   "price": 7.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "ai-prompts",
+  "tags": [
+    "advanced",
+    "ai-prompts",
+    "prompt-pack"
+  ],
+  "platform": "gumroad"
 }

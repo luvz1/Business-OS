@@ -1,0 +1,17 @@
+{
+  "entity_type": "customer",
+  "description": "Customer intelligence — journey, feedback, segments, behavior",
+  "versioned": false,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "type": { "type": "string", "enum": ["journey", "feedback", "segment", "insight", "behavior", "persona"] },
+    "source": { "type": "string", "description": "Where this data was collected from" },
+    "content": { "type": "string", "description": "The feedback, insight, or behavior description" },
+    "sentiment": { "type": "string", "enum": ["positive", "negative", "neutral", "mixed", "unknown"] },
+    "segment": { "type": "string", "description": "Customer segment this belongs to" },
+    "related_products": { "type": "array", "items": { "type": "string" } },
+    "actionable": { "type": "boolean", "default": false },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "recorded_at": { "type": "string", "required": true }
+  }
+}

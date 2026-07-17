@@ -1,0 +1,24 @@
+{
+  "entity_type": "experiment",
+  "description": "An experiment — design, execution, results, and lessons",
+  "versioned": false,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "name": { "type": "string", "required": true },
+    "hypothesis": { "type": "string", "required": true },
+    "status": { "type": "string", "enum": ["designed", "running", "completed", "failed", "invalid"] },
+    "department": { "type": "string" },
+    "variable": { "type": "string", "description": "What was tested" },
+    "control": { "type": "string", "description": "The baseline" },
+    "variant": { "type": "string", "description": "The test condition" },
+    "sample_size": { "type": "integer" },
+    "duration_days": { "type": "integer" },
+    "results": { "type": "object", "properties": { "control_metric": { "type": "number" }, "variant_metric": { "type": "number" }, "improvement_pct": { "type": "number" }, "confidence": { "type": "number" }, "winner": { "type": "string", "enum": ["control", "variant", "inconclusive"] } } },
+    "conclusion": { "type": "string" },
+    "lessons": { "type": "array", "items": { "type": "string" } },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "started_at": { "type": "string" },
+    "completed_at": { "type": "string" },
+    "created_at": { "type": "string", "required": true }
+  }
+}

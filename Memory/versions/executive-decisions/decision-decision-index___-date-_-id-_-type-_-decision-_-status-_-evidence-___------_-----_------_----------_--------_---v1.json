@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "entity_type": "executive_decisions",
+  "entity_id": "decision:decision-index\n\n|-date-|-id-|-type-|-decision-|-status-|-evidence-|\n|------|-----|------|----------|--------|----------|\n|-2026-07-07-|-dsp-2026-07-07-2a3e11aa-|-product_create-|-pipeline-generated-journal-product-'the-90-day-anxiety-journal-v2'...-|-completed-|-chain",
+  "snapshot": {
+    "id": "decision:decision-index\n\n|-date-|-id-|-type-|-decision-|-status-|-evidence-|\n|------|-----|------|----------|--------|----------|\n|-2026-07-07-|-dsp-2026-07-07-2a3e11aa-|-product_create-|-pipeline-generated-journal-product-'the-90-day-anxiety-journal-v2'...-|-completed-|-chain",
+    "title": "Product-Factory-Decision-Engine \u2192 Design \u2192 Content-Factory \u2192 Quality-Gate \u2192 Sales \u2192 Publishing \u2192 Analytics \u2192 Reports |",
+    "context": "| 2026-07-07 | DSP-2026-07-07-48709541 | product_create | Create Calm Mind Bundle | completed | Chain: Product-Factory-Decision-Engine \u2192 Design \u2192 Content-Factory \u2192 Quality-Gate \u2192 Sales \u2192 Publishing \u2192 Analytics \u2192 Reports |\n| 2026-07-07 | DSP-2026-07-07-4EF304CD | publishing_priority | Create Gumroad listing for Daily Calm Routine ($7.00) | completed | Chain: Publishing \u2192 Analytics |\n| 2026-07-16 | DSP-2026-07-16-57D28372 | daily_goal | Test auto-logging fix for decisions-log.md | completed | Chai",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-17T01:47:42.355282+00:00"
+  },
+  "timestamp": "2026-07-17T01:47:42.383215+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "response_id": "RSP-2026-07-16-2E5D",
+  "directive_id": "EXEC-BI-REIDX-002",
+  "dispatch_id": "",
+  "department": "Business-Intelligence",
+  "status": "completed",
+  "output": {
+    "report_id": "REINDEX-2026-07-16-FA7BD6",
+    "report_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Business-Intelligence\\reports\\REINDEX-2026-07-16-FA7BD6.json",
+    "full_rebuild": false,
+    "data_sources_collected": 7
+  },
+  "message": "Intelligence reindexed. Report REINDEX-2026-07-16-FA7BD6 saved.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-380C",
+    "directive_id": "EXEC-BI-REIDX-002",
+    "department": "Business-Intelligence",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T13:18:22Z",
+    "message": "Business-Intelligence has received directive EXEC-BI-REIDX-002"
+  },
+  "processing_started_at": "2026-07-16T13:18:22Z",
+  "processing_completed_at": "2026-07-16T13:18:22Z",
+  "department_status": {
+    "department": "Business-Intelligence",
+    "status": "operational",
+    "last_activity": "2026-07-16T13:18:22Z"
+  }
+}

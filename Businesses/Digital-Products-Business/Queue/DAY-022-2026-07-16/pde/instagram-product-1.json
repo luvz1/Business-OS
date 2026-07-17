@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-22",
+  "decision_id": "ddc-022-instagram-3440139b",
+  "platform": "instagram",
+  "topic": "Integration & Identity",
+  "format": "instagram_carousel",
+  "content_type": "product",
+  "cta": "Get The Calm Mind Blueprint \u2014 329 pages, 4.8/5 \u2605, 10K+ downloads \u2192 https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=instagram&utm_medium=social&utm_campaign=day-22&utm_content=product-1",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "persuasive, benefit-focused",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Integration & Identity \u2014 and how The Calm Mind Blueprint makes it actionable and effective.",
+  "key_points": [
+    "How Integration & Identity addresses the root of your anxiety",
+    "The Calm Mind Blueprint's approach to Integration & Identity",
+    "What makes Integration & Identity different from other techniques",
+    "Results that show Integration & Identity really works",
+    "Your next step: master Integration & Identity with a complete system"
+  ],
+  "hook_direction": "problem",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image"
+  }
+}

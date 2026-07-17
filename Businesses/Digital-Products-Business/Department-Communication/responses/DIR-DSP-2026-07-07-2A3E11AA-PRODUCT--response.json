@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-16-1519",
+  "directive_id": "DIR-DSP-2026-07-07-2A3E11AA-PRODUCT-",
+  "dispatch_id": "DSP-2026-07-07-2A3E11AA",
+  "department": "Product-Factory-Decision-Engine",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-07-2A3E11AA-PRODUCT- received by Product-Factory-Decision-Engine. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-BFCB",
+    "directive_id": "DIR-DSP-2026-07-07-2A3E11AA-PRODUCT-",
+    "department": "Product-Factory-Decision-Engine",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T12:42:37Z",
+    "message": "Product-Factory-Decision-Engine has received directive DIR-DSP-2026-07-07-2A3E11AA-PRODUCT-"
+  },
+  "processing_started_at": "2026-07-16T12:42:37Z",
+  "processing_completed_at": "2026-07-16T12:42:37Z",
+  "department_status": {
+    "department": "Product-Factory-Decision-Engine",
+    "status": "operational",
+    "last_activity": "2026-07-16T12:42:37Z"
+  }
+}

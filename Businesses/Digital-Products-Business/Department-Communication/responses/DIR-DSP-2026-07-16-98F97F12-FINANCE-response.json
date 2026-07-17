@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-16-AC2A",
+  "directive_id": "DIR-DSP-2026-07-16-98F97F12-FINANCE",
+  "dispatch_id": "DSP-2026-07-16-98F97F12",
+  "department": "Finance",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-16-98F97F12-FINANCE received by Finance. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-CD73",
+    "directive_id": "DIR-DSP-2026-07-16-98F97F12-FINANCE",
+    "department": "Finance",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T12:49:39Z",
+    "message": "Finance has received directive DIR-DSP-2026-07-16-98F97F12-FINANCE"
+  },
+  "processing_started_at": "2026-07-16T12:49:39Z",
+  "processing_completed_at": "2026-07-16T12:49:39Z",
+  "department_status": {
+    "department": "Finance",
+    "status": "operational",
+    "last_activity": "2026-07-16T12:49:39Z"
+  }
+}

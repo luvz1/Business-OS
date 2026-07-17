@@ -1,0 +1,19 @@
+{
+  "entity_type": "sop",
+  "description": "A Standard Operating Procedure — versioned and change-tracked",
+  "versioned": true,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "name": { "type": "string", "required": true },
+    "department": { "type": "string" },
+    "version": { "type": "integer", "default": 1 },
+    "status": { "type": "string", "enum": ["draft", "active", "superseded", "archived"] },
+    "content": { "type": "string" },
+    "summary": { "type": "string" },
+    "steps": { "type": "array", "items": { "type": "object", "properties": { "order": { "type": "integer" }, "action": { "type": "string" }, "owner": { "type": "string" }, "notes": { "type": "string" } } } },
+    "versions": { "type": "array", "items": { "type": "object", "properties": { "version": { "type": "integer" }, "timestamp": { "type": "string" }, "changes": { "type": "string" }, "approved_by": { "type": "string" } } } },
+    "related_decisions": { "type": "array", "items": { "type": "string" } },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "created_at": { "type": "string", "required": true }
+  }
+}

@@ -79,10 +79,7 @@
       "type": "http",
       "url": "https://mcp.buffer.com/mcp",
       "headers": {
-        "Authorization": "Bearer ${BUFFER_ACCESS_TOKEN}"
-      },
-      "env": {
-        "BUFFER_ACCESS_TOKEN": "ZrtrFEtMA4BdVpchNaY6mlAVcqecUchHFBmsdN1uFGs"
+        "Authorization": "Bearer ZrtrFEtMA4BdVpchNaY6mlAVcqecUchHFBmsdN1uFGs"
       }
     },
     "pollinations": {

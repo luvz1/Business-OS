@@ -1,0 +1,23 @@
+{
+  "entity_type": "evolution",
+  "description": "How the company evolved across any dimension — brand, design, content, products, etc.",
+  "versioned": false,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "dimension": { "type": "string", "required": true, "enum": [
+      "brand", "design", "content", "product", "marketing", "website", "decision", "sop", "policy"
+    ] },
+    "period": {
+      "type": "object",
+      "properties": {
+        "start": { "type": "string" },
+        "end": { "type": "string" }
+      }
+    },
+    "previous_state": { "type": "string", "description": "What it was before" },
+    "current_state": { "type": "string", "description": "What it is now" },
+    "changes": { "type": "array", "items": { "type": "object", "properties": { "description": { "type": "string" }, "date": { "type": "string" }, "trigger": { "type": "string" }, "rationale": { "type": "string" } } } },
+    "trajectory": { "type": "string", "description": "Where this is heading" },
+    "recorded_at": { "type": "string", "required": true }
+  }
+}

@@ -4,5 +4,12 @@
   "title": "The CBT Anxiety Relief Workbook v2",
   "type": "workbook",
   "price": 17.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "educational-pdfs",
+  "tags": [
+    "educational",
+    "wellness",
+    "workbook"
+  ],
+  "platform": "gumroad"
 }

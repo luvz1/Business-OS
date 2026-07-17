@@ -1,0 +1,8 @@
+{
+  "acknowledgment_id": "ACK-2026-07-16-E1D7",
+  "directive_id": "TEST-BI-005",
+  "department": "Business-Intelligence",
+  "status": "acknowledged",
+  "received_at": "2026-07-16T13:15:51Z",
+  "message": "Business-Intelligence has received directive TEST-BI-005"
+}

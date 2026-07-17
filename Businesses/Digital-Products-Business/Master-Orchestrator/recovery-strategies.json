@@ -1,0 +1,52 @@
+{
+  "description": "Recovery Strategy Registry — multi-stage recovery sequences per failure type.",
+  "version": "1.0",
+  "default_retry_delays_s": [5, 15, 60],
+  "strategies": {
+    "retry-and-escalate": {
+      "description": "Standard recovery: retry 3x with backoff, then escalate",
+      "sequence": [
+        {"step": 1, "action": "retry",               "delay_s": 5,  "description": "Immediate retry"},
+        {"step": 2, "action": "retry",               "delay_s": 15, "description": "Short wait, retry"},
+        {"step": 3, "action": "retry",               "delay_s": 60, "description": "Full backoff, retry"},
+        {"step": 4, "action": "switch-provider",     "delay_s": 0,  "description": "Try alternative provider"},
+        {"step": 5, "action": "switch-agent",        "delay_s": 0,  "description": "Use different agent"},
+        {"step": 6, "action": "switch-workflow",     "delay_s": 0,  "description": "Use fallback workflow"},
+        {"step": 7, "action": "create-ticket",       "delay_s": 0,  "description": "Create recovery ticket"},
+        {"step": 8, "action": "notify-ceo",          "delay_s": 0,  "description": "Notify CEO Intelligence"},
+        {"step": 9, "action": "feed-cl",             "delay_s": 0,  "description": "Send to Continuous Learning for analysis"}
+      ]
+    },
+    "self-heal": {
+      "description": "Self-healing recovery for core infrastructure",
+      "sequence": [
+        {"step": 1, "action": "retry",               "delay_s": 1,  "description": "Instant retry"},
+        {"step": 2, "action": "check-dependencies",  "delay_s": 0,  "description": "Check dependency health"},
+        {"step": 3, "action": "retry",               "delay_s": 5,  "description": "Retry after dependency check"},
+        {"step": 4, "action": "reinitialize-state",  "delay_s": 0,  "description": "Reset state, retry fresh"},
+        {"step": 5, "action": "create-ticket",       "delay_s": 0,  "description": "Document failure"},
+        {"step": 6, "action": "notify-ceo",          "delay_s": 0,  "description": "Escalate if still failing"}
+      ]
+    },
+    "escalate-immediately": {
+      "description": "Critical failures — skip retries, escalate right away",
+      "sequence": [
+        {"step": 1, "action": "check-dependencies",  "delay_s": 0,  "description": "Check what depends on this"},
+        {"step": 2, "action": "create-ticket",       "delay_s": 0,  "description": "Create critical recovery ticket"},
+        {"step": 3, "action": "notify-ceo",          "delay_s": 0,  "description": "Notify CEO Intelligence immediately"},
+        {"step": 4, "action": "pause-dependents",    "delay_s": 0,  "description": "Pause departments that depend on this"},
+        {"step": 5, "action": "feed-cl",             "delay_s": 0,  "description": "Send to Continuous Learning for root cause"}
+      ]
+    },
+    "switch-provider-fallback": {
+      "description": "API provider failure — switch to backup provider",
+      "sequence": [
+        {"step": 1, "action": "retry",               "delay_s": 5,  "description": "Quick retry"},
+        {"step": 2, "action": "switch-provider",     "delay_s": 0,  "description": "Switch to fallback provider"},
+        {"step": 3, "action": "retry",               "delay_s": 0,  "description": "Retry with fallback"},
+        {"step": 4, "action": "log-provider-issue",  "delay_s": 0,  "description": "Log provider reliability data"},
+        {"step": 5, "action": "create-ticket",       "delay_s": 0,  "description": "Document provider failure"}
+      ]
+    }
+  }
+}

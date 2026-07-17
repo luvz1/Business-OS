@@ -1,0 +1,9 @@
+{
+  "id": "BM-2026-07-17-1784260443",
+  "timestamp": "2026-07-17T03:54:03Z",
+  "source": "master-orchestrator",
+  "event_type": "failure",
+  "department": "research",
+  "description": "Orchestrated run failed",
+  "metadata": {}
+}

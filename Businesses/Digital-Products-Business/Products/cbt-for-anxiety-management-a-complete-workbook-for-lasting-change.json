@@ -4,5 +4,13 @@
   "title": "CBT for Anxiety Management: A Complete Workbook for Lasting Change",
   "type": "workbook",
   "price": 17.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "educational-pdfs",
+  "tags": [
+    "advanced",
+    "educational",
+    "wellness",
+    "workbook"
+  ],
+  "platform": "gumroad"
 }

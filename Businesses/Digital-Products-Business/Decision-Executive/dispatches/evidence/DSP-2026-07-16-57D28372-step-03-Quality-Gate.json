@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Quality-Gate",
+    "step_index": 3,
+    "status": "dispatched",
+    "timestamp": "2026-07-16T12:32:59Z",
+    "directive_id": "DIR-DSP-2026-07-16-57D28372-QUALITY-",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Quality-Gate\\DIR-DSP-2026-07-16-57D28372-QUALITY-.json"
+  },
+  "directive": {
+    "department": "Quality-Gate",
+    "directive_id": "DIR-DSP-2026-07-16-57D28372-QUALITY-",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Quality-Gate\\DIR-DSP-2026-07-16-57D28372-QUALITY-.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-16-57D28372-QUALITY-.json",
+    "dispatched_at": "2026-07-16T12:32:59Z"
+  }
+}

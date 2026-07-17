@@ -1,0 +1,17 @@
+{
+  "version": 6,
+  "entity_type": "products",
+  "entity_id": "product:the-calm-mind-blueprint",
+  "snapshot": {
+    "id": "product:the-calm-mind-blueprint",
+    "name": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+    "price": 25.0,
+    "status": "published",
+    "permalink": "the-calm-mind-blueprint",
+    "sales_count": 0,
+    "platform": "gumroad",
+    "source": "Business-Intelligence",
+    "collected_at": "2026-07-16T14:35:20Z"
+  },
+  "timestamp": "2026-07-17T03:54:02.678613+00:00"
+}

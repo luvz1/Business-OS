@@ -4,5 +4,13 @@
   "title": "The Productivity Dashboard Notion Workspace",
   "type": "notion_template",
   "price": 15.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "notion-templates",
+  "tags": [
+    "advanced",
+    "notion",
+    "notion-template",
+    "productivity"
+  ],
+  "platform": "gumroad"
 }

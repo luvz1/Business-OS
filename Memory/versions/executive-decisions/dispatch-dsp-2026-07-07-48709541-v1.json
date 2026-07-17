@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "entity_type": "executive_decisions",
+  "entity_id": "dispatch:dsp-2026-07-07-48709541",
+  "snapshot": {
+    "id": "dispatch:dsp-2026-07-07-48709541",
+    "title": "Dispatch",
+    "context": "{\"dispatch_id\": \"DSP-2026-07-07-48709541\", \"status\": \"completed\", \"decision_type\": \"product_create\", \"decision\": \"Create Calm Mind Bundle\", \"decision_id\": \"DEC-2026-07-07-BECC\", \"source\": \"DispatchEngine CLI\", \"chain\": [\"Product-Factory-Decision-Engine\", \"Design\", \"Content-Factory\", \"Quality-Gate\", \"Sales\", \"Publishing\", \"Analytics\", \"Reports\"], \"chain_length\": 8, \"failed_at\": null, \"directives\": [{\"department\": \"Product-Factory-Decision-Engine\", \"directive_id\": \"DIR-DSP-2026-07-07-48709541-PROD",
+    "status": "completed",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-17T01:47:42.356249+00:00"
+  },
+  "timestamp": "2026-07-17T01:47:42.392877+00:00"
+}

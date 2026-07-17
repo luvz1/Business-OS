@@ -1,0 +1,6 @@
+2026/07/16-18:31:07.238 6330 Reusing MANIFEST C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\.edge-business-profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/07/16-18:31:07.239 6330 Recovering log #52
+2026/07/16-18:31:07.240 6330 Reusing old log C:\Users\tnduk\Business-OS\Businesses\Digital-Products-Business\.edge-business-profile\Default\EdgeCoupons/coupons_data.db/000052.log 
+2026/07/16-18:31:07.322 506c Level-0 table #56: started
+2026/07/16-18:31:07.336 506c Level-0 table #56: 683295 bytes OK
+2026/07/16-18:31:07.338 506c Delete type=0 #52

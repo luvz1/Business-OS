@@ -1,0 +1,17 @@
+{
+  "version": 5,
+  "entity_type": "products",
+  "entity_id": "product:pic",
+  "snapshot": {
+    "id": "product:pic",
+    "name": "pic",
+    "price": 15.0,
+    "status": "draft",
+    "permalink": null,
+    "sales_count": 0,
+    "platform": "gumroad",
+    "source": "Business-Intelligence",
+    "collected_at": "2026-07-16T14:35:20Z"
+  },
+  "timestamp": "2026-07-17T02:27:23.082905+00:00"
+}

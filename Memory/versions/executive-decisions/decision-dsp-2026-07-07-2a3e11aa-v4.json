@@ -1,0 +1,16 @@
+{
+  "version": 4,
+  "entity_type": "executive_decisions",
+  "entity_id": "decision:dsp-2026-07-07-2a3e11aa",
+  "snapshot": {
+    "id": "decision:dsp-2026-07-07-2a3e11aa",
+    "title": "product_create: Pipeline generated journal product 'The 90-Day Anxiety Journal v2'...",
+    "decision_type": "product_create",
+    "decision_text": "Pipeline generated journal product 'The 90-Day Anxiety Journal v2'...",
+    "status": "completed",
+    "date": "2026-07-07",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-17T03:54:02.664854+00:00"
+  },
+  "timestamp": "2026-07-17T03:54:02.689290+00:00"
+}

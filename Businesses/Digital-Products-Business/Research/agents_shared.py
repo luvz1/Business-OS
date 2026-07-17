@@ -161,7 +161,9 @@ def build_provider() -> tuple:
          "model": "mistralai/mixtral-8x7b-instruct-v0.1"},
     ]
 
-    nv_key = os.environ.get("NVIDIA_API_KEY", "") or os.environ.get("OPENAI_API_KEY", "")
+    nv_key = (os.environ.get("NVIDIA_API_KEY_RESEARCH", "")
+              or os.environ.get("NVIDIA_API_KEY", "")
+              or os.environ.get("OPENAI_API_KEY", ""))
     for p in providers:
         if not nv_key:
             continue
@@ -172,7 +174,7 @@ def build_provider() -> tuple:
             continue
 
     raise RuntimeError(
-        "No working LLM provider. Set NVIDIA_API_KEY in .env"
+        "No working LLM provider. Set NVIDIA_API_KEY_RESEARCH in .env"
     )
 
 
@@ -247,7 +249,8 @@ async def bootstrap_mcp(skip: bool = False) -> list:
         print(f"  [!] Playwright MCP unavailable: {e}")
 
     # Firecrawl MCP
-    fc_key = os.environ.get("FIRECRAWL_API_KEY", "")
+    fc_key = (os.environ.get("FIRECRAWL_API_KEY", "")
+              or os.environ.get("FIRECRAWL_API_KEY", ""))
     if fc_key:
         try:
             transport = StdioTransport(

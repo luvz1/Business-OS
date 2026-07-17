@@ -1,0 +1,25 @@
+{
+  "response_id": "RSP-2026-07-16-1C18",
+  "directive_id": "DIR-DSP-2026-07-16-98F97F12-DEPARTME",
+  "dispatch_id": "DSP-2026-07-16-98F97F12",
+  "department": "Department-Communication",
+  "status": "received",
+  "output": null,
+  "message": "Directive DIR-DSP-2026-07-16-98F97F12-DEPARTME received by Department-Communication. Ready for processing.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-CE35",
+    "directive_id": "DIR-DSP-2026-07-16-98F97F12-DEPARTME",
+    "department": "Department-Communication",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T12:49:39Z",
+    "message": "Department-Communication has received directive DIR-DSP-2026-07-16-98F97F12-DEPARTME"
+  },
+  "processing_started_at": "2026-07-16T12:49:39Z",
+  "processing_completed_at": "2026-07-16T12:49:39Z",
+  "department_status": {
+    "department": "Department-Communication",
+    "status": "operational",
+    "last_activity": "2026-07-16T12:49:39Z"
+  }
+}

@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-07-16T03:48:50.869129",
+  "timestamp": "2026-07-16T21:40:36.518427",
   "today": "2026-07-16",
   "daemon_action": "alive",
   "daemon_phase": null,
-  "queue_total": 114,
-  "queue_days": 21,
+  "queue_total": 190,
+  "queue_days": 24,
   "posts_today": 0,
   "posts_all_time": 0,
   "today_completed": 7,
-  "total_days_run": 21,
-  "last_full_run": "2026-07-15",
+  "total_days_run": 22,
+  "last_full_run": "2026-07-16",
   "daemon_pid": 12424,
-  "daemon_uptime": "17:06:28"
+  "daemon_uptime": "1 day, 10:58:13"
 }

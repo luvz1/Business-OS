@@ -1,0 +1,26 @@
+{
+  "entity_type": "product",
+  "description": "A digital product — full lifetime tracking from draft to archive",
+  "versioned": true,
+  "fields": {
+    "id": { "type": "string", "required": true, "description": "Unique product identifier, e.g. product:calm-blueprint" },
+    "name": { "type": "string", "required": true },
+    "description": { "type": "string" },
+    "status": { "type": "string", "enum": ["draft", "published", "unpublished", "archived"], "default": "draft" },
+    "price": { "type": "number", "min": 0 },
+    "price_history": { "type": "array", "items": { "type": "object", "properties": { "price": { "type": "number" }, "effective_date": { "type": "string" }, "reason": { "type": "string" } } } },
+    "permalink": { "type": "string" },
+    "platform": { "type": "string", "default": "gumroad" },
+    "category": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "sales_count": { "type": "integer", "min": 0 },
+    "revenue": { "type": "number", "min": 0 },
+    "bundles": { "type": "array", "items": { "type": "string" }, "description": "IDs of bundles containing this product" },
+    "versions": { "type": "array", "items": { "type": "object", "properties": { "version": { "type": "integer" }, "changed_fields": { "type": "object" }, "timestamp": { "type": "string" }, "reason": { "type": "string" } } } },
+    "current_version": { "type": "integer", "default": 1 },
+    "created_at": { "type": "string", "required": true },
+    "last_modified": { "type": "string" },
+    "published_at": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } }
+  }
+}

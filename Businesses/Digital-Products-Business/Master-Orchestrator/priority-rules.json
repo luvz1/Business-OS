@@ -1,0 +1,100 @@
+{
+  "description": "Dynamic Priority Engine Rules — priority shifts based on company state.",
+  "version": "1.0",
+  "base_priorities": {
+    "master-orchestrator": 0,
+    "continuous-learning": 1,
+    "research": 2,
+    "product-factory": 2,
+    "content-factory": 3,
+    "brand-design": 3,
+    "publishing": 4,
+    "analytics": 4,
+    "marketing": 5,
+    "sales": 5,
+    "customer-service": 6,
+    "operations": 6,
+    "decision-executive": 2,
+    "ceo-intelligence": 0
+  },
+  "dynamic_rules": [
+    {
+      "id": "revenue-low-push-sales",
+      "condition": "revenue < target",
+      "target_department": "sales",
+      "priority_adjustment": -3,
+      "description": "When revenue is below target, elevate Sales to top priority"
+    },
+    {
+      "id": "publishing-backlog-push-publishing",
+      "condition": "publishing_queue > threshold",
+      "target_department": "publishing",
+      "priority_adjustment": -2,
+      "description": "When publishing queue grows, process it faster"
+    },
+    {
+      "id": "renderer-failure-push-production",
+      "condition": "renderer_status == failed",
+      "target_department": "brand-design",
+      "priority_adjustment": -2,
+      "description": "Renderer failure escalates Brand & Design priority"
+    },
+    {
+      "id": "opportunity-detected-push-research",
+      "condition": "bi_opportunity == detected",
+      "target_department": "research",
+      "priority_adjustment": -2,
+      "description": "New business opportunity prioritises Research"
+    },
+    {
+      "id": "content-backlog-push-content",
+      "condition": "content_queue > threshold",
+      "target_department": "content-factory",
+      "priority_adjustment": -1,
+      "description": "Growing content backlog pushes Content Factory"
+    },
+    {
+      "id": "product-gap-push-product",
+      "condition": "product_gap == detected",
+      "target_department": "product-factory",
+      "priority_adjustment": -1,
+      "description": "Product gaps push Product Factory priority"
+    },
+    {
+      "id": "customer-spike-push-service",
+      "condition": "support_queue > threshold",
+      "target_department": "customer-service",
+      "priority_adjustment": -2,
+      "description": "Customer support spike escalates Customer Service"
+    },
+    {
+      "id": "api-down-push-operations",
+      "condition": "api_status == down",
+      "target_department": "operations",
+      "priority_adjustment": -4,
+      "description": "API failure — Operations becomes absolute priority"
+    },
+    {
+      "id": "new-competitor-push-research",
+      "condition": "competitor_alert == received",
+      "target_department": "research",
+      "priority_adjustment": -3,
+      "description": "New competitor alert pushes Research to high priority"
+    },
+    {
+      "id": "consecutive-failures-push-cl",
+      "condition": "failure_streak > 3",
+      "target_department": "continuous-learning",
+      "priority_adjustment": -2,
+      "description": "Multiple failures trigger deep learning analysis"
+    }
+  ],
+  "thresholds": {
+    "revenue_target": 1000,
+    "publishing_queue_threshold": 10,
+    "content_queue_threshold": 15,
+    "support_queue_threshold": 20,
+    "product_gap_threshold": 3,
+    "failure_streak_limit": 3
+  }
+}

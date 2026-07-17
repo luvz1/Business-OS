@@ -1,0 +1,35 @@
+{
+  "entity_type": "performance",
+  "description": "Performance metrics for any department or activity type",
+  "versioned": false,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "type": { "type": "string", "required": true, "enum": [
+      "content", "publishing", "video", "image", "prompt", "render",
+      "platform", "campaign", "marketing", "sales", "seo",
+      "website", "landing_page", "email", "workflow", "agent", "department"
+    ] },
+    "source": { "type": "string", "description": "Department or tool that produced this data" },
+    "period": {
+      "type": "object",
+      "properties": {
+        "start": { "type": "string" },
+        "end": { "type": "string" },
+        "granularity": { "type": "string", "enum": ["realtime", "hourly", "daily", "weekly", "monthly"] }
+      },
+      "required": ["start", "end"]
+    },
+    "metrics": { "type": "object", "description": "Free-form metric key-value pairs" },
+    "dimensions": { "type": "object", "description": "Breakdown dimensions (platform, format, audience, etc.)" },
+    "comparison": {
+      "type": "object",
+      "properties": {
+        "vs_previous_period": { "type": "object" },
+        "vs_target": { "type": "object" },
+        "trend": { "type": "string", "enum": ["up", "down", "flat", "volatile", "insufficient_data"] }
+      }
+    },
+    "anomalies": { "type": "array", "items": { "type": "object", "properties": { "description": { "type": "string" }, "severity": { "type": "string", "enum": ["info", "low", "medium", "high", "critical"] } } } },
+    "recorded_at": { "type": "string", "required": true }
+  }
+}

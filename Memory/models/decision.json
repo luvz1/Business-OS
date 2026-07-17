@@ -1,0 +1,24 @@
+{
+  "entity_type": "decision",
+  "description": "An executive or strategic decision — recorded with full context",
+  "versioned": true,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "title": { "type": "string", "required": true },
+    "type": { "type": "string", "enum": ["strategic", "architectural", "operational", "product", "marketing", "financial", "personnel"] },
+    "status": { "type": "string", "enum": ["proposed", "accepted", "rejected", "superseded", "implemented"] },
+    "context": { "type": "string", "description": "The situation that prompted this decision" },
+    "decision": { "type": "string", "required": true, "description": "What was decided" },
+    "rationale": { "type": "string", "description": "Why this option was chosen" },
+    "alternatives": { "type": "array", "items": { "type": "object", "properties": { "option": { "type": "string" }, "pros": { "type": "array", "items": { "type": "string" } }, "cons": { "type": "array", "items": { "type": "string" } } } } },
+    "consequences": { "type": "string", "description": "Expected and actual consequences" },
+    "outcome": { "type": "string", "enum": ["pending", "successful", "partially_successful", "unsuccessful", "unknown"] },
+    "outcome_evidence": { "type": "array", "items": { "type": "string" } },
+    "department": { "type": "string" },
+    "made_by": { "type": "string" },
+    "superseded_by": { "type": "string", "description": "ID of the decision that replaced this one" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "created_at": { "type": "string", "required": true },
+    "implemented_at": { "type": "string" }
+  }
+}

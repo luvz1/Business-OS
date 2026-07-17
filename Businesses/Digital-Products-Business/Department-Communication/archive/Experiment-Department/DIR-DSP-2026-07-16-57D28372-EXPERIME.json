@@ -1,0 +1,18 @@
+{
+  "directive_id": "DIR-DSP-2026-07-16-57D28372-EXPERIME",
+  "issued_at": "2026-07-16T12:32:59Z",
+  "priority": "low",
+  "action": "Test auto-logging fix for decisions-log.md",
+  "recipient_department": "Experiment-Department",
+  "department_label": "Experiment Department",
+  "reasoning": "Verification test",
+  "evidence_sources": [
+    {
+      "source": "Test",
+      "finding": "Auto-log verification"
+    }
+  ],
+  "source_decision_id": "TEST-DEC-001",
+  "dispatch_id": "DSP-2026-07-16-57D28372",
+  "due_by": ""
+}

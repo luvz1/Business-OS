@@ -4,5 +4,12 @@
   "title": "The 90-Day Anxiety Journal v2",
   "type": "journal",
   "price": 22.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "planners-journals",
+  "tags": [
+    "journal",
+    "printable",
+    "wellness"
+  ],
+  "platform": "gumroad"
 }

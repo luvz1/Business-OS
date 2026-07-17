@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "entity_type": "executive_decisions",
+  "entity_id": "decision:dsp-2026-07-07-48709541",
+  "snapshot": {
+    "id": "decision:dsp-2026-07-07-48709541",
+    "title": "product_create: Create Calm Mind Bundle",
+    "decision_type": "product_create",
+    "decision_text": "Create Calm Mind Bundle",
+    "status": "completed",
+    "date": "2026-07-07",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-17T02:24:55.448050+00:00"
+  },
+  "timestamp": "2026-07-17T02:24:55.476030+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "entity_type": "lesson",
+  "description": "A lesson learned — from failures, recoveries, experiments, or retrospectives",
+  "versioned": false,
+  "fields": {
+    "id": { "type": "string", "required": true },
+    "title": { "type": "string", "required": true },
+    "category": { "type": "string", "enum": ["failure", "recovery", "experiment", "retrospective", "improvement", "opportunity", "risk", "pattern", "insight"] },
+    "what_happened": { "type": "string", "required": true },
+    "root_cause": { "type": "string" },
+    "impact": { "type": "string" },
+    "what_was_learned": { "type": "string", "required": true },
+    "action_taken": { "type": "string" },
+    "prevention": { "type": "string", "description": "How to prevent this issue in the future" },
+    "department": { "type": "string" },
+    "related_entities": { "type": "array", "items": { "type": "string" } },
+    "verified": { "type": "boolean", "default": false, "description": "Has this been verified by Continuous Learning?" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "occurred_at": { "type": "string" },
+    "recorded_at": { "type": "string", "required": true }
+  }
+}

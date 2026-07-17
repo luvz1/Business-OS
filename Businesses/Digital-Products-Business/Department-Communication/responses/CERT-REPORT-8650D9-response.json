@@ -1,0 +1,30 @@
+{
+  "response_id": "RSP-2026-07-16-C80E",
+  "directive_id": "CERT-REPORT-8650D9",
+  "dispatch_id": "DSP-CERT-001",
+  "department": "Business-Intelligence",
+  "status": "completed",
+  "output": {
+    "report_id": "INTEL-2026-07-16-33DC6777",
+    "report_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Business-Intelligence\\reports\\INTEL-2026-07-16-33DC6777.json",
+    "anomalies": 0,
+    "data_sources": 7
+  },
+  "message": "Intelligence report INTEL-2026-07-16-33DC6777 generated on demand.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-16-D41C",
+    "directive_id": "CERT-REPORT-8650D9",
+    "department": "Business-Intelligence",
+    "status": "acknowledged",
+    "received_at": "2026-07-16T13:21:44Z",
+    "message": "Business-Intelligence has received directive CERT-REPORT-8650D9"
+  },
+  "processing_started_at": "2026-07-16T13:21:44Z",
+  "processing_completed_at": "2026-07-16T13:21:44Z",
+  "department_status": {
+    "department": "Business-Intelligence",
+    "status": "operational",
+    "last_activity": "2026-07-16T13:21:44Z"
+  }
+}

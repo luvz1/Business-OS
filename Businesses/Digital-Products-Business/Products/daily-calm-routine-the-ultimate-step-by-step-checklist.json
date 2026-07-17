@@ -4,5 +4,12 @@
   "title": "Daily Calm Routine: The Ultimate Step-by-Step Checklist",
   "type": "checklist",
   "price": 7.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "planners-journals",
+  "tags": [
+    "ai-prompts",
+    "checklist",
+    "wellness"
+  ],
+  "platform": "gumroad"
 }

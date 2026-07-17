@@ -1,0 +1,22 @@
+{
+  "directive_id": "BI-INTEL-2026-07-16-0CFB6A4D",
+  "from_department": "Business-Intelligence",
+  "to_department": "Decision-Executive",
+  "type": "intelligence_report",
+  "date": "2026-07-16",
+  "generated_at": "2026-07-16T13:21:18Z",
+  "report_id": "INTEL-2026-07-16-78874BF9",
+  "summary": "Daily Intelligence Report for 2026-07-16\nProducts: 23 total (263.0 catalog value)\nRevenue: $0.00 — Pre-revenue phase\nPublishing: 313 successful/637 total posts\nDispatches: 5 executed, avg quality 98.0/100\nPending Directives: 0\nDept Health: 8 with code / 14 total\nData Sources: 4/7 collected\nAnomalies: 0 critical/high, 0 total",
+  "anomalies_count": 0,
+  "critical_anomalies": 0,
+  "key_metrics": {
+    "products_total": 23,
+    "revenue": 0.0,
+    "avg_quality": 98.0,
+    "pending_directives": 0,
+    "publishing_days_since_post": 0
+  },
+  "action_required": false,
+  "priority": "normal",
+  "status": "pending"
+}

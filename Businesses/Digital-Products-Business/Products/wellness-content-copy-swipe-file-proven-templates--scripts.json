@@ -4,5 +4,14 @@
   "title": "Wellness Content Copy Swipe File: Proven Templates & Scripts",
   "type": "swipe_file",
   "price": 10.0,
-  "status": "draft"
+  "status": "draft",
+  "category": "marketing-assets",
+  "tags": [
+    "advanced",
+    "marketing",
+    "notion",
+    "swipe-file",
+    "wellness"
+  ],
+  "platform": "gumroad"
 }
