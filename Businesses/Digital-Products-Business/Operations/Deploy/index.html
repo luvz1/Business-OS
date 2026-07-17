@@ -30,7 +30,7 @@
 <style>
 /* =============================================================
    Calm Mind Blueprint Landing Page — Blueprint Studios
-   Built: 2026-07-13 23:23
+   Built: 2026-07-17 02:37
    Brand Identity v1.0: Calm Teal · Deep Charcoal · Warm Amber
    ============================================================= */
 
@@ -604,12 +604,42 @@ section { padding: var(--section-padding); }
   text-align: center;
 }
 
+.preview-showcase {
+  display: flex;
+  gap: 48px;
+  align-items: center;
+  justify-content: center;
+  max-width: 960px;
+  margin: 40px auto 0;
+  flex-wrap: wrap;
+}
+
+.preview-cover {
+  flex: 0 0 260px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.preview-cover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+}
+
+.preview-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .preview-stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 32px;
-  max-width: 800px;
-  margin: 40px auto 0;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  flex: 1;
+  min-width: 280px;
+  margin: 0;
 }
 
 .preview-stat {
@@ -901,6 +931,12 @@ html {
   .endorsement-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
+/* ── Tablet (768–1023px) — Preview showcase ── */
+@media (max-width: 1023px) {
+  .preview-showcase { gap: 32px; }
+  .preview-cover { flex: 0 0 200px; }
+}
+
 /* ── Mobile (≤767px) ── */
 @media (max-width: 767px) {
   section { padding: 48px 0; }
@@ -931,7 +967,9 @@ html {
   .inside-grid { grid-template-columns: 1fr; }
   .inside-card { padding: 18px; }
 
-  .preview-stats { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .preview-showcase { flex-direction: column; gap: 24px; }
+  .preview-cover { flex: 0 0 auto; width: 200px; }
+  .preview-stats { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .preview-stat { padding: 16px; }
 
   .endorsement-grid { grid-template-columns: 1fr; gap: 16px; }
@@ -987,7 +1025,7 @@ html {
       <div class="hero-stat"><div class="hero-stat-num">100%</div><div class="hero-stat-label">Science-Based</div></div>
       <div class="hero-stat"><div class="hero-stat-num">NEW</div><div class="hero-stat-label">Just Launched</div></div>
     </div>
-    <a href="https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=landing-page&utm_medium=web&utm_campaign=hero-cta&utm_content=main" class="hero-cta woven-cta" id="hero-cta">Get The Blueprint →</a>
+    <a href="https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=landing-page&utm_medium=web&utm_campaign=hero-cta&utm_content=main" class="hero-cta woven-cta" id="hero-cta" data-hover="glow">Get The Blueprint →</a>
     <p class="hero-note woven-note" id="hero-note">⚡ Instant PDF download · Read on any device · 30-day satisfaction guarantee</p>
   </div>
 </section>
@@ -1513,7 +1551,7 @@ html {
 })();
 </script>
 
-<div class="trust-strip">
+<div class="trust-strip" data-animate="fade-in">
   <div class="container trust-strip-inner">
     <div class="trust-item">✅ <span>30-Day</span> Money-Back Guarantee</div>
     <div class="trust-item">⭐ <span>Evidence-Based</span> Techniques</div>
@@ -1523,37 +1561,37 @@ html {
   </div>
 </div>
 
-<section class="pain-points">
+<section class="pain-points" data-animate="slide-up">
   <div class="container">
     <h2 class="section-title">If This Sounds Familiar, Keep Reading</h2>
     <p class="section-sub">Anxiety isn't a character flaw. It's a nervous system that forgot how to feel safe.</p>
-    <div class="pain-grid fade-in-stagger">
-      <div class="pain-card fade-in hover-lift">
+    <div class="pain-grid" data-stagger="0.08">
+      <div class="pain-card" data-hover="lift">
         <div class="pain-icon">🧠</div>
         <h3>Mental Spiral Mode</h3>
         <p>Your brain replays conversations for hours, imagines worst-case scenarios, and won't. Shut. Off.</p>
       </div>
-      <div class="pain-card fade-in hover-lift">
+      <div class="pain-card" data-hover="lift">
         <div class="pain-icon">😰</div>
         <h3>Constant Tension</h3>
         <p>Your shoulders are always tight. Your jaw is always clenched. You can't remember the last time you felt truly relaxed.</p>
       </div>
-      <div class="pain-card fade-in hover-lift">
+      <div class="pain-card" data-hover="lift">
         <div class="pain-icon">🌙</div>
         <h3>Racing Thoughts at Night</h3>
         <p>You're exhausted but your brain decides 2 AM is the perfect time to replay every mistake from the last decade.</p>
       </div>
-      <div class="pain-card fade-in hover-lift">
+      <div class="pain-card" data-hover="lift">
         <div class="pain-icon">😶</div>
         <h3>Numb / Dissociated</h3>
         <p>You feel like you're watching your life from behind glass. Present in body but checked out in every other way.</p>
       </div>
-      <div class="pain-card fade-in hover-lift">
+      <div class="pain-card" data-hover="lift">
         <div class="pain-icon">⚡</div>
         <h3>Startle Reflex</h3>
         <p>A notification, a knock, a sudden sound — your body reacts like it's in danger. Because it thinks it is.</p>
       </div>
-      <div class="pain-card fade-in hover-lift">
+      <div class="pain-card" data-hover="lift">
         <div class="pain-icon">🫂</div>
         <h3>Social Exhaustion</h3>
         <p>You overthink every interaction, worry about being judged, and need hours alone to recover from basic socializing.</p>
@@ -1561,17 +1599,17 @@ html {
     </div>
     <div style="text-align:center; margin-top:32px;">
       <p style="color:var(--color-text-light); font-size:15px;">73% of readers report fewer panic attacks within 14 days →</p>
-      <a href="#testimonials" style="color:var(--color-text-light); font-weight:600; font-size:14px;">See what real readers say ↓</a>
+      <a href="#testimonials" data-smooth-scroll style="color:var(--color-text-light); font-weight:600; font-size:14px;">See what real readers say ↓</a>
     </div>
   </div>
 </section>
 
-<section class="testimonials" id="testimonials">
+<section class="testimonials" id="testimonials" data-animate="slide-up">
   <div class="container">
     <h2 class="section-title">Coming Soon — Your Story Could Be Here</h2>
     <p class="section-sub">The Calm Mind Blueprint just launched. Early readers are beginning their 21-day journey, and we'll share their real results here soon.</p>
-    <div class="testimonial-grid fade-in-stagger">
-      <div class="testimonial-card fade-in hover-lift" style="opacity:0.7;">
+    <div class="testimonial-grid" data-stagger="0.1">
+      <div class="testimonial-card" data-hover="lift" style="opacity:0.7;">
         <div class="testimonial-stars" style="color:var(--brand-amber);">★★★★★</div>
         <blockquote style="font-style:italic;">"I've been struggling with anxiety for over a decade and have tried countless guides, apps, and programs. The Calm Mind Blueprint is the first one that felt different — structured, scientific, and actually actionable. I'm only on Day 8 and already noticing a shift."</blockquote>
         <div class="testimonial-author">
@@ -1583,7 +1621,7 @@ html {
         </div>
       </div>
 
-      <div class="testimonial-card fade-in hover-lift" style="opacity:0.7;">
+      <div class="testimonial-card" data-hover="lift" style="opacity:0.7;">
         <div class="testimonial-stars" style="color:var(--brand-amber);">★★★★★</div>
         <blockquote style="font-style:italic;">"The grounding technique alone has been worth the price. I used to spend 20 minutes in the bathroom before meetings trying to calm down. Now I can reset in under 2 minutes."</blockquote>
         <div class="testimonial-author">
@@ -1595,7 +1633,7 @@ html {
         </div>
       </div>
 
-      <div class="testimonial-card fade-in hover-lift" style="opacity:0.7;">
+      <div class="testimonial-card" data-hover="lift" style="opacity:0.7;">
         <div class="testimonial-stars" style="color:var(--brand-amber);">★★★★★</div>
         <blockquote style="font-style:italic;">"You've just launched something that's going to help a lot of people. The combination of CBT, ACT, and nervous system regulation in one structured system is exactly what was missing from the self-help space."</blockquote>
         <div class="testimonial-author">
@@ -1613,11 +1651,11 @@ html {
   </div>
 </section>
 
-<section class="social-proof">
+<section class="social-proof" data-animate="slide-up">
   <div class="container">
     <h2 class="section-title" style="color:#fff;">What You Get Inside</h2>
     <p class="section-sub" style="color:var(--color-text-muted-dark);">Complete evidence-based system for anxiety relief — all in one comprehensive guide.</p>
-    <div class="proof-grid">
+    <div class="proof-grid" data-stagger="0.08">
       <div class="proof-item">
         <div class="proof-num">329</div>
         <div class="proof-label">Pages of Content</div>
@@ -1652,12 +1690,12 @@ html {
   </div>
 </section>
 
-<section class="case-studies" id="case-studies">
+<section class="case-studies" id="case-studies" data-animate="slide-up">
   <div class="container">
     <h2 class="section-title">Real Transformations</h2>
     <p class="section-sub">Detailed stories of people who used the Blueprint to change their relationship with anxiety.</p>
 
-    <div class="case-card fade-in hover-lift">
+    <div class="case-card" data-hover="lift">
       <div class="case-header">
         <div class="case-category">21-Day Transformation</div>
         <h3>From Panic to Peace in 21 Days</h3>
@@ -1698,7 +1736,7 @@ html {
       </div>
     </div>
 
-    <div class="case-card fade-in hover-lift">
+    <div class="case-card" data-hover="lift">
       <div class="case-header">
         <div class="case-category">8-Week Deep Transformation</div>
         <h3>Rewiring 15 Years of Social Anxiety</h3>
@@ -1741,24 +1779,24 @@ html {
   </div>
 </section>
 
-<section class="endorsements">
+<section class="endorsements" data-animate="slide-up">
   <div class="container">
     <h2 class="section-title">Clinical Foundation</h2>
     <p class="section-sub">Built on established therapeutic protocols and peer-reviewed research — not opinion or anecdote.</p>
-    <div class="endorsement-grid fade-in-stagger">
-      <div class="endorsement-card fade-in hover-lift">
+    <div class="endorsement-grid" data-stagger="0.1">
+      <div class="endorsement-card" data-hover="lift">
         <div class="endorsement-icon" style="font-size:32px; margin-bottom:12px;">🧠</div>
         <blockquote>"Cognitive Behavioral Therapy remains the gold-standard, evidence-based treatment for anxiety disorders with over 2,000 clinical trials supporting its efficacy."</blockquote>
         <div class="endorsement-author">Beck Institute for Cognitive Behavior Therapy</div>
         <div class="endorsement-cred">Established clinical standard since 1994</div>
       </div>
-      <div class="endorsement-card fade-in hover-lift">
+      <div class="endorsement-card" data-hover="lift">
         <div class="endorsement-icon" style="font-size:32px; margin-bottom:12px;">🔬</div>
         <blockquote>"The physiological sigh is a naturally occurring breathing pattern that rapidly reduces stress and anxiety by restoring diaphragm function and lowering heart rate."</blockquote>
         <div class="endorsement-author">Stanford University Neuroscience Lab</div>
         <div class="endorsement-cred">Dr. Andrew Huberman — Published Research</div>
       </div>
-      <div class="endorsement-card fade-in hover-lift">
+      <div class="endorsement-card" data-hover="lift">
         <div class="endorsement-icon" style="font-size:32px; margin-bottom:12px;">📋</div>
         <blockquote>"Acceptance and Commitment Therapy (ACT) uses acceptance and mindfulness strategies to increase psychological flexibility — supported by over 300 randomized controlled trials."</blockquote>
         <div class="endorsement-author">Association for Contextual Behavioral Science</div>
@@ -1768,40 +1806,40 @@ html {
   </div>
 </section>
 
-<section class="credibility">
+<section class="credibility" data-animate="slide-up">
   <div class="container">
     <h2 class="section-title">Built on Clinical Science</h2>
     <p class="section-sub">Every technique in this guide is adapted from peer-reviewed research and established therapeutic protocols.</p>
-    <div class="cred-grid fade-in-stagger">
-      <div class="cred-card fade-in hover-lift">
+    <div class="cred-grid" data-stagger="0.08">
+      <div class="cred-card" data-hover="lift">
         <div class="cred-icon">🧠</div>
         <div><h3 class="card-title">CBT (Cognitive Behavioral Therapy)</h3><p>Beck Institute standard — backed by over 2,000 clinical trials. Gold-standard treatment for anxiety disorders.</p></div>
       </div>
-      <div class="cred-card fade-in hover-lift">
+      <div class="cred-card" data-hover="lift">
         <div class="cred-icon">🎯</div>
         <div><h3 class="card-title">ACT (Acceptance & Commitment Therapy)</h3><p>300+ randomized controlled trials. Teaches psychological flexibility — the ability to feel discomfort without being controlled by it.</p></div>
       </div>
-      <div class="cred-card fade-in hover-lift">
+      <div class="cred-card" data-hover="lift">
         <div class="cred-icon">🫁</div>
         <div><h3 class="card-title">Physiological Sigh</h3><p>Stanford University Neuroscience Lab research (Dr. Andrew Huberman). Resets the diaphragm and lowers heart rate in under 30 seconds.</p></div>
       </div>
-      <div class="cred-card fade-in hover-lift">
+      <div class="cred-card" data-hover="lift">
         <div class="cred-icon">🔄</div>
         <div><h3 class="card-title">Polyvagal Theory</h3><p>Dr. Stephen Porges' framework — 30+ years of research on how the vagus nerve regulates safety and connection states.</p></div>
       </div>
-      <div class="cred-card fade-in hover-lift">
+      <div class="cred-card" data-hover="lift">
         <div class="cred-icon">💪</div>
         <div><h3 class="card-title">Progressive Muscle Relaxation</h3><p>Dr. Edmund Jacobson's clinical standard (1938). Reduces physiological tension by systematically releasing muscle groups.</p></div>
       </div>
-      <div class="cred-card fade-in hover-lift">
+      <div class="cred-card" data-hover="lift">
         <div class="cred-icon">⛑️</div>
         <div><h3 class="card-title">Box Breathing</h3><p>US Navy SEAL tactical breathing protocol. Used by first responders and high-performers to maintain calm under extreme pressure.</p></div>
       </div>
-      <div class="cred-card fade-in hover-lift">
+      <div class="cred-card" data-hover="lift">
         <div class="cred-icon">🪜</div>
         <div><h3 class="card-title">Exposure Therapy</h3><p>APA Clinical Practice Guideline — strongest evidence-based treatment for specific phobias and social anxiety. 60-80% response rate.</p></div>
       </div>
-      <div class="cred-card fade-in hover-lift">
+      <div class="cred-card" data-hover="lift">
         <div class="cred-icon">📋</div>
         <div><h3 class="card-title">All Techniques Clinically Adapted</h3><p>Developed in collaboration with licensed mental health professionals. Clinical accuracy with real-world usability.</p></div>
       </div>
@@ -1810,41 +1848,46 @@ html {
   </div>
 </section>
 
-<section class="inside">
+<section class="inside" data-animate="slide-up">
   <div class="container">
     <h2 class="section-title">What's Inside The Calm Mind Blueprint</h2>
     <p class="section-sub">Evidence-based tools, not fluffy motivation. Every technique is backed by clinical psychology and neuroscience.</p>
-    <div class="inside-grid fade-in-stagger">
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🧘</div><div><h3 class="card-title">Nervous System Regulation</h3><p>The physiological sigh, box breathing, grounding techniques, and progressive muscle relaxation</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🔄</div><div><h3 class="card-title">CBT Thought Restructuring</h3><p>Identify cognitive distortions, challenge automatic thoughts, and build a balanced inner voice</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🎯</div><div><h3 class="card-title">ACT & Acceptance Skills</h3><p>Stop fighting your thoughts. Learn to make space for discomfort without letting it control you</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">📊</div><div><h3 class="card-title">Anxiety Tracking System</h3><p>Track triggers, patterns, and progress with printable worksheets and daily logs</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🌙</div><div><h3 class="card-title">Sleep Recovery Protocol</h3><p>Wind-down routines, sleep hygiene, and techniques to quiet racing thoughts at night</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🪜</div><div><h3 class="card-title">Exposure Hierarchy</h3><p>Gradual, structured exposure to feared situations — at your pace, with your tools</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">📝</div><div><h3 class="card-title">Printable Worksheets</h3><p>Morning/evening routines, decision journal, trigger tracker, weekly check-ins, quarterly reviews</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🗺️</div><div><h3 class="card-title">21-Day Action Plan</h3><p>A day-by-day roadmap to build calm into a habit — one small step at a time</p></div></div>
-      <div class="inside-card fade-in hover-lift"><div class="inside-icon">🚨</div><div><h3 class="card-title">Crisis Plan Builder</h3><p>Create your personal relapse prevention plan. Know exactly what to do when anxiety spikes</p></div></div>
+    <div class="inside-grid" data-stagger="0.06">
+      <div class="inside-card" data-hover="lift"><div class="inside-icon">🧘</div><div><h3 class="card-title">Nervous System Regulation</h3><p>The physiological sigh, box breathing, grounding techniques, and progressive muscle relaxation</p></div></div>
+      <div class="inside-card" data-hover="lift"><div class="inside-icon">🔄</div><div><h3 class="card-title">CBT Thought Restructuring</h3><p>Identify cognitive distortions, challenge automatic thoughts, and build a balanced inner voice</p></div></div>
+      <div class="inside-card" data-hover="lift"><div class="inside-icon">🎯</div><div><h3 class="card-title">ACT & Acceptance Skills</h3><p>Stop fighting your thoughts. Learn to make space for discomfort without letting it control you</p></div></div>
+      <div class="inside-card" data-hover="lift"><div class="inside-icon">📊</div><div><h3 class="card-title">Anxiety Tracking System</h3><p>Track triggers, patterns, and progress with printable worksheets and daily logs</p></div></div>
+      <div class="inside-card" data-hover="lift"><div class="inside-icon">🌙</div><div><h3 class="card-title">Sleep Recovery Protocol</h3><p>Wind-down routines, sleep hygiene, and techniques to quiet racing thoughts at night</p></div></div>
+      <div class="inside-card" data-hover="lift"><div class="inside-icon">🪜</div><div><h3 class="card-title">Exposure Hierarchy</h3><p>Gradual, structured exposure to feared situations — at your pace, with your tools</p></div></div>
+      <div class="inside-card" data-hover="lift"><div class="inside-icon">📝</div><div><h3 class="card-title">Printable Worksheets</h3><p>Morning/evening routines, decision journal, trigger tracker, weekly check-ins, quarterly reviews</p></div></div>
+      <div class="inside-card" data-hover="lift"><div class="inside-icon">🗺️</div><div><h3 class="card-title">21-Day Action Plan</h3><p>A day-by-day roadmap to build calm into a habit — one small step at a time</p></div></div>
+      <div class="inside-card" data-hover="lift"><div class="inside-icon">🚨</div><div><h3 class="card-title">Crisis Plan Builder</h3><p>Create your personal relapse prevention plan. Know exactly what to do when anxiety spikes</p></div></div>
     </div>
   </div>
 </section>
 
-<section class="preview">
+<section class="preview" data-animate="slide-up">
   <div class="container">
     <h2 class="section-title" style="color:#fff;">What You're Getting</h2>
     <p class="section-sub" style="color:var(--color-text-muted-dark);">A comprehensive, beautifully formatted digital guide you'll actually use.</p>
-    <div class="preview-stats">
-      <div class="preview-stat"><div class="num">329</div><div class="label">Pages of Content</div></div>
-      <div class="preview-stat"><div class="num">21</div><div class="label">Structured Steps</div></div>
-      <div class="preview-stat"><div class="num">50+</div><div class="label">Worksheets & Exercises</div></div>
-      <div class="preview-stat"><div class="num">12</div><div class="label">Evidence-Based Techniques</div></div>
+    <div class="preview-showcase" data-stagger="0.08">
+      <div class="preview-cover">
+        <img src="images/the-calm-mind-blueprint-cover.png" alt="The Calm Mind Blueprint Cover" loading="lazy">
+      </div>
+      <div class="preview-stats">
+        <div class="preview-stat"><div class="num">329</div><div class="label">Pages of Content</div></div>
+        <div class="preview-stat"><div class="num">21</div><div class="label">Structured Steps</div></div>
+        <div class="preview-stat"><div class="num">50+</div><div class="label">Worksheets & Exercises</div></div>
+        <div class="preview-stat"><div class="num">12</div><div class="label">Evidence-Based Techniques</div></div>
+      </div>
     </div>
     <div class="preview-file">📄 PDF · <span>Optimized file</span> · Instant download · Read on phone, tablet, or computer</div>
   </div>
 </section>
 
-<section class="guarantee">
+<section class="guarantee" data-animate="slide-up">
   <div class="container">
-    <div class="guarantee-box fade-in">
+    <div class="guarantee-box">
       <div class="guarantee-icon">🛡️</div>
       <h3>30-Day Satisfaction Guarantee</h3>
       <p>Use The Calm Mind Blueprint consistently for 30 days. If you don't notice real improvement in your anxiety, email us for a full refund. No forms. No questions. No hoops.</p>
@@ -1853,7 +1896,7 @@ html {
   </div>
 </section>
 
-<section class="email-capture" id="free-guide">
+<section class="email-capture" id="free-guide" data-animate="slide-up">
   <div class="container">
     <h2>Not Ready Yet? Start Here.</h2>
     <p>Get a free chapter + 3 powerful anxiety-relief techniques you can use immediately — no credit card required.</p>
@@ -1868,7 +1911,7 @@ html {
       <input type="hidden" name="utm_content" id="form-utm_content" value="">
       <input type="hidden" name="ref" id="form-ref" value="">
       <input type="email" name="email" id="email-input" placeholder="Enter your email address" required>
-      <button type="submit">Send Me The Free Guide →</button>
+      <button type="submit" data-hover="glow">Send Me The Free Guide →</button>
     </form>
     <p class="email-note">🔒 Your data stays private. Read our privacy policy.</p>
     <div id="email-success" style="display:none; padding:20px; background:rgba(255,255,255,0.08); border-radius:8px; margin-top:20px;">
@@ -1878,13 +1921,13 @@ html {
   </div>
 </section>
 
-<section class="cta-section">
+<section class="cta-section" data-animate="slide-up">
   <div class="container">
     <h2>Ready to Reclaim Your Peace?</h2>
     <p>329 pages of evidence-based tools, printable worksheets, and a complete 21-day action plan.</p>
     <div class="price-tag">$25</div>
     <p class="price-note">One-time payment · Instant access · Lifetime updates · 30-day guarantee · <strong style="color:var(--color-text-light);">Pay-what-you-want</strong> (price what feels fair, $25 minimum)</p>
-    <a href="https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=landing-page&utm_medium=web&utm_campaign=bottom-cta&utm_content=main" class="cta-button">Buy The Calm Mind Blueprint →</a>
+    <a href="https://blueprintstudios.gumroad.com/l/the-calm-mind-blueprint?utm_source=landing-page&utm_medium=web&utm_campaign=bottom-cta&utm_content=main" class="cta-button" data-hover="glow">Buy The Calm Mind Blueprint →</a>
     <div class="trust-strip-inner" style="margin-top:24px; justify-content:center;">
       <span style="font-size:13px; color:var(--color-text-muted);">🔒 Secure checkout via Gumroad</span>
       <span style="font-size:13px; color:var(--color-text-muted);">💳 Credit card · PayPal · Apple Pay</span>
@@ -1894,7 +1937,7 @@ html {
   </div>
 </section>
 
-<footer>
+<footer data-animate="fade-in">
   <div class="container">
     <div style="display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:center;margin-bottom:12px;">
       <a href="/free-toolkit" style="color:var(--color-text-muted-dark);font-size:13px;">Free Toolkit</a>
@@ -1914,7 +1957,7 @@ html {
 
 <div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:var(--color-bg-dark);color:#fff;padding:16px 24px;z-index:9999;text-align:center;font-size:14px;border-top:1px solid rgba(255,255,255,0.1);">
   <span style="display:inline-block;margin-right:16px;">We use minimal cookies for analytics. No tracking without consent.</span>
-  <button onclick="document.getElementById('cookie-banner').style.display='none';localStorage.setItem('cookie_consent','accepted');initAnalytics();" style="background:var(--brand-amber);color:var(--color-text);border:none;padding:8px 24px;border-radius:6px;cursor:pointer;font-weight:600;margin-right:8px;">Accept</button>
+  <button onclick="document.getElementById('cookie-banner').style.display='none';localStorage.setItem('cookie_consent','accepted');initAnalytics();" data-hover="glow" style="background:var(--brand-amber);color:var(--color-text);border:none;padding:8px 24px;border-radius:6px;cursor:pointer;font-weight:600;margin-right:8px;">Accept</button>
   <button onclick="document.getElementById('cookie-banner').style.display='none';localStorage.setItem('cookie_consent','rejected');" style="background:transparent;color:var(--color-text-muted-dark);border:1px solid var(--color-text-muted-dark);padding:8px 24px;border-radius:6px;cursor:pointer;">Decline</button>
 </div>
 
@@ -1948,20 +1991,6 @@ document.getElementById('email-form').addEventListener('submit', async function(
   } catch(e) { btn.textContent=bt; btn.disabled=false; alert('Connection error. Please try again.'); }
 });
 
-// Fade-in on scroll
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if(e.isIntersecting) {
-      if(e.target.classList.contains('fade-in-stagger')) {
-        e.target.classList.add('visible');
-      } else {
-        e.target.classList.add('visible');
-      }
-    }
-  });
-}, { threshold: 0.1 });
-document.querySelectorAll('.fade-in, .fade-in-stagger').forEach(el => observer.observe(el));
-
 // Cookie consent
 if(!localStorage.getItem('cookie_consent')){
   document.getElementById('cookie-banner').style.display='block';
@@ -1970,5 +1999,6 @@ if(!localStorage.getItem('cookie_consent')){
 }
 </script>
 
+<script src="js/motion.js"></script>
 </body>
 </html>
