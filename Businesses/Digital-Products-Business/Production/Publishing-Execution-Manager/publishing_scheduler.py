@@ -66,6 +66,9 @@ PLATFORM_COOLDOWN = {
     "pinterest": 60,
     "youtube": 180,
     "bluesky": 10,
+    "reddit": 30,
+    "quora": 30,
+    "medium": 30,
 }
 
 # Retry delays in minutes (escalating)
@@ -76,9 +79,9 @@ MAX_SCHEDULE = 200
 
 # 4-cycle daily publishing times
 PUBLISHING_CYCLES = {
-    1: {"time": "12:00", "name": "Midday Visuals", "platforms": ["tiktok", "pinterest", "youtube"]},
-    2: {"time": "15:00", "name": "Afternoon Engagement", "platforms": ["instagram", "bluesky"]},
-    3: {"time": "18:00", "name": "Evening Discussion", "platforms": ["instagram", "tiktok", "bluesky"]},
+    1: {"time": "12:00", "name": "Midday Visuals", "platforms": ["tiktok", "pinterest", "youtube", "medium"]},
+    2: {"time": "15:00", "name": "Afternoon Engagement", "platforms": ["instagram", "bluesky", "quora"]},
+    3: {"time": "18:00", "name": "Evening Discussion", "platforms": ["instagram", "tiktok", "bluesky", "reddit"]},
     4: {"time": "21:00", "name": "Night Publishing", "platforms": ["pinterest", "youtube"]},
 }
 

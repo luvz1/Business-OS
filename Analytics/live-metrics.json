@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-18 06:59:45",
+  "timestamp": "2026-07-18 10:45:41",
   "date": "2026-07-18",
   "queue": {
     "total": 0,
@@ -26,8 +26,8 @@
     }
   },
   "disk": {
-    "queue": "2779 KB",
-    "agents": "5554 KB",
+    "queue": "3119 KB",
+    "agents": "5779 KB",
     "content": "8 KB",
     "engine": "218 KB"
   }

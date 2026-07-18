@@ -1115,7 +1115,7 @@ Output JSON (no markdown):
 
         Routes through the bridge which handles all platforms:
           - WoopSocial (REST API): tiktok, instagram_reel, pinterest
-          - Buffer (MCP outbox):   youtube_short, bluesky
+          - Buffer (MCP HTTP JSON-RPC):  youtube_short, bluesky
           - Disk save (manual):    reddit, quora, medium
         """
         if self.dry_run_publish:

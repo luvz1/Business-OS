@@ -68,6 +68,9 @@ PLATFORM_POST_TYPES = {
     "pinterest": "PIN",
     "youtube": "SHORTS",    # via Buffer MCP
     "bluesky": "TEXT",      # via Buffer MCP
+    "reddit": "TEXT",       # via Playwright poster
+    "quora": "TEXT",        # via Playwright poster
+    "medium": "TEXT",       # via Playwright poster
 }
 
 MAX_CONCURRENT_PUBLISHES = 2  # WoopSocial/platform rate limits
@@ -79,6 +82,9 @@ PLATFORM_COOLDOWN_SECONDS = {
     "pinterest": 30,
     "youtube": 120,   # Buffer/YouTube rate limits
     "bluesky": 10,    # No significant rate limit
+    "reddit": 30,     # Playwright — low rate limit
+    "quora": 30,      # Playwright — low rate limit
+    "medium": 30,     # Playwright — low rate limit
 }
 
 

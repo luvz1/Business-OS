@@ -2,14 +2,15 @@
 
 Routes content to the correct publishing channel:
   - WoopSocial (REST API): TikTok, Instagram, Pinterest
-  - Buffer (MCP outbox): YouTube Shorts, Bluesky
-  - Disk save (manual): Reddit, Quora, Medium
+  - Buffer (MCP HTTP JSON-RPC): YouTube Shorts, Bluesky
+  - Playwright (disk &rarr; poster scripts): Reddit, Quora, Medium
 
 Phase 1.9+: Facebook and X publishing disabled. Pinterest uses image-only
 posting via Pollinations.ai image generation (no video).
 
-Buffer-routed platforms save structured JSON to a buffer-outbox/ directory.
-Claude Code picks up outbox items and pushes them through the Buffer MCP.
+Buffer platforms call the Buffer MCP HTTP endpoint directly
+(https://mcp.buffer.com/mcp) via JSON-RPC.
+No manual intervention required.
 
 Usage:
     from publishing_bridge import PublishingBridge
@@ -80,8 +81,11 @@ MEDIA_MAX_SIZE = {
 
 SUPPORTED_WOOP_PLATFORMS = {"tiktok", "instagram", "instagram_reel", "pinterest"}
 
-# Buffer-routed platforms (content saved to outbox for MCP publishing)
+# Buffer-routed platforms (published via Buffer MCP HTTP JSON-RPC)
 BUFFER_ROUTED_PLATFORMS = {"youtube", "youtube_short", "bluesky"}
+BUFFER_MCP_URL = "https://mcp.buffer.com/mcp"
+
+# Fallback outbox directory if Buffer MCP fails
 BUFFER_OUTBOX_DIR = OUTPUT_DIR / "buffer-outbox"
 
 # Platform name normalization (pipeline key → account/resource key)
@@ -129,6 +133,63 @@ PLATFORM_CONFIG = {
 }
 
 
+# ── MCP HTTP Client ──────────────────────────────────────────────────────────────
+
+
+def _mcp_http_call(url: str, headers: dict, tool: str, args: dict = None,
+                   timeout: int = 30) -> dict:
+    """Call an HTTP MCP server tool via JSON-RPC POST and return the result.
+
+    Args:
+        url: MCP server URL (e.g. https://mcp.buffer.com/mcp).
+        headers: Dict of HTTP headers (Authorization, etc.).
+        tool: MCP tool name (e.g. "get_account", "createPost").
+        args: Tool arguments dict.
+        timeout: Request timeout in seconds.
+
+    Returns:
+        Dict with status ("collected"|"error") and data or message.
+    """
+    payload = {
+        "jsonrpc": "2.0",
+        "id": "1",
+        "method": "tools/call",
+        "params": {"name": tool, "arguments": args or {}},
+    }
+    request_headers = {
+        "Content-Type": "application/json",
+        "Accept": "application/json, text/event-stream",
+        **headers,
+    }
+    try:
+        resp = requests.post(url, json=payload, headers=request_headers,
+                             timeout=timeout)
+        if resp.status_code not in (200, 202):
+            return {"status": "error",
+                    "message": f"HTTP {resp.status_code}: {resp.text[:200]}"}
+        data = resp.json()
+        result = data.get("result", {})
+        content = result.get("content", [])
+        if result.get("isError"):
+            error_text = content[0].get("text", "Unknown MCP error") if content else "Unknown"
+            return {"status": "error", "message": error_text}
+        # Parse text content from MCP response
+        texts = []
+        for item in content:
+            if item.get("type") == "text":
+                try:
+                    texts.append(json.loads(item["text"]))
+                except (json.JSONDecodeError, KeyError):
+                    texts.append(item.get("text", ""))
+        return {"status": "collected", "data": texts[0] if len(texts) == 1 else texts}
+    except requests.exceptions.Timeout:
+        return {"status": "error", "message": f"MCP tool '{tool}' timed out ({timeout}s)"}
+    except requests.exceptions.ConnectionError as exc:
+        return {"status": "error", "message": f"MCP connection failed: {exc}"}
+    except Exception as exc:
+        return {"status": "error", "message": f"MCP tool '{tool}' failed: {exc}"}
+
+
 class PublishingBridge:
     """Publishes optimized content to social platforms via WoopSocial API.
 
@@ -137,7 +198,8 @@ class PublishingBridge:
       - Post creation with platform-specific payloads
       - Scheduling
       - Pinterest image auto-generation via Pollinations.ai
-      - Fallback save for non-WoopSocial platforms
+      - Buffer (MCP HTTP JSON-RPC) for YouTube, Bluesky
+      - Playwright (disk save) for Reddit, Quora, Medium
     """
 
     def __init__(self, project_id: str = WOOP_PROJECT_ID):
@@ -164,9 +226,9 @@ class PublishingBridge:
         """Publish content to a social platform.
 
         Routes by platform:
-          - WoopSocial (REST API):  tiktok, instagram, pinterest
-          - Buffer (MCP outbox):    youtube, bluesky
-          - Disk save (manual):     reddit, quora, medium
+          - WoopSocial (REST API):   tiktok, instagram, pinterest
+          - Buffer (MCP JSON-RPC):   youtube, bluesky
+          - Playwright (disk save):  reddit, quora, medium
 
         Phase 1.9+: Pinterest auto-generates a Pollinations image when no
         image_path or video_path is provided. Facebook and X are disabled.
@@ -210,9 +272,9 @@ class PublishingBridge:
                 dry_run=dry_run,
             )
 
-        # ── Buffer-routed platforms (MCP outbox) ──────────────────────────
+        # ── Buffer-routed platforms (MCP HTTP JSON-RPC) ───────────────────
         if platform in BUFFER_ROUTED_PLATFORMS:
-            return self._save_for_buffer_publish(
+            return self._publish_via_buffer(
                 file_path=payload_path,
                 content=content,
                 platform=platform,
@@ -220,7 +282,7 @@ class PublishingBridge:
                 dry_run=dry_run,
             )
 
-        # ── Fallback for manual-publish platforms ─────────────────────────
+        # ── Fallback for manual-publish platforms (Playwright) ────────────
         return self._save_for_manual_publish(
             file_path=payload_path,
             content=content,
@@ -605,9 +667,9 @@ class PublishingBridge:
 
         return {"status": "saved_for_manual", "path": str(json_path), **entry}
 
-    # ── Buffer MCP Publishing ─────────────────────────────────────────────────
+    # ── Buffer MCP Publishing (direct HTTP JSON-RPC) ──────────────────────────
 
-    def _save_for_buffer_publish(
+    def _publish_via_buffer(
         self,
         file_path: str,
         content: dict,
@@ -615,23 +677,203 @@ class PublishingBridge:
         schedule: Optional[str] = None,
         dry_run: bool = False,
     ) -> dict:
-        """Save content for Buffer MCP publishing.
+        """Publish content via Buffer MCP HTTP JSON-RPC.
 
-        Writes a structured JSON file to buffer-outbox/ that Claude Code
-        picks up and publishes via the Buffer MCP tools.
+        Calls Buffer MCP tools directly instead of saving to an outbox:
+          1. get_account — resolves organization ID
+          2. list_channels — finds the channel matching the target platform
+          3. createPost — publishes with text and optional media
 
-        Buffer MCP createPost parameters per platform:
-          - YouTube: channelId, text, assets=[{video: {url}}],
-                     metadata={youtube: {title, categoryId, privacy}}
-          - Bluesky: channelId, text, schedulingType, mode
+        For YouTube, videos are uploaded to Cloudinary first (for a public URL)
+        before being sent to Buffer.  For Bluesky, text-only posting with a
+        300-char limit.
+
+        Args:
+            file_path: Path to video/image file (used for YouTube Cloudinary upload).
+            content: Dict with caption, hashtags, title, hook, etc.
+            platform: Target platform key (youtube, youtube_short, bluesky).
+            schedule: ISO 8601 datetime for scheduled posting.
+            dry_run: If True, validate only — skip actual calls.
+
+        Returns:
+            Dict with publish result (status, post_id, url).
+        """
+        buffer_token = os.getenv("BUFFER_ACCESS_TOKEN", "")
+        if not buffer_token:
+            print("[PUBLISH] BUFFER_ACCESS_TOKEN not set — falling back to outbox")
+            return self._save_for_buffer_outbox(
+                file_path=file_path, content=content, platform=platform,
+                schedule=schedule, dry_run=dry_run,
+            )
+
+        if dry_run:
+            print(f"  [BUFFER] DRY-RUN: Would post to {platform}")
+            return {"status": "dry_run", "platform": platform}
+
+        url = BUFFER_MCP_URL
+        headers = {"Authorization": f"Bearer {buffer_token}"}
+
+        # ── Step 1: Get organization info ─────────────────────────────────
+        print(f"  [BUFFER] Resolving account...")
+        account_result = _mcp_http_call(url, headers, "get_account")
+        if account_result.get("status") != "collected":
+            msg = account_result.get("message", "unknown error")
+            print(f"  [BUFFER] Account access failed ({msg}) — falling back to outbox")
+            return self._save_for_buffer_outbox(
+                file_path=file_path, content=content, platform=platform,
+                schedule=schedule, dry_run=dry_run,
+            )
+
+        account_data = account_result.get("data", {})
+        orgs = (account_data.get("organizations", []) if isinstance(account_data, dict) else [])
+        if not orgs:
+            print(f"  [BUFFER] No organizations found — falling back to outbox")
+            return self._save_for_buffer_outbox(
+                file_path=file_path, content=content, platform=platform,
+                schedule=schedule, dry_run=dry_run,
+            )
+        org_id = orgs[0].get("id", "")
+
+        # ── Step 2: Find the right channel ────────────────────────────────
+        buffer_platform = PLATFORM_ALIASES.get(platform, platform)
+        print(f"  [BUFFER] Looking up channel for {buffer_platform}...")
+
+        channels_result = _mcp_http_call(url, headers, "list_channels",
+                                         {"organizationId": org_id})
+        channels = channels_result.get("data", []) if channels_result.get("status") == "collected" else []
+
+        channel_id = None
+        channel_name = ""
+        for ch in (channels if isinstance(channels, list) else []):
+            if isinstance(ch, dict) and ch.get("service", "").lower() == buffer_platform:
+                channel_id = ch.get("id", "")
+                channel_name = ch.get("name", "") or ch.get("displayName", "")
+                break
+
+        if not channel_id:
+            print(f"  [BUFFER] No channel found for {buffer_platform} — falling back to outbox")
+            return self._save_for_buffer_outbox(
+                file_path=file_path, content=content, platform=platform,
+                schedule=schedule, dry_run=dry_run,
+            )
+
+        print(f"  [BUFFER] Channel found: {channel_name or channel_id}")
+
+        # ── Step 3: Build post content ────────────────────────────────────
+        caption = content.get("formatted_caption", "") or content.get("caption", "")
+        hook = content.get("hook", "")
+        text = hook + "\n\n" + caption if hook else caption
+        hashtags = content.get("hashtags", [])
+        tag_text = " ".join(f"#{t}" for t in hashtags) if hashtags else ""
+        if tag_text:
+            text = text + "\n\n" + tag_text
+
+        create_args: dict[str, object] = {
+            "channelId": channel_id,
+            "text": text,
+        }
+
+        # ── YouTube: Cloudinary upload for public video URL ──────────────
+        if buffer_platform == "youtube":
+            cfg = PLATFORM_CONFIG.get("youtube", {})
+            title = content.get("title", "") or content.get("hook", "")
+            create_args["metadata"] = {
+                "youtube": {
+                    "title": title,
+                    "categoryId": cfg.get("category", "22"),
+                    "privacy": cfg.get("privacy", "public"),
+                }
+            }
+
+            # Upload video to Cloudinary for a publicly accessible URL
+            if file_path and os.path.isfile(file_path):
+                print(f"  [BUFFER] Uploading video to Cloudinary...")
+                try:
+                    from cloudinary_upload import upload_to_cloudinary
+                    public_video_url = upload_to_cloudinary(
+                        file_path=str(file_path),
+                        folder="youtube-shorts",
+                    ) or ""
+                    if public_video_url:
+                        create_args["media"] = {"video": {"url": public_video_url}}
+                        print(f"  [BUFFER] Video uploaded: {public_video_url[:60]}...")
+                    else:
+                        print(f"  [BUFFER] Cloudinary returned empty URL — posting text-only")
+                except Exception as exc:
+                    print(f"  [BUFFER] Cloudinary upload failed: {exc}")
+
+        # ── Bluesky: enforce 300-char limit ──────────────────────────────
+        elif buffer_platform == "bluesky":
+            cfg = PLATFORM_CONFIG.get("bluesky", {})
+            max_chars = cfg.get("max_chars", 300)
+            if len(text) > max_chars:
+                text = text[:max_chars - 3] + "..."
+                create_args["text"] = text
+
+            # Upload image if provided
+            if file_path and os.path.isfile(file_path):
+                create_args["media"] = {"image": {"path": file_path}}
+
+        # ── Add scheduling if provided ────────────────────────────────────
+        if schedule:
+            create_args["scheduledAt"] = schedule
+
+        # ── Step 4: Create the post ───────────────────────────────────────
+        print(f"  [BUFFER] Creating post on {buffer_platform}...")
+        result = _mcp_http_call(url, headers, "createPost", create_args)
+
+        if result.get("status") == "collected":
+            post_data = result.get("data", {})
+            post_id = (post_data.get("id", "")
+                       if isinstance(post_data, dict) else "")
+            post_url = (post_data.get("url", "")
+                        if isinstance(post_data, dict) else "")
+
+            entry = {
+                "timestamp": now_iso(),
+                "platform": platform,
+                "post_id": post_id,
+            }
+            self.publish_log.append(entry)
+
+            print(f"  [BUFFER] [OK] Published to {buffer_platform}"
+                  f"{' — ' + post_url[:60] if post_url else ''}")
+
+            return {
+                "status": "published",
+                "platform": platform,
+                "method": "buffer_mcp",
+                "post_id": post_id,
+                "url": post_url,
+            }
+        else:
+            error = result.get("message", "Unknown Buffer MCP error")
+            print(f"  [BUFFER] Publish failed: {error} — falling back to outbox")
+            return self._save_for_buffer_outbox(
+                file_path=file_path, content=content, platform=platform,
+                schedule=schedule, dry_run=dry_run,
+            )
+
+    # ── Buffer Outbox Fallback (shim when MCP endpoint is unreachable) ────────
+
+    def _save_for_buffer_outbox(
+        self,
+        file_path: str,
+        content: dict,
+        platform: str,
+        schedule: Optional[str] = None,
+        dry_run: bool = False,
+    ) -> dict:
+        """Fallback: save content to buffer-outbox/ for manual processing.
+
+        Only used when the Buffer MCP endpoint is unreachable or credentials
+        are missing.  The outbox files serve as a last-resort backlog.
         """
         buffer_outbox_dir = OUTPUT_DIR / "buffer-outbox"
         buffer_outbox_dir.mkdir(parents=True, exist_ok=True)
 
         timestamp = now_iso().replace(":", "-")
-        filename = f"{platform}_{self.id}_{timestamp}.json"
 
-        # Build common fields
         caption = content.get("formatted_caption", "") or content.get("caption", "")
         text = content.get("hook", "") + "\n\n" + caption if content.get("hook") else caption
         hashtags = content.get("hashtags", [])
@@ -639,7 +881,6 @@ class PublishingBridge:
         if tag_text:
             text = text + "\n\n" + tag_text
 
-        # Normalize platform alias (e.g. youtube_short → youtube)
         buffer_platform = PLATFORM_ALIASES.get(platform, platform)
 
         outbox_entry = {
@@ -648,14 +889,11 @@ class PublishingBridge:
             "timestamp": timestamp,
             "bridger_id": self.id,
             "dry_run": dry_run,
-            "content": {
-                "text": text,
-                "hashtags": hashtags,
-            },
+            "content": {"text": text, "hashtags": hashtags},
             "media": {},
+            "reason": "buffer_mcp_unreachable_fallback",
         }
 
-        # ── YouTube-specific ──────────────────────────────────────────────
         if buffer_platform == "youtube":
             cfg = PLATFORM_CONFIG.get("youtube", {})
             title = content.get("title", "") or content.get("hook", "")
@@ -665,72 +903,45 @@ class PublishingBridge:
             outbox_entry["content"]["tags"] = cfg.get("tags", []) + hashtags
             outbox_entry["content"]["description"] = text
 
-            # Auto-upload video to Cloudinary for a public URL
             public_video_url = ""
             if file_path and os.path.isfile(file_path) and not dry_run:
                 try:
                     from cloudinary_upload import upload_to_cloudinary
                     public_video_url = upload_to_cloudinary(
-                        file_path=str(file_path),
-                        folder="youtube-shorts",
+                        file_path=str(file_path), folder="youtube-shorts",
                     ) or ""
                 except Exception as exc:
                     print(f"[PUBLISH] Cloudinary upload failed: {exc}")
 
             outbox_entry["media"]["video_path"] = str(file_path) if file_path else ""
             outbox_entry["media"]["local_path"] = str(file_path) if file_path else ""
-
             if public_video_url:
                 outbox_entry["media"]["public_url"] = public_video_url
                 outbox_entry["media"]["needs_upload"] = False
-                outbox_entry["buffer_mcp"] = {
-                    "action": "createPost",
-                    "assets": [{"video": {"url": public_video_url}}],
-                    "hint": "Use Buffer MCP createPost with video asset, "
-                            "metadata.youtube={{title, categoryId, privacy}}",
-                }
             else:
                 outbox_entry["media"]["needs_upload"] = True
-                outbox_entry["buffer_mcp"] = {
-                    "action": "createPost",
-                    "assets": [{"video": {"url": "<PUBLIC_URL_REQUIRED>"}}],
-                    "hint": "Use Buffer MCP createPost with video asset, "
-                            "metadata.youtube={{title, categoryId, privacy}}",
-                }
 
-        # ── Bluesky-specific ──────────────────────────────────────────────
         elif buffer_platform == "bluesky":
             cfg = PLATFORM_CONFIG.get("bluesky", {})
-            # Bluesky has 300 char limit — truncate if needed
             max_chars = cfg.get("max_chars", 300)
             if len(text) > max_chars:
                 text = text[:max_chars - 3] + "..."
             outbox_entry["content"]["text"] = text
             outbox_entry["content"]["max_chars"] = max_chars
-
             if file_path and os.path.isfile(file_path):
                 outbox_entry["media"]["image_path"] = file_path
                 outbox_entry["media"]["local_path"] = file_path
                 outbox_entry["media"]["needs_upload"] = True
 
-            outbox_entry["buffer_mcp"] = {
-                "action": "createPost",
-                "hint": "Use Buffer MCP createPost with text content",
-            }
-
-        # Write the outbox entry
+        filename = f"{platform}_{self.id}_{timestamp}.json"
         outbox_path = buffer_outbox_dir / filename
         outbox_path.write_text(json.dumps(outbox_entry, indent=2), encoding="utf-8")
-        print(f"[PUBLISH] Saved for Buffer MCP publish: {outbox_path}")
+        print(f"[PUBLISH] [FALLBACK] Saved to outbox: {outbox_path}")
 
-        entry = {
-            "timestamp": timestamp,
-            "platform": platform,
-            "saved_to": str(outbox_path),
-        }
+        entry = {"timestamp": timestamp, "platform": platform, "saved_to": str(outbox_path)}
         self.publish_log.append(entry)
 
-        return {"status": "saved_for_buffer_mcp", "path": str(outbox_path), **entry}
+        return {"status": "saved_for_buffer_outbox", "path": str(outbox_path), **entry}
 
     # ── Reporting ──────────────────────────────────────────────────────────────
 
