@@ -129,7 +129,7 @@ class ContentPipeline:
     # ══════════════════════════════════════════════════════════════════════════
 
     def run(self, topic: str, platform: str, audience: str = "",
-            hook: str = "", duration_s: int = 30,
+            hook: str = "", duration_s: int = 0,
             content_type: str = "educational",
             generate_video: bool = True,
             mpt_script_override: str = "",
@@ -142,7 +142,7 @@ class ContentPipeline:
             platform: Target platform key.
             audience: Target audience description.
             hook: Pre-defined hook (auto-generated if empty).
-            duration_s: Target video duration in seconds.
+            duration_s: Target video duration in seconds (0 = use platform default).
             content_type: Content type (educational, product, awareness, sales).
             generate_video: If True, render video via RendererRouter.
             mpt_script_override: Override script for MPT.
@@ -155,11 +155,16 @@ class ContentPipeline:
         run_id = short_id()
         start_time = now_iso()
 
-        # Auto-detect text-only platforms — skip video rendering
+        # Resolve platform-specific default duration (Phase 1.9+)
         platform_cfg = PLATFORM_CONFIGS.get(platform, {})
-        if platform_cfg.get("format") in ("text", "article"):
+        if duration_s == 0:
+            duration_s = platform_cfg.get("default_duration_s", 10)
+
+        # Auto-detect non-video platforms — skip video rendering
+        if platform_cfg.get("format") in ("text", "article", "image"):
             generate_video = False
-            print(f"  [INFO] Text-only platform ({platform}) — video rendering skipped")
+            media_type = "image" if platform_cfg.get("format") == "image" else "text"
+            print(f"  [INFO] {media_type}-only platform ({platform}) — video rendering skipped")
 
         print(f"\n{'='*60}")
         print(f"CONTENT FACTORY PIPELINE 2.0 — Phase 1.6 — RUN {run_id}")
@@ -178,25 +183,25 @@ class ContentPipeline:
         })
 
         # ── Step 1: Research ─────────────────────────────────────────────
-        print("\n[STEP 1/15] Research — enriching topic context...")
+        print("\n[STEP 1/16] Research — enriching topic context...")
         research = self._research(topic, platform, audience)
         n_insights = len(research.get("insights", []))
         print(f"  Research: {n_insights} insights")
-        logger.info("Step 1/15 Research complete", extra={
+        logger.info("Step 1/16 Research complete", extra={
             "run_id": run_id, "step": 1, "n_insights": n_insights,
         })
 
         # ── Step 2: Content Strategy / Market Validation ─────────────────
-        print("\n[STEP 2/15] Content Strategy — defining angle & validating...")
+        print("\n[STEP 2/16] Content Strategy — defining angle & validating...")
         strategy = self._strategy(topic, platform, audience, content_type, research)
         core_angle = strategy.get("core_angle", "N/A")
         print(f"  Core angle: {safe(core_angle[:80])}")
-        logger.info("Step 2/15 Strategy complete", extra={
+        logger.info("Step 2/16 Strategy complete", extra={
             "run_id": run_id, "step": 2, "core_angle": core_angle[:120],
         })
 
         # ── Step 3: Hook Director ────────────────────────────────────────
-        print("\n[STEP 3/15] Hook Director — generating scroll-stopping hooks...")
+        print("\n[STEP 3/16] Hook Director — generating scroll-stopping hooks...")
         if not hook:
             hook_result = self._generate_hook(topic, platform, audience, strategy, content_type)
             hook = hook_result.get("hook", "")
@@ -204,35 +209,35 @@ class ContentPipeline:
         else:
             hook_type = "user_provided"
         print(f"  Hook ({hook_type}): {safe(hook[:80])}")
-        logger.info("Step 3/15 Hook complete", extra={
+        logger.info("Step 3/16 Hook complete", extra={
             "run_id": run_id, "step": 3, "hook_type": hook_type,
             "hook_preview": hook[:100],
         })
 
         # ── Step 4: Viral Script Writer ──────────────────────────────────
-        print("\n[STEP 4/15] Viral Script Writer — building high-retention script...")
+        print("\n[STEP 4/16] Viral Script Writer — building high-retention script...")
         script = self.script_writer.write(
             topic=topic, platform=platform, audience=audience,
             hook=hook, duration_s=duration_s
         )
         script_path = self.script_writer.write_script(script)
         print(f"  Script: {script_path}")
-        logger.info("Step 4/15 Script written", extra={
+        logger.info("Step 4/16 Script written", extra={
             "run_id": run_id, "step": 4, "script_path": str(script_path),
         })
 
         # ── Step 5: Offer Injection ──────────────────────────────────────
-        print("\n[STEP 5/15] Offer Injection — injecting platform-appropriate CTA...")
+        print("\n[STEP 5/16] Offer Injection — injecting platform-appropriate CTA...")
         script = self.offer_injector.inject(script, platform, content_type, audience)
         cta = script.get("injected_cta", script.get("cta", ""))
         offer_info = script.get("offer", {})
         print(f"  CTA: {safe(cta[:80])}")
-        logger.info("Step 5/15 Offer injection complete", extra={
+        logger.info("Step 5/16 Offer injection complete", extra={
             "run_id": run_id, "step": 5, "cta": cta[:120],
         })
 
         # ── Step 6: ViMax Creative Director ──────────────────────────────
-        print("\n[STEP 6/15] ViMax Creative Director — creating scene-by-scene production brief...")
+        print("\n[STEP 6/16] ViMax Creative Director — creating scene-by-scene production brief...")
         scene_plan = self.scene_director.plan(
             topic=topic, platform=platform, audience=audience,
             hook=hook, script_body=script.get("full_script", ""),
@@ -253,7 +258,7 @@ class ContentPipeline:
             print(f"  Renderer prompts [{r_name}]: {n_prompts} prompts ready")
         scene_plan["renderer_prompts"] = renderer_prompts
 
-        logger.info("Step 6/15 ViMax Creative Director complete", extra={
+        logger.info("Step 6/16 ViMax Creative Director complete", extra={
             "run_id": run_id, "step": 6, "n_scenes": n_scenes,
             "plan_path": str(plan_path), "renderers": list(renderer_prompts.keys()),
         })
@@ -262,7 +267,7 @@ class ContentPipeline:
         video_paths = []
         rendering_result = {}
         if generate_video:
-            print("\n[STEP 7/15] Renderer Router — dispatching to optimal renderer...")
+            print("\n[STEP 7/16] Renderer Router — dispatching to optimal renderer...")
             rendering_result = self._route_and_render(
                 topic=topic,
                 script=script,
@@ -283,20 +288,20 @@ class ContentPipeline:
                     print(f"     Copied to: {dest}")
                 except Exception as e:
                     print(f"     Copy skipped: {e}")
-            logger.info("Step 7/15 Render complete", extra={
+            logger.info("Step 7/16 Render complete", extra={
                 "run_id": run_id, "step": 7,
                 "selected_renderer": selected,
                 "n_videos": len(raw_video_paths),
             })
         else:
-            print("\n[STEP 7/15] Skipped (script-only mode)")
+            print("\n[STEP 7/16] Skipped (script-only mode)")
             raw_video_paths = []
             selected = "none"
 
         # ── Step 8: Video Merge Agent ─────────────────────────────────────
         merged_video_path = None
         if generate_video and len(raw_video_paths) > 1:
-            print("\n[STEP 8/15] Video Merge Agent — crossfade segment assembly...")
+            print("\n[STEP 8/16] Video Merge Agent — crossfade segment assembly...")
             try:
                 import importlib.util
                 _merge_path = str(Path(__file__).resolve().parent.parent / "Video-Merge-Agent" / "merger.py")
@@ -317,7 +322,7 @@ class ContentPipeline:
                 else:
                     print(f"  Merge returned: {merged_result}")
                     merged_video_path = None
-                logger.info("Step 8/15 Merge complete", extra={
+                logger.info("Step 8/16 Merge complete", extra={
                     "run_id": run_id, "step": 8,
                     "n_segments": len(raw_video_paths),
                     "merged": bool(merged_video_path),
@@ -331,12 +336,12 @@ class ContentPipeline:
         else:
             merged_video_path = raw_video_paths[0] if raw_video_paths else None
             if generate_video and raw_video_paths:
-                print(f"\n[STEP 8/15] Merge skipped (single segment)")
+                print(f"\n[STEP 8/16] Merge skipped (single segment)")
 
         # ── Step 9: Upscaler Agent ────────────────────────────────────────
         final_video_path = None
         if generate_video and merged_video_path:
-            print("\n[STEP 9/15] Upscaler Agent — Lanczos resampling...")
+            print("\n[STEP 9/16] Upscaler Agent — Lanczos resampling...")
             try:
                 import importlib.util
                 _upscale_path = str(Path(__file__).resolve().parent.parent / "Upscaler-Agent" / "upscaler.py")
@@ -357,7 +362,7 @@ class ContentPipeline:
                 else:
                     print(f"  Upscale returned: {upscale_result}")
                     final_video_path = None
-                logger.info("Step 9/15 Upscale complete", extra={
+                logger.info("Step 9/16 Upscale complete", extra={
                     "run_id": run_id, "step": 9,
                     "source": selected,
                     "upscaled": bool(final_video_path),
@@ -371,13 +376,13 @@ class ContentPipeline:
         else:
             final_video_path = merged_video_path
             if not generate_video:
-                print("\n[STEP 9/15] Upscale skipped (script-only mode)")
+                print("\n[STEP 9/16] Upscale skipped (script-only mode)")
 
         # Build the video list for downstream
         video_paths = [final_video_path] if final_video_path else (raw_video_paths[:1] if raw_video_paths else [])
 
         # ── Step 10: Quality Gate ────────────────────────────────────────
-        print("\n[STEP 10/15] Quality Gate — scoring & verifying...")
+        print("\n[STEP 10/16] Quality Gate — scoring & verifying...")
         quality_result = self.quality_gate.verify_and_rewrite(
             hook=hook,
             body=script.get("full_script", ""),
@@ -389,7 +394,7 @@ class ContentPipeline:
         q_score = quality_result.get("composite_score", 0)
         q_pass = quality_result.get("pass_threshold", False)
         print(f"  Score: {q_score:.2f}/10  Verdict: {'[PASS]' if q_pass else '[FAIL]'}")
-        logger.info("Step 10/15 Quality gate complete", extra={
+        logger.info("Step 10/16 Quality gate complete", extra={
             "run_id": run_id, "step": 10, "composite_score": q_score,
             "pass_threshold": q_pass,
         })
@@ -407,7 +412,7 @@ class ContentPipeline:
             print(f"    {d:22s} [{bars}] {score}/10")
 
         # ── Step 11: Platform Optimizer ──────────────────────────────────
-        print("\n[STEP 11/15] Platform Optimizer — adapting per-platform...")
+        print("\n[STEP 11/16] Platform Optimizer — adapting per-platform...")
         optimized = self._optimize_for_platform(
             hook=hook,
             script=script,
@@ -420,7 +425,7 @@ class ContentPipeline:
         print(f"  Hashtags:    {n_hashtags}")
         print(f"  Best time:   {optimized.get('recommended_time', '?')}")
         print(f"  Caption:     {caption_len} chars")
-        logger.info("Step 11/15 Platform optimizer complete", extra={
+        logger.info("Step 11/16 Platform optimizer complete", extra={
             "run_id": run_id, "step": 11, "n_hashtags": n_hashtags,
             "caption_len": caption_len,
         })
@@ -428,7 +433,7 @@ class ContentPipeline:
         # ── Step 12: Publishing Bridge ───────────────────────────────────
         published = {}
         if publish:
-            print("\n[STEP 12/15] Publishing Bridge — scheduling to platform...")
+            print("\n[STEP 12/16] Publishing Bridge — scheduling to platform...")
             published = self._publish_content(
                 video_path=video_paths[0] if video_paths else None,
                 optimized=optimized,
@@ -437,14 +442,14 @@ class ContentPipeline:
             )
             pub_status = published.get("status", "failed")
             print(f"  Status: {pub_status}")
-            logger.info("Step 12/15 Publishing complete", extra={
+            logger.info("Step 12/16 Publishing complete", extra={
                 "run_id": run_id, "step": 12, "status": pub_status,
             })
         else:
-            print("\n[STEP 12/15] Publishing — skipped (use --publish to enable)")
+            print("\n[STEP 12/16] Publishing — skipped (use --publish to enable)")
 
         # ── Step 13: Analytics Consumer ──────────────────────────────────
-        print("\n[STEP 13/15] Analytics Consumer — logging results...")
+        print("\n[STEP 13/16] Analytics Consumer — logging results...")
         analysis = self._log_analytics({
             "run_id": run_id,
             "topic": topic,
@@ -459,12 +464,32 @@ class ContentPipeline:
             "optimized": optimized,
         })
         print(f"  Logged to analytics")
-        logger.info("Step 13/15 Analytics complete", extra={
+        logger.info("Step 13/16 Analytics complete", extra={
             "run_id": run_id, "step": 13,
         })
 
-        # ── Step 14: Production Reporting ────────────────────────────────
-        print("\n[STEP 14/15] Production Reporter — generating reports...")
+        # Embed offer metadata into published dict so lead gen can use it
+        if offer_info:
+            published["offer_info"] = offer_info
+
+        # ── Step 14: Email / Lead Gen ────────────────────────────────────
+        print("\n[STEP 14/16] Email & Lead Gen — processing sequences...")
+        email_leadgen = self._handle_email_leadgen(
+            published=published,
+            platform=platform,
+            topic=topic,
+            hook=hook,
+        )
+        n_sent = email_leadgen.get("emails_sent", 0)
+        n_seq = email_leadgen.get("sequences_processed", 0)
+        print(f"  Sequences: {n_seq} steps, {n_sent} emails sent")
+        logger.info("Step 14/16 Email & lead gen complete", extra={
+            "run_id": run_id, "step": 14, "emails_sent": n_sent,
+            "sequences_processed": n_seq,
+        })
+
+        # ── Step 15: Production Reporting ────────────────────────────────
+        print("\n[STEP 15/16] Production Reporter — generating reports...")
         production_report = {}
         try:
             import importlib.util
@@ -484,8 +509,8 @@ class ContentPipeline:
                 "pass": q_pass,
             })
             production_report = reporter.generate_all()
-            logger.info("Step 14/15 Production reporting complete", extra={
-                "run_id": run_id, "step": 14,
+            logger.info("Step 15/16 Production reporting complete", extra={
+                "run_id": run_id, "step": 15,
             })
         except ImportError:
             print(f"  ProductionReporter not available — skipping")
@@ -493,20 +518,20 @@ class ContentPipeline:
             print(f"  Reporting error: {exc}")
             logger.error("Production reporting error", extra={"error": str(exc)[:200]})
 
-        # ── Step 15: Cleanup ─────────────────────────────────────────────
-        print("\n[STEP 15/15] Cleanup — removing temp artifacts...")
+        # ── Step 16: Cleanup ─────────────────────────────────────────────
+        print("\n[STEP 16/16] Cleanup — removing temp artifacts...")
         cleanup_result = {}
         try:
             cleanup_result = self.cleanup_agent.run()
             n_cleanup = len(cleanup_result.get("action_summary", []))
             print(f"  Cleanup: {n_cleanup} actions")
-            logger.info("Step 15/15 Cleanup complete", extra={
-                "run_id": run_id, "step": 15, "n_actions": n_cleanup,
+            logger.info("Step 16/16 Cleanup complete", extra={
+                "run_id": run_id, "step": 16, "n_actions": n_cleanup,
             })
         except Exception as exc:
             print(f"  Cleanup error: {exc}")
-            logger.error("Step 15/15 Cleanup failed", extra={
-                "run_id": run_id, "step": 15, "error": str(exc),
+            logger.error("Step 16/16 Cleanup failed", extra={
+                "run_id": run_id, "step": 16, "error": str(exc),
             })
 
         # ── Compile Results ──────────────────────────────────────────────
@@ -764,7 +789,57 @@ Output JSON (no markdown):
                 content_type=content_type,
             )
 
-        # ── Step C: Ultimate fallback — MPT ─────────────────────────────
+        # ── Step C: YouTube Dual Render ────────────────────────────────
+        # YouTube gets 2 videos per day: MagicHour 10s + MPT 20s.
+        # After the primary render, run the second renderer for YouTube.
+        youtube_videos = list(video_paths) if video_paths else []
+        if platform == "youtube_short":
+            if selected == "magichour":
+                # Already ran MagicHour — now also run MPT for YouTube
+                print(f"\n  [YOUTUBE DUAL] Running MPT second render (20s)...")
+                mpt_videos = self._run_money_printer(
+                    subject=topic,
+                    script=full_script or scene_plan.get("combined_script", ""),
+                    platform=platform,
+                    duration_s=20,
+                    search_terms=scene_plan.get("search_terms", []),
+                )
+                youtube_videos.extend(mpt_videos or [])
+            elif selected == "money_printer_turbo":
+                # Already ran MPT — now also run MagicHour for YouTube
+                print(f"\n  [YOUTUBE DUAL] Running MagicHour second render (10s)...")
+                mh_videos = self._run_magichour(
+                    scene_plan=scene_plan,
+                    topic=topic,
+                    platform=platform,
+                    duration_s=10,
+                )
+                youtube_videos.extend(mh_videos or [])
+            else:
+                # Neither ran — try both with correct durations
+                print(f"\n  [YOUTUBE DUAL] No primary render — running MagicHour 10s + MPT 20s...")
+                mh_videos = self._run_magichour(
+                    scene_plan=scene_plan,
+                    topic=topic,
+                    platform=platform,
+                    duration_s=10,
+                )
+                mpt_videos = self._run_money_printer(
+                    subject=topic,
+                    script=full_script or scene_plan.get("combined_script", ""),
+                    platform=platform,
+                    duration_s=20,
+                    search_terms=scene_plan.get("search_terms", []),
+                )
+                youtube_videos = (mh_videos or []) + (mpt_videos or [])
+
+            if youtube_videos:
+                print(f"  [YOUTUBE DUAL] Produced {len(youtube_videos)} video(s)")
+            else:
+                print(f"  [YOUTUBE DUAL] No videos produced")
+            video_paths = youtube_videos
+
+        # ── Step D: Ultimate fallback — MPT ───────────────────────────
         if not video_paths and selected != "money_printer_turbo":
             print(f"\n  [!] Fallback also failed. Trying MPT as ultimate fallback.")
             logger.warning("Fallback renderer failed, using MPT ultimate fallback", extra={
@@ -1036,13 +1111,13 @@ Output JSON (no markdown):
     # ── Step 10: Publishing Bridge ────────────────────────────────────────────
     def _publish_content(self, video_path: Optional[str], optimized: dict,
                           platform: str, schedule: Optional[str] = None) -> dict:
-        """Publish content via PublishingBridge."""
-        if platform not in WOOP_PLATFORMS:
-            print(f"  Publishing not supported for {platform} via WoopSocial")
-            logger.info("Publishing skipped — unsupported platform",
-                         extra={"platform": platform})
-            return {"status": "unsupported_platform", "platform": platform}
+        """Publish content via PublishingBridge.
 
+        Routes through the bridge which handles all platforms:
+          - WoopSocial (REST API): tiktok, instagram_reel, pinterest
+          - Buffer (MCP outbox):   youtube_short, bluesky
+          - Disk save (manual):    reddit, quora, medium
+        """
         if self.dry_run_publish:
             print(f"  [DRY RUN] Would publish to {platform}")
             logger.info("Dry run — publish skipped",
@@ -1098,23 +1173,129 @@ Output JSON (no markdown):
             logger.error("Analytics consumer error", extra={"error": str(exc)[:200]})
             return {"logged": False, "error": str(exc)}
 
+    # ── Step 12: Email / Lead Gen ──────────────────────────────────────────
+    def _handle_email_leadgen(self, published: dict, platform: str,
+                               topic: str, hook: str = "") -> dict:
+        """Process email sequences and capture leads after successful publish.
+
+        Called after _publish_content() succeeds. Gracefully degrades if
+        the Email-Sales-Pipeline modules aren't available (no hard dependency).
+
+        Args:
+            published: Result dict from _publish_content().
+            platform: Platform key that was published to.
+            topic: Content topic (used for lead source tagging).
+            hook: Content hook (optional).
+
+        Returns:
+            Dict with email/leadgen results.
+        """
+        result: dict[str, Any] = {
+            "email_processed": False,
+            "leads_processed": False,
+            "sequences_processed": 0,
+            "emails_sent": 0,
+        }
+
+        # Only process if publishing actually ran (not dry-run / skipped)
+        if not published or published.get("status") in ("dry_run", "skipped", "error"):
+            logger.debug("Email/leadgen skipped — publish status is %s",
+                         published.get("status", "unknown") if published else "empty")
+            return result
+
+        email_dir = Path(__file__).resolve().parent.parent / "Email-Sales-Pipeline"
+        if not email_dir.is_dir():
+            logger.info("Email-Sales-Pipeline directory not found — skipping email/leadgen")
+            return result
+
+        # ── Process due email sequences (sends scheduled emails) ──────────
+        try:
+            sys.path.insert(0, str(email_dir))
+            from email_sequences import SequenceEngine
+
+            engine = SequenceEngine()
+            sent_results = engine.process_due_steps()
+            n_sent = sum(1 for r in sent_results if r.get("status") == "sent")
+            result["sequences_processed"] = len(sent_results)
+            result["emails_sent"] = n_sent
+            result["email_processed"] = True
+            if n_sent:
+                print(f"  [EMAIL] Sent {n_sent} due sequence emails")
+            elif sent_results:
+                print(f"  [EMAIL] Processed {len(sent_results)} steps (0 sent)")
+            else:
+                print(f"  [EMAIL] No due sequence steps")
+
+            # ── Log lead opportunities from this publish event ─────────────
+            # The content pipeline shows offers (newsletter, lead magnet, toolkit)
+            # to the audience, but cannot capture email addresses inline without
+            # an external landing page / form integration.
+            #
+            # When such an integration exists (e.g. a `/subscribe` endpoint or
+            # third-party form), wire the captured email here using LeadManager.
+            #
+            # For now we log the opportunity for analytics tracking.
+            offer_info = published.get("offer_info", {})
+            offer_type = offer_info.get("type", "")
+
+            LEAD_CAPTURE_TYPES = {"newsletter_cta", "lead_magnet_cta", "toolkit_cta"}
+            if offer_type in LEAD_CAPTURE_TYPES:
+                # Log the lead opportunity — no email captured inline yet
+                result["leads_opportunity"] = {
+                    "offer_type": offer_type,
+                    "platform": platform,
+                    "topic": topic,
+                    "gumroad_link": offer_info.get("gumroad_link", ""),
+                }
+                print(f"  [LEADS] Offer '{offer_type}' shown — lead capture requires "
+                      "landing page integration")
+                logger.info("Lead opportunity from content publish", extra={
+                    "platform": platform, "topic": topic,
+                    "offer_type": offer_type,
+                })
+
+            elif offer_type:
+                # Non-capture offer (e.g. gumroad_cta) — log that it was shown
+                logger.info("Offer displayed (non-capture)", extra={
+                    "platform": platform, "topic": topic,
+                    "offer_type": offer_type,
+                })
+
+        except ImportError as exc:
+            logger.info("Email/leadgen modules not available: %s", exc)
+            print(f"  [EMAIL/LEADGEN] Import skipped: {exc}")
+        except Exception as exc:
+            logger.error("Email/leadgen error", extra={"error": str(exc)[:300]})
+            print(f"  [EMAIL/LEADGEN] Error: {exc}")
+        finally:
+            if str(email_dir) in sys.path:
+                sys.path.remove(str(email_dir))
+
+        return result
+
     # ══════════════════════════════════════════════════════════════════════════
     # MULTI-PLATFORM & UTILITY
     # ══════════════════════════════════════════════════════════════════════════
 
     def run_multi_platform(self, topic: str, platforms: list, audience: str = "",
-                           duration_s: int = 30, content_type: str = "educational",
+                           duration_s: int = 0, content_type: str = "educational",
                            generate_video: bool = True,
                            publish: bool = False) -> dict:
-        """Run pipeline across multiple platforms sequentially."""
+        """Run pipeline across multiple platforms sequentially.
+
+        Phase 1.9+: Each platform uses its own default_duration_s from
+        PLATFORM_CONFIGS unless a global duration_s is explicitly provided.
+        """
         results = {}
         for platform in platforms:
+            cfg = PLATFORM_CONFIGS.get(platform, {})
+            plat_duration = duration_s or cfg.get("default_duration_s", 10)
             print(f"\n{'#'*60}")
-            print(f"# PLATFORM: {platform.upper()}")
+            print(f"# PLATFORM: {platform.upper()} ({plat_duration}s)")
             print(f"{'#'*60}")
             results[platform] = self.run(
                 topic=topic, platform=platform, audience=audience,
-                duration_s=duration_s, content_type=content_type,
+                duration_s=plat_duration, content_type=content_type,
                 generate_video=generate_video, publish=publish,
             )
         return results
@@ -1191,7 +1372,7 @@ def main():
                         choices=list(PLATFORM_CONFIGS.keys()))
     parser.add_argument("--audience", default="", help="Target audience")
     parser.add_argument("--hook", default="", help="Custom hook (optional)")
-    parser.add_argument("--duration", type=int, default=30, help="Video duration in seconds")
+    parser.add_argument("--duration", type=int, default=0, help="Video duration in seconds (0 = platform default)")
     parser.add_argument("--content-type", default="educational",
                         choices=["educational", "product", "awareness", "sales"])
     parser.add_argument("--script-only", action="store_true", help="Generate script only, no video")

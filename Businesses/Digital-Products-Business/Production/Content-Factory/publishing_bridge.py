@@ -1,9 +1,12 @@
-"""Publishing Bridge — Multi-Platform Publishing (10 Platforms).
+"""Publishing Bridge — Multi-Platform Publishing (8 Platforms).
 
 Routes content to the correct publishing channel:
-  - WoopSocial (REST API): TikTok, Instagram, Pinterest, Facebook, X
+  - WoopSocial (REST API): TikTok, Instagram, Pinterest
   - Buffer (MCP outbox): YouTube Shorts, Bluesky
   - Disk save (manual): Reddit, Quora, Medium
+
+Phase 1.9+: Facebook and X publishing disabled. Pinterest uses image-only
+posting via Pollinations.ai image generation (no video).
 
 Buffer-routed platforms save structured JSON to a buffer-outbox/ directory.
 Claude Code picks up outbox items and pushes them through the Buffer MCP.
@@ -40,6 +43,16 @@ from config import OUTPUT_DIR, now_iso, short_id, safe
 CLOUDINARY_UPLOAD_DIR = Path(__file__).resolve().parent.parent.parent / "Scripts" / "posting"
 sys.path.insert(0, str(CLOUDINARY_UPLOAD_DIR))
 
+# Pollinations.ai image generation for Pinterest pins
+POLLINATIONS_DIR = Path(__file__).resolve().parent.parent / "Image-Generation"
+sys.path.insert(0, str(POLLINATIONS_DIR))
+try:
+    from pollinations_client import PollinationsClient
+    _has_pollinations = True
+except ImportError as exc:
+    print(f"[PUBLISH] WARNING: PollinationsClient not available: {exc}")
+    _has_pollinations = False
+
 # ── WoopSocial API Config ──────────────────────────────────────────────────────
 WOOP_BASE_URL = "https://api.woopsocial.com/v1"
 WOOP_MEDIA_SESSIONS_URL = f"{WOOP_BASE_URL}/media/upload-sessions"
@@ -49,13 +62,13 @@ WOOP_SOCIAL_ACCOUNTS_URL = f"{WOOP_BASE_URL}/social-accounts"
 WOOP_PROJECTS_URL = f"{WOOP_BASE_URL}/projects"
 
 # Project and account IDs (from WoopSocial MCP discovery)
+# Phase 1.9+: Only tiktok, instagram, pinterest have active accounts.
+# Facebook and X require OAuth — disabled for now.
 WOOP_PROJECT_ID = "137078984872558592"
 WOOP_ACCOUNTS = {
     "tiktok":      "141093572425285632",   # thecalmmindz (verified live 2026-07-06)
     "instagram":   "141831129308069888",   # dcalmmind (verified live 2026-07-06)
     "pinterest":   "141088766566596608",   # thecalmmindz (verified live 2026-07-06)
-    "facebook":    "",                     # Needs OAuth — run WoopSocial connect
-    "x":           "",                     # Needs OAuth — run WoopSocial connect
 }
 
 # Media size limits per platform
@@ -63,15 +76,19 @@ MEDIA_MAX_SIZE = {
     "tiktok":       500 * 1024 * 1024,  # 500 MB
     "instagram":    250 * 1024 * 1024,  # 250 MB
     "pinterest":    100 * 1024 * 1024,  # 100 MB
-    "facebook":     250 * 1024 * 1024,  # 250 MB
-    "x":             64 * 1024 * 1024,  #  64 MB
 }
 
-SUPPORTED_WOOP_PLATFORMS = {"tiktok", "instagram", "pinterest", "facebook", "x"}
+SUPPORTED_WOOP_PLATFORMS = {"tiktok", "instagram", "instagram_reel", "pinterest"}
 
 # Buffer-routed platforms (content saved to outbox for MCP publishing)
-BUFFER_ROUTED_PLATFORMS = {"youtube", "bluesky"}
+BUFFER_ROUTED_PLATFORMS = {"youtube", "youtube_short", "bluesky"}
 BUFFER_OUTBOX_DIR = OUTPUT_DIR / "buffer-outbox"
+
+# Platform name normalization (pipeline key → account/resource key)
+PLATFORM_ALIASES = {
+    "instagram_reel": "instagram",
+    "youtube_short": "youtube",
+}
 
 # ── Platform-Specific Publishing Config ────────────────────────────────────────
 
@@ -85,6 +102,8 @@ PLATFORM_CONFIG = {
         "is_branded_content": False,
         "is_your_brand": True,
         "auto_add_music": False,
+        "post_mode": "DIRECT_POST",
+        "is_ai_generated_content": True,
     },
     "instagram": {
         "post_type": "REEL",
@@ -103,12 +122,6 @@ PLATFORM_CONFIG = {
         "max_hashtags": 3,
         "link_support": "yes",
     },
-    "facebook": {
-        "post_type": "REEL",
-    },
-    "x": {
-        "post_type": "VIDEO",
-    },
     "reddit": {
         "subreddit": "r/AnxietyHelp",
         "flair": "Resource",
@@ -123,6 +136,7 @@ class PublishingBridge:
       - Media upload (chunked for large files)
       - Post creation with platform-specific payloads
       - Scheduling
+      - Pinterest image auto-generation via Pollinations.ai
       - Fallback save for non-WoopSocial platforms
     """
 
@@ -150,9 +164,12 @@ class PublishingBridge:
         """Publish content to a social platform.
 
         Routes by platform:
-          - WoopSocial (REST API):  tiktok, instagram, pinterest, facebook, x
+          - WoopSocial (REST API):  tiktok, instagram, pinterest
           - Buffer (MCP outbox):    youtube, bluesky
           - Disk save (manual):     reddit, quora, medium
+
+        Phase 1.9+: Pinterest auto-generates a Pollinations image when no
+        image_path or video_path is provided. Facebook and X are disabled.
 
         Args:
             video_path: Path to video file (for video platforms).
@@ -167,6 +184,17 @@ class PublishingBridge:
         """
         content = content or {}
         payload_path = video_path or image_path or ""
+
+        # Phase 1.9+: Auto-generate Pinterest image if none provided
+        if platform == "pinterest" and not payload_path and not dry_run:
+            print(f"[PUBLISH] No media for Pinterest — generating Pollinations image...")
+            generated_path = self._generate_pinterest_image(content)
+            if generated_path:
+                payload_path = generated_path
+                image_path = generated_path
+                print(f"[PUBLISH] Pinterest image generated: {payload_path}")
+            else:
+                print(f"[PUBLISH] Pinterest image generation failed — posting text-only")
 
         print(f"\n[PUBLISH] {'='*50}")
         print(f"[PUBLISH] Publishing to {platform.upper()}")
@@ -232,6 +260,52 @@ class PublishingBridge:
             dry_run=True,
         )
 
+    # ── Pinterest Image Generation ─────────────────────────────────────────────
+
+    def _generate_pinterest_image(self, content: dict) -> Optional[str]:
+        """Generate a Pinterest pin image via Pollinations.ai.
+
+        Creates a 1000×1500 portrait image matching the Calm Mind brand
+        aesthetic. Derives the prompt from content topic/hook.
+
+        Returns:
+            Path to the generated image, or None on failure.
+        """
+        if not _has_pollinations:
+            print("[PUBLISH] PollinationsClient not available — "
+                  "cannot generate Pinterest image")
+            return None
+
+        try:
+            # Derive prompt from content
+            topic = (
+                content.get("topic", "")
+                or content.get("hook", "")
+                or "nervous system regulation"
+            )
+            prompt = (
+                f"Calming visual for nervous system regulation, "
+                f"{topic}, soft natural lighting, peaceful composition, "
+                f"serene atmosphere, pastel colors, minimalist zen aesthetic"
+            )
+
+            client = PollinationsClient(
+                default_output_dir=str(OUTPUT_DIR / "pollinations"),
+            )
+            image_path = client.generate(
+                prompt=prompt,
+                width=1000,
+                height=1500,
+                brand_style="calm",
+                filename=f"pinterest_pin_{short_id()}",
+            )
+            if image_path:
+                return str(image_path)
+        except Exception as e:
+            print(f"[PUBLISH] Pinterest image generation failed: {e}")
+
+        return None
+
     # ── WoopSocial Publishing ─────────────────────────────────────────────────
 
     def _publish_via_woop(
@@ -243,7 +317,9 @@ class PublishingBridge:
         dry_run: bool = False,
     ) -> dict:
         """Publish via WoopSocial REST API."""
-        social_account_id = WOOP_ACCOUNTS.get(platform)
+        # Normalize platform key (e.g. instagram_reel → instagram)
+        woop_platform = PLATFORM_ALIASES.get(platform, platform)
+        social_account_id = WOOP_ACCOUNTS.get(woop_platform)
         if not social_account_id:
             return {
                 "status": "error",
@@ -397,13 +473,15 @@ class PublishingBridge:
                 "isBrandedContent": cfg["is_branded_content"],
                 "isYourBrand": cfg["is_your_brand"],
                 "autoAddMusic": cfg["auto_add_music"],
+                "postMode": cfg["post_mode"],
+                "isAiGeneratedContent": cfg["is_ai_generated_content"],
             }
             if media_id:
                 social_account["contentOverride"] = [
                     {"text": text, "media": [{"type": "MEDIA_LIBRARY", "mediaId": media_id}]}
                 ]
 
-        elif platform == "instagram":
+        elif platform in ("instagram", "instagram_reel"):
             cfg = PLATFORM_CONFIG["instagram"]
             social_account = {
                 "platform": "INSTAGRAM",
@@ -422,29 +500,6 @@ class PublishingBridge:
                 "socialAccountId": social_account_id,
                 "pinterestBoardId": board_id_str,
                 "title": content.get("title", "") or content.get("hook", ""),
-            }
-            if media_id:
-                social_account["contentOverride"] = [
-                    {"text": text, "media": [{"type": "MEDIA_LIBRARY", "mediaId": media_id}]}
-                ]
-
-        elif platform == "facebook":
-            cfg = PLATFORM_CONFIG["facebook"]
-            social_account = {
-                "platform": "FACEBOOK",
-                "socialAccountId": social_account_id,
-                "postType": cfg["post_type"],
-            }
-            if media_id:
-                social_account["contentOverride"] = [
-                    {"text": text, "media": [{"type": "MEDIA_LIBRARY", "mediaId": media_id}]}
-                ]
-
-        elif platform == "x":
-            cfg = PLATFORM_CONFIG["x"]
-            social_account = {
-                "platform": "X",
-                "socialAccountId": social_account_id,
             }
             if media_id:
                 social_account["contentOverride"] = [
@@ -584,8 +639,12 @@ class PublishingBridge:
         if tag_text:
             text = text + "\n\n" + tag_text
 
+        # Normalize platform alias (e.g. youtube_short → youtube)
+        buffer_platform = PLATFORM_ALIASES.get(platform, platform)
+
         outbox_entry = {
-            "platform": platform,
+            "platform": buffer_platform,
+            "original_platform": platform,
             "timestamp": timestamp,
             "bridger_id": self.id,
             "dry_run": dry_run,
@@ -597,7 +656,7 @@ class PublishingBridge:
         }
 
         # ── YouTube-specific ──────────────────────────────────────────────
-        if platform == "youtube":
+        if buffer_platform == "youtube":
             cfg = PLATFORM_CONFIG.get("youtube", {})
             title = content.get("title", "") or content.get("hook", "")
             outbox_entry["content"]["title"] = title
@@ -640,7 +699,7 @@ class PublishingBridge:
                 }
 
         # ── Bluesky-specific ──────────────────────────────────────────────
-        elif platform == "bluesky":
+        elif buffer_platform == "bluesky":
             cfg = PLATFORM_CONFIG.get("bluesky", {})
             # Bluesky has 300 char limit — truncate if needed
             max_chars = cfg.get("max_chars", 300)
@@ -698,6 +757,7 @@ def main():
                         choices=list(WOOP_ACCOUNTS.keys())
                         + ["youtube", "bluesky", "reddit", "quora", "medium"])
     parser.add_argument("--video", help="Path to video file")
+    parser.add_argument("--image", help="Path to image file (for Pinterest)")
     parser.add_argument("--caption", default="Test caption from Publishing Bridge")
     parser.add_argument("--schedule", help="ISO 8601 schedule time")
     parser.add_argument("--dry-run", action="store_true", help="Validate only")
@@ -712,6 +772,7 @@ def main():
 
     result = bridge.publish(
         video_path=args.video,
+        image_path=args.image,
         content=content,
         platform=args.platform,
         schedule=args.schedule,

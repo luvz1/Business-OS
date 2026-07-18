@@ -113,6 +113,7 @@ PLATFORM_CONFIGS = {
     "tiktok": {
         "aspect": "9:16",
         "max_duration_s": 60,
+        "default_duration_s": 7,
         "voice_name": "en-US-JennyNeural",
         "subtitle_position": "bottom",
         "offer_types": ["gumroad_cta", "ebook_cta", "toolkit_cta", "newsletter_cta"],
@@ -122,6 +123,7 @@ PLATFORM_CONFIGS = {
     "youtube_short": {
         "aspect": "9:16",
         "max_duration_s": 60,
+        "default_duration_s": 10,
         "voice_name": "en-US-JennyNeural",
         "subtitle_position": "bottom",
         "offer_types": ["gumroad_cta", "ebook_cta", "toolkit_cta", "newsletter_cta"],
@@ -131,6 +133,7 @@ PLATFORM_CONFIGS = {
     "instagram_reel": {
         "aspect": "9:16",
         "max_duration_s": 60,
+        "default_duration_s": 7,
         "voice_name": "en-US-JennyNeural",
         "subtitle_position": "bottom",
         "offer_types": ["gumroad_cta", "ebook_cta", "lead_magnet_cta", "newsletter_cta"],
@@ -139,32 +142,13 @@ PLATFORM_CONFIGS = {
     },
     "pinterest": {
         "aspect": "9:16",
-        "max_duration_s": 30,
-        "voice_name": "en-US-JennyNeural",
-        "subtitle_position": "bottom",
+        "max_duration_s": 0,
+        "voice_name": "",
+        "subtitle_position": "",
         "offer_types": ["gumroad_cta", "ebook_cta", "lead_magnet_cta", "toolkit_cta"],
-        "concat_mode": "sequential",
-        "clip_duration": 3,
+        "format": "image",  # Image-only — Pollinations generates 1000x1500 pins at publish time
     },
-    # ── Expanded platforms (Phase C) ─────────────────────────────────────────
-    "facebook": {
-        "aspect": "9:16",
-        "max_duration_s": 60,
-        "voice_name": "en-US-JennyNeural",
-        "subtitle_position": "bottom",
-        "offer_types": ["gumroad_cta", "newsletter_cta", "toolkit_cta"],
-        "concat_mode": "sequential",
-        "clip_duration": 3,
-    },
-    "x": {
-        "aspect": "9:16",
-        "max_duration_s": 30,
-        "voice_name": "en-US-JennyNeural",
-        "subtitle_position": "bottom",
-        "offer_types": ["gumroad_cta", "newsletter_cta"],
-        "concat_mode": "sequential",
-        "clip_duration": 3,
-    },
+    # ── Text/Article platforms ────────────────────────────────────────────────
     "reddit": {
         "aspect": "1:1",
         "max_duration_s": 0,
@@ -287,7 +271,7 @@ LIVE_METRICS_JSON = ANALYTICS_DIR / "live-metrics.json"
 # ── Platform Optimizer ───────────────────────────────────────────────────────
 
 # Which platforms get WoopSocial publishing (others saved for manual dispatch)
-WOOP_PLATFORMS = {"tiktok", "instagram", "pinterest", "facebook", "x"}
+WOOP_PLATFORMS = {"tiktok", "instagram", "pinterest"}
 
 # Default schedule: stagger posts across [best_times]
 DEFAULT_SCHEDULE_OFFSET_HOURS = 4  # Space multi-platform posts by 4 hours

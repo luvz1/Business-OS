@@ -1,19 +1,11 @@
-"""MagicHour Production Manager — Multi-Account Video Production Engine.
+"""MagicHour Production Manager — Single-Segment Video Production Engine.
 
-Orchestrates:
-  - Account rotation for multi-segment renders
-  - Auto-retry failed jobs on different accounts (parallel execution)
-  - Job queuing and concurrent rendering via ThreadPoolExecutor
-  - Scene continuity across segments
-  - Render logs and reports
-  - Credit tracking
-
-Part 13 upgrade:
-  - Import platform rotation config from api_rotation.py (single source of truth)
-  - Parallel segment execution via ThreadPoolExecutor
-  - dispatch_id for Decision Engine traceability
-  - Quality tracking integration
-  - Structured logging
+Phase 1.9+ re-architecture:
+  - Single-segment, single-account per render (no parallel segments)
+  - Single account runs until credits exhausted, THEN fallback chain
+  - 410p ltx2.3 render → FFmpeg upscale to 720p
+  - New durations: tiktok 7s, instagram_reel 7s, youtube_short 10s
+  - Retry logic across accounts on failure/exhaustion
 
 Usage:
     manager = MagicHourProductionManager()
@@ -33,7 +25,6 @@ import os
 import subprocess
 import sys
 import time
-from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
@@ -48,7 +39,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent.parent.pare
 from config import OUTPUT_DIR, now_iso, short_id, safe, get_logger
 
 from .account_pool import AccountPool
-# Part 13: Import config from api_rotation (single source of truth)
 from .api_rotation import PLATFORM_ROTATION, SEGMENT_LABELS
 
 logger = get_logger("magichour")
@@ -61,28 +51,24 @@ VIDEO_PROJECT_URL = f"{BASE_URL}/video-projects"
 
 POLL_INTERVAL = 5        # seconds between status checks
 POLL_TIMEOUT = 600       # max seconds to wait per job
-SEGMENT_DURATION = 4     # default seconds per segment
 MAX_RETRIES = 3          # max retries across different accounts
-
-# Part 13: Concurrency — max parallel segment renders
-MAX_WORKERS = 4
 
 
 class MagicHourProductionManager:
     """Production manager for MagicHour.ai video rendering.
 
     Handles account rotation, job queuing, retry logic, and
-    multi-segment assembly for all platforms.
+    single-segment render + upscale for all platforms.
 
-    Part 13: Now runs segments in parallel, accepts dispatch_id,
-    and creates quality records post-render.
+    Phase 1.9+: Single account per render (no parallel segments).
+    Single account runs until credits exhausted, then fallback chain.
     """
 
     def __init__(self):
         self.id = short_id()
         self.account_pool = AccountPool()
         self.render_log: list[dict] = []
-        self._segment_jobs: list[dict] = []  # Current session's segment jobs
+        self._current_job: dict = {}  # Current session's single job
         self._last_dispatch_id: Optional[str] = None
 
     @property
@@ -100,27 +86,28 @@ class MagicHourProductionManager:
         dispatch_id: str = "",
         quality_tracker: Any = None,
     ) -> dict:
-        """Render a scene plan into segments and merge to final video.
+        """Render a single-segment video from a scene plan.
+
+        Phase 1.9+: Single segment, single account, straight render.
+        No parallel execution, no multi-segment merge.
 
         Args:
             scene_plan: Full scene plan from Creative Director.
             topic: Content topic.
             platform: Target platform.
-            duration_s: Target duration (auto-calculated if omitted).
+            duration_s: Target duration (from config if omitted).
             dispatch_id: Optional Decision Engine dispatch ID for audit trail.
             quality_tracker: Optional DecisionQualityTracker for scoring.
 
         Returns:
-            Dict with 'video_path', 'segments', 'success', 'reports'.
+            Dict with 'video_path', 'video_download_path', 'success', 'reports'.
         """
         if dispatch_id:
             self._last_dispatch_id = dispatch_id
 
-        # Part 13: Use canonical config from api_rotation.py
+        # Use canonical config from api_rotation.py
         config = PLATFORM_ROTATION.get(platform, PLATFORM_ROTATION["tiktok"])
-        n_segments = config["segments"]
         total_s = duration_s or config["total_s"]
-        seg_duration_s = total_s // n_segments
 
         scenes = scene_plan.get("scenes", [])
         if not scenes:
@@ -129,53 +116,66 @@ class MagicHourProductionManager:
             scenes = [{"prompts": {"text_to_video": topic}}]
 
         logger.info("Rendering started",
-                     extra={"platform": platform, "segments": n_segments,
-                            "seg_duration": seg_duration_s, "dispatch_id": dispatch_id})
+                     extra={"platform": platform, "duration_s": total_s,
+                            "dispatch_id": dispatch_id})
 
-        # Phase 1: Create all segment jobs
-        self._segment_jobs = self._build_jobs(scenes, platform, n_segments,
-                                               seg_duration_s)
+        # Phase 1: Build single job
+        prompt = self._extract_prompt(scenes[0], topic)
+        account_id = config["accounts"][0]
 
-        # Phase 2: Execute all segment jobs IN PARALLEL (Part 13)
-        self._execute_all_jobs()
+        self._current_job = {
+            "segment_index": 0,
+            "label": "Video",
+            "account_id": account_id,
+            "prompt": prompt,
+            "duration_s": total_s,
+            "retries": 0,
+            "max_retries": MAX_RETRIES,
+            "status": "pending",
+            "project_id": "",
+            "downloaded_path": "",
+            "result": {},
+            "error": "",
+        }
 
-        # Phase 3: Collect results
-        clip_paths = []
-        for job in self._segment_jobs:
-            if job["status"] == "complete":
-                clip = job.get("clip_path")
-                if clip and Path(clip).exists():
-                    clip_paths.append(Path(clip))
+        # Phase 2: Execute the single job with retry across accounts
+        self._execute_job(self._current_job, platform)
 
-        if not clip_paths:
-            logger.error("All segments failed — cannot produce video",
-                         extra={"platform": platform, "n_segments": n_segments})
+        # Phase 3: Collect result
+        clip_path = Path(self._current_job.get("downloaded_path", ""))
+        job_complete = (
+            self._current_job["status"] == "complete"
+            and clip_path.exists()
+        )
+
+        if not job_complete:
+            logger.error("Render failed — no video produced",
+                         extra={"platform": platform})
             result = {
                 "video_path": "",
-                "segments": self._segment_jobs,
+                "video_download_path": "",
+                "job": self._current_job,
                 "success": False,
-                "reason": "all_segments_failed",
+                "reason": "render_failed",
                 "reports": self._generate_reports(),
                 "dispatch_id": dispatch_id,
                 "platform": platform,
-                "n_segments": n_segments,
-                "accounts_used": [],
+                "account_used": self._current_job.get("account_id", ""),
                 "render_id": self.id,
             }
         else:
-            # Phase 4: Merge segments and upscale
+            # Phase 4: Upscale single clip to 720p (no concat merge needed)
             output_name = f"magichour_{platform}_{short_id()}.mp4"
-            final_path = self._merge_and_upscale(clip_paths, output_name)
+            final_path = self._upscale_video(clip_path, output_name)
 
             result = {
                 "video_path": str(final_path) if final_path and final_path.exists() else "",
-                "segments": self._segment_jobs,
+                "video_download_path": str(clip_path) if clip_path.exists() else "",
+                "job": self._current_job,
                 "success": final_path is not None and final_path.exists(),
                 "platform": platform,
-                "n_segments": n_segments,
-                "accounts_used": list(set(
-                    j["account_id"] for j in self._segment_jobs if j.get("account_id")
-                )),
+                "duration_s": total_s,
+                "account_used": self._current_job.get("account_id", ""),
                 "reports": self._generate_reports(),
                 "render_id": self.id,
                 "dispatch_id": dispatch_id,
@@ -189,79 +189,16 @@ class MagicHourProductionManager:
                             "video_path": result["video_path"][:60],
                             "dispatch_id": dispatch_id})
 
-        # Part 13: Create quality record (always — even on failure)
+        # Create quality record (always — even on failure)
         self._record_quality(result, quality_tracker, dispatch_id)
 
         return result
 
-    # ── Job Building ────────────────────────────────────────────────────────
-
-    def _build_jobs(self, scenes: list, platform: str, n_segments: int,
-                     seg_duration_s: int) -> list[dict]:
-        """Build segment job definitions from the scene plan."""
-        jobs = []
-
-        # Use canonical account config from api_rotation.py
-        config = PLATFORM_ROTATION.get(platform, PLATFORM_ROTATION["tiktok"])
-        accounts = config["accounts"][:n_segments]
-
-        for i in range(n_segments):
-            scene = scenes[i] if i < len(scenes) else scenes[-1]
-            label = SEGMENT_LABELS[i] if i < len(SEGMENT_LABELS) else f"Segment-{chr(65 + i)}"
-            account_id = accounts[i]
-
-            prompt = self._extract_prompt(scene, topic="")
-
-            job = {
-                "segment_index": i,
-                "label": label,
-                "account_id": account_id,
-                "prompt": prompt,
-                "duration_s": seg_duration_s,
-                "retries": 0,
-                "max_retries": MAX_RETRIES,
-                "status": "pending",
-                "project_id": "",
-                "result": {},
-                "error": "",
-            }
-            jobs.append(job)
-
-        return jobs
-
-    def _execute_all_jobs(self):
-        """Execute all segment jobs IN PARALLEL using ThreadPoolExecutor.
-
-        Part 13: Was previously sequential (one-at-a-time). Now runs
-        all segments concurrently up to MAX_WORKERS.
-        """
-        if not self._segment_jobs:
-            return
-
-        logger.info("Executing segments in parallel",
-                     extra={"count": len(self._segment_jobs), "max_workers": MAX_WORKERS})
-
-        with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
-            future_map = {
-                executor.submit(self._execute_job, job): job
-                for job in self._segment_jobs
-            }
-
-            for future in as_completed(future_map):
-                job = future_map[future]
-                try:
-                    future.result()
-                except Exception as e:
-                    logger.error("Unhandled segment exception",
-                                 extra={"label": job["label"], "error": str(e)})
-                    job["status"] = "failed"
-                    job["error"] = f"unhandled_exception: {str(e)[:200]}"
-
     # ── Job Execution ──────────────────────────────────────────────────────
 
-    def _execute_job(self, job: dict):
-        """Execute a single segment job with retry across accounts."""
-        logger.debug("Executing segment", extra={"label": job["label"],
+    def _execute_job(self, job: dict, platform: str = "tiktok"):
+        """Execute a single video job with retry across accounts."""
+        logger.debug("Executing render", extra={"label": job["label"],
                       "account": job["account_id"]})
 
         while job["retries"] < job["max_retries"]:
@@ -315,14 +252,14 @@ class MagicHourProductionManager:
             clip = self._download_result(result_data, pid, job["label"])
             if clip and clip.exists():
                 job["status"] = "complete"
-                job["clip_path"] = str(clip)
+                job["downloaded_path"] = str(clip)
                 job["result"] = result_data
 
                 credits = job["duration_s"] * 24  # rough estimate
                 self.account_pool.record_usage(
                     account_id, credits_used=credits, success=True
                 )
-                logger.debug("Segment complete",
+                logger.debug("Render complete",
                               extra={"label": job["label"], "account": account_id})
                 return
             else:
@@ -334,15 +271,12 @@ class MagicHourProductionManager:
                 job["retries"] += 1
 
         job["status"] = "failed"
-        logger.error("Segment failed — all retries exhausted",
+        logger.error("Render failed — all retries exhausted",
                       extra={"label": job["label"]})
 
     def _submit_job(self, token: str, prompt: str, label: str,
                      duration_s: int) -> str:
         """Submit a text-to-video job. Returns project id or empty string."""
-        # ── Per-account 4-second clip generation (410p ltx2.3) ──
-        # Each account generates 4s. The merge step concatenates N clips,
-        # upscales to 720p via FFmpeg, and outputs at 30fps.
         payload = {
             "name": f"{label} - {datetime.now(timezone.utc).strftime('%H:%M')}",
             "end_seconds": duration_s,
@@ -451,41 +385,31 @@ class MagicHourProductionManager:
         logger.debug("Downloaded clip", extra={"name": out.name, "mb": f"{mb:.1f}"})
         return out
 
-    def _merge_and_upscale(self, clip_paths: list[Path], output_name: str) -> Optional[Path]:
-        """Merge segments with FFmpeg concat demuxer and upscale to 720×1280.
+    def _upscale_video(self, clip_path: Path, output_name: str) -> Optional[Path]:
+        """Upscale a single clip from 410p to 720p (720×1280).
 
-        Each segment is 4s (410p, ltx2.3) from separate accounts. This method:
-          1. Concatenates all clips frame-accurately (one continuous stream)
-          2. Upscales to 720p (720×1280 vertical) with black-bar padding
-          3. Re-encodes at consistent settings so output looks like 1 video, not 2–3 stitched clips
+        Phase 1.9+: Single clip upscale — no concat merge needed.
+        Uses FFmpeg scale with black-bar padding for consistent output.
         """
         final = OUTPUT_DIR / "magichour" / output_name
         final.parent.mkdir(parents=True, exist_ok=True)
 
-        # Write concat list with ABSOLUTE paths so FFmpeg finds clips regardless of CWD
-        list_file = OUTPUT_DIR / "magichour" / "_concat_list.txt"
-        list_file.write_text(
-            "\n".join(f"file '{p.as_posix()}'" for p in clip_paths if p.exists()) + "\n"
-        )
-
-        logger.info("Merging segments", extra={"count": len(clip_paths), "output": output_name})
+        logger.info("Upscaling video", extra={"input": clip_path.name, "output": output_name})
 
         cmd = [
             "ffmpeg", "-y",
-            "-f", "concat",
-            "-safe", "0",
-            "-i", str(list_file),
+            "-i", str(clip_path),
             "-vf",
             "scale=720:1280:force_original_aspect_ratio=decrease,"
             "pad=720:1280:(ow-iw)/2:(oh-ih)/2:color=black",
             "-c:v", "libx264",
-            "-preset", "slow",       # better quality for merged output
+            "-preset", "slow",
             "-crf", "18",
             "-c:a", "aac",
             "-b:a", "128k",
             "-pix_fmt", "yuv420p",
             "-r", "30",
-            "-colorspace", "bt709",  # consistent color across all segments
+            "-colorspace", "bt709",
             "-color_primaries", "bt709",
             "-color_trc", "bt709",
             "-movflags", "+faststart",
@@ -498,18 +422,15 @@ class MagicHourProductionManager:
             logger.error("FFmpeg timed out")
             return final
 
-        # Cleanup
-        list_file.unlink(missing_ok=True)
-
         if result.returncode != 0:
             logger.error("FFmpeg failed", extra={"stderr": result.stderr[-300:]})
             return final
 
         mb = final.stat().st_size / (1024 * 1024)
-        logger.info("Merge complete", extra={"name": final.name, "mb": f"{mb:.1f}"})
+        logger.info("Upscale complete", extra={"name": final.name, "mb": f"{mb:.1f}"})
         return final
 
-    # ── Quality Tracking (Part 13) ──────────────────────────────────────────
+    # ── Quality Tracking ────────────────────────────────────────────────────
 
     def _record_quality(self, result: dict, quality_tracker: Any,
                          dispatch_id: str):
@@ -566,48 +487,46 @@ class MagicHourProductionManager:
         }
 
     def _build_magic_hour_report(self) -> dict:
+        job = self._current_job
         return {
             "render_id": self.id,
             "timestamp": now_iso(),
-            "total_jobs": len(self._segment_jobs),
-            "completed": sum(1 for j in self._segment_jobs if j["status"] == "complete"),
-            "failed": sum(1 for j in self._segment_jobs if j["status"] == "failed"),
+            "total_jobs": 1,
+            "completed": 1 if job.get("status") == "complete" else 0,
+            "failed": 1 if job.get("status") == "failed" else 0,
             "jobs": [
                 {
-                    "label": j["label"],
-                    "account": j["account_id"],
-                    "status": j["status"],
-                    "retries": j["retries"],
-                    "error": j.get("error", ""),
+                    "label": job.get("label"),
+                    "account": job.get("account_id"),
+                    "status": job.get("status"),
+                    "retries": job.get("retries", 0),
+                    "error": job.get("error", ""),
                 }
-                for j in self._segment_jobs
             ],
             "account_health": self.account_pool.get_health_report(),
         }
 
     def _build_rotation_report(self) -> dict:
+        job = self._current_job
         return {
             "timestamp": now_iso(),
             "rotation_sequence": [
                 {
-                    "segment_index": j["segment_index"],
-                    "label": j["label"],
-                    "account_id": j["account_id"],
-                    "status": j["status"],
+                    "segment_index": 0,
+                    "label": job.get("label"),
+                    "account_id": job.get("account_id"),
+                    "status": job.get("status"),
                 }
-                for j in self._segment_jobs
             ],
-            "total_accounts_used": len(set(j["account_id"] for j in self._segment_jobs)),
+            "total_accounts_used": 1 if job.get("account_id") else 0,
         }
 
     def _build_credit_report(self) -> dict:
-        total_credits = sum(
-            self.account_pool.state.get(j["account_id"], {}).get("total_credits_used", 0)
-            for j in self._segment_jobs
-        )
+        job = self._current_job
+        account_state = self.account_pool.state.get(job.get("account_id", ""), {})
         return {
             "timestamp": now_iso(),
-            "estimated_credits_consumed": total_credits,
+            "estimated_credits_consumed": account_state.get("total_credits_used", 0),
             "per_account": {
                 aid: {
                     "credits": s.get("total_credits_used", 0),

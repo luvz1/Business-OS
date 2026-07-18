@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-17T13:20:02Z",
+  "generated_at": "2026-07-18T13:20:02Z",
   "departments": {
     "Executive": {
       "agents": [
@@ -172,7 +172,7 @@
     },
     {
       "type": "queue_health",
-      "message": "Queue active: 16 days, 38 items, latest: DAY-025-2026-07-17",
+      "message": "Queue active: 18 days, 38 items, latest: DAY-028-2026-07-18",
       "severity": "good"
     },
     {
@@ -194,7 +194,7 @@
   "summary": {
     "total_agents": 99,
     "complete_agents": 99,
-    "queue_days": 16,
+    "queue_days": 18,
     "queue_items": 38,
     "posts_today": 0,
     "posts_success": 0,

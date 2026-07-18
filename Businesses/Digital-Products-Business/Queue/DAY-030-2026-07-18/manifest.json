@@ -1,0 +1,304 @@
+{
+  "day": 30,
+  "date": "2026-07-18",
+  "topic": "Sleep & Recovery",
+  "mode": "evolve",
+  "total_items": 38,
+  "steps_covered": [
+    "Sleep & Recovery"
+  ],
+  "category_split": {
+    "education": 13,
+    "discovery": 13,
+    "trust": 7,
+    "product": 5
+  },
+  "pipeline_stats": {
+    "evolve": 38,
+    "legacy": 0,
+    "failed": 0
+  },
+  "platforms": {
+    "bluesky": [
+      {
+        "file": "bluesky/bluesky-education-1.md",
+        "category": "education",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "text or image",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "bluesky/bluesky-education-2.md",
+        "category": "education",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "text or image",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "bluesky/bluesky-discovery-1.md",
+        "category": "discovery",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "text or image",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "bluesky/bluesky-discovery-2.md",
+        "category": "discovery",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "text or image",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "bluesky/bluesky-trust-1.md",
+        "category": "trust",
+        "hook": "I learned this about Sleep & Recovery the hard way.",
+        "media": "text or image",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "bluesky/bluesky-product-1.md",
+        "category": "product",
+        "hook": "Stop doing this with Sleep & Recovery if you want better results.",
+        "media": "text or image",
+        "pipeline": "evolve"
+      }
+    ],
+    "instagram": [
+      {
+        "file": "instagram/instagram-education-1.md",
+        "category": "education",
+        "hook": "Sleep & Recovery",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "instagram/instagram-education-2.md",
+        "category": "education",
+        "hook": "Sleep & Recovery",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "instagram/instagram-discovery-1.md",
+        "category": "discovery",
+        "hook": "Sleep & Recovery",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "instagram/instagram-discovery-2.md",
+        "category": "discovery",
+        "hook": "Sleep & Recovery",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "instagram/instagram-trust-1.md",
+        "category": "trust",
+        "hook": "Sleep & Recovery",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "instagram/instagram-product-1.md",
+        "category": "product",
+        "hook": "Sleep & Recovery",
+        "media": "image (1080x1080) or carousel",
+        "pipeline": "evolve"
+      }
+    ],
+    "medium": [
+      {
+        "file": "medium/medium-education-1.md",
+        "category": "education",
+        "hook": "The Complete Guide to Sleep & Recovery",
+        "media": "text article",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "medium/medium-discovery-1.md",
+        "category": "discovery",
+        "hook": "The Truth About Sleep & Recovery: What Nobody Tells You",
+        "media": "text article",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "medium/medium-trust-1.md",
+        "category": "trust",
+        "hook": "Why Sleep & Recovery Matters More Than Ever",
+        "media": "text article",
+        "pipeline": "evolve"
+      }
+    ],
+    "pinterest": [
+      {
+        "file": "pinterest/pinterest-education-1.md",
+        "category": "education",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "pinterest/pinterest-education-2.md",
+        "category": "education",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "pinterest/pinterest-discovery-1.md",
+        "category": "discovery",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "pinterest/pinterest-discovery-2.md",
+        "category": "discovery",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "pinterest/pinterest-trust-1.md",
+        "category": "trust",
+        "hook": "I learned this about Sleep & Recovery the hard way.",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "pinterest/pinterest-product-1.md",
+        "category": "product",
+        "hook": "Stop doing this with Sleep & Recovery if you want better results.",
+        "media": "vertical image (1000x1500)",
+        "pipeline": "evolve"
+      }
+    ],
+    "quora": [
+      {
+        "file": "quora/quora-education-1.md",
+        "category": "education",
+        "hook": "The Complete Guide to Sleep & Recovery",
+        "media": "text answer",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "quora/quora-education-2.md",
+        "category": "education",
+        "hook": "The Complete Guide to Sleep & Recovery",
+        "media": "text answer",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "quora/quora-discovery-1.md",
+        "category": "discovery",
+        "hook": "The Truth About Sleep & Recovery: What Nobody Tells You",
+        "media": "text answer",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "quora/quora-discovery-2.md",
+        "category": "discovery",
+        "hook": "The Truth About Sleep & Recovery: What Nobody Tells You",
+        "media": "text answer",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "quora/quora-trust-1.md",
+        "category": "trust",
+        "hook": "Why Sleep & Recovery Matters More Than Ever",
+        "media": "text answer",
+        "pipeline": "evolve"
+      }
+    ],
+    "reddit": [
+      {
+        "file": "reddit/reddit-education-1.md",
+        "category": "education",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "text post",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "reddit/reddit-education-2.md",
+        "category": "education",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "text post",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "reddit/reddit-discovery-1.md",
+        "category": "discovery",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "text post",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "reddit/reddit-discovery-2.md",
+        "category": "discovery",
+        "hook": "The truth about Sleep & Recovery that nobody talks about.",
+        "media": "text post",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "reddit/reddit-trust-1.md",
+        "category": "trust",
+        "hook": "I learned this about Sleep & Recovery the hard way.",
+        "media": "text post",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "reddit/reddit-product-1.md",
+        "category": "product",
+        "hook": "Stop doing this with Sleep & Recovery if you want better results.",
+        "media": "text post",
+        "pipeline": "evolve"
+      }
+    ],
+    "tiktok": [
+      {
+        "file": "tiktok/tiktok-education-1.md",
+        "category": "education",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "tiktok/tiktok-education-2.md",
+        "category": "education",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "tiktok/tiktok-discovery-1.md",
+        "category": "discovery",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "tiktok/tiktok-discovery-2.md",
+        "category": "discovery",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "tiktok/tiktok-trust-1.md",
+        "category": "trust",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      },
+      {
+        "file": "tiktok/tiktok-product-1.md",
+        "category": "product",
+        "hook": "",
+        "media": "video (15-60s)",
+        "pipeline": "evolve"
+      }
+    ]
+  },
+  "generated_at": "2026-07-18T07:00:12Z"
+}

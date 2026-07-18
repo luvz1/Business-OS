@@ -243,6 +243,7 @@ class ProductFactory:
         ptype = product["type"]
         canonical = product["_canonical_type"]
         content = product.get("content", "")
+        interior_content = product.get("interior_content")  # Optional LLM-enriched blocks
         slug = _slugify(title)
 
         print(f"\n{'='*60}")
@@ -267,7 +268,9 @@ class ProductFactory:
 
         # 3. Interior Layout Engine
         if "interior" not in skip and "interior" not in skip:
-            result["engines"]["interior"] = self._run_interior(title, canonical, slug, content, product)
+            result["engines"]["interior"] = self._run_interior(
+                title, canonical, slug, content, product, interior_content,
+            )
         else:
             result["engines"]["interior"] = {"status": "skipped"}
 
@@ -322,16 +325,20 @@ class ProductFactory:
             print(f"[FAILED] {e}")
             return {"status": "failed", "error": str(e)}
 
-    def _run_interior(self, title: str, canonical: str, slug: str, content: str, product: dict) -> dict:
+    def _run_interior(
+        self, title: str, canonical: str, slug: str,
+        content: str, product: dict,
+        interior_content: list[dict] | None = None,
+    ) -> dict:
         print(f"  [2/6] Interior Layout Engine...", end=" ", flush=True)
         try:
-            # Interior engine expects content as list[dict] blocks or None → auto-generate
+            # Use LLM-enriched interior blocks if available, otherwise auto-generate
             interior_result = self.interior.generate(
                 product_type=canonical,
                 title=title,
                 subtitle=product.get("topic", ""),
                 author=product.get("author", "Calm Mind Blueprint"),
-                content=None,  # Auto-generate content structure
+                content=interior_content,  # LLM-enriched content → rich PDFs
             )
             status = interior_result.get("status", "completed")
             print(f"[{status.upper()}]")

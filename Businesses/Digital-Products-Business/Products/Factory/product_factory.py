@@ -55,6 +55,26 @@ for d in [OUTPUT_DIR, DECISIONS_DIR, RESEARCH_DIR, REPORTS_DIR, ARCHIVE_DIR]:
     d.mkdir(parents=True, exist_ok=True)
 
 
+# ── LLM Provider (optional — graceful fallback) ────────────────────────────────
+
+_LLM_AVAILABLE = False
+_call_llm_for_task = None
+
+_creative_provider_path = BUSINESS_DIR / "Creative" / "provider.py"
+if _creative_provider_path.exists():
+    try:
+        _cp_spec = importlib.util.spec_from_file_location(
+            "_creative_provider", str(_creative_provider_path)
+        )
+        if _cp_spec and _cp_spec.loader:
+            _cp_mod = importlib.util.module_from_spec(_cp_spec)
+            _cp_spec.loader.exec_module(_cp_mod)
+            if hasattr(_cp_mod, "call_llm_for_task"):
+                _call_llm_for_task = _cp_mod.call_llm_for_task
+                _LLM_AVAILABLE = True
+    except Exception:
+        pass  # LLM enrichment silently disabled — template fallback active
+
 # ── Helpers ────────────────────────────────────────────────────────────────────
 
 def _now_iso() -> str:
@@ -542,6 +562,9 @@ class ProductFactory:
             },
         }
 
+        # LLM enrichment (optional — gracefully falls back to template content)
+        product = self._enrich_content_with_llm(product)
+
         # Persist (must happen BEFORE rendering — Design factory reads the file)
         self._save_product(product)
 
@@ -729,6 +752,158 @@ class ProductFactory:
         if any(w in section_lower for w in ["reflection", "journal", "review"]):
             return "Gentle and reflective"
         return "Instructive but warm"
+
+    # ── LLM Content Enrichment (optional, graceful fallback) ────────────────
+
+    def _enrich_content_with_llm(self, product: dict) -> dict:
+        """Enrich product description and content sections using LLM.
+
+        Uses the Creative/provider chain (NVIDIA → OpenRouter → Gemini).
+        Falls back to template-generated content if LLM is unavailable or fails.
+        Returns the (possibly enriched) product dict.
+        """
+        if not _LLM_AVAILABLE or _call_llm_for_task is None:
+            return product
+
+        title = product.get("title", "")
+        topic = product.get("topic", "")
+        product_type = product.get("type", "")
+        spec = PRODUCT_TYPES.get(product_type, {})
+        type_label = spec.get("label", product_type)
+        sections = product.get("content_sections", [])
+        section_titles = [s["title"] for s in sections]
+
+        # 1. Enrich product description
+        try:
+            desc_prompt = (
+                f"You are a copywriter for the Calm Mind Blueprint brand — warm, "
+                f"science-backed, practical. Write a compelling product description "
+                f"for a {type_label} titled \"{title}\" focused on {topic}.\n\n"
+                f"Guidelines:\n"
+                f"- Use second-person ('you')\n"
+                f"- 2-3 short paragraphs, each 1-3 sentences\n"
+                f"- Be specific and concrete to {topic}, not generic\n"
+                f"- Tone: warm, evidence-based, empathetic\n"
+                f"- Do NOT make medical claims or guarantees\n"
+                f"- No clichés like 'transform your life' or 'game-changer'\n"
+            )
+            enriched_desc = _call_llm_for_task(desc_prompt, task="strategy")
+            if enriched_desc and len(enriched_desc.strip()) > 50:
+                product["description"] = enriched_desc.strip()
+                # Also update the Gumroad listing description
+                if "gumroad_listing" in product:
+                    product["gumroad_listing"]["description"] = enriched_desc.strip()
+        except Exception:
+            pass  # Keep template-generated description
+
+        # 2. Enrich content sections and generate interior content blocks
+        if not section_titles:
+            return product
+
+        try:
+            sections_prompt = (
+                f"Generate enriched content for a {type_label} titled \"{title}\" "
+                f"about {topic}.\n\n"
+                f"Product sections:\n{json.dumps(section_titles, indent=2)}\n\n"
+                f"Return valid JSON ONLY. Use this exact structure:\n"
+                f"{{\n"
+                f'  "sections": [\n'
+                f"    {{\n"
+                f'      "title": "section title",\n'
+                f'      "description": "1-2 sentence description specific to {topic}",\n'
+                f'      "key_points": ["3-4 specific actionable points for this section"],\n'
+                f'      "image_prompt": "Pollinates image prompt — teal/charcoal, warm, minimal, covers the section concept visually, no text in image, brand-consistent",\n'
+                f'      "interior_blocks": [\n'
+                f'        {{"type": "heading1", "text": "..."}},\n'
+                f'        {{"type": "body", "text": "50-100 words, warm and practical"}},\n'
+                f'        {{"type": "exercise", "prompt": "Question for the reader", "lines": 4}},\n'
+                f'        {{"type": "tip_box", "text": "Practical insight"}}\n'
+                f"      ]\n"
+                f"    }}\n"
+                f"  ]\n"
+                f"}}\n\n"
+                f"Brand voice: warm, science-backed, practical, empathetic. "
+                f"No medical claims. No generic filler — every block must be "
+                f"specific to {topic}.\n"
+                f"Valid block types: title_page, page_break, chapter, heading1, "
+                f"body, exercise, checklist, reflection, quote, tip_box.\n"
+                f"For image_prompt: Use brand palette (teal #4A9E8E, charcoal #2D2A26, "
+                f"warm amber #E8A87C). Describe a scene, NOT text. "
+                f"Style: minimal, warm, professional, calming. "
+                f"No text or words in the image."
+            )
+            raw = _call_llm_for_task(sections_prompt, task="strategy")
+
+            # Strip markdown code fences if present
+            raw = raw.strip()
+            if raw.startswith("```"):
+                lines = raw.split("\n")
+                start = 1 if lines[0].startswith("```") else 0
+                end = -1 if lines[-1].strip().startswith("```") else len(lines)
+                raw = "\n".join(lines[start:end]).strip()
+
+            parsed = json.loads(raw)
+            enriched = parsed.get("sections", [])
+
+            if enriched and len(enriched) == len(sections):
+                has_blocks = False
+                for i, enriched_s in enumerate(enriched):
+                    if "key_points" in enriched_s:
+                        sections[i]["key_points"] = enriched_s["key_points"]
+                    if "description" in enriched_s:
+                        sections[i]["description"] = enriched_s["description"]
+                    if "image_prompt" in enriched_s and enriched_s["image_prompt"]:
+                        sections[i]["image_prompt"] = enriched_s["image_prompt"]
+                    blocks = enriched_s.get("interior_blocks")
+                    if blocks:
+                        sections[i]["_interior_blocks"] = blocks
+                        has_blocks = True
+
+                product["content_sections"] = sections
+
+                # Build full interior content for the Design factory
+                if has_blocks:
+                    interior = self._build_interior_content(title, product_type, sections)
+                    if interior:
+                        product["interior_content"] = interior
+        except Exception:
+            pass  # Keep template-generated sections
+
+        return product
+
+    @staticmethod
+    def _build_interior_content(
+        title: str, product_type: str, sections: list[dict]
+    ) -> list[dict]:
+        """Assemble interior content blocks from enriched section data."""
+        blocks: list[dict] = []
+        blocks.append({"type": "title_page", "title": title})
+        blocks.append({"type": "page_break"})
+
+        for section in sections:
+            # Use LLM-generated blocks if available
+            interior_blocks = section.get("_interior_blocks")
+            if interior_blocks:
+                blocks.extend(interior_blocks)
+            else:
+                # Fallback: build basic blocks from key_points
+                blocks.append({
+                    "type": "heading1",
+                    "text": section.get("title", ""),
+                })
+                blocks.append({
+                    "type": "body",
+                    "text": section.get(
+                        "description",
+                        f"Explore the key concepts and practical exercises in this section.",
+                    ),
+                })
+                for kp in section.get("key_points", []):
+                    blocks.append({"type": "body", "text": f"• {kp}"})
+
+            blocks.append({"type": "page_break"})
+
+        return blocks
 
     # ── Quality Gate ────────────────────────────────────────────────────────
 

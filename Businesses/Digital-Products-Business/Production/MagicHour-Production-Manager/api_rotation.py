@@ -1,21 +1,19 @@
-"""API Rotation — Multi-Account Segment Rotation System.
+"""API Rotation — Single-Account Platform Config.
 
 Single source of truth for ALL platform rotation configuration.
 production_manager.py imports PLATFORM_ROTATION from here.
 
-Part 14 upgrade:
-  - Dynamic health-based account weighting (prefers healthier accounts
-    over preferred-but-exhausted ones)
-  - Takes dispatch_id for Decision Engine traceability
-  - Quality tracking for rotation decisions
-  - Config is now the single source of truth — no duplication in
-    production_manager.py
-  - Structured logging
+Phase 1.9+ changes:
+  - Each platform uses exactly 1 account per render (no multi-segment)
+  - Single account runs until credits exhausted, THEN fallback chain
+  - New durations: tiktok 7s, instagram_reel 7s, youtube_short 10s
+  - Pinterest removed (image-only via Pollinations)
+  - Facebook/X removed (not active yet)
 
 Usage:
     rotation = APIRotation()
-    plan = rotation.build_rotation_plan("youtube_short")
-    # Returns: [("Segment-A", "5"), ("Segment-B", "6"), ("Segment-C", "7")]
+    plan = rotation.build_rotation_plan("tiktok")
+    # Returns: [{"label": "Video", "account": "1", "duration_s": 7, ...}]
 """
 
 from __future__ import annotations
@@ -30,62 +28,43 @@ logger = logging.getLogger("factory.api_rotation")
 
 # ── Platform Rotation Configs (SINGLE SOURCE OF TRUTH) ──────────────────────
 #
-# These are the canonical definitions. production_manager.py imports them.
-# Any change to segment count, account assignment, or duration MUST be made
-# here and only here.
+# Each platform gets 1 account and 1 straight render (no segment split).
+# When an account exhausts its credits, the fallback chain picks the next
+# healthy account. All 11 accounts (1-11) are available in the pool.
 
 PLATFORM_ROTATION = {
     "tiktok": {
-        "segments": 2,
-        "accounts": ["1", "2"],
-        "total_s": 8,
-        "segment_s": 4,
+        "segments": 1,
+        "accounts": ["1"],
+        "total_s": 7,
+        "segment_s": 7,
     },
     "instagram_reel": {
-        "segments": 2,
-        "accounts": ["3", "4"],
-        "total_s": 8,
-        "segment_s": 4,
+        "segments": 1,
+        "accounts": ["3"],
+        "total_s": 7,
+        "segment_s": 7,
     },
     "youtube_short": {
-        "segments": 3,
-        "accounts": ["5", "6", "7"],
-        "total_s": 12,
-        "segment_s": 4,
-    },
-    "pinterest": {
-        "segments": 2,
-        "accounts": ["1", "8"],
-        "total_s": 8,
-        "segment_s": 4,
-    },
-    # ── Expanded platforms (Phase C) ─────────────────────────────────────────
-    "facebook": {
-        "segments": 2,
-        "accounts": ["9", "10"],
-        "total_s": 8,
-        "segment_s": 4,
-    },
-    "x": {
         "segments": 1,
-        "accounts": ["11"],
-        "total_s": 4,
-        "segment_s": 4,
+        "accounts": ["5"],
+        "total_s": 10,
+        "segment_s": 10,
     },
 }
 
-SEGMENT_LABELS = ["Segment-A", "Segment-B", "Segment-C", "Segment-D", "Segment-E"]
+SEGMENT_LABELS = ["Video"]
 
 # Fallback accounts for when primaries are exhausted — ordered by preference
 FALLBACK_CHAIN = ["11", "10", "9", "8", "7", "6", "5", "4", "3", "2", "1"]
 
 
 class APIRotation:
-    """Manages multi-account API rotation per platform.
+    """Manages single-account API rotation per platform.
 
-    Part 14: Dynamic health-based assignment. Accounts are sorted by
-    health (credits remaining, call success rate) so the healthiest
-    available account is preferred, not just the statically configured one.
+    Each platform uses 1 account until credit exhaustion, then the
+    fallback chain provides the next healthy account. Accounts track
+    their own credit usage via AccountPool (persisted to disk).
     """
 
     def __init__(self, account_pool: Optional[AccountPool] = None):
@@ -104,9 +83,9 @@ class APIRotation:
     ) -> list[dict]:
         """Build a rotation plan for a platform.
 
-        Assigns accounts to segments using dynamic health-based sorting,
-        not the static account list. The healthiest available account
-        gets assigned first.
+        Returns a single-entry plan with the healthiest available account
+        for this platform. If the preferred account is exhausted, falls
+        back to the next healthy account from the pool.
 
         Args:
             platform: Target platform key ("tiktok", "youtube_short", etc.)
@@ -114,9 +93,14 @@ class APIRotation:
             quality_tracker: Optional DecisionQualityTracker for scoring.
 
         Returns:
-            List of dicts: [{"label": "Segment-A", "account": "1",
-                             "duration_s": 4, "segment_index": 0,
-                             "preferred": "1", "health_score": 1.0}, ...]
+            List with one dict: {
+                "label": "Video",
+                "account": "3",
+                "preferred": "3",
+                "duration_s": 7,
+                "segment_index": 0,
+                "health_score": 1.0,
+            }
         """
         if dispatch_id:
             self._last_dispatch_id = dispatch_id
@@ -124,54 +108,51 @@ class APIRotation:
         config = PLATFORM_ROTATION.get(platform, PLATFORM_ROTATION["tiktok"])
         plan = []
 
-        # Part 14: Build a sorted pool of healthy accounts
+        # Build a sorted pool of healthy candidates
         healthy_candidates = self._get_healthy_sorted()
 
-        for i, preferred_account in enumerate(config["accounts"]):
-            label = SEGMENT_LABELS[i] if i < len(SEGMENT_LABELS) else f"Segment-{chr(65 + i)}"
-            used_accounts = [p["account"] for p in plan if p.get("account")]
+        # Single segment — pick the best account
+        preferred_account = config["accounts"][0]
+        assigned_account = preferred_account
+        health_score = 1.0
 
-            # Try preferred account first if it's healthy
-            assigned_account = preferred_account
-            health_score = 1.0
-
-            preferred_health = self._get_account_health(preferred_account)
-            if preferred_health is not None:
-                health_score = preferred_health
-                # Check if preferred is actually available
-                account = self.account_pool.next_healthy(
-                    preferred_account=preferred_account,
-                    exclude=used_accounts,
-                )
-                if not account:
-                    # Preferred exhausted — use healthiest unused
-                    assigned_account, health_score = self._find_healthiest_unused(
-                        healthy_candidates, used_accounts + [preferred_account]
-                    )
-            else:
-                # Preferred doesn't exist in pool — use fallback
+        preferred_health = self._get_account_health(preferred_account)
+        if preferred_health is not None:
+            health_score = preferred_health
+            # Check if preferred is available
+            account = self.account_pool.next_healthy(
+                preferred_account=preferred_account,
+            )
+            if not account:
+                # Preferred exhausted — use healthiest available
                 assigned_account, health_score = self._find_healthiest_unused(
-                    healthy_candidates, used_accounts
+                    healthy_candidates, [preferred_account]
                 )
+        else:
+            # Preferred doesn't exist in pool — use healthiest
+            assigned_account, health_score = self._find_healthiest_unused(
+                healthy_candidates, []
+            )
 
-            if not assigned_account:
-                logger.warning("No healthy accounts left",
-                               extra={"platform": platform, "segment": label})
-                assigned_account = ""
-                health_score = 0.0
+        if not assigned_account:
+            logger.warning("No healthy accounts left",
+                           extra={"platform": platform})
+            assigned_account = ""
+            health_score = 0.0
 
-            entry = {
-                "label": label,
-                "account": assigned_account,
-                "preferred": preferred_account,
-                "duration_s": config["segment_s"],
-                "segment_index": i,
-                "health_score": round(health_score, 2),
-            }
-            plan.append(entry)
+        entry = {
+            "label": "Video",
+            "account": assigned_account,
+            "preferred": preferred_account,
+            "duration_s": config["segment_s"],
+            "segment_index": 0,
+            "health_score": round(health_score, 2),
+        }
+        plan.append(entry)
 
         logger.info("Rotation plan built",
-                     extra={"platform": platform, "segments": len(plan),
+                     extra={"platform": platform, "account": assigned_account,
+                            "preferred": preferred_account,
                             "dispatch_id": dispatch_id})
 
         # Create quality record if tracker available
@@ -179,7 +160,7 @@ class APIRotation:
 
         return plan
 
-    # ── Dynamic Health-Based Assignment (Part 14) ──────────────────────────
+    # ── Dynamic Health-Based Assignment ─────────────────────────────────────
 
     def _get_account_health(self, account_id: str) -> Optional[float]:
         """Get a health score [0, 1] for a single account.
@@ -236,7 +217,7 @@ class APIRotation:
                 return aid, health
         return "", 0.0
 
-    # ── Quality Tracking (Part 14) ─────────────────────────────────────────
+    # ── Quality Tracking ───────────────────────────────────────────────────
 
     def _record_quality(self, plan: list[dict], quality_tracker: Any,
                          dispatch_id: str):

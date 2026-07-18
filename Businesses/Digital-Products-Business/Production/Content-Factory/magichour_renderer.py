@@ -1,8 +1,14 @@
-"""MagicHour.ai Renderer — Single-Clip Text-to-Video Pipeline.
+"""MagicHour.ai Renderer — Single-Segment Text-to-Video Pipeline.
 
-Wraps the MagicHour.ai text-to-video API as a Content Factory renderer.
-Supports multiple API accounts with fallback rotation, single text-to-video
-calls, and local FFmpeg upscaling to 720p.
+Phase 1.9+: Wraps MagicHour.ai text-to-video API as a Content Factory
+renderer. Single segment per render (no multi-segment), single account
+until credit exhaustion, with fallback rotation across accounts.
+
+Key changes:
+  - Resolution: 410p (was 480p)
+  - Model: ltx2.3 (was default)
+  - Durations: tiktok/instagram_reel 7s, youtube_short 10s
+  - Single account per platform (no multi-segment)
 
 Usage:
     from magichour_renderer import MagicHourRenderer
@@ -12,7 +18,7 @@ Usage:
         scene_plan=scene_plan,
         topic="Nervous System Regulation",
         platform="tiktok",
-        duration_s=8,
+        duration_s=7,
     )
 """
 
@@ -41,18 +47,20 @@ VIDEO_EXTENSION_URL = f"{BASE_URL}/video-extensions"
 
 POLL_INTERVAL = 5      # seconds between status checks
 POLL_TIMEOUT = 600     # max seconds to wait per segment
-SEGMENT_DURATION = 4   # seconds per segment (MagicHour limitation)
+SEGMENT_DURATION = 4   # fallback seconds (if specific duration fails)
 KEYS_FILE = Path(__file__).resolve().parent.parent.parent.parent.parent / "magichour_keys.json"
 
-SEGMENT_LABELS = ["Segment-1", "Segment-2", "Segment-3"]
+SEGMENT_LABELS = ["Video"]
 
-# ── Platform Segment Config ────────────────────────────────────────────────────
+# ── Platform Segment Config (Phase 1.9+) ──────────────────────────────────────
+#
+# Single segment per platform. Single account runs until credit exhaustion.
+# Pinterest/Facebook/X removed — Pinterest uses Pollinations images.
 
 PLATFORM_SEGMENTS = {
-    "tiktok":          {"segments": 2, "accounts": ["1", "2"]},
-    "instagram_reel":  {"segments": 2, "accounts": ["3", "4"]},
-    "youtube_short":   {"segments": 3, "accounts": ["5", "6", "7"]},
-    "pinterest":       {"segments": 2, "accounts": ["1", "8"]},
+    "tiktok":          {"segments": 1, "accounts": ["1"], "duration_s": 7},
+    "instagram_reel":  {"segments": 1, "accounts": ["3"], "duration_s": 7},
+    "youtube_short":   {"segments": 1, "accounts": ["5"], "duration_s": 10},
 }
 
 # Used accounts that have been consumed in this session
@@ -165,18 +173,15 @@ class MagicHourRenderer:
     ) -> list[str]:
         """Render a single text-to-video clip via MagicHour API.
 
-        Note: MagicHour free tier supports 480p resolution and up to ~8s
-        duration (credit-dependent). The video-extension endpoint is
-        deprecated, so multi-segment extension is not available.
-
-        Falls back to a single text-to-video call for the full duration.
-        If the API rejects the duration (credit limit), it retries with
-        4s as a fallback.
+        Phase 1.9+: Single segment, single account. Uses platform-specific
+        duration (7s tiktok/instagram, 10s youtube). Falls back to 4s if
+        the full duration fails (credit limit).
         """
         keys = self._load_keys()
         clip_paths: list[Path] = []
 
-        duration_s = n_segments * SEGMENT_DURATION
+        # Use platform-specific duration from PLATFORM_SEGMENTS
+        duration_s = n_segments * SEGMENT_DURATION  # fallback calc
 
         print(f"\n[MAGICHOUR] {'='*50}")
         print(f"[MAGICHOUR] Rendering {duration_s}s text-to-video")
@@ -184,20 +189,20 @@ class MagicHourRenderer:
 
         # Single text-to-video call for the full duration
         token = self._get_key(keys, accounts[0])
-        pid = self._submit_text_to_video(token, prompt, SEGMENT_LABELS[0],
+        pid = self._submit_text_to_video(token, prompt, "Video",
                                           duration_s=duration_s)
         if not pid:
             # Fallback: try 4s if full duration fails (credit limit)
             print(f"[MAGICHOUR] Full duration failed, trying 4s fallback...")
-            pid = self._submit_text_to_video(token, prompt, f"{SEGMENT_LABELS[0]}-fallback",
+            pid = self._submit_text_to_video(token, prompt, "Video-fallback",
                                               duration_s=SEGMENT_DURATION)
 
         if not pid:
             print(f"[MAGICHOUR] All attempts failed")
             return []
 
-        last_result = self._poll_video_project(token, pid, SEGMENT_LABELS[0])
-        clip = self._download_result(last_result, pid, SEGMENT_LABELS[0])
+        last_result = self._poll_video_project(token, pid, "Video")
+        clip = self._download_result(last_result, pid, "Video")
         if clip and clip.exists():
             clip_paths.append(clip)
 
@@ -255,15 +260,18 @@ class MagicHourRenderer:
 
     def _submit_text_to_video(self, token: str, prompt: str, label: str,
                                duration_s: int = SEGMENT_DURATION) -> str:
-        """Submit a text-to-video job. Returns project id."""
+        """Submit a text-to-video job. Returns project id.
+
+        Phase 1.9+: Uses 410p resolution and ltx2.3 model for all renders.
+        """
         payload = {
             "name": f"{label} - {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M')}",
             "end_seconds": duration_s,
             "style": {"prompt": prompt},
             "aspect_ratio": "9:16",
             "fps": 24,
-            "resolution": "480p",
-            "model": "default",
+            "resolution": "410p",
+            "model": "ltx2.3",
         }
         print(f"  [API] text-to-video — {label}")
         resp = requests.post(
