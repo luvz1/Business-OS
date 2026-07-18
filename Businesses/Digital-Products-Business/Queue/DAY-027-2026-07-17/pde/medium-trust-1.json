@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-27",
+  "decision_id": "ddc-027-medium-7ff85fb1",
+  "platform": "medium",
+  "topic": "Grounding & Presence",
+  "format": "medium_article",
+  "content_type": "trust",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "conversational, relatable",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Building confidence through Grounding & Presence: a transparent, relatable approach to anxiety.",
+  "key_points": [
+    "A relatable moment: when Grounding & Presence clicked for me",
+    "Why Grounding & Presence aligns with how we naturally heal",
+    "Behind the science: Grounding & Presence isn't as complicated as it sounds",
+    "Real stories from people who use Grounding & Presence for anxiety",
+    "An invitation to try Grounding & Presence at your own pace"
+  ],
+  "hook_direction": "story",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 15000,
+    "media_type": "text"
+  }
+}

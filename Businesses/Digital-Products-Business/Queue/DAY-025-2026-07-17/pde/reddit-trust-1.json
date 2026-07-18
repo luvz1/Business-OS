@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-25",
+  "decision_id": "ddc-025-reddit-d8e83092",
+  "platform": "reddit",
+  "topic": "Nervous System Regulation",
+  "format": "reddit_post",
+  "content_type": "trust",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "conversational, relatable",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Building confidence through Nervous System Regulation: a transparent, relatable approach to anxiety.",
+  "key_points": [
+    "A relatable moment: when Nervous System Regulation clicked for me",
+    "Why Nervous System Regulation aligns with how we naturally heal",
+    "Behind the science: Nervous System Regulation isn't as complicated as it sounds",
+    "Real stories from people who use Nervous System Regulation for anxiety",
+    "An invitation to try Nervous System Regulation at your own pace"
+  ],
+  "hook_direction": "story",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 40000,
+    "media_type": "text"
+  }
+}

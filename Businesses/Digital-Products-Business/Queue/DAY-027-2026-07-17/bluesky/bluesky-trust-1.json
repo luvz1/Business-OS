@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-07e94c3a",
+  "brief_id": "07e94c3a-6646-423e-963e-a61245b06bd7",
+  "source_brief": "07e94c3a-6646-423e-963e-a61245b06bd7",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "I learned this about Grounding & Presence the hard way.\n\nGrounding & Presence is one of the most effective tools for calming an overactive nervous system\n\nFollow @thecalmmindz for daily anxiety relief tips",
+  "hook": "I learned this about Grounding & Presence the hard way.",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "references": [],
+  "content_type": "trust",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "I learned this about Grounding & Presence the hard way."
+    },
+    {
+      "type": "body",
+      "text": "Grounding & Presence is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Follow @thecalmmindz for daily anxiety relief tips"
+    }
+  ],
+  "character_count": 205,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-17T14:00:03.690897+00:00"
+}

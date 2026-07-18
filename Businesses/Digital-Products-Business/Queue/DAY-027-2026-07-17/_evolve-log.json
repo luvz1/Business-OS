@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.288607",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.290163",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.291349",
+        "brief_id": "e146708e-0a49-437c-adba-ffb60104aaee"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.432293",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-e146708e"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.583297",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:02.288595"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.586264",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.587439",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.587708",
+        "brief_id": "64deb1c0-4f93-45ae-8567-b39e7286f513"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.735567",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-64deb1c0"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.861957",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:02.586255"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.866598",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.868320",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:02.868641",
+        "brief_id": "a3caf02b-8545-4f16-b4f9-d41b9f43b8cf"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.003476",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-a3caf02b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.155570",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:02.866591"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.158654",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.159847",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.160156",
+        "brief_id": "0636b192-44d3-4d71-80b9-7654ea48ec4c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.311607",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-0636b192"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.451654",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:03.158648"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.454568",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.455938",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.456373",
+        "brief_id": "07e94c3a-6646-423e-963e-a61245b06bd7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.581233",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-07e94c3a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.707224",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:03.454560"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.710346",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.711633",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.712001",
+        "brief_id": "6e43f3d7-e57e-467c-9f58-2621111bd71a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.838538",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-6e43f3d7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.964068",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:03.710340"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.969385",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.970455",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:03.970765",
+        "brief_id": "388119d1-6160-4b71-8125-fcf131434e3a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.106587",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-388119d1"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.292590",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:03.969372"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.295942",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.297013",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.297436",
+        "brief_id": "2f64b4fe-339e-4f83-a0aa-82e0020042fc"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.422536",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-2f64b4fe"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.549006",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:04.295936"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.554382",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.555349",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.555707",
+        "brief_id": "1566dfd8-04ad-4ea2-85d2-fe5c6173f4a2"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.680251",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-1566dfd8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.808275",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:04.554376"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.811186",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.812990",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.813570",
+        "brief_id": "b6f0aa40-e373-413e-a1f9-f8053c24f2f3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:04.935065",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-b6f0aa40"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.063937",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:04.811164"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.066793",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.067518",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.067838",
+        "brief_id": "ce512941-e72b-41af-a5dd-c48d1bea59db"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.179751",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-ce512941"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.304463",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:05.066786"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.307559",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.308529",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.308987",
+        "brief_id": "ee011752-e4f3-4522-90f3-cbaf00d60c13"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.433901",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-ee011752"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.560758",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:05.307553"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.564750",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.565698",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.566046",
+        "brief_id": "7a19262d-9bf7-4142-bee0-62b3d388420b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.688768",
+        "writer": "Article-Writer",
+        "script_id": "art-7a19262d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.820145",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:05.564739"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.823637",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.824779",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.825140",
+        "brief_id": "376daca2-07a3-4609-8609-c9eec5242aa2"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:05.946798",
+        "writer": "Article-Writer",
+        "script_id": "art-376daca2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.080930",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:05.823615"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.085465",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.086478",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.086766",
+        "brief_id": "a8cbded3-0d2c-4adb-93b9-ee5c39dbb96b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.213238",
+        "writer": "Article-Writer",
+        "script_id": "art-a8cbded3"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.339969",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:06.085458"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.343990",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.345042",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.345438",
+        "brief_id": "b9ad4ef6-1316-4128-9c03-9fec0e99b67b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.471920",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-b9ad4ef6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.599170",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:06.343979"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.603849",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.606602",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.606982",
+        "brief_id": "ee0398c9-c835-4fc5-b3b6-052d17a097f2"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.734264",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-ee0398c9"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.861082",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:06.603840"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.865711",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.867228",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.867595",
+        "brief_id": "71d1c5ad-218a-428f-85be-8603534741d4"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:06.992142",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-71d1c5ad"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.119220",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:06.865705"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.122613",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.123697",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.123970",
+        "brief_id": "6be50f75-2c4a-4cbe-a175-611384798440"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.249539",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-6be50f75"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.374901",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:07.122607"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.378363",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.379299",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.379711",
+        "brief_id": "bb907f31-fdcb-49f5-a8a4-94f6665e1676"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.504001",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-bb907f31"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.634295",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:07.378357"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.637493",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.638501",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.638796",
+        "brief_id": "7ae9fa91-b584-404d-8c46-1cb9e229e3ef"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.764289",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-7ae9fa91"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.890806",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:07.637487"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.894632",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.895889",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:07.896159",
+        "brief_id": "193077d4-c138-40b3-9926-70ae0e806189"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.026602",
+        "writer": "Article-Writer",
+        "script_id": "art-193077d4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.154925",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:07.894623"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.158855",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.159977",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.160240",
+        "brief_id": "bc6f0f9a-d997-4714-b150-82776b9fae7c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.287265",
+        "writer": "Article-Writer",
+        "script_id": "art-bc6f0f9a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.416793",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:08.158833"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.421544",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.422454",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.422772",
+        "brief_id": "809a612d-ce83-418a-91b8-3cfe0721be68"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.547576",
+        "writer": "Article-Writer",
+        "script_id": "art-809a612d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.674184",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:08.421537"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.677820",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.678719",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.678972",
+        "brief_id": "d261b7d1-34dd-49ac-8c90-13534f49cd32"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.804846",
+        "writer": "Article-Writer",
+        "script_id": "art-d261b7d1"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.934159",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:08.677813"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.937617",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.940172",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:08.940527",
+        "brief_id": "767d4351-a1e2-46e5-93ce-95f41073e349"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.064574",
+        "writer": "Article-Writer",
+        "script_id": "art-767d4351"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.192338",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:08.937611"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.196424",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.197565",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.197843",
+        "brief_id": "bbc310e7-e988-4d55-8f8a-8e65b7df671d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.324164",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-bbc310e7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.453588",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:09.196412"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.456834",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.457940",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.458281",
+        "brief_id": "84eb1f72-3e25-4044-9553-c4f00157527e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.583503",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-84eb1f72"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.714753",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:09.456828"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.719716",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.720773",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.721083",
+        "brief_id": "5bc3bbad-f32e-4195-9f4f-35bf0d3576e9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.842788",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-5bc3bbad"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.968878",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:09.719710"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.972592",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.973911",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:09.974170",
+        "brief_id": "ab0f9652-cadb-4fcc-98db-2640f39d0703"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.106130",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-ab0f9652"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.236970",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:09.972586"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.240188",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.241043",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.241410",
+        "brief_id": "4992798c-759d-43b2-b742-e5596b3f6871"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.365641",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-4992798c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.494971",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:10.240182"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.498485",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.499457",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.499771",
+        "brief_id": "f3db02ab-29b6-4ded-a6c0-4b624446e4cf"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.625832",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f3db02ab"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.755787",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:10.498478"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.759820",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.761256",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.761609",
+        "brief_id": "ba7b4141-86e8-42c6-8655-e4da517d11f7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:10.887052",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-ba7b4141"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.018212",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:10.759806"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.021781",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.024236",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.024556",
+        "brief_id": "a9a3c192-d16d-46fd-8109-b886b8333d04"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.201174",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-a9a3c192"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.331343",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:11.021774"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.335420",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.336525",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.336907",
+        "brief_id": "8e46fbe0-2864-4e5e-97fe-a347baea7687"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.459602",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-8e46fbe0"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.586162",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:11.335414"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.589441",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.590535",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.590833",
+        "brief_id": "fb11b488-cccf-4f36-8e1e-246fd7f803d7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.716119",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-fb11b488"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.846081",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:11.589435"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.849697",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.850578",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.851030",
+        "brief_id": "46203920-df9f-417a-8c88-5cbdfacd470c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:11.977364",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-46203920"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:12.111022",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:11.849691"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Grounding & Presence",
+    "day": 27,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:12.114812",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:12.115958",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-027-2026-07-17\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:12.116217",
+        "brief_id": "e4b3f1f2-1469-4e35-a7ab-335af78ead0b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:12.242572",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-e4b3f1f2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-17T07:00:12.371916",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-17T07:00:12.114805"
+  }
+]

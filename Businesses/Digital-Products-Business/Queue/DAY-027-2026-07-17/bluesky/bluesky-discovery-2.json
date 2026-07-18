@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-0636b192",
+  "brief_id": "0636b192-44d3-4d71-80b9-7654ea48ec4c",
+  "source_brief": "0636b192-44d3-4d71-80b9-7654ea48ec4c",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "The truth about Grounding & Presence that nobody talks about.\n\nGrounding & Presence is one of the most effective tools for calming an overactive nervous system\n\nShare this with someone who needs to hear it",
+  "hook": "The truth about Grounding & Presence that nobody talks about.",
+  "cta": "Share this with someone who needs to hear it",
+  "references": [],
+  "content_type": "discovery",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "The truth about Grounding & Presence that nobody talks about."
+    },
+    {
+      "type": "body",
+      "text": "Grounding & Presence is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Share this with someone who needs to hear it"
+    }
+  ],
+  "character_count": 205,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-17T14:00:03.435318+00:00"
+}

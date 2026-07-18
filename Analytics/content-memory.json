@@ -1,7 +1,7 @@
 {
   "techniques_used": {
-    "tiktok": 20,
-    "unknown": 22
+    "tiktok": 40,
+    "unknown": 44
   },
   "hooks_used": [
     "30-second breathing stops panic attacks?",
@@ -34,7 +34,7 @@
     "the 30-second breathing",
     "the physiological sigh"
   ],
-  "last_generated": "2026-07-16T14:00:02Z",
+  "last_generated": "2026-07-17T14:00:02Z",
   "quality_history": [
     {
       "iteration": 1,
@@ -42,21 +42,24 @@
       "average_score": 0,
       "total_runs": 0,
       "trend": "no_data"
+    },
+    {
+      "iteration": 2,
+      "date": "2026-07-17",
+      "average_score": 0,
+      "total_runs": 0,
+      "trend": "no_data"
     }
   ],
-  "learning_iterations": 1,
+  "learning_iterations": 2,
   "recommendations": [
     {
-      "iteration": 1,
-      "date": "2026-07-16",
+      "iteration": 2,
+      "date": "2026-07-17",
       "recommendations": [
         {
           "priority": "info",
           "action": "Run initial pipeline batch to establish quality baseline."
-        },
-        {
-          "priority": "info",
-          "action": "Initialize content memory with first batch of generated hooks and techniques."
         }
       ]
     }
