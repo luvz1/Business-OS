@@ -1,0 +1,1 @@
+"""Publishing Department test suite."""

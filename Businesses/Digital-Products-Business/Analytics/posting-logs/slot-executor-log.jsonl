@@ -203,3 +203,5 @@
 {"timestamp": "2026-07-18T18:30:49.914518", "slot": "18:30", "status": "partial", "detail": "Evening Flex"}
 {"timestamp": "2026-07-18T20:00:06.192648", "slot": "woop", "status": "ok", "detail": "tiktok posted"}
 {"timestamp": "2026-07-18T20:00:06.193485", "slot": "20:00", "status": "ok", "detail": "TikTok #4"}
+{"timestamp": "2026-07-18T21:00:11.428034", "slot": "story", "status": "ok", "detail": "Instagram Story posted"}
+{"timestamp": "2026-07-18T21:00:11.428795", "slot": "21:00", "status": "ok", "detail": "Instagram Story #4"}

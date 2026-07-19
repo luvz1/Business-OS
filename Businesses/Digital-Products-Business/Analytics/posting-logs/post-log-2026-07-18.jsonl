@@ -32,3 +32,9 @@
 {"timestamp": "2026-07-19T03:00:03.709949Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
 {"timestamp": "2026-07-19T03:00:04.940275Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
 {"timestamp": "2026-07-19T03:00:06.151641Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-19T04:00:04.747512Z", "platform": "Instagram Story", "postId": "152263322689863680", "status": "success", "error": ""}
+{"timestamp": "2026-07-19T04:00:06.073629Z", "platform": "Instagram Story", "postId": "152263328167624704", "status": "success", "error": ""}
+{"timestamp": "2026-07-19T04:00:07.412524Z", "platform": "Instagram Story", "postId": "152263333729271808", "status": "success", "error": ""}
+{"timestamp": "2026-07-19T04:00:08.711120Z", "platform": "Instagram Story", "postId": "152263339295113216", "status": "success", "error": ""}
+{"timestamp": "2026-07-19T04:00:10.028797Z", "platform": "Instagram Story", "postId": "152263344743514112", "status": "success", "error": ""}
+{"timestamp": "2026-07-19T04:00:11.383494Z", "platform": "Instagram Story", "postId": "152263350523265024", "status": "success", "error": ""}
