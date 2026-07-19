@@ -49,6 +49,7 @@ DECISIONS_LOG = BUSINESS_DIR / "Decision-Executive" / "decisions-log.md"
 
 # ── Script paths ─────────────────────────────────────────────────────────────
 SCRIPTS_DIR = FACTORY_DIR / "scripts"
+INTAKE_PIPELINE = SCRIPTS_DIR / "intake_pipeline.py"
 DECISION_GATE = SCRIPTS_DIR / "decision_gate.py"
 REDDIT_POSTER = SCRIPTS_DIR / "reddit_poster.py"
 QUORA_POSTER = SCRIPTS_DIR / "quora_poster.py"
@@ -155,6 +156,54 @@ def run_script(script_path: Path, args: list[str], label: str) -> dict:
     except Exception as e:
         print(f"  [{label}] ✗ Unexpected error: {e}")
         return {"status": "error", "error": str(e)}
+
+
+# ── Intake Pipeline ───────────────────────────────────────────────────────
+
+
+def run_intake(
+    dispatch_only: bool = False,
+    dry_run: bool = False,
+    max_dispatches: int = 0,
+) -> dict:
+    """Step 0: Run the intake pipeline to process research dispatches.
+
+    Checks for pending research intel in the Content-Factory inbox and
+    converts it into publish-ready content (merged content + pending
+    publishes) before the Decision Gate runs.
+
+    Args:
+        dispatch_only: If True, skip LLM generation, just route dispatches.
+        dry_run: If True, preview only.
+        max_dispatches: Max dispatches to process (0 = all).
+
+    Returns:
+        Dict with intake results.
+    """
+    print(f"\n{'='*60}")
+    print(f"STEP 0: INTAKE PIPELINE — Research -> Publishing Bridge")
+    print(f"{'='*60}")
+
+    if not INTAKE_PIPELINE.exists():
+        print(f"  [SKIP] Intake pipeline not found at {INTAKE_PIPELINE}")
+        log_publish("intake", "skipped", "Script not found")
+        return {"status": "skipped", "reason": "Script not found"}
+
+    args = []
+    if dispatch_only:
+        args.append("--dispatch-only")
+    if dry_run:
+        args.append("--dry-run")
+    if max_dispatches > 0:
+        args.extend(["--max", str(max_dispatches)])
+
+    result = run_script(INTAKE_PIPELINE, args, "INTAKE")
+
+    log_publish("intake",
+                "processed" if result["status"] == "success" else result["status"],
+                str(max_dispatches) if max_dispatches else "all")
+
+    return result
 
 
 # ── Decision Gate ────────────────────────────────────────────────────────
@@ -569,6 +618,7 @@ def print_daily_summary(stats: dict) -> None:
 
 
 def run_pipeline(
+    skip_intake: bool = False,
     skip_decision: bool = False,
     skip_playwright: bool = False,
     skip_scheduler: bool = False,
@@ -579,6 +629,7 @@ def run_pipeline(
     """Run the full daily publishing pipeline.
 
     Pipeline flow:
+      0. Intake Pipeline — process research intel into publish-ready content
       1. Decision Gate — approve pending content via LLM
       2. Playwright Posters — post approved Reddit/Quora/Medium content
       3. Publishing Bridge — publish WoopSocial + Buffer platforms
@@ -586,6 +637,7 @@ def run_pipeline(
       5. Analytics — collect and report
 
     Args:
+        skip_intake: Skip the intake pipeline step.
         skip_decision: Skip the decision gate step.
         skip_playwright: Skip Playwright poster scripts.
         skip_scheduler: Skip scheduler processing.
@@ -607,12 +659,21 @@ def run_pipeline(
         "start_time": start_time,
         "end_time": None,
         "dry_run": dry_run,
+        "intake": None,
         "decision_gate": None,
         "playwright_posters": [],
         "bridge_publishes": [],
         "scheduler": None,
         "analytics": None,
     }
+
+    # Step 0: Intake Pipeline
+    if not skip_intake:
+        results["intake"] = run_intake(dry_run=dry_run)
+    else:
+        print(f"\n{'='*60}")
+        print(f"STEP 0: INTAKE PIPELINE — SKIPPED")
+        print(f"{'='*60}")
 
     # Step 1: Decision Gate
     if not skip_decision:
@@ -687,6 +748,8 @@ def main():
     )
     parser.add_argument("--dry-run", action="store_true",
                         help="Simulate without publishing")
+    parser.add_argument("--skip-intake", action="store_true",
+                        help="Skip the intake pipeline (research dispatch processing)")
     parser.add_argument("--skip-decision", action="store_true",
                         help="Skip the decision gate")
     parser.add_argument("--skip-playwright", action="store_true",
@@ -706,6 +769,7 @@ def main():
     platforms = [args.platform] if args.platform else None
 
     result = run_pipeline(
+        skip_intake=args.skip_intake,
         skip_decision=args.skip_decision,
         skip_playwright=args.skip_playwright,
         skip_scheduler=args.skip_scheduler,

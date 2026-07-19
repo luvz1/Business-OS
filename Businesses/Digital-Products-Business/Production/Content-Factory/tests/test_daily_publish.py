@@ -38,6 +38,7 @@ def daily_publish_mod(daily_env, monkeypatch):
     dp.ANALYTICS_DIR = daily_env / "Analytics" / "posting-logs"
     dp.DECISIONS_LOG = daily_env / "Decision-Executive" / "decisions-log.md"
     dp.SCRIPTS_DIR = daily_env  # Point to temp root
+    dp.INTAKE_PIPELINE = dp.SCRIPTS_DIR / "intake_pipeline.py"
     dp.DECISION_GATE = dp.SCRIPTS_DIR / "decision_gate.py"
     dp.REDDIT_POSTER = dp.SCRIPTS_DIR / "reddit_poster.py"
     dp.QUORA_POSTER = dp.SCRIPTS_DIR / "quora_poster.py"
@@ -131,6 +132,99 @@ class TestRunScript:
         with patch("subprocess.run", side_effect=TimeoutExpired("cmd", 600)):
             result = dp.run_script(dp.SCRIPTS_DIR / "test.py", [], "TEST")
             assert result["status"] == "timeout"
+
+
+class TestIntakePipelineStep:
+    """Intake pipeline step (Step 0)."""
+
+    def test_intake_skipped_no_script(self, daily_publish_mod):
+        """If intake script doesn't exist, it's skipped."""
+        dp = daily_publish_mod
+        dp.INTAKE_PIPELINE = Path("/nonexistent/intake_pipeline.py")
+
+        with patch.object(dp, "log_publish") as mock_log:
+            result = dp.run_intake()
+            assert result["status"] == "skipped"
+            mock_log.assert_called_once()
+
+    def test_intake_calls_subprocess(self, daily_publish_mod):
+        """run_intake runs subprocess with intake_pipeline.py."""
+        dp = daily_publish_mod
+        dp.INTAKE_PIPELINE = dp.SCRIPTS_DIR / "intake_pipeline.py"
+
+        # Create the dummy script file so existence check passes
+        dp.INTAKE_PIPELINE.write_text("", encoding="utf-8")
+
+        mock_success = MagicMock()
+        mock_success.returncode = 0
+        mock_success.stdout = "INTAKE PIPELINE COMPLETE"
+        mock_success.stderr = ""
+
+        with patch("subprocess.run", return_value=mock_success) as mock_run:
+            result = dp.run_intake()
+            # Should have been called with intake_pipeline.py
+            intake_calls = [
+                c for c in mock_run.call_args_list
+                if "intake_pipeline" in str(c)
+            ]
+            assert len(intake_calls) >= 1
+
+    def test_intake_dispatch_only(self, daily_publish_mod):
+        """run_intake passes --dispatch-only when requested."""
+        dp = daily_publish_mod
+        dp.INTAKE_PIPELINE = dp.SCRIPTS_DIR / "intake_pipeline.py"
+        dp.INTAKE_PIPELINE.write_text("", encoding="utf-8")
+
+        mock_success = MagicMock()
+        mock_success.returncode = 0
+        mock_success.stdout = ""
+        mock_success.stderr = ""
+
+        with patch("subprocess.run", return_value=mock_success) as mock_run:
+            result = dp.run_intake(dispatch_only=True)
+            dispatch_calls = [
+                c for c in mock_run.call_args_list
+                if "--dispatch-only" in str(c)
+            ]
+            assert len(dispatch_calls) >= 1
+
+    def test_intake_dry_run(self, daily_publish_mod):
+        """run_intake passes --dry-run when requested."""
+        dp = daily_publish_mod
+        dp.INTAKE_PIPELINE = dp.SCRIPTS_DIR / "intake_pipeline.py"
+        dp.INTAKE_PIPELINE.write_text("", encoding="utf-8")
+
+        mock_success = MagicMock()
+        mock_success.returncode = 0
+        mock_success.stdout = ""
+        mock_success.stderr = ""
+
+        with patch("subprocess.run", return_value=mock_success) as mock_run:
+            result = dp.run_intake(dry_run=True)
+            dry_run_calls = [
+                c for c in mock_run.call_args_list
+                if "--dry-run" in str(c)
+            ]
+            assert len(dry_run_calls) >= 1
+
+    def test_intake_limited_max_dispatches(self, daily_publish_mod):
+        """run_intake passes --max N when max_dispatches is set."""
+        dp = daily_publish_mod
+        dp.INTAKE_PIPELINE = dp.SCRIPTS_DIR / "intake_pipeline.py"
+        dp.INTAKE_PIPELINE.write_text("", encoding="utf-8")
+
+        mock_success = MagicMock()
+        mock_success.returncode = 0
+        mock_success.stdout = ""
+        mock_success.stderr = ""
+
+        with patch("subprocess.run", return_value=mock_success) as mock_run:
+            result = dp.run_intake(max_dispatches=3)
+            max_calls = [
+                c for c in mock_run.call_args_list
+                if "--max" in str(c) and "3" in str(c)
+            ]
+            assert len(max_calls) >= 1
 
 
 class TestDecisionGateStep:
@@ -391,28 +485,32 @@ class TestPipeline:
         """With all skip flags, pipeline runs analytics only."""
         dp = daily_publish_mod
 
-        with patch.object(dp, "run_decision_gate") as mock_dg:
-            with patch.object(dp, "run_playwright_posters") as mock_pw:
-                with patch.object(dp, "publish_via_bridge") as mock_bridge:
-                    with patch.object(dp, "run_scheduler") as mock_sched:
-                        result = dp.run_pipeline(
-                            skip_decision=True,
-                            skip_playwright=True,
-                            skip_scheduler=True,
-                        )
+        with patch.object(dp, "run_intake") as mock_intake:
+            with patch.object(dp, "run_decision_gate") as mock_dg:
+                with patch.object(dp, "run_playwright_posters") as mock_pw:
+                    with patch.object(dp, "publish_via_bridge") as mock_bridge:
+                        with patch.object(dp, "run_scheduler") as mock_sched:
+                            result = dp.run_pipeline(
+                                skip_intake=True,
+                                skip_decision=True,
+                                skip_playwright=True,
+                                skip_scheduler=True,
+                            )
 
-                        mock_dg.assert_not_called()
-                        mock_pw.assert_not_called()
-                        mock_sched.assert_not_called()
-                        # publish_via_bridge runs unless platforms=[] (True in expression)
-                        mock_bridge.assert_called()
-                        assert result["analytics"] is not None
+                            mock_intake.assert_not_called()
+                            mock_dg.assert_not_called()
+                            mock_pw.assert_not_called()
+                            mock_sched.assert_not_called()
+                            # publish_via_bridge runs unless platforms=[] (True in expression)
+                            mock_bridge.assert_called()
+                            assert result["analytics"] is not None
 
     def test_run_pipeline_full(self, daily_publish_mod):
         """Full pipeline calls all steps."""
         dp = daily_publish_mod
 
-        # Create dummy script so decision gate doesn't skip
+        # Create dummy scripts so intake and decision gate don't skip
+        dp.INTAKE_PIPELINE.write_text("", encoding="utf-8")
         dp.DECISION_GATE.write_text("", encoding="utf-8")
 
         mock_success = MagicMock()
@@ -431,6 +529,7 @@ class TestPipeline:
                 with patch("daily_publish.PublishingScheduler", return_value=mock_scheduler):
                     result = dp.run_pipeline(dry_run=True)
 
+        assert "intake" in result  # Added by Step 0
         assert "decision_gate" in result
         assert "playwright_posters" in result
         assert "bridge_publishes" in result
@@ -444,15 +543,17 @@ class TestPipeline:
         """Pipeline records start/end times."""
         dp = daily_publish_mod
 
-        with patch.object(dp, "run_decision_gate", return_value={"status": "skipped"}):
-            with patch.object(dp, "run_playwright_posters", return_value=[]):
-                with patch.object(dp, "publish_via_bridge", return_value=[]):
-                    with patch.object(dp, "run_scheduler", return_value={"status": "idle"}):
-                        result = dp.run_pipeline(
-                            skip_decision=True,
-                            skip_playwright=True,
-                            skip_scheduler=True,
-                        )
+        with patch.object(dp, "run_intake", return_value={"status": "completed"}):
+            with patch.object(dp, "run_decision_gate", return_value={"status": "skipped"}):
+                with patch.object(dp, "run_playwright_posters", return_value=[]):
+                    with patch.object(dp, "publish_via_bridge", return_value=[]):
+                        with patch.object(dp, "run_scheduler", return_value={"status": "idle"}):
+                            result = dp.run_pipeline(
+                                skip_intake=False,
+                                skip_decision=True,
+                                skip_playwright=True,
+                                skip_scheduler=True,
+                            )
 
         assert result["start_time"] is not None
         assert result["end_time"] is not None
