@@ -1,0 +1,139 @@
+name: Daily Publishing Pipeline
+
+on:
+  schedule:
+    # Run at 6:30 AM UTC = 2:30 AM ET (before first slot at 7 AM ET)
+    # Second run at 11:30 AM UTC = 7:30 AM ET (morning slot)
+    # Third run at 4:30 PM UTC = 12:30 PM ET (midday slot)
+    - cron: '30 10 * * 1-5'   # Weekdays: 6:30 AM ET
+    - cron: '30 14 * * 1-5'   # Weekdays: 10:30 AM ET (before lunch slot)
+    - cron: '30 18 * * 1-5'   # Weekdays: 2:30 PM ET (afternoon)
+    - cron: '0 12 * * 6,0'    # Weekends: 8:00 AM ET
+  workflow_dispatch:
+    # Allow manual trigger for testing
+    inputs:
+      dry_run:
+        description: 'Dry run (validate only — no actual posting)'
+        required: false
+        type: boolean
+        default: false
+      platform:
+        description: 'Single platform to publish to (leave empty for all)'
+        required: false
+        type: string
+      skip_decision:
+        description: 'Skip the decision gate'
+        required: false
+        type: boolean
+        default: false
+      auto_approve:
+        description: 'Auto-approve all pending content'
+        required: false
+        type: boolean
+        default: false
+
+jobs:
+  publish:
+    name: Run Daily Publishing Pipeline
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+          # Install Playwright browsers for poster scripts
+          pip install playwright 2>/dev/null || true
+          python -m playwright install chromium 2>/dev/null || true
+
+      - name: Inject environment variables
+        env:
+          # LLM stack — for decision gate and content adaptation
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # WoopSocial — for TikTok, Instagram, Pinterest
+          WOOP_API_KEY: ${{ secrets.WOOP_API_KEY }}
+          # Buffer — for YouTube, Bluesky
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          # Playwright accounts
+          REDDIT_USERNAME: ${{ secrets.REDDIT_USERNAME }}
+          REDDIT_PASSWORD: ${{ secrets.REDDIT_PASSWORD }}
+          QUORA_EMAIL: ${{ secrets.QUORA_EMAIL }}
+          QUORA_PASSWORD: ${{ secrets.QUORA_PASSWORD }}
+          MEDIUM_EMAIL: ${{ secrets.MEDIUM_EMAIL }}
+          MEDIUM_PASSWORD: ${{ secrets.MEDIUM_PASSWORD }}
+          MEDIUM_API_TOKEN: ${{ secrets.MEDIUM_API_TOKEN }}
+          MEDIUM_AUTHOR_ID: ${{ secrets.MEDIUM_AUTHOR_ID }}
+        run: |
+          echo "NVIDIA_API_KEY=$NVIDIA_API_KEY" >> .env
+          echo "OPENROUTER_API_KEY=$OPENROUTER_API_KEY" >> .env
+          echo "GEMINI_API_KEY=$GEMINI_API_KEY" >> .env
+          echo "WOOP_API_KEY=$WOOP_API_KEY" >> .env
+          echo "BUFFER_ACCESS_TOKEN=$BUFFER_ACCESS_TOKEN" >> .env
+          echo "REDDIT_USERNAME=$REDDIT_USERNAME" >> .env
+          echo "REDDIT_PASSWORD=$REDDIT_PASSWORD" >> .env
+          echo "QUORA_EMAIL=$QUORA_EMAIL" >> .env
+          echo "QUORA_PASSWORD=$QUORA_PASSWORD" >> .env
+          echo "MEDIUM_EMAIL=$MEDIUM_EMAIL" >> .env
+          echo "MEDIUM_PASSWORD=$MEDIUM_PASSWORD" >> .env
+          echo "MEDIUM_API_TOKEN=$MEDIUM_API_TOKEN" >> .env
+          echo "MEDIUM_AUTHOR_ID=$MEDIUM_AUTHOR_ID" >> .env
+
+      - name: Run daily publishing pipeline
+        id: publish
+        working-directory: Businesses/Digital-Products-Business/Production/Content-Factory
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          WOOP_API_KEY: ${{ secrets.WOOP_API_KEY }}
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+        run: |
+          CMD="python scripts/daily_publish.py"
+
+          # Parse workflow_dispatch inputs
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "${{ inputs.dry_run }}" = "true" ]; then
+              CMD="$CMD --dry-run"
+            fi
+            if [ "${{ inputs.skip_decision }}" = "true" ]; then
+              CMD="$CMD --skip-decision"
+            fi
+            if [ "${{ inputs.auto_approve }}" = "true" ]; then
+              CMD="$CMD --auto"
+            fi
+            if [ -n "${{ inputs.platform }}" ]; then
+              CMD="$CMD --platform ${{ inputs.platform }}"
+            fi
+          fi
+
+          echo "Running: $CMD"
+          eval $CMD
+
+      - name: Upload publishing logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: publishing-logs
+          path: |
+            Businesses/Digital-Products-Business/Publishing/Logs/
+            Businesses/Digital-Products-Business/Analytics/posting-logs/
+            Businesses/Digital-Products-Business/Production/Content-Factory/output/logs/
+          retention-days: 14
+
+      - name: Upload publishing summaries
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: publishing-summary
+          path: |
+            Businesses/Digital-Products-Business/Production/Content-Factory/output/publishing/
+          retention-days: 30

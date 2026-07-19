@@ -172,3 +172,34 @@
 {"timestamp": "2026-07-18T09:01:33.104089", "slot": "09:00", "status": "partial", "detail": "Late Morning Flex"}
 {"timestamp": "2026-07-18T10:00:05.951939", "slot": "buffer", "status": "fail", "detail": "youtube exit=1"}
 {"timestamp": "2026-07-18T10:00:05.952731", "slot": "10:00", "status": "partial", "detail": "YouTube #1"}
+{"timestamp": "2026-07-18T11:00:47.585050", "slot": "edge", "status": "ok", "detail": "medium posted"}
+{"timestamp": "2026-07-18T11:01:27.620493", "slot": "edge", "status": "fail", "detail": "reddit exit=1"}
+{"timestamp": "2026-07-18T11:01:41.524110", "slot": "edge", "status": "fail", "detail": "quora exit=1"}
+{"timestamp": "2026-07-18T11:01:41.528233", "slot": "buffer", "status": "skip", "detail": "No outbox file found for bluesky"}
+{"timestamp": "2026-07-18T11:01:41.530851", "slot": "11:00", "status": "partial", "detail": "Midday Flex"}
+{"timestamp": "2026-07-18T12:00:02.629768", "slot": "reel", "status": "ok", "detail": "Instagram Reel posted"}
+{"timestamp": "2026-07-18T12:00:02.630680", "slot": "12:00", "status": "ok", "detail": "Instagram Reel (Video)"}
+{"timestamp": "2026-07-18T12:30:07.070790", "slot": "woop", "status": "ok", "detail": "tiktok posted"}
+{"timestamp": "2026-07-18T12:30:07.071508", "slot": "12:30", "status": "ok", "detail": "TikTok #2"}
+{"timestamp": "2026-07-18T13:30:49.270752", "slot": "edge", "status": "ok", "detail": "medium posted"}
+{"timestamp": "2026-07-18T13:31:18.421132", "slot": "edge", "status": "fail", "detail": "reddit exit=1"}
+{"timestamp": "2026-07-18T13:31:31.861446", "slot": "edge", "status": "fail", "detail": "quora exit=1"}
+{"timestamp": "2026-07-18T13:31:34.708831", "slot": "woop", "status": "ok", "detail": "pinterest posted"}
+{"timestamp": "2026-07-18T13:31:34.709777", "slot": "13:30", "status": "partial", "detail": "Early Afternoon Flex"}
+{"timestamp": "2026-07-18T15:00:01.549058", "slot": "edge", "status": "fail", "detail": "medium exit=1"}
+{"timestamp": "2026-07-18T15:00:29.502305", "slot": "edge", "status": "fail", "detail": "reddit exit=1"}
+{"timestamp": "2026-07-18T15:00:43.094258", "slot": "edge", "status": "fail", "detail": "quora exit=1"}
+{"timestamp": "2026-07-18T15:00:43.096362", "slot": "buffer", "status": "skip", "detail": "No outbox file found for bluesky"}
+{"timestamp": "2026-07-18T15:00:43.097529", "slot": "15:00", "status": "partial", "detail": "Afternoon Flex"}
+{"timestamp": "2026-07-18T17:00:06.821972", "slot": "woop", "status": "ok", "detail": "tiktok posted"}
+{"timestamp": "2026-07-18T17:00:15.227713", "slot": "story", "status": "ok", "detail": "Instagram Story posted"}
+{"timestamp": "2026-07-18T17:00:15.228542", "slot": "17:00", "status": "ok", "detail": "Evening Push"}
+{"timestamp": "2026-07-18T18:00:05.052264", "slot": "buffer", "status": "fail", "detail": "youtube exit=1"}
+{"timestamp": "2026-07-18T18:00:05.053368", "slot": "18:00", "status": "partial", "detail": "YouTube #2"}
+{"timestamp": "2026-07-18T18:30:02.497935", "slot": "edge", "status": "fail", "detail": "medium exit=1"}
+{"timestamp": "2026-07-18T18:30:33.755314", "slot": "edge", "status": "fail", "detail": "reddit exit=1"}
+{"timestamp": "2026-07-18T18:30:47.377227", "slot": "edge", "status": "fail", "detail": "quora exit=1"}
+{"timestamp": "2026-07-18T18:30:49.913630", "slot": "woop", "status": "ok", "detail": "pinterest posted"}
+{"timestamp": "2026-07-18T18:30:49.914518", "slot": "18:30", "status": "partial", "detail": "Evening Flex"}
+{"timestamp": "2026-07-18T20:00:06.192648", "slot": "woop", "status": "ok", "detail": "tiktok posted"}
+{"timestamp": "2026-07-18T20:00:06.193485", "slot": "20:00", "status": "ok", "detail": "TikTok #4"}

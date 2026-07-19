@@ -7,7 +7,7 @@ Usage:
     python cli.py schedule --video vid.mp4 --platform tiktok --at "2026-07-07T14:00:00Z"
     python cli.py schedule-list
     python cli.py schedule-ready --execute
-    python cli.py schedule-cycle 1 --videos "vid1.mp4,vid2.mp4"
+    python cli.py schedule-slot 2 --videos "vid1.mp4,vid2.mp4"
     python cli.py history --days 7
     python cli.py stats --days 7
     python cli.py export
@@ -219,13 +219,13 @@ def cmd_schedule_ready(args: argparse.Namespace) -> dict:
     return {"ready_count": len(ready), "executed": True, "results": results}
 
 
-def cmd_schedule_cycle(args: argparse.Namespace) -> list[dict]:
-    """Schedule a 4-cycle publishing wave."""
+def cmd_schedule_slot(args: argparse.Namespace) -> list[dict]:
+    """Schedule a 12-slot publishing wave (USA Eastern Time)."""
     scheduler = PublishingScheduler()
 
     # Build platform packages from args
     platform_packages = {}
-    for platform in ["tiktok", "instagram", "pinterest"]:
+    for platform in ["tiktok", "instagram", "pinterest", "youtube", "bluesky"]:
         video = getattr(args, f"{platform}_video", None)
         if video:
             platform_packages[platform] = {
@@ -254,7 +254,7 @@ def cmd_schedule_cycle(args: argparse.Namespace) -> list[dict]:
                 },
             }
 
-    return scheduler.schedule_4cycle(platform_packages, cycle=args.cycle)
+    return scheduler.schedule_12slot(platform_packages, slot=args.slot)
 
 
 def cmd_buffer_outbox(args: argparse.Namespace) -> dict:
@@ -439,24 +439,24 @@ def main():
                    help="Output raw JSON for MCP processing")
     p.set_defaults(func=cmd_buffer_outbox)
 
-    # ── schedule-cycle (4-cycle) ─────────────────────────────────────────────
-    p = subparsers.add_parser("schedule-cycle",
-                              help="Schedule a 4-cycle publishing wave")
-    p.add_argument("cycle", type=int, choices=[1, 2, 3, 4],
-                   help="Cycle number (1-4)")
+    # ── schedule-slot (12-slot USA ET) ──────────────────────────────────────
+    p = subparsers.add_parser("schedule-slot",
+                              help="Schedule a 12-slot publishing wave (USA Eastern Time)")
+    p.add_argument("slot", type=int, choices=list(range(1, 13)),
+                   help="Slot number (1-12) — see DAILY_SCHEDULE for slot times")
     p.add_argument("--videos", help="Comma-separated video paths")
     p.add_argument("--platforms",
-                   help="Comma-separated platforms (default from cycle config)")
+                   help="Comma-separated platforms (default from slot config)")
     p.add_argument("--tiktok-video", help="Video for TikTok")
     p.add_argument("--instagram-video", help="Video for Instagram")
     p.add_argument("--pinterest-video", help="Video for Pinterest")
-    p.add_argument("--youtube-video", help="Video for YouTube Shorts (via Buffer)")
+    p.add_argument("--youtube-video", help="Video for YouTube (via Buffer)")
     p.add_argument("--bluesky-image", help="Image for Bluesky (via Buffer)")
     p.add_argument("--caption", help="Post caption text")
     p.add_argument("--hook", help="Hook/intro text")
     p.add_argument("--hashtags", help="Comma-separated hashtags")
     p.add_argument("--title", help="Post title (for Pinterest)")
-    p.set_defaults(func=cmd_schedule_cycle)
+    p.set_defaults(func=cmd_schedule_slot)
 
     # ── history ──────────────────────────────────────────────────────────────
     p = subparsers.add_parser("history", help="View publish history")

@@ -64,7 +64,7 @@ def verify_imports(results: dict[str, dict]) -> list[str]:
                     if target_cls not in other_results.get("classes", []):
                         if target_cls not in all_classes and target_cls not in {
                             "PublishingExecutor", "PublishingScheduler", "PublishingLog",
-                            "PublishStatus", "ScheduleStatus", "PUBLISHING_CYCLES",
+                            "PublishStatus", "ScheduleStatus", "DAILY_SCHEDULE",
                             "categorize_publish_error", "validate_platform_config",
                             "datetime", "Path", "Optional", "Any", "Enum",
                             "defaultdict", "timedelta", "ThreadPoolExecutor",

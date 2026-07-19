@@ -1,12 +1,14 @@
-"""Medium Auto-Poster — publishes pending content via REST API or Playwright fallback.
+"""Medium Auto-Poster — publishes approved content via REST API or Playwright fallback.
 
-Reads pending entries from output/pending-publishes/medium/ (created by the
-PublishingBridge) and posts them to Medium.  The REST API path is preferred;
+Reads approved entries from output/pending-publishes/medium/approved/ (must pass
+Decision Gate — see scripts/decision_gate.py) and posts them to Medium.
+
+The REST API path is preferred (supports markdown with embedded images).
 Playwright browser automation is used as a fallback when the API token is
 unavailable.
 
-The Playwright fallback uses proper wait strategies (locator auto-waiting,
-wait_for_url, wait_for_selector) rather than fixed time.sleep calls.
+For both paths, a featured/article image is auto-generated via Pollinations.ai
+and uploaded to Cloudinary for a public URL, then embedded in the content.
 
 Requires: requests (API path) or playwright (Playwright fallback):
     pip install requests
@@ -14,8 +16,8 @@ Requires: requests (API path) or playwright (Playwright fallback):
 
 Usage:
     python scripts/medium_poster.py --process           # Post all pending
-    python scripts/medium_poster.py --process --dry-run # Preview only
-    python scripts/medium_poster.py --list-pending      # Show pending
+    python scripts/medium_poster.py --process --dry-run  # Preview only
+    python scripts/medium_poster.py --list-pending       # Show pending
 """
 
 from __future__ import annotations
@@ -37,12 +39,17 @@ logger = logging.getLogger(__name__)
 
 # ── Paths ─────────────────────────────────────────────────────────────────────
 FACTORY_DIR = Path(__file__).resolve().parent.parent
+SCRIPTS_DIR = FACTORY_DIR / "scripts"
+DESIGN_DIR = FACTORY_DIR.parent.parent / "Design"
+IMAGE_GEN_DIR = FACTORY_DIR / "Image-Generation"
+POLLINATIONS_CLIENT = IMAGE_GEN_DIR / "pollinations_client.py"
 OUTPUT_DIR = FACTORY_DIR / "output"
-PENDING_DIR = OUTPUT_DIR / "pending-publishes" / "medium"
-ARCHIVED_DIR = PENDING_DIR / "archived"
-ERROR_DIR = PENDING_DIR / "errors"
+APPROVED_DIR = OUTPUT_DIR / "pending-publishes" / "medium" / "approved"
+ARCHIVED_DIR = OUTPUT_DIR / "pending-publishes" / "medium" / "archived"
+ERROR_DIR = OUTPUT_DIR / "pending-publishes" / "medium" / "errors"
+MEDIA_DIR = OUTPUT_DIR / "medium-images"
 
-for d in [ARCHIVED_DIR, ERROR_DIR]:
+for d in [ARCHIVED_DIR, ERROR_DIR, MEDIA_DIR]:
     d.mkdir(parents=True, exist_ok=True)
 
 # ── Credentials ───────────────────────────────────────────────────────────────
@@ -51,15 +58,12 @@ if load_dotenv:
 
 MEDIUM_EMAIL = os.getenv("MEDIUM_EMAIL", "")
 MEDIUM_PASSWORD = os.getenv("MEDIUM_PASSWORD", "")
-
-# ═══════════════════════════════════════════════════════════════════════════════
-# Medium API approach (preferred — Medium has a well-documented REST API).
-# Fallback to Playwright if the API key isn't available.
-# ═══════════════════════════════════════════════════════════════════════════════
-
 MEDIUM_API_TOKEN = os.getenv("MEDIUM_API_TOKEN", "")
 MEDIUM_AUTHOR_ID = os.getenv("MEDIUM_AUTHOR_ID", "")
 
+# ═══════════════════════════════════════════════════════════════════════════════
+# Library Availability
+# ═══════════════════════════════════════════════════════════════════════════════
 
 try:
     import requests as req_lib
@@ -67,20 +71,93 @@ try:
 except ImportError:
     REQUESTS_AVAILABLE = False
 
+PLAYWRIGHT_AVAILABLE = False
 try:
     from playwright.sync_api import sync_playwright, TimeoutError as PTimeout
     PLAYWRIGHT_AVAILABLE = True
 except ImportError:
-    PLAYWRIGHT_AVAILABLE = False
+    pass
+
+POLLINATIONS_AVAILABLE = POLLINATIONS_CLIENT.exists()
+if POLLINATIONS_AVAILABLE:
+    sys.path.insert(0, str(IMAGE_GEN_DIR))
 
 
-# ── Helpers ───────────────────────────────────────────────────────────────────
+# ═══════════════════════════════════════════════════════════════════════════════
+# Image Generation — Pollinations → Cloudinary
+# ═══════════════════════════════════════════════════════════════════════════════
+
+
+def _generate_post_image(topic: str = "wellness", title: str = "") -> Optional[str]:
+    """Generate a featured image for the Medium post via Pollinations.
+
+    Downloads to MEDIA_DIR and uploads to Cloudinary for a public URL.
+
+    Returns:
+        Public URL (Cloudinary or direct Pollinations fallback), or None.
+    """
+    from datetime import datetime, timezone
+
+    prompt = (
+        f"Calm, serene, soft pastel abstract background in sage green and teal tones, "
+        f"gentle organic shapes, soft diffused light, peaceful atmospheric, "
+        f"for a mental wellness article about {topic or title or 'wellness'}. "
+        f"No text, no letters, no words, no people, no faces."
+    )
+
+    # Download via Pollinations
+    from urllib.parse import quote
+    import urllib.request
+
+    url = (
+        f"https://image.pollinations.ai/prompt/{quote(prompt)}"
+        f"?width=1200&height=630&seed={abs(hash(prompt)) % 100000}"
+    )
+
+    ts = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+    local_path = MEDIA_DIR / f"medium-header-{ts}.png"
+
+    try:
+        print(f"  [MEDIUM] Generating featured image via Pollinations...")
+        req = urllib.request.Request(
+            url, headers={"User-Agent": "Business-OS/1.0 (Medium-Poster)"}
+        )
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            data = resp.read()
+        local_path.write_bytes(data)
+        print(f"  [MEDIUM] Image generated: {local_path} ({len(data)} bytes)")
+    except Exception as e:
+        print(f"  [MEDIUM] Pollinations image generation failed: {e}")
+        return None
+
+    # Upload to Cloudinary for a permanent public URL
+    try:
+        sys.path.insert(0, str(FACTORY_DIR.parent.parent / "Scripts" / "posting"))
+        from cloudinary_upload import upload_to_cloudinary
+        public_url = upload_to_cloudinary(
+            file_path=str(local_path),
+            resource_type="image",
+            folder="medium-articles",
+        )
+        if public_url:
+            print(f"  [MEDIUM] Image uploaded to Cloudinary: {public_url[:60]}...")
+            return public_url
+    except Exception as e:
+        print(f"  [MEDIUM] Cloudinary upload failed, using direct Pollinations URL: {e}")
+
+    # Fallback: return the direct Pollinations URL (works for embedding in markdown)
+    return url
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# Helpers
+# ═══════════════════════════════════════════════════════════════════════════════
 
 
 def list_pending() -> list[Path]:
-    """List all pending Medium post JSON files."""
+    """List all approved Medium post JSON files (passed decision gate)."""
     return sorted([
-        p for p in PENDING_DIR.glob("*.json")
+        p for p in APPROVED_DIR.glob("*.json")
         if p.is_file() and "archived" not in p.parts and "errors" not in p.parts
     ])
 
@@ -95,6 +172,7 @@ def publish_via_api(
     content_text: str,
     tags: Optional[list[str]] = None,
     publish_status: str = "draft",
+    image_url: Optional[str] = None,
     dry_run: bool = False,
 ) -> dict:
     """Publish to Medium via the official REST API.
@@ -102,11 +180,15 @@ def publish_via_api(
     Requires MEDIUM_API_TOKEN and MEDIUM_AUTHOR_ID from .env.
     Medium API: POST /v1/users/:authorId/posts
 
+    If image_url is provided, it is embedded as a markdown image at the
+    top of the content.
+
     Args:
         title: Post title.
         content_text: Post body (markdown or plain text).
         tags: Optional list of tags (max 5).
         publish_status: 'draft', 'public', or 'unlisted'.
+        image_url: Optional URL to embed as featured image in content.
         dry_run: If True, simulate without posting.
 
     Returns:
@@ -122,6 +204,11 @@ def publish_via_api(
 
     if not REQUESTS_AVAILABLE:
         return {"status": "error", "error": "requests library not available"}
+
+    # Prepend featured image if available
+    body = content_text
+    if image_url:
+        body = f"![Featured Image]({image_url})\n\n{body}"
 
     headers = {
         "Authorization": f"Bearer {MEDIUM_API_TOKEN}",
@@ -145,7 +232,7 @@ def publish_via_api(
     payload = {
         "title": title,
         "contentFormat": "markdown",
-        "content": content_text,
+        "content": body,
         "publishStatus": publish_status,
     }
     if tags:
@@ -243,22 +330,83 @@ def _medium_login(page) -> bool:
     return True
 
 
+def _insert_medium_image(page, image_path: Path) -> bool:
+    """Insert an image into the Medium editor using the (+) image button.
+
+    Medium's editor has a (+) button on the left margin. Clicking it
+    reveals an image upload option. We handle the file chooser to
+    insert the image.
+
+    Returns True if the image was inserted successfully.
+    """
+    print(f"  [MEDIUM] Inserting image: {image_path.name}")
+
+    # Click the (+) button on the left margin of the editor
+    try:
+        add_btn = page.locator(
+            "button[aria-label*='Add'], "
+            "button[data-action='add-content'], "
+            "[data-testid='add-content-button'], "
+            "button:has-text('+')"
+        )
+        add_btn.wait_for(state="visible", timeout=5000)
+        add_btn.click()
+    except PTimeout:
+        print("  [MEDIUM] Could not find add-content (+) button")
+        return False
+
+    # Wait for the menu to appear and click the image option
+    try:
+        image_option = page.locator(
+            "button[aria-label*='Image'], "
+            "button:has-text('Image'), "
+            "div[data-testid*='image']"
+        )
+        image_option.wait_for(state="visible", timeout=5000)
+        image_option.click()
+    except PTimeout:
+        print("  [MEDIUM] Could not find image insert option")
+        return False
+
+    # Handle file chooser — upload the image
+    try:
+        with page.expect_file_chooser(timeout=10000) as fc_info:
+            pass
+        file_chooser = fc_info.value
+        file_chooser.set_files(str(image_path))
+        print(f"  [MEDIUM] Image file selected: {image_path.name}")
+        # Wait for the image to upload and render
+        page.wait_for_timeout(5000)
+        return True
+    except PTimeout:
+        print("  [MEDIUM] File chooser did not open")
+        return False
+    except Exception as e:
+        print(f"  [MEDIUM] Image upload failed: {e}")
+        return False
+
+
 def publish_via_playwright(
     title: str,
     content_text: str,
     tags: Optional[list[str]] = None,
+    image_path: Optional[str] = None,
     dry_run: bool = False,
 ) -> dict:
     """Publish to Medium via Playwright browser automation.
 
-    Fallback when the Medium API token isn't available.
-    Uses proper Playwright wait strategies (locator auto-waiting,
-    wait_for_url, wait_for_selector) rather than fixed time.sleep calls.
+    Fallback when the Medium API token isn't available. Uses proper
+    Playwright wait strategies (locator auto-waiting, wait_for_url,
+    wait_for_selector) rather than fixed time.sleep calls.
+
+    If image_path is provided, attempts to insert it into the article
+    via the Medium editor's (+) add-content button.
 
     Args:
         title: Post title.
         content_text: Post body (markdown or plain text).
         tags: Optional tags for the post.
+        image_path: Optional local path to an image to insert.
         dry_run: If True, simulate without posting.
 
     Returns:
@@ -304,8 +452,13 @@ def publish_via_playwright(
             print("  [MEDIUM] Navigating to new story...")
             page.goto("https://medium.com/new-story", wait_until="networkidle")
 
-            # Step 3: Fill title
-            # Medium's title field: h3 with storyTitle data-testid
+            # Step 3: Insert image first (before body, since it goes at the top)
+            if image_path and Path(image_path).exists():
+                _insert_medium_image(page, Path(image_path))
+            else:
+                print("  [MEDIUM] No image to insert")
+
+            # Step 4: Fill title
             title_input = page.locator(
                 "h3[data-testid='storyTitle'], "
                 "h3[aria-label*='title'], "
@@ -319,7 +472,7 @@ def publish_via_playwright(
             except PTimeout:
                 print("  [MEDIUM] Warning: could not find title field, continuing anyway")
 
-            # Step 4: Fill body — Medium uses contenteditable div
+            # Step 5: Fill body — Medium uses contenteditable div
             body_el = page.locator(
                 "div[data-testid='storyBody'], "
                 "div[contenteditable='true']"
@@ -332,7 +485,7 @@ def publish_via_playwright(
             except PTimeout:
                 print("  [MEDIUM] Warning: could not find body editor, continuing")
 
-            # Step 5: Add tags if provided
+            # Step 6: Add tags if provided
             if tags:
                 try:
                     tag_input = page.locator("input[placeholder*='tag']")
@@ -345,7 +498,7 @@ def publish_via_playwright(
                     print("  [MEDIUM] Could not find tag input")
                     pass
 
-            # Step 6: Publish or save as draft
+            # Step 7: Publish or save as draft
             publish_btn = page.locator(
                 "button:has-text('Publish'), "
                 "button[aria-label*='Publish']"
@@ -378,11 +531,19 @@ def publish_via_playwright(
         return {"status": "error", "error": str(e)}
 
 
+# ═══════════════════════════════════════════════════════════════════════════════
+# Entry Processing
+# ═══════════════════════════════════════════════════════════════════════════════
+
+
 def process_entry(entry_path: Path, dry_run: bool = False) -> dict:
     """Process a single pending Medium entry.
 
     First tries the Medium API. Falls back to Playwright if the API token
     isn't configured.
+
+    For both paths, generates a featured image via Pollinations.ai and
+    uploads it to Cloudinary for embedding.
 
     Args:
         entry_path: Path to the pending JSON file.
@@ -400,6 +561,8 @@ def process_entry(entry_path: Path, dry_run: bool = False) -> dict:
     formatted_caption = content.get("formatted_caption", "")
     hook = content.get("hook", "")
     hashtags = content.get("hashtags", [])
+    topic = content.get("topic", "wellness")
+    file_path = data.get("file_path", "")
 
     # Build title and body (Medium needs a proper title)
     title = hook or (formatted_caption[:100] if formatted_caption else "From The Calm Mind")
@@ -411,12 +574,50 @@ def process_entry(entry_path: Path, dry_run: bool = False) -> dict:
     print(f"\n  [MEDIUM] Processing: {entry_path.name}")
     print(f"           Title: {title[:80]}")
 
+    # ── Generate a featured image ──────────────────────────────────────────
+    image_url = None
+    local_image = None
+    if not dry_run:
+        # First, check if an image file was already generated (from video_path)
+        if file_path and os.path.isfile(file_path):
+            ext = Path(file_path).suffix.lower()
+            if ext in (".png", ".jpg", ".jpeg", ".gif", ".webp"):
+                local_image = file_path
+
+        if not local_image:
+            # Generate one via Pollinations
+            img_result = _generate_post_image(topic=topic, title=title)
+            if img_result:
+                # If it's a local file path, use for Playwright
+                if os.path.isfile(img_result):
+                    local_image = img_result
+                else:
+                    # It's a URL (Cloudinary or direct Pollinations)
+                    image_url = img_result
+
+        if local_image and os.path.isfile(local_image):
+            # Upload to Cloudinary for the public URL (needed for API path)
+            print(f"  [MEDIUM] Uploading image to Cloudinary for API embedding...")
+            try:
+                sys.path.insert(0, str(FACTORY_DIR.parent.parent / "Scripts" / "posting"))
+                from cloudinary_upload import upload_to_cloudinary
+                public_url = upload_to_cloudinary(
+                    file_path=str(local_image),
+                    resource_type="image",
+                    folder="medium-articles",
+                )
+                if public_url:
+                    image_url = public_url
+            except Exception:
+                pass
+
     # Try API first, fall back to Playwright
     result = publish_via_api(
         title=title,
         content_text=body,
         tags=tags,
         publish_status="draft",  # Draft by default for review
+        image_url=image_url,
         dry_run=dry_run,
     )
 
@@ -427,6 +628,7 @@ def process_entry(entry_path: Path, dry_run: bool = False) -> dict:
             title=title,
             content_text=body,
             tags=tags,
+            image_path=local_image,
             dry_run=dry_run,
         )
 

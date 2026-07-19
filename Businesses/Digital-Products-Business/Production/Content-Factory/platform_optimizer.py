@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import random
 from datetime import datetime
@@ -264,10 +265,50 @@ class PlatformOptimizer:
                 constraints["cta_style"],
             )
 
+        # 8. Sanitize social handles for text-heavy platforms
+        if platform in ("medium", "bluesky", "reddit", "quora"):
+            for field in ("caption", "formatted_caption", "cta", "full_script", "body"):
+                val = optimized.get(field)
+                if val:
+                    optimized[field] = self.sanitize_content(val, platform)
+
         # Log the optimization
         self._log_optimization(platform, topic, len(hashtags))
 
         return optimized
+
+    # ── Social Handle Sanitization ────────────────────────────────────────────
+
+    INSTAGRAM_HANDLE_RE = re.compile(r'(?<!\w)@([a-zA-Z]\w{2,29})(?![\w@])')
+
+    WEBSITE_URL = "blueprintstudios.site"
+
+    @classmethod
+    def sanitize_content(cls, text: str, platform: str) -> str:
+        """Replace social media handles with the website URL.
+
+        Scans text for @handle patterns (Instagram-style social handles) and
+        replaces them with the business website URL. Only applies to platforms
+        where text is rendered as standalone content (Medium, Bluesky).
+
+        Args:
+            text: The content text to sanitize.
+            platform: Target platform key.
+
+        Returns:
+            Sanitized text with handles replaced, or original if no change.
+        """
+        if not text or platform not in ("medium", "bluesky", "quora", "reddit"):
+            return text
+
+        replacements_found = cls.INSTAGRAM_HANDLE_RE.findall(text)
+        if not replacements_found:
+            return text
+
+        result = cls.INSTAGRAM_HANDLE_RE.sub(cls.WEBSITE_URL, text)
+        print(f"  [PLATFORM OPTIMIZER] Replaced {len(replacements_found)} social "
+              f"handle(s) with {cls.WEBSITE_URL} for {platform}")
+        return result
 
     # ── Text Optimization ──────────────────────────────────────────────────────
 

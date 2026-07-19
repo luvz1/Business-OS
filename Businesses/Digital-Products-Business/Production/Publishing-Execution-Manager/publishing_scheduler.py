@@ -1,7 +1,7 @@
-"""Publishing Scheduler — Time-based publishing orchestration.
+"""Publishing Scheduler — 12-slot USA timezone publishing orchestration.
 
-Manages scheduled publishing jobs with platform cooldowns, retry windows,
-priority ordering, and the 4-cycle daily publishing schedule.
+Manages scheduled publishing jobs with 12 daily time slots in USA Eastern Time,
+platform cooldowns, retry windows, priority ordering, and persistence.
 
 Usage:
     from publishing_scheduler import PublishingScheduler
@@ -18,13 +18,13 @@ Usage:
     # Get jobs ready to publish
     ready = scheduler.get_ready_jobs()
 
-    # Schedule a 4-cycle batch
-    scheduler.schedule_4cycle(
+    # Schedule a 12-slot batch
+    scheduler.schedule_12slot(
         platform_packages={
             "tiktok": {"video_path": "...", "content": {...}},
             "instagram": {"video_path": "...", "content": {...}},
         },
-        cycle=1,
+        slot=2,  # 7 AM ET
     )
 """
 
@@ -35,6 +35,12 @@ from datetime import datetime, timedelta, timezone
 from enum import Enum
 from pathlib import Path
 from typing import Any, Optional
+
+try:
+    from zoneinfo import ZoneInfo
+except ImportError:
+    # Python < 3.9 fallback
+    from backports.zoneinfo import ZoneInfo
 
 # ── Data Paths ──────────────────────────────────────────────────────────────────
 PM_DIR = Path(__file__).resolve().parent
@@ -77,13 +83,42 @@ RETRY_DELAYS = [5, 15, 60]
 # Maximum entries in live schedule (trims oldest completed)
 MAX_SCHEDULE = 200
 
-# 4-cycle daily publishing times
-PUBLISHING_CYCLES = {
-    1: {"time": "12:00", "name": "Midday Visuals", "platforms": ["tiktok", "pinterest", "youtube", "medium"]},
-    2: {"time": "15:00", "name": "Afternoon Engagement", "platforms": ["instagram", "bluesky", "quora"]},
-    3: {"time": "18:00", "name": "Evening Discussion", "platforms": ["instagram", "tiktok", "bluesky", "reddit"]},
-    4: {"time": "21:00", "name": "Night Publishing", "platforms": ["pinterest", "youtube"]},
-}
+# ── USA Timezone ────────────────────────────────────────────────────────────────
+# All slot times are in America/New_York (Eastern Time).
+# The scheduler converts to UTC for internal storage automatically.
+LOCAL_TIMEZONE = ZoneInfo("America/New_York")
+
+# ── 12-Slot Daily Publishing Schedule (USA Eastern Time) ─────────────────────────
+#
+# Slot | Time ET  | Platforms                          | Content Focus
+# ------|----------|-------------------------------------|-----------------------------
+#   1   | 6:30 AM  | Quora, Reddit, Medium, Bluesky     | Early text engagement
+#   2   | 7:00 AM  | Instagram, TikTok                   | Morning visuals
+#   3   | 9:00 AM  | YouTube                             | Long-form morning
+#   4   | 11:00 AM | Quora, Medium, Reddit, Bluesky      | Pre-lunch text
+#   5   | 12:00 PM | Instagram, TikTok                   | Midday visuals
+#   6   | 2:00 PM  | Quora, Reddit, Medium, Bluesky      | Afternoon text
+#   7   | 4:00 PM  | Quora, Reddit, Medium, Bluesky      | Late afternoon text
+#   8   | 5:00 PM  | Instagram, TikTok                   | Peak engagement visuals
+#   9   | 6:00 PM  | YouTube                             | Evening long-form
+#  10   | 7:00 PM  | Quora, Reddit, Medium, Bluesky      | Evening text
+#  11   | 8:00 PM  | Instagram, TikTok                   | Night visuals
+#  12   | 10:00 PM | Quora, Reddit, Medium, Bluesky      | Late text
+#
+DAILY_SCHEDULE = [
+    {"slot": 1,  "time": "06:30", "name": "Early Text",       "platforms": ["quora", "reddit", "medium", "bluesky"]},
+    {"slot": 2,  "time": "07:00", "name": "Morning Visuals",  "platforms": ["instagram", "tiktok"]},
+    {"slot": 3,  "time": "09:00", "name": "Morning Longform", "platforms": ["youtube"]},
+    {"slot": 4,  "time": "11:00", "name": "Pre-Lunch Text",   "platforms": ["quora", "medium", "reddit", "bluesky"]},
+    {"slot": 5,  "time": "12:00", "name": "Midday Visuals",   "platforms": ["instagram", "tiktok"]},
+    {"slot": 6,  "time": "14:00", "name": "Afternoon Text",   "platforms": ["quora", "reddit", "medium", "bluesky"]},
+    {"slot": 7,  "time": "16:00", "name": "Late Afternoon",   "platforms": ["quora", "reddit", "medium", "bluesky"]},
+    {"slot": 8,  "time": "17:00", "name": "Peak Visuals",     "platforms": ["instagram", "tiktok"]},
+    {"slot": 9,  "time": "18:00", "name": "Evening Longform", "platforms": ["youtube"]},
+    {"slot": 10, "time": "19:00", "name": "Evening Text",     "platforms": ["quora", "reddit", "medium", "bluesky"]},
+    {"slot": 11, "time": "20:00", "name": "Night Visuals",    "platforms": ["instagram", "tiktok"]},
+    {"slot": 12, "time": "22:00", "name": "Late Text",        "platforms": ["quora", "reddit", "medium", "bluesky"]},
+]
 
 
 class PublishingScheduler:
@@ -91,7 +126,7 @@ class PublishingScheduler:
 
     Manages:
       - Time-based publishing schedules with ISO 8601 target times
-      - 4-cycle daily publishing schedule
+      - 12-slot daily publishing schedule (USA Eastern Time)
       - Platform cooldowns to avoid rate limits
       - Retry with escalating delays on failure
       - Priority ordering (lower number = higher priority)
@@ -185,34 +220,40 @@ class PublishingScheduler:
 
         return entry
 
-    def schedule_4cycle(
+    def schedule_12slot(
         self,
         platform_packages: dict[str, dict],
-        cycle: int = 1,
+        slot: int = 1,
     ) -> list[dict]:
-        """Schedule all platforms for a 4-cycle publishing time.
+        """Schedule all platforms for a 12-slot publishing time in USA Eastern.
+
+        Each slot is defined by DAILY_SCHEDULE. The target time is computed
+        in America/New_York and converted to UTC for storage.
 
         Args:
             platform_packages: Dict mapping platform -> publish job params.
-            cycle: Cycle number (1-4). Must match PUBLISHING_CYCLES keys.
+            slot: Slot number (1-12). Must match DAILY_SCHEDULE keys.
 
         Returns:
             List of schedule entries created.
         """
-        cycle_info = PUBLISHING_CYCLES.get(cycle)
-        if not cycle_info:
-            print(f"[SCHEDULER] Unknown cycle #{cycle}")
+        slot_info = next((s for s in DAILY_SCHEDULE if s["slot"] == slot), None)
+        if not slot_info:
+            print(f"[SCHEDULER] Unknown slot #{slot}")
             return []
 
-        # Calculate today's target time for this cycle
-        now = datetime.now(timezone.utc)
-        cycle_hour, cycle_min = [int(x) for x in cycle_info["time"].split(":")]
-        target = now.replace(hour=cycle_hour, minute=cycle_min, second=0, microsecond=0)
-        if target < now:
-            # Cycle time has passed — advance to tomorrow
-            target += timedelta(days=1)
+        # Compute target time in America/New_York, then convert to UTC
+        now_local = datetime.now(LOCAL_TIMEZONE)
+        slot_hour, slot_min = [int(x) for x in slot_info["time"].split(":")]
+        target_local = now_local.replace(
+            hour=slot_hour, minute=slot_min, second=0, microsecond=0
+        )
+        if target_local <= now_local:
+            # Slot time has passed — advance to tomorrow
+            target_local += timedelta(days=1)
 
-        target_iso = target.strftime("%Y-%m-%dT%H:%M:%SZ")
+        target_utc = target_local.astimezone(timezone.utc)
+        target_iso = target_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
 
         entries = []
         for platform, pkg in platform_packages.items():
@@ -222,13 +263,13 @@ class PublishingScheduler:
                 content=pkg.get("content"),
                 platform=platform,
                 target_time=target_iso,
-                label=f"cycle-{cycle}-{platform}",
-                priority=30,  # Higher priority for scheduled cycles
+                label=f"slot-{slot}-{platform}",
+                priority=30,  # Higher priority for scheduled slots
             )
             entries.append(entry)
 
-        print(f"[SCHEDULER] Cycle #{cycle} ({cycle_info['name']}): "
-              f"{len(entries)} platforms scheduled for {target_iso}")
+        print(f"[SCHEDULER] Slot #{slot} ({slot_info['name']} @ {slot_info['time']} ET): "
+              f"{len(entries)} platforms scheduled for {target_iso} UTC")
 
         return entries
 

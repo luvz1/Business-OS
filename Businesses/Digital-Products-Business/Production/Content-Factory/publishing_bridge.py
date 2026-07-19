@@ -207,10 +207,52 @@ class PublishingBridge:
         self.project_id = project_id
         self.api_key = os.getenv("WOOP_API_KEY", "")
         self.publish_log = []
+        self._instagram_post_counter = 0  # Tracks alternation across a session
 
         if not self.api_key:
             print("[PUBLISH] WARNING: WOOP_API_KEY not set — "
                   "publishing will save to disk instead.")
+
+    @staticmethod
+    def select_instagram_post_type() -> str:
+        """Dynamically select Instagram post type (REEL or STORY).
+
+        Uses a time-based heuristic:
+          - Morning (local 5-9 AM): STORY — casual, personal window
+          - Midday peak (11 AM-6 PM): REEL — high engagement
+          - Evening (7 PM+): STORY — winding down
+          - Default fallback: REEL
+
+        NOTE: This logic is owned by the Research & Decision department.
+        Update this method to change the strategy (time-based, alternating,
+        content-based, or random) without touching any other code.
+
+        WoopSocial valid types: POST | REEL | STORY
+        """
+        now = datetime.now()
+        hour = now.hour
+
+        # Local time heuristic — America/New_York rough zones
+        if 5 <= hour < 9:
+            return "STORY"     # Morning — casual, personal connection
+        elif 9 <= hour < 11:
+            return "REEL"      # Late morning — building engagement
+        elif 11 <= hour < 18:
+            return "REEL"      # Peak hours — highest reach via Reels
+        elif 18 <= hour < 21:
+            return "STORY"     # Early evening — winding down
+        else:
+            return "STORY"     # Night — Stories fit lower-engagement time
+
+    def select_session_alternating_post_type(self) -> str:
+        """Select Instagram post type using session-based alternation.
+
+        Cycles: REEL → STORY → REEL → STORY ...
+        Use this when you want even alternation regardless of time of day.
+        """
+        types = ["REEL", "STORY"]
+        self._instagram_post_counter += 1
+        return types[self._instagram_post_counter % 2]
 
     # ── Public API ──────────────────────────────────────────────────────────────
 
@@ -222,6 +264,7 @@ class PublishingBridge:
         platform: str = "tiktok",
         schedule: Optional[str] = None,
         dry_run: bool = False,
+        decision_id: Optional[str] = None,
     ) -> dict:
         """Publish content to a social platform.
 
@@ -288,6 +331,7 @@ class PublishingBridge:
             content=content,
             platform=platform,
             dry_run=dry_run,
+            decision_id=decision_id,
         )
 
     def publish_batch(
@@ -544,11 +588,10 @@ class PublishingBridge:
                 ]
 
         elif platform in ("instagram", "instagram_reel"):
-            cfg = PLATFORM_CONFIG["instagram"]
             social_account = {
                 "platform": "INSTAGRAM",
                 "socialAccountId": social_account_id,
-                "postType": cfg["post_type"],
+                "postType": self.select_instagram_post_type(),
             }
             if media_id:
                 social_account["contentOverride"] = [
@@ -557,11 +600,17 @@ class PublishingBridge:
 
         elif platform == "pinterest":
             board_id_str = PLATFORM_CONFIG["pinterest"]["board_id"]
+            # Attach the Gumroad link — Pinterest is a visual storefront
+            gumroad_url = (
+                content.get("offer", {}).get("gumroad_link", "")
+                or "https://blueprintstudios.gumroad.com/"
+            )
             social_account = {
                 "platform": "PINTEREST",
                 "socialAccountId": social_account_id,
                 "pinterestBoardId": board_id_str,
                 "title": content.get("title", "") or content.get("hook", ""),
+                "link": gumroad_url,
             }
             if media_id:
                 social_account["contentOverride"] = [
@@ -628,9 +677,14 @@ class PublishingBridge:
         content: dict,
         platform: str,
         dry_run: bool = False,
+        decision_id: Optional[str] = None,
     ) -> dict:
-        """Save publish-ready content to disk for manual or Playwright posting."""
-        publish_dir = OUTPUT_DIR / "pending-publishes" / platform
+        """Save publish-ready content to disk for decision gate and Playwright posting.
+
+        Content is saved to pending/ subdirectory, requiring approval through the
+        Decision Gate (decision_gate.py) before it can be posted.
+        """
+        publish_dir = OUTPUT_DIR / "pending-publishes" / platform / "pending"
         publish_dir.mkdir(parents=True, exist_ok=True)
 
         timestamp = now_iso().replace(":", "-")
@@ -644,6 +698,10 @@ class PublishingBridge:
             "content": content,
             "file_path": file_path,
             "dry_run": dry_run,
+            "decision_gate": {
+                "status": "pending",
+                "decision_id": decision_id,
+            },
         }
 
         json_path = publish_dir / f"{filename}.json"

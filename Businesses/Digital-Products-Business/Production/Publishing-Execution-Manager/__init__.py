@@ -2,7 +2,7 @@
 
 Layered architecture for multi-platform content publishing:
   1. Publishing Executor — batch publishing, concurrent execution, webhooks
-  2. Publishing Scheduler — time-based scheduling, 4-cycle publishing, retry
+  2. Publishing Scheduler — time-based scheduling, 12-slot USA timezone, retry
   3. Publishing Log — persistent logging, error categorisation, analytics
 
 Wraps the PublishingBridge (transport layer in Content-Factory/publishing_bridge.py)
@@ -18,12 +18,12 @@ Usage:
         "platform": "tiktok",
     }])
 
-    # Schedule a 4-cycle
+    # Schedule a 12-slot batch
     from publishing_scheduler import PublishingScheduler
     scheduler = PublishingScheduler()
-    scheduler.schedule_4cycle(
+    scheduler.schedule_12slot(
         {"tiktok": {"video_path": "..."}, "instagram": {"video_path": "..."}},
-        cycle=1,
+        slot=2,  # 7 AM ET
     )
 
     # View stats
@@ -33,7 +33,7 @@ Usage:
 """
 
 from .publishing_executor import PublishingExecutor, PublishStatus, validate_platform_config
-from .publishing_scheduler import PublishingScheduler, ScheduleStatus, PUBLISHING_CYCLES
+from .publishing_scheduler import PublishingScheduler, ScheduleStatus, DAILY_SCHEDULE
 from .publishing_log import PublishingLog, categorize_publish_error
 
 __all__ = [
@@ -41,7 +41,7 @@ __all__ = [
     "PublishStatus",
     "PublishingScheduler",
     "ScheduleStatus",
-    "PUBLISHING_CYCLES",
+    "DAILY_SCHEDULE",
     "PublishingLog",
     "categorize_publish_error",
     "validate_platform_config",

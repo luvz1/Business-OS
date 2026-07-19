@@ -1,4 +1,4 @@
-"""Research Department Communication — sends intelligence to all 13 departments.
+"""Research Department Communication — sends intelligence to all 14 departments.
 
 Follows the standard Department-Communication protocol:
   receive -> validate -> acknowledge -> process -> respond -> archive
@@ -16,7 +16,7 @@ COMMS_DIR = BUSINESS_DIR / "Department-Communication"
 DEPARTMENTS = [
     "Analytics", "Business-Memory", "Content-Factory", "Continuous-Learning",
     "Decision-Executive", "Email", "Knowledge-Graph", "Product-Factory",
-    "Sales", "SEO", "Strategy", "Video-Production", "Website",
+    "Publishing", "Sales", "SEO", "Strategy", "Video-Production", "Website",
 ]
 
 REPORT_TYPES = [
@@ -97,7 +97,7 @@ def send_intel(
 
 def send_broadcast(report_type: str, title: str, summary: str,
                    body: str = "", priority: str = "NORMAL") -> list:
-    """Send the same intelligence to ALL 13 departments."""
+    """Send the same intelligence to ALL 14 departments."""
     results = []
     for dept in DEPARTMENTS:
         d = send_intel(dept, report_type, title, summary, body, priority,

@@ -142,7 +142,7 @@ print(f"Published: {result['published']}/{result['total']}")
 from publishing_scheduler import PublishingScheduler
 
 scheduler = PublishingScheduler()
-scheduler.schedule_4cycle(
+scheduler.schedule_12slot(
     platform_packages={
         "tiktok": {"video_path": "renders/video.mp4", "content": {"caption": "..."}},
         "instagram": {"video_path": "renders/video.mp4", "content": {"caption": "..."}},

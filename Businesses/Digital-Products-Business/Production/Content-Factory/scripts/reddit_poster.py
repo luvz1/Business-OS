@@ -1,15 +1,22 @@
-"""Reddit Auto-Poster — publishes pending content via Playwright browser automation.
+"""Reddit Auto-Poster — intelligent posting with NVIDIA LLM.
 
-Reads pending entries from output/pending-publishes/reddit/ (created by the
-PublishingBridge) and posts them to Reddit using browser automation with
-proper Playwright wait strategies (no time.sleep).
+Uses NVIDIA LLM (via Creative/provider.py chain) to select the best
+subreddit for each piece of content, adapt it to subreddit rules, and
+generate a well-crafted Reddit post (title + body) with no manual review.
+
+Pipeline:
+  1. Read approved JSON from output/pending-publishes/reddit/approved/
+     (content must pass Decision Gate first — see scripts/decision_gate.py)
+  2. LLM selects best subreddit & adapts content
+  3. Post via Playwright to old.reddit.com (stable HTML form selectors)
+  4. Archive or error-tag the entry
 
 Requires: playwright (pip install playwright && playwright install chromium)
 
 Usage:
-    python scripts/reddit_poster.py --process          # Post all pending
-    python scripts/reddit_poster.py --process --dry-run # Preview only
-    python scripts/reddit_poster.py --list-pending      # Show pending
+    python scripts/reddit_poster.py --process           # Post all pending
+    python scripts/reddit_poster.py --process --dry-run  # Preview only
+    python scripts/reddit_poster.py --list-pending       # Show pending
 """
 
 from __future__ import annotations
@@ -19,7 +26,6 @@ import logging
 import os
 import shutil
 import sys
-from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
 
@@ -28,14 +34,34 @@ try:
 except ImportError:
     load_dotenv = None
 
+# ── LLM Imports ─────────────────────────────────────────────────────────────────
+# Use config.call_llm_json which routes through NVIDIA → OpenRouter → Gemini
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent.parent.parent))
+from config import call_llm_json, now_iso
+
+# ── Default Subreddit Recommendations (topic -> subreddit) ──────────────────────
+DEFAULT_SUBREDDITS = {
+    "anxiety": "anxietyrelief",
+    "nervous system": "nervoussystem",
+    "stress": "stress",
+    "overthinking": "overthinking",
+    "sleep": "insomnia",
+    "meditation": "meditation",
+    "mindfulness": "meditation",
+    "breathing": "breathwork",
+    "cbt": "CBT",
+    "ptsd": "CPTSD",
+    "panic": "panicdisorder",
+}
+
 logger = logging.getLogger(__name__)
 
 # ── Paths ─────────────────────────────────────────────────────────────────────
 FACTORY_DIR = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = FACTORY_DIR / "output"
-PENDING_DIR = OUTPUT_DIR / "pending-publishes" / "reddit"
-ARCHIVED_DIR = PENDING_DIR / "archived"
-ERROR_DIR = PENDING_DIR / "errors"
+APPROVED_DIR = OUTPUT_DIR / "pending-publishes" / "reddit" / "approved"
+ARCHIVED_DIR = OUTPUT_DIR / "pending-publishes" / "reddit" / "archived"
+ERROR_DIR = OUTPUT_DIR / "pending-publishes" / "reddit" / "errors"
 
 for d in [ARCHIVED_DIR, ERROR_DIR]:
     d.mkdir(parents=True, exist_ok=True)
@@ -46,7 +72,6 @@ if load_dotenv:
 
 REDDIT_USERNAME = os.getenv("REDDIT_USERNAME", "")
 REDDIT_PASSWORD = os.getenv("REDDIT_PASSWORD", "")
-REDDIT_EMAIL = os.getenv("REDDIT_EMAIL", "")
 
 # ── Playwright Check ──────────────────────────────────────────────────────────
 
@@ -62,50 +87,165 @@ except ImportError:
 
 
 def list_pending() -> list[Path]:
-    """List all pending Reddit post JSON files."""
+    """List all approved Reddit post JSON files (passed decision gate)."""
     return sorted([
-        p for p in PENDING_DIR.glob("*.json")
+        p for p in APPROVED_DIR.glob("*.json")
         if p.is_file() and "archived" not in p.parts and "errors" not in p.parts
     ])
 
 
+# ── LLM-Powered Subreddit Selection & Content Adaptation ────────────────────
+
+
+def select_subreddit(content: dict) -> str:
+    """Use NVIDIA LLM to choose the best subreddit for this content.
+
+    Falls back to DEFAULT_SUBREDDITS topic match if LLM call fails.
+    """
+    topic = content.get("topic", content.get("hook", ""))[:200]
+    hook = content.get("hook", "")[:200]
+    body = (content.get("formatted_caption", "") or
+            content.get("body", "") or
+            content.get("full_script", ""))[:500]
+
+    prompt = f"""You are a Reddit community specialist. Choose the single best
+subreddit for this mental-wellness / nervous-system content.
+
+Content hook: {hook}
+Body preview: {body}
+
+Rules:
+- Choose ONE subreddit name (without r/ prefix)
+- Prefer mental-health, anxiety, neuroscience, or self-improvement subs
+- Consider content tone and audience (educational vs personal)
+- Return only the subreddit name, no explanation
+
+Output JSON:
+{{"subreddit": "subreddit_name"}}
+
+Return ONLY valid JSON, no markdown."""
+
+    result = call_llm_json(prompt, task="strategy", temperature=0.3, max_tokens=128)
+    if result and "subreddit" in result:
+        sub = result["subreddit"].strip().lstrip("r/")
+        print(f"  [LLM] Selected subreddit: r/{sub}")
+        return sub
+
+    # Fallback: topic match
+    topic_lower = topic.lower()
+    for keyword, sub in DEFAULT_SUBREDDITS.items():
+        if keyword in topic_lower:
+            print(f"  [FALLBACK] Topic match: r/{sub}")
+            return sub
+
+    # Last resort
+    print("  [FALLBACK] Default: r/anxietyrelief")
+    return "anxietyrelief"
+
+
+def adapt_content_for_reddit(content: dict) -> dict:
+    """Use NVIDIA LLM to adapt content into a Reddit-compliant post.
+
+    Returns dict with 'title' and 'body' keys.
+    """
+    hook = content.get("hook", "")[:300]
+    formatted_caption = (content.get("formatted_caption", "") or
+                         content.get("body", "") or
+                         content.get("full_script", ""))[:1500]
+    hashtags = content.get("hashtags", [])
+
+    prompt = f"""You are a Reddit content specialist. Transform this mental-wellness
+content into a high-quality Reddit post that follows Reddit's rules and will
+perform well in the subreddit.
+
+Source content:
+Hook: {hook}
+Body: {formatted_caption}
+
+REDDIT RULES - YOU MUST FOLLOW:
+1. NO self-promotion or links to products/services
+2. NO referral links, affiliate codes, or spam
+3. NO explicit call-to-action (no "get my free guide", "check out", etc.)
+4. Write in a conversational, helpful, peer-to-peer tone
+5. Be authentic — share value without selling
+6. Do NOT include hashtags (Reddit doesn't use them in text posts)
+7. Strip any social media handles (@handles) from the body
+8. The title should be compelling but not clickbait
+9. Keep body under 2000 characters for readability
+
+Output JSON:
+{{"title": "Post title (100-200 chars, engaging but accurate)",
+  "body": "Post body text (conversational, no self-promotion, no hashtags)"}}
+
+Return ONLY valid JSON, no markdown."""
+
+    result = call_llm_json(prompt, task="strategy", temperature=0.4, max_tokens=1024)
+    if result and "title" in result and "body" in result:
+        # Clean out any stray hashtags or handles
+        body = result["body"]
+        if hashtags:
+            for tag in hashtags:
+                body = body.replace(f"#{tag}", "")
+                body = body.replace(f"#{tag.capitalize()}", "")
+        result["body"] = body.strip()
+        print(f"  [LLM] Adapted content - title: {result['title'][:80]}...")
+        return result
+
+    # Fallback: construct manually from source
+    title = hook[:200] if hook else "From The Calm Mind"
+    body = formatted_caption
+    # Strip hashtags
+    for tag in hashtags:
+        body = body.replace(f"#{tag}", "")
+    print("  [FALLBACK] Using raw content")
+    return {"title": title, "body": body.strip()}
+
+
+# ── Playwright Reddit Submission ────────────────────────────────────────────
+
+
 def _login(page) -> bool:
-    """Log in to Reddit with proper wait strategies.
+    """Log in to Reddit via www.reddit.com/login.
 
     Returns True if login appears successful.
     """
     print("  [REDDIT] Logging in...")
     page.goto("https://www.reddit.com/login/", wait_until="networkidle")
 
-    # Wait for the username field to be visible
-    username_input = page.locator("input[name='username']")
-    username_input.wait_for(state="visible", timeout=15000)
-    username_input.fill(REDDIT_USERNAME)
-
-    # Fill password
-    password_input = page.locator("input[name='password']")
-    password_input.wait_for(state="visible", timeout=5000)
-    password_input.fill(REDDIT_PASSWORD)
-
-    # Click submit and wait for navigation away from login
-    submit_btn = page.locator("button[type='submit']")
-    submit_btn.wait_for(state="visible", timeout=5000)
-    submit_btn.click()
-
-    # Wait for the URL to leave the login page or for the homepage to load
+    username_input = page.locator(
+        "input[name='username'], "
+        "input[name='email'], "
+        "input[type='text']"
+    )
     try:
-        page.wait_for_url("https://www.reddit.com/**", timeout=15000)
+        username_input.wait_for(state="visible", timeout=15000)
+        page.wait_for_timeout(500)
+        username_input.fill(REDDIT_USERNAME)
     except PTimeout:
-        # If URL didn't change, check for error message
-        error_el = page.locator(".AnimatedForm__errorMessage")
-        try:
-            error_el.wait_for(state="visible", timeout=3000)
-            print(f"  [REDDIT] Login error: {error_el.inner_text()}")
-            return False
-        except PTimeout:
-            pass
+        print("  [REDDIT] Could not find username field")
+        return False
 
-    # Verify we actually left the login page
+    password_input = page.locator("input[name='password']")
+    try:
+        password_input.wait_for(state="visible", timeout=5000)
+        password_input.fill(REDDIT_PASSWORD)
+    except PTimeout:
+        print("  [REDDIT] Could not find password field")
+        return False
+
+    submit_btn = page.locator("button[type='submit']")
+    try:
+        submit_btn.wait_for(state="visible", timeout=5000)
+        submit_btn.click()
+    except PTimeout:
+        print("  [REDDIT] Could not find submit button")
+        return False
+
+    try:
+        page.wait_for_url("https://www.reddit.com/?**", timeout=15000)
+    except PTimeout:
+        pass
+
     if "login" in page.url:
         print("  [REDDIT] Login failed — still on login page")
         return False
@@ -120,15 +260,15 @@ def post_to_reddit(
     subreddit: str = "anxietyrelief",
     dry_run: bool = False,
 ) -> dict:
-    """Post a text submission to Reddit via Playwright browser automation.
+    """Post a text submission to Reddit via old.reddit.com.
 
-    Uses proper Playwright wait strategies (page.locator auto-waiting,
-    wait_for_url, wait_for_selector) rather than fixed time.sleep calls.
+    Uses old.reddit.com for reliable HTML form-based submission with
+    stable selectors.
 
     Args:
-        title: Post title (required by Reddit).
+        title: Post title.
         text: Post body text.
-        subreddit: Target subreddit name (without r/).
+        subreddit: Target subreddit name.
         dry_run: If True, simulate without posting.
 
     Returns:
@@ -148,9 +288,9 @@ def post_to_reddit(
 
     if dry_run:
         print(f"  [DRY-RUN] Would post to r/{subreddit}:")
-        print(f"            Title: {title[:100]}")
-        print(f"            Body: {text[:200]}...")
-        return {"status": "dry_run", "subreddit": subreddit, "title": title[:100]}
+        print(f"            Title: {title[:120]}")
+        print(f"            Body: {text[:300]}...")
+        return {"status": "dry_run", "subreddit": subreddit, "title": title[:120]}
 
     try:
         with sync_playwright() as p:
@@ -165,70 +305,94 @@ def post_to_reddit(
             )
             page = context.new_page()
 
-            # Step 1: Log in with proper waits
+            # Step 1: Log in
             if not _login(page):
-                page.close()
                 browser.close()
                 return {"status": "error", "error": "Reddit login failed"}
 
-            # Step 2: Navigate to submit page
-            print(f"  [REDDIT] Navigating to r/{subreddit}/submit...")
-            page.goto(f"https://www.reddit.com/r/{subreddit}/submit", wait_until="networkidle")
+            # Step 2: Navigate to old.reddit.com submit page
+            submit_url = f"https://old.reddit.com/r/{subreddit}/submit"
+            print(f"  [REDDIT] Navigating to {submit_url}...")
+            page.goto(submit_url, wait_until="networkidle")
+            page.wait_for_timeout(2000)
 
-            # Step 3: Fill in the post form
-            # Try the title field — Reddit uses either textarea or rich-text title field
-            title_input = page.locator("textarea[name='title'], input[name='title']")
+            # Step 3: Fill title
+            title_input = page.locator("input[name='title']")
             try:
-                title_input.wait_for(state="visible", timeout=8000)
+                title_input.wait_for(state="visible", timeout=10000)
                 title_input.fill(title)
                 print(f"  [REDDIT] Title filled: {title[:80]}")
             except PTimeout:
-                # Try the rich text editor title field
-                try:
-                    title_el = page.locator("[aria-label='Post title']")
-                    title_el.wait_for(state="visible", timeout=5000)
-                    title_el.fill(title)
-                    print(f"  [REDDIT] Title filled (rich editor): {title[:80]}")
-                except PTimeout:
-                    print("  [REDDIT] Warning: could not find title field")
+                print("  [REDDIT] Could not find title input")
+                browser.close()
+                return {"status": "error", "error": "Title field not found on old.reddit.com"}
 
-            # Fill body — Reddit uses contenteditable div or textarea
-            body_area = page.locator(
-                "div[role='textbox'][aria-label*='Text'], "
+            # Step 4: Select "text" post type
+            try:
+                text_tab = page.locator(
+                    "a[href*='text'], "
+                    "a:has-text('text'), "
+                    "a:has-text('Text')"
+                )
+                text_tab.wait_for(state="visible", timeout=3000)
+                text_tab.click()
+                page.wait_for_timeout(1000)
+                print("  [REDDIT] Selected text post type")
+            except PTimeout:
+                pass
+
+            # Step 5: Fill body text
+            text_area = page.locator(
                 "textarea[name='text'], "
-                "[contenteditable='true']"
+                "textarea[name='body'], "
+                "textarea"
             )
             try:
-                body_area.wait_for(state="visible", timeout=8000)
-                body_area.fill(text)
+                text_area.wait_for(state="visible", timeout=5000)
+                text_area.click()
+                text_area.fill(text)
                 print(f"  [REDDIT] Body filled ({len(text)} chars)")
             except PTimeout:
-                print("  [REDDIT] Warning: could not find body editor, continuing")
+                print("  [REDDIT] Could not find body textarea")
+                browser.close()
+                return {"status": "error", "error": "Body textarea not found"}
 
-            # Step 4: Click Post/Submit button
+            # Step 6: Handle reCAPTCHA if present
+            try:
+                recaptcha = page.locator("div.recaptcha-checkbox")
+                recaptcha.wait_for(state="visible", timeout=2000)
+                recaptcha.click()
+                print("  [REDDIT] Clicked reCAPTCHA (may need human intervention)")
+                page.wait_for_timeout(5000)
+            except PTimeout:
+                pass
+
+            # Step 7: Click submit
             submit_btn = page.locator(
+                "button[accesskey='s'], "
                 "button[type='submit'], "
-                "button[aria-label*='Post'], "
-                "button:has-text('Post')"
+                "input[type='submit'][name='submit'], "
+                "input[type='submit']"
             )
             try:
-                submit_btn.wait_for(state="visible", timeout=8000)
+                submit_btn.wait_for(state="visible", timeout=5000)
+                submit_btn.scroll_into_view_if_needed()
+                page.wait_for_timeout(500)
                 submit_btn.click()
                 print("  [REDDIT] Post submitted")
             except PTimeout:
-                print("  [REDDIT] Warning: could not find submit button")
-                page.close()
+                print("  [REDDIT] Could not find submit button")
                 browser.close()
-                return {
-                    "status": "error",
-                    "error": "Submit button not found",
-                }
+                return {"status": "error", "error": "Submit button not found"}
 
-            # Wait for post confirmation — Reddit navigates to /comments/ page
+            # Step 8: Wait for post confirmation
             try:
-                page.wait_for_url("**/comments/**", timeout=20000)
+                page.wait_for_url(
+                    "https://old.reddit.com/r/**/comments/**",
+                    timeout=30000,
+                )
                 current_url = page.url
-                page.close()
+                print(f"  [REDDIT] Published: {current_url}")
                 browser.close()
                 return {
                     "status": "published",
@@ -239,20 +403,60 @@ def post_to_reddit(
             except PTimeout:
                 pass
 
-            page.close()
+            if "comments" in page.url:
+                browser.close()
+                return {
+                    "status": "published",
+                    "platform": "reddit",
+                    "subreddit": subreddit,
+                    "url": page.url,
+                }
+
+            if "submit" not in page.url:
+                browser.close()
+                return {
+                    "status": "submitted",
+                    "platform": "reddit",
+                    "note": "Post submitted, URL not confirmed",
+                }
+
             browser.close()
             return {
-                "status": "submitted",
-                "platform": "reddit",
-                "note": "Post submitted but confirmation URL not captured",
+                "status": "error",
+                "error": "Post submission did not complete",
             }
 
     except Exception as e:
         return {"status": "error", "error": str(e)}
 
 
+# ── Processing Pipeline ─────────────────────────────────────────────────────
+
+
+def _log_dispatch(entry_id: str, subreddit: str, result: dict) -> None:
+    """Log a dispatch event to the pipeline log."""
+    log_file = FACTORY_DIR / "output" / "publishing" / "dispatch_log.jsonl"
+    log_file.parent.mkdir(parents=True, exist_ok=True)
+    with open(log_file, "a", encoding="utf-8") as f:
+        f.write(json.dumps({
+            "source": "reddit_poster",
+            "pipeline": "reddit-auto-post",
+            "entry_id": entry_id,
+            "subreddit": subreddit,
+            "status": result.get("status", "unknown"),
+            "url": result.get("url", ""),
+            "error": result.get("error", ""),
+            "timestamp": now_iso(),
+        }) + "\n")
+
+
 def process_entry(entry_path: Path, dry_run: bool = False) -> dict:
-    """Process a single pending Reddit post entry.
+    """Process a single pending Reddit post entry with LLM intelligence.
+
+    1. Load the pending JSON
+    2. LLM selects the best subreddit
+    3. LLM adapts content for Reddit (title + body, no self-promotion)
+    4. Post via Playwright
 
     Args:
         entry_path: Path to the pending JSON file.
@@ -267,25 +471,19 @@ def process_entry(entry_path: Path, dry_run: bool = False) -> dict:
         return {"status": "error", "error": f"Failed to parse: {e}", "file": str(entry_path)}
 
     content = data.get("content", {})
-    formatted_caption = content.get("formatted_caption", "")
-    hashtags = content.get("hashtags", [])
-    hook = content.get("hook", "")
-
-    # Build title and body
-    title = hook or (formatted_caption[:120] if formatted_caption else "From The Calm Mind")
-    # Strip hashtags from body for Reddit
-    body = formatted_caption
-    if hashtags:
-        body = body.strip()
-        for tag in hashtags:
-            body = body.replace(f" #{tag}", "")
+    entry_id = data.get("id", entry_path.stem)
 
     print(f"\n  [REDDIT] Processing: {entry_path.name}")
-    print(f"           Title: {title[:80]}")
 
-    # Default subreddit — can be overridden in content
-    subreddit = content.get("subreddit", "anxietyrelief")
+    # Step 1: Select the best subreddit via LLM
+    subreddit = select_subreddit(content)
 
+    # Step 2: Adapt content for Reddit via LLM
+    adapted = adapt_content_for_reddit(content)
+    title = adapted.get("title", content.get("hook", "")[:200])
+    body = adapted.get("body", "")
+
+    # Step 3: Post
     result = post_to_reddit(
         title=title,
         text=body,
@@ -293,6 +491,12 @@ def process_entry(entry_path: Path, dry_run: bool = False) -> dict:
         dry_run=dry_run,
     )
 
+    # Step 4: Log dispatch
+    result["subreddit"] = subreddit
+    result["content_length"] = len(body)
+    _log_dispatch(entry_id, subreddit, result)
+
+    # Step 5: Archive or error
     if result.get("status") in ("published", "submitted"):
         archive_path = ARCHIVED_DIR / entry_path.name
         shutil.move(str(entry_path), str(archive_path))
@@ -307,7 +511,7 @@ def process_entry(entry_path: Path, dry_run: bool = False) -> dict:
 
 
 def process_all(dry_run: bool = False) -> list[dict]:
-    """Process all pending Reddit posting entries.
+    """Process all pending Reddit posting entries with LLM intelligence.
 
     Args:
         dry_run: If True, simulate without posting.
@@ -324,7 +528,7 @@ def process_all(dry_run: bool = False) -> list[dict]:
         print("  [REDDIT] Credentials not configured (REDDIT_USERNAME/PASSWORD in .env)")
         return [{"status": "error", "error": "REDDIT_USERNAME or REDDIT_PASSWORD not set"}]
 
-    print(f"\n  [REDDIT] Found {len(pending)} pending entries")
+    print(f"\n  [REDDIT] Found {len(pending)} pending entries — using NVIDIA LLM")
     results = []
 
     for entry_path in pending:
@@ -346,9 +550,9 @@ def main():
     import argparse
 
     parser = argparse.ArgumentParser(
-        description="Reddit Auto-Poster — publish pending content to Reddit"
+        description="Reddit Auto-Poster — intelligent NVIDIA LLM-powered posting"
     )
-    parser.add_argument("--process", action="store_true", help="Process all pending entries")
+    parser.add_argument("--process", action="store_true", help="Process all pending entries with LLM")
     parser.add_argument("--dry-run", action="store_true", help="Simulate without posting")
     parser.add_argument("--list-pending", action="store_true", help="List pending entries")
 
