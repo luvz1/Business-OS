@@ -27,7 +27,7 @@ from pathlib import Path
 from typing import Optional
 
 import sys
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent.parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from config import OUTPUT_DIR, call_llm, call_llm_json, now_iso, short_id, safe
 
 

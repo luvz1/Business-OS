@@ -1,0 +1,16 @@
+{
+  "id": "post-001",
+  "content": {
+    "hook": "Test hook",
+    "topic": "anxiety"
+  },
+  "decision_gate": {
+    "status": "approved",
+    "checked_at": "2026-07-18T12:00:00Z",
+    "confidence": "high",
+    "rationale": "Test mock rationale",
+    "matched_decisions": [
+      "Content aligns with publishing priority"
+    ]
+  }
+}

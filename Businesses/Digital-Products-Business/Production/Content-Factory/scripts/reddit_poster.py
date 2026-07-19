@@ -36,7 +36,7 @@ except ImportError:
 
 # ── LLM Imports ─────────────────────────────────────────────────────────────────
 # Use config.call_llm_json which routes through NVIDIA → OpenRouter → Gemini
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent.parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from config import call_llm_json, now_iso
 
 # ── Default Subreddit Recommendations (topic -> subreddit) ──────────────────────

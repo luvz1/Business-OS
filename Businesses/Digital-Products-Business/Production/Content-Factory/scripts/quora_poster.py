@@ -38,7 +38,7 @@ except ImportError:
     load_dotenv = None
 
 # ── LLM Imports ─────────────────────────────────────────────────────────────────
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent.parent.parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from config import call_llm_json, now_iso
 
 logger = logging.getLogger(__name__)

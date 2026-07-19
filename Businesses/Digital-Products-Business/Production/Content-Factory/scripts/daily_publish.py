@@ -372,6 +372,16 @@ def publish_via_bridge(
         video_path = content_data.get("video_path", "") or ""
         image_path = content_data.get("image_path", "") or ""
 
+        # Check for per-platform overrides from intake pipeline
+        platforms_map = content_data.get("platforms", {})
+        if isinstance(platforms_map, dict) and platform in platforms_map:
+            plat = platforms_map[platform]
+            caption = plat.get("caption", "") or caption
+            hook = plat.get("hook", "") or hook
+            hashtags = plat.get("hashtags", []) or hashtags
+            title = plat.get("title", "") or title
+            print(f"  [OVERRIDE] Using platform-specific content for {platform}")
+
         # Build content dict
         content = {
             "caption": caption or hook,

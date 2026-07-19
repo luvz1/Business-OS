@@ -38,3 +38,5 @@
 {"timestamp": "2026-07-19T04:00:08.711120Z", "platform": "Instagram Story", "postId": "152263339295113216", "status": "success", "error": ""}
 {"timestamp": "2026-07-19T04:00:10.028797Z", "platform": "Instagram Story", "postId": "152263344743514112", "status": "success", "error": ""}
 {"timestamp": "2026-07-19T04:00:11.383494Z", "platform": "Instagram Story", "postId": "152263350523265024", "status": "success", "error": ""}
+{"timestamp": "2026-07-19T05:00:31.709146Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Sleep & Recovery that nobody talks"}
+{"timestamp": "2026-07-19T05:00:44.987803Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Sleep & Recovery: What Nobody Tell"}

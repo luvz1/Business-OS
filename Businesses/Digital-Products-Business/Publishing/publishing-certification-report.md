@@ -147,6 +147,16 @@ All tests are standalone with zero external dependencies: no API keys, no networ
 - **Integrated into daily_publish.py** as Step 0 (before Decision Gate) — `--skip-intake` flag available
 - CLI: `--list`, `--dry-run`, `--dispatch-only`, `--max N`, `--json`
 
+### 11. Per-Platform Content Routing — ✅ FIXED
+
+The intake pipeline generates per-platform content stored in `merged["platforms"]["tiktok"]`, `merged["platforms"]["instagram"]`, etc. The bridge step in `daily_publish.py` (Step 3) was reading only top-level merged fields, so TikTok/Instagram/Pinterest/YouTube/Bluesky all received generic content.
+
+**Fix applied**: `publish_via_bridge()` now checks `content_data["platforms"]` for platform-specific overrides before falling back to top-level fields. Playwright platforms (Reddit/Quora/Medium) were never affected as they route through the `pending-publishes/` path.
+
+### 12. Import Path Correction — ✅ FIXED
+
+All 4 scripts (`decision_gate.py`, `intake_pipeline.py`, `reddit_poster.py`, `quora_poster.py`) had an incorrect `sys.path.insert()` with 5 `.parent` levels that resolved to `Businesses/` instead of `Content-Factory/`. This would cause `ImportError` at runtime because `config.py` lives at `Content-Factory/config.py`. The tests never caught this because they mock `sys.modules["config"]` before importing the modules under test. All 4 scripts fixed to use 2 `.parent` levels.
+
 ---
 
 ## Certification Level

@@ -205,3 +205,8 @@
 {"timestamp": "2026-07-18T20:00:06.193485", "slot": "20:00", "status": "ok", "detail": "TikTok #4"}
 {"timestamp": "2026-07-18T21:00:11.428034", "slot": "story", "status": "ok", "detail": "Instagram Story posted"}
 {"timestamp": "2026-07-18T21:00:11.428795", "slot": "21:00", "status": "ok", "detail": "Instagram Story #4"}
+{"timestamp": "2026-07-18T22:00:02.266893", "slot": "edge", "status": "fail", "detail": "medium exit=1"}
+{"timestamp": "2026-07-18T22:00:32.138274", "slot": "edge", "status": "fail", "detail": "reddit exit=1"}
+{"timestamp": "2026-07-18T22:00:45.503608", "slot": "edge", "status": "fail", "detail": "quora exit=1"}
+{"timestamp": "2026-07-18T22:00:45.505583", "slot": "buffer", "status": "skip", "detail": "No outbox file found for bluesky"}
+{"timestamp": "2026-07-18T22:00:45.506282", "slot": "22:00", "status": "partial", "detail": "Night Flex"}
