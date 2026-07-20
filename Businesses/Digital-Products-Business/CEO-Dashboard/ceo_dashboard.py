@@ -365,12 +365,25 @@ def scan_department_health() -> dict:
         "CEO-Dashboard": {"path": BUSINESS_DIR / "CEO-Dashboard", "code_files": ["ceo_dashboard.py"]},
         "Decision-Executive": {"path": BUSINESS_DIR / "Decision-Executive", "code_files": ["dispatch_engine.py", "executive_workflow_runner.py", "department_status_generator.py"]},
         "Business-Intelligence": {"path": BUSINESS_DIR / "Business-Intelligence", "code_files": []},
-        "Continuous-Learning": {"path": BUSINESS_DIR / "Production/Content-Factory", "code_files": ["learning_loop.py"]},
+        "Continuous-Learning": {"path": BUSINESS_DIR / "Continuous-Learning", "code_files": ["learning_loop.py"]},
         "Business-Memory": {"path": BUSINESS_DIR / "Memory", "code_files": []},
         "Knowledge-Graph": {"path": BUSINESS_DIR / "Knowledge-Base", "code_files": []},
-        "Master-Orchestrator": {"path": None, "code_files": []},
+        "Master-Orchestrator": {"path": BUSINESS_DIR / "Master-Orchestrator", "code_files": ["orchestrator.py"]},
         "Research": {"path": BUSINESS_DIR / "Research", "code_files": ["pipeline_orchestrator.py", "agent_runner.py", "daily_research_scheduler.py"]},
         "Content-Factory": {"path": BUSINESS_DIR / "Production/Content-Factory", "code_files": ["pipeline.py", "learning_loop.py"]},
+        "Video-Pipeline": {"path": BUSINESS_DIR / "Production/Video-Generation", "code_files": ["video_generator.py"]},
+        "Creative": {"path": BUSINESS_DIR / "Creative", "code_files": []},
+        "Marketing": {"path": BUSINESS_DIR / "Marketing", "code_files": []},
+        "Sales": {"path": BUSINESS_DIR / "Sales", "code_files": []},
+        "Support": {"path": BUSINESS_DIR / "Support", "code_files": []},
+        "Content": {"path": BUSINESS_DIR / "Content", "code_files": []},
+        "Operations": {"path": BUSINESS_DIR / "Operations", "code_files": []},
+        "Finance": {"path": BUSINESS_DIR / "Finance", "code_files": []},
+        "Customer": {"path": BUSINESS_DIR / "Customer", "code_files": []},
+        "Strategy": {"path": BUSINESS_DIR / "Strategy", "code_files": []},
+        "Analytics": {"path": BUSINESS_DIR / "Analytics", "code_files": []},
+        "Architecture": {"path": BUSINESS_DIR / "Architecture", "code_files": []},
+        "Assets": {"path": BUSINESS_DIR / "Assets", "code_files": []},
         "Department-Communication": {"path": BUSINESS_DIR / "Department-Communication", "code_files": ["department_receiver.py"]},
         "Design": {"path": BUSINESS_DIR / "Design", "code_files": []},
         "Brand-Guardian": {"path": BUSINESS_DIR / "Brand", "code_files": []},
@@ -384,6 +397,13 @@ def scan_department_health() -> dict:
         exists = path is not None and path.exists()
         has_code = False
         code_list = []
+
+        # Recursively find ALL .py files (fix: was path / "*.py" — missed subdirectories)
+        py_files = []
+        if exists:
+            py_files = sorted(str(p) for p in path.rglob("*.py"))
+
+        # Also check known code_files for documentation match
         if exists and info["code_files"]:
             for cf in info["code_files"]:
                 cfp = path / cf
@@ -391,15 +411,10 @@ def scan_department_health() -> dict:
                     has_code = True
                     code_list.append(cf)
 
-        # Check for any .py files even if not listed
-        py_files = []
-        if exists:
-            py_files = sorted(glob.glob(str(path / "*.py")))
-
         results[name] = {
             "exists": exists,
             "has_python_code": len(py_files) > 0 or has_code,
-            "python_files": [Path(f).name for f in py_files] if py_files else code_list,
+            "python_files": sorted(set(Path(f).name for f in py_files) | set(code_list)) if py_files else code_list,
             "path": str(path.relative_to(BUSINESS_DIR)) if exists and path else None,
         }
 
