@@ -8,9 +8,9 @@
   "runtime": {
     "framework": "none",
     "python_version": "3.11+",
-    "entry_point": "",
-    "env_required": [],
-    "env_optional": ["OPENAI_API_KEY"]
+    "entry_point": "agent.py",
+    "env_required": ["RESEND_API_KEY"],
+    "env_optional": ["RESEND_FROM_EMAIL", "RESEND_FROM_NAME", "GUMROAD_API_KEY", "SITE_URL"]
   },
   "dependencies": {
     "python": [],

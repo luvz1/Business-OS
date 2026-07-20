@@ -2,15 +2,37 @@
 
 > **Purpose:** Manage the sales pipeline from lead to close.
 
-## Steps
+## Operational Pipeline
 
-1. **Inventory** — List all current deals and opportunities
-2. **Score** — Prioritize by value, probability, and stage
-3. **Identify Stalls** — Find deals that need reactivation
-4. **Forecast** — Project revenue for the period
-5. **Recommend** — Focus areas and resource allocation
-6. **Document** — Pipeline state and next actions
+The sales pipeline runs through three stages:
 
-## Related Skills
+### 1. Lead Capture
+Landing page → Netlify capture function → Netlify Blob storage
+→ Queue worker reads lead → `LeadManager.add_lead()`
 
-- ECC: email-ops
+### 2. Nurture
+`SequenceEngine.register_lead_nurture()` → 7-step email sequence
+→ One email per day → Upsell chain across steps
+
+### 3. Purchase
+Gumroad checkout → Post-purchase sequence (Day 0/3/7)
+→ Upsell path: anxiety-reset-guide → nsr-toolkit → the-calm-mind-blueprint → nsr-course
+
+## Operations
+
+```bash
+# Check pipeline health
+python Agents/Sales-Agent/agent.py --status
+
+# Run one queue cycle
+python Agents/Sales-Agent/agent.py --process
+
+# Look up a lead
+python Agents/Sales-Agent/agent.py --lead user@example.com
+
+# Generate analytics report
+python Agents/Sales-Agent/agent.py --report
+
+# List all leads
+python Agents/Sales-Agent/agent.py --leads
+```

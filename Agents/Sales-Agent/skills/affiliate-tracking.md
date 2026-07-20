@@ -1,21 +1,25 @@
 ---
 name: affiliate-tracking
 source: native
-purpose: Manage affiliate partner relationships, commission structures, and performance.
+purpose: Track and manage affiliate sales and commission structures.
 ---
-
 # Affiliate Tracking
 
-> **Purpose:** Recruit, manage, and optimize affiliate partner performance.
+> **Purpose:** Planned — affiliate tracking is not yet implemented.
 
-## Workflow
-1. Define affiliate program terms and commission structure
-2. Research and recruit potential partners
-3. Track affiliate performance and payouts
-4. Analyze channel and partner ROI
-5. Optimize commission structures for performance
-6. Manage partner communications and materials
+## Current State
 
-## Dependencies
-- WebSearch (research partners)
-- Email Ops skill (outreach)
+No affiliate system is operational. Gumroad supports affiliate links natively at the product level.
+
+## Future
+
+Planned affiliate features:
+- Custom affiliate dashboard and links
+- Commission structure management
+- Affiliate performance tracking
+- Payout automation
+
+## Related
+
+- Gumroad product permalinks support affiliate parameters directly
+- Product list: `Products/Gumroad/gumroad_manager.py`

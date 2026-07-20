@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-0a7d2310",
+  "brief_id": "0a7d2310-7cac-4677-b5fa-cf805e866793",
+  "source_brief": "0a7d2310-7cac-4677-b5fa-cf805e866793",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "The truth about Breathing Techniques that nobody talks about.\n\nBreathing Techniques is one of the most effective tools for calming an overactive nervous system\n\nFollow @thecalmmindz for more science-backed calm tips",
+  "hook": "The truth about Breathing Techniques that nobody talks about.",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips",
+  "references": [],
+  "content_type": "education",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "The truth about Breathing Techniques that nobody talks about."
+    },
+    {
+      "type": "body",
+      "text": "Breathing Techniques is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Follow @thecalmmindz for more science-backed calm tips"
+    }
+  ],
+  "character_count": 215,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-19T12:00:07.343343+00:00"
+}

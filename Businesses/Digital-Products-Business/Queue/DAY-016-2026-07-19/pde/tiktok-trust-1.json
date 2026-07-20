@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-16",
+  "decision_id": "ddc-016-tiktok-325d0b2b",
+  "platform": "tiktok",
+  "topic": "Cognitive Restructuring",
+  "format": "tiktok_reel",
+  "content_type": "trust",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "conversational, relatable",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Building confidence through Cognitive Restructuring: a transparent, relatable approach to anxiety.",
+  "key_points": [
+    "A relatable moment: when Cognitive Restructuring clicked for me",
+    "Why Cognitive Restructuring aligns with how we naturally heal",
+    "Behind the science: Cognitive Restructuring isn't as complicated as it sounds",
+    "Real stories from people who use Cognitive Restructuring for anxiety",
+    "An invitation to try Cognitive Restructuring at your own pace"
+  ],
+  "hook_direction": "story",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "video"
+  }
+}

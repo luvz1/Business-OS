@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.097968",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.099544",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.100501",
+        "brief_id": "0a7d2310-7cac-4677-b5fa-cf805e866793"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.225517",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-0a7d2310"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.358341",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:07.097903"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.360443",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.361302",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.361537",
+        "brief_id": "fa2cb438-008e-45a6-bf20-294527cab85c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.475152",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-fa2cb438"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.593242",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:07.360436"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.597854",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.599037",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.599283",
+        "brief_id": "39459804-5969-485d-8a14-16ab6bbb64c3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.713484",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-39459804"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.831999",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:07.597848"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.834991",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.835945",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.836200",
+        "brief_id": "aa8a98d7-7759-4df0-833f-4ae4aab50564"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:07.950289",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-aa8a98d7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.114423",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:07.834983"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.118329",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.119661",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.120084",
+        "brief_id": "3a97e7e2-2d8e-42e0-964f-20649be9acba"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.248739",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-3a97e7e2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.372048",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:08.118319"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.374676",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.375675",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.376021",
+        "brief_id": "c604a457-f79c-433c-9cf7-0d5485962002"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.491727",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-c604a457"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.610737",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:08.374668"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.615693",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.616713",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.617131",
+        "brief_id": "32555c14-6b17-484b-9f7e-eca11ffdd88e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.731243",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-32555c14"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.852803",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:08.615680"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.855256",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.856140",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.856396",
+        "brief_id": "0d5490e9-a31f-4769-8f52-3bf6f73791e9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:08.971426",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-0d5490e9"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.094610",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:08.855250"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.099348",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.100466",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.100707",
+        "brief_id": "81b619f4-6555-4555-b151-b38459af60fc"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.216241",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-81b619f4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.336913",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:09.099338"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.339245",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.340175",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.340469",
+        "brief_id": "4f3d47e6-0a07-46f0-9e01-5dd25b873dd6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.459509",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-4f3d47e6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.578047",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:09.339238"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.580636",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.581513",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.581746",
+        "brief_id": "c445e3a1-30d8-4c75-adae-79e96b9acea0"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.695121",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-c445e3a1"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.813083",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:09.580625"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.815644",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.816766",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.817025",
+        "brief_id": "bf142dbe-cf6d-49d3-aa5a-4a04820e94a3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:09.932733",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-bf142dbe"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.072101",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:09.815631"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.075435",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.076271",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.076562",
+        "brief_id": "72361ee5-c2e3-4bb1-b746-5bd54bc4d5b6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.195802",
+        "writer": "Article-Writer",
+        "script_id": "art-72361ee5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.318212",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:10.075424"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.320644",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.321482",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.321720",
+        "brief_id": "e0d2c7ef-eaca-4357-bf0f-fe6e23068793"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.436423",
+        "writer": "Article-Writer",
+        "script_id": "art-e0d2c7ef"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.558254",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:10.320638"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.562964",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.563776",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.564058",
+        "brief_id": "fb7821c5-c034-4650-a42b-09616841a8be"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.681866",
+        "writer": "Article-Writer",
+        "script_id": "art-fb7821c5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.845542",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:10.562958"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.848732",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.849698",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.849935",
+        "brief_id": "07fa149a-b221-4290-b041-5bc9b5ab998f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:10.962799",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-07fa149a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.084522",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:10.848716"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.087051",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.089534",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.089798",
+        "brief_id": "c7b58a44-148d-4ec7-9d80-9f78e1a4ba40"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.204548",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-c7b58a44"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.325618",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:11.087045"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.331205",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.332168",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.332485",
+        "brief_id": "bf66f17a-2778-4898-8e0b-bd1608a07bd9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.445776",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-bf66f17a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.566931",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:11.331198"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.569780",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.570855",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.571116",
+        "brief_id": "32bd662a-34c0-4c2c-be3f-e5eb7fe5bfc7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.685971",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-32bd662a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.807633",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:11.569773"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.810193",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.811100",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.811347",
+        "brief_id": "6513d18b-294d-4bc0-a851-2424de34aff6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:11.925424",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-6513d18b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.064128",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:11.810187"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.067705",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.069045",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.069449",
+        "brief_id": "f7010c0f-079e-44bc-860d-ea6fa374bd03"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.211333",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f7010c0f"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.333085",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:12.067697"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.335966",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.336789",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.337160",
+        "brief_id": "0b3c2fef-0116-41b6-b4aa-667a9cd2322f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.451834",
+        "writer": "Article-Writer",
+        "script_id": "art-0b3c2fef"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.578083",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:12.335956"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.582304",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.583470",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.583765",
+        "brief_id": "e1d4db5a-3c3f-4863-beaf-6ea5a3f63a03"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.699623",
+        "writer": "Article-Writer",
+        "script_id": "art-e1d4db5a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.816973",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:12.582295"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.821756",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.822586",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.822826",
+        "brief_id": "e77c9ac3-5fe5-4008-8eef-f866be01e492"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:12.936763",
+        "writer": "Article-Writer",
+        "script_id": "art-e77c9ac3"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.062085",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:12.821749"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.065294",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.066098",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.066368",
+        "brief_id": "cfffff5c-715c-41aa-b1b1-1b51cb2b6732"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.178686",
+        "writer": "Article-Writer",
+        "script_id": "art-cfffff5c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.298818",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:13.065287"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.301634",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.303817",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.304054",
+        "brief_id": "e0533778-b51f-4f76-975d-bb033ef51672"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.417906",
+        "writer": "Article-Writer",
+        "script_id": "art-e0533778"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.538585",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:13.301627"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.542350",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.543280",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.543559",
+        "brief_id": "ad141ad9-1054-4129-b33f-7eb48d1919f8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.661568",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-ad141ad9"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.777731",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:13.542339"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.780923",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.781812",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.782052",
+        "brief_id": "804c8b73-8539-4ba5-a6f9-b4ad40af49fd"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:13.894291",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-804c8b73"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.026649",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:13.780917"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.033926",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.035022",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.035291",
+        "brief_id": "abb3d0e2-5fff-4e81-9856-f6752c41a0aa"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.158075",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-abb3d0e2"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.279662",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:14.033919"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.282491",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.283261",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.283506",
+        "brief_id": "0a6f1f2e-ae7e-4704-bc32-ce40b1f37009"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.399907",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-0a6f1f2e"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.515047",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:14.282485"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.517670",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.518518",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.518769",
+        "brief_id": "85ccc2e0-21a7-4833-b529-c68dace339e4"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.633393",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-85ccc2e0"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.755961",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:14.517664"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.758945",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.759828",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.760086",
+        "brief_id": "fff474fb-5a5b-4181-8af4-4f0b48fb851f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.875081",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-fff474fb"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.992145",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:14.758938"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.995590",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.996465",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:14.997302",
+        "brief_id": "dbf8db4b-084f-458c-ada9-067730d793c6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.120547",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-dbf8db4b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.241950",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:14.995581"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.245276",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.248096",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.248428",
+        "brief_id": "90cf376e-07d9-42d5-885a-03ee711c3ef8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.364122",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-90cf376e"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.480763",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:15.245269"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.486280",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.487292",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.487571",
+        "brief_id": "36f89eae-97f2-4489-97a7-cde289557daf"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.601850",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-36f89eae"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.735303",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:15.486272"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.739158",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.740105",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.740471",
+        "brief_id": "1f77b8b8-b6be-4e3e-a8a6-646e13de804e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.862749",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-1f77b8b8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.980086",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:15.739151"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.983103",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.983869",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:15.984139",
+        "brief_id": "3c27abcd-bea4-4477-b619-fa4a98e49be2"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:16.120258",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-3c27abcd"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:16.243499",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:15.983097"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Breathing Techniques",
+    "day": 14,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:16.247547",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:16.248478",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-014-2026-07-19\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:16.248761",
+        "brief_id": "52beca23-a50d-4f21-a0c5-90754be9a3f8"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:16.361853",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-52beca23"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-19T05:00:16.479082",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-19T05:00:16.247539"
+  }
+]

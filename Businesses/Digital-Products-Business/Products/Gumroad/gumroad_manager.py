@@ -50,7 +50,7 @@ KNOWN_PRODUCTS = {
     "toolkit": {
         "id": "9yDsOJ2lqxjED9A8Ckv_6w==",
         "name": "The Calm Mind Blueprint Toolkit",
-        "permalink": "tookit",
+        "permalink": "toolkit",
         "price_cents": 1700,
     },
     "canva_template": {

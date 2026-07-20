@@ -1,84 +1,86 @@
-# 💰 Sales-System — Overview
+# Sales-System — Overview
 
-## Mission
-
-To architect and operate the conversion infrastructure that transforms qualified prospects into paying customers — through optimized offer delivery, seamless checkout flows, strategic upsells, automated follow-up, and revenue operations that maximize customer lifetime value.
+> **Purpose:** Real sales pipeline for the Digital-Products-Business — email sequences, lead management, and Gumroad product operations.
+> **Owner:** Sales-Agent
 
 ---
 
-## System Architecture
+## Operational Architecture
 
 ```
-Qualified Leads ──► Offer Delivery ──► Funnel Architecture ──► Checkout
-      │                  │                     │                    │
-      ▼                  ▼                     ▼                    ▼
-Follow-Up ◄── Onboarding ◄── Revenue Ops ◄── Upsell/Downsell ◄── Conversion
-      │                                                       
-      ▼                                                       
-Renewal ──► Expansion ──► Advocacy ──► Referral Loop
+Landing Page / Gumroad
+        │
+        ▼
+┌──────────────────┐
+│  capture-email.js │  Netlify serverless — captures email + stores to Blob
+│  (Netlify Blob)   │
+└────────┬─────────┘
+         │ (offline worker reads)
+         ▼
+┌──────────────────┐
+│  email_queue_    │  Python worker (15-min cron) — reads leads, starts nurture
+│  worker.py       │  sequences, processes due steps, exports analytics
+└────────┬─────────┘
+         │
+         ▼
+┌──────────────────┐
+│  email_sequences │  Sequence engine — time-delayed email steps, JSONL state
+│  .py             │  persistence, 7-day lead nurture + post-purchase (Day 0/3/7)
+└────────┬─────────┘
+         │
+         ▼
+┌──────────────────┐
+│  email_client    │  Resend API wrapper — branded HTML templates, rate-limited
+│  .py             │  (100ms min interval), 6 template types
+└────────┬─────────┘
+         │
+         ▼
+┌──────────────────┐
+│  email_log.py    │  JSONL logging, daily aggregation, analytics export
+└──────────────────┘
 ```
 
-### Key Components
+## Live Components
 
-| Component | Purpose |
-|---|---|
-| **Offer Delivery Engine** | Offer selection, presentation logic, access provisioning |
-| **Funnel Architecture Layer** | Multi-step funnels, tripwires, order form bumps |
-| **Checkout Infrastructure** | Payment processing, order validation, receipt delivery |
-| **Upsell/Downsell System** | Post-purchase sequencing, decline handling, offer optimization |
-| **Conversion Optimization Engine** | Funnel analysis, drop-off recovery, A/B testing |
-| **Sales Tracking Pipeline** | Deal stages, pipeline tracking, win/loss analysis |
-| **Follow-Up Automation** | Post-purchase sequences, check-in cadence, renewal reminders |
-| **Client Onboarding System** | Welcome execution, account setup, milestone tracking |
-| **Revenue Operations Layer** | Order management, billing, refunds, subscription ops |
+| Component | Location | Status |
+|-----------|----------|--------|
+| **Email Client** | `Production/Email-Sales-Pipeline/email_client.py` (560 lines) | 🟢 Operational |
+| **Sequence Engine** | `Production/Email-Sales-Pipeline/email_sequences.py` (800+ lines) | 🟢 Operational |
+| **Email Log** | `Production/Email-Sales-Pipeline/email_log.py` | 🟢 Operational |
+| **Lead Manager** | `Scripts/email_lib.py` | 🟢 Operational |
+| **Queue Worker** | `Scripts/email_queue_worker.py` | 🟢 Operational |
+| **Netlify Capture** | `Operations/Deploy/netlify/functions/capture-email.js` | 🟢 Operational |
+| **Gumroad Manager** | `Products/Gumroad/gumroad_manager.py` | 🟢 Operational |
+| **Email Engine** | `Design/Email-Engine/email_engine.py` | 🟢 Operational |
 
----
+## Email Sequences
 
-## Agent Interactions
+| Type | Steps | Schedule | Purpose |
+|------|-------|----------|---------|
+| **Lead Nurture** | 7 steps | Day 0-6 (24h intervals) | Free leads → paid product |
+| **Post-Purchase** | 3 steps | Day 0/3/7 | Customer onboarding + upsell |
 
-| Agent | Role |
-|---|---|
-| **Marketing-Agent** | Receives conversion data for campaign optimization |
-| **Client-Acquisition-System** | Receives qualified leads for higher-touch conversion |
-| **Offer-System** | Provides pricing, packaging, and value ladder structure |
-| **Content-System** | Sales enablement content, proposal templates, case studies |
-| **Automation-System** | Execution backbone — checkout, follow-up, onboarding automation |
-| **Operations-Agent** | Fulfillment capacity, order processing, revenue reconciliation |
+## Lead Nurture Upsell Chain
 
----
-
-## Cross-System Integration
-
-| System | Integration Point |
-|---|---|
-| **Lead-Gen-System** | Receives qualified leads; feeds conversion data for scoring refinement |
-| **Offer-System** | Consumes pricing, packaging, value ladder data; feeds offer acceptance rates |
-| **Content-System** | Consumes sales content, case studies, proposals; feeds content performance |
-| **Client-Acquisition-System** | Handles higher-touch prospect conversion; receives pipeline data |
-| **Analytics-System** | Provides revenue data, conversion metrics, funnel analytics; consumes targets |
-| **Automation-System** | Backbone for all sales automation — checkout, follow-ups, onboarding |
+```
+Step 2: Anxiety Reset Guide (free PDF)
+Step 3: NSR Toolkit ($19)
+Step 5: The Calm Mind Blueprint ($39)
+Step 7: NSR Course ($149)
+```
 
 ---
 
-## Scalability Planning
+## Key Files
 
-| Dimension | Strategy |
-|---|---|
-| **Transaction Volume** | Payment gateway scaling with auto-failover, queue management |
-| **Product Complexity** | Modular pricing engine supporting unlimited SKUs and tiers |
-| **Sales Team Scaling** | From founder-led → BDR/AE team with defined territories |
-| **Geographic Expansion** | Multi-currency, multi-language, tax-compliant checkout |
-| **Subscription Scale** | Automated billing with dunning, proration, invoicing at scale |
-
----
-
-## Governance Rules
-
-1. **PCI Compliance** — All payment processing via PCI-compliant gateways. No raw card data stored.
-2. **Pricing Integrity** — Displayed price equals charged price. No hidden fees.
-3. **Refund Consistency** — Refunds processed per published policy within 5 business days.
-4. **Data Privacy** — Customer data handled per GDPR/CAN-SPAM. PII encrypted at rest.
-5. **Subscription Integrity** — Billing changes communicated 30 days in advance.
-6. **Revenue Recognition** — Revenue booked per GAAP/IFRS standards, not cash basis.
-7. **Fraud Prevention** — Automated fraud scoring before transaction approval.
-8. **Audit Trail** — All order, refund, and billing changes logged immutably.
+| Path | Purpose |
+|------|---------|
+| `Production/Email-Sales-Pipeline/email_client.py` | Resend API wrapper |
+| `Production/Email-Sales-Pipeline/email_sequences.py` | Sequence engine |
+| `Production/Email-Sales-Pipeline/email_log.py` | Analytics logging |
+| `Scripts/email_lib.py` | Lead management library |
+| `Scripts/email_queue_worker.py` | Cron queue worker |
+| `Operations/Deploy/netlify/functions/capture-email.js` | Landing page capture |
+| `Sales/Leads/leads.jsonl` | Lead store (JSONL) |
+| `Sales/Leads/leads.csv` | Lead store (CSV) |
+| `Design/Email-Engine/email_engine.py` | Branded email HTML generator |

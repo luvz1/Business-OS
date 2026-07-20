@@ -1,21 +1,28 @@
 ---
 name: crm-integration
 source: native
-purpose: Manage CRM data, pipeline tracking, and sales process automation.
+purpose: Integrate with external CRM platforms for lead and deal management.
 ---
-
 # CRM Integration
 
-> **Purpose:** Maintain sales pipeline data and automate CRM record management.
+> **Purpose:** Planned — external CRM integration is not yet implemented.
 
-## Workflow
-1. Sync lead and contact data
-2. Update deal stage and probability
-3. Log interactions and follow-ups
-4. Generate pipeline reports
-5. Flag stalled deals for reactivation
-6. Track attribution and source performance
+## Current State
 
-## Dependencies
-- WebSearch (research contacts)
-- Email Ops skill (outreach logging)
+Lead management is handled locally via JSONL storage:
+- `Scripts/email_lib.py` — `LeadManager` reads/writes `Sales/Leads/leads.jsonl`
+- No external CRM (Salesforce, HubSpot, etc.) connected
+
+## Future
+
+CRM integration would add:
+- Auto-sync leads to HubSpot or similar
+- Deal stage tracking → pipeline value forecasting
+- Two-way lead status sync
+
+## Current Lead View
+
+```bash
+python Agents/Sales-Agent/agent.py --leads
+python Agents/Sales-Agent/agent.py --lead user@example.com
+```

@@ -1,0 +1,4 @@
+# Sales-Agent — Python dependencies
+# Core stdlib (no external deps for main functionality)
+# Optional: python-dotenv for local .env loading
+python-dotenv>=1.0.0

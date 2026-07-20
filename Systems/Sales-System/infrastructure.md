@@ -1,176 +1,57 @@
-# 💰 Sales-System — Infrastructure
+# Sales-System — Infrastructure
+
+> **Purpose:** Technical infrastructure powering the email sales pipeline.
+> **Owner:** Sales-Agent
 
 ---
 
-## 1. Tech Stack Architecture
+## 1. Email Delivery
 
-```
-PRESENTATION LAYER
-─────────────────────────────────────
-Order Forms (SamCart/Shopify/Stripe Checkout)
-Landing Pages (MemberMouse/ClickFunnels)
-Offer Pages (Self-hosted / LP Platform)
-    │
-PROCESSING LAYER
-─────────────────────────────────────
-Payment Gateway (Stripe/PayPal/Square)
-Fraud Detection (Stripe Radar / MaxMind)
-Tax Calculation (Stripe Tax / TaxJar)
-    │
-MANAGEMENT LAYER
-─────────────────────────────────────
-CRM (HubSpot/Salesforce)
-Subscription (Recurly/Chargebee)
-Contracts (DocuSign/HelloSign)
-    │
-AUTOMATION LAYER
-─────────────────────────────────────
-Email (ConvertKit/ActiveCampaign)
-Onboarding (CRM automations + Calendly)
-Follow-Up (Sequence automation)
-```
+| Component | Choice | Reason |
+|-----------|--------|--------|
+| **Provider** | Resend | No SDK needed, direct HTTPS, good deliverability |
+| **SDK** | None (stdlib `urllib.request`) | Zero external dependencies |
+| **API** | `https://api.resend.com/emails` | REST POST with JSON payload |
+| **Rate Limit** | 100ms min internal interval | Avoids 429s without external rate limiter |
 
----
+## 2. Lead Storage
 
-## 2. Checkout Infrastructure
+| Store | Format | Purpose |
+|-------|--------|---------|
+| Netlify Blob | JSON objects | Server-side capture (no DB needed) |
+| Local JSONL | JSON lines | Queue worker reads/writes |
+| Local CSV | CSV | Human-readable leads view |
 
-### PCI Compliance Architecture
+## 3. Persistence
 
-```
-Customer Payment Info
-    │
-    ├── Stripe Elements / Payment Intents API
-    │   (Card data goes directly to Stripe)
-    │   → System NEVER sees raw card numbers
-    │
-    ├── Stripe.js → Tokenizes card → Token stored
-    │   (You store token, not PAN)
-    │
-    └── Result: PCI SAE A (simplest compliance level)
-```
+| File | Format | Purpose |
+|------|--------|---------|
+| `leads.jsonl` | JSONL | Lead records with status, sequence_id, emails_sent |
+| `sequences.json` | JSON | Sequence definitions with step state |
+| `email-sales-log.jsonl` | JSONL | Timestamped send events |
+| `email-sales-stats.json` | JSON | Daily aggregated analytics |
 
-### Payment Gateway Failover
+## 4. Environment Variables
 
-```
-Primary: Stripe
-    │
-    ├── Health Check: every 5 min
-    │
-    ├── Healthy → Process payments normally
-    │
-    └── Unhealthy (3 consecutive failures)
-         │
-         ├── Route to PayPal (secondary gateway)
-         ├── Queue failed Stripe orders for retry
-         └── Alert operator
-```
+| Variable | Required | Default |
+|----------|----------|---------|
+| `RESEND_API_KEY` | Yes | — |
+| `RESEND_FROM_EMAIL` | No | `hello@blueprintstudios.site` |
+| `RESEND_FROM_NAME` | No | `The Calm Mind` |
+| `GUMROAD_API_KEY` | No | — |
+| `SITE_URL` | No | `https://blueprintstudios.site` |
 
----
+## 5. File Locations
 
-## 3. Subscription Billing Architecture
+All paths relative to `Businesses/Digital-Products-Business/`:
 
-| Component | Implementation | Notes |
-|---|---|---|
-| **Billing Engine** | Recurly / Chargebee | Handles plans, add-ons, coupons |
-| **Invoicing** | Auto-generated per billing cycle | PDF delivery + portal access |
-| **Dunning** | 3 retries (3, 5, 7 days) | Escalating urgency in messaging |
-| **Proration** | Auto-calculated on upgrades/downgrades | Per-day calculation |
-| **Coupons** | Auto-apply with expiration tracking | Promotion codes with usage limits |
-| **Tax** | Auto-calculated per location | Integrated with Stripe Tax |
-| **Multi-Currency** | Auto-conversion at checkout | 135+ currencies supported |
-
----
-
-## 4. Subscription Management Data Model
-
-```json
-{
-  "subscription": {
-    "id": "string",
-    "customer_id": "string",
-    "plan_id": "string",
-    "status": "string (active, past_due, canceled, paused, trialing)",
-    "current_period_start": "datetime",
-    "current_period_end": "datetime",
-    "billing_cycle": "string (monthly, yearly, quarterly)",
-    "unit_price": "float",
-    "quantity": "int",
-    "add_ons": [{
-      "id": "string",
-      "code": "string",
-      "unit_price": "float",
-      "quantity": "int"
-    }],
-    "coupon": {
-      "code": "string",
-      "discount_type": "string (percent, fixed)",
-      "discount_amount": "float"
-    },
-    "trial": {
-      "start": "datetime",
-      "end": "datetime"
-    },
-    "dunning": {
-      "attempts": "int",
-      "last_attempt": "datetime",
-      "next_attempt": "datetime"
-    },
-    "metadata": {
-      "source": "string",
-      "campaign": "string",
-      "notes": "string"
-    }
-  }
-}
-```
-
----
-
-## 5. Fraud Prevention Infrastructure
-
-| Check | Implementation | Threshold |
-|---|---|---|
-| Velocity check | Same card/email >3 attempts in 5 min | Flag for review |
-| IP/geo consistency | Billing country ≠ IP country | Flag for review |
-| BIN lookup | Card issuer country ≠ billing country | Flag for review |
-| Card verification | CVV + zip code match | Decline on failure |
-| 3D Secure | Challenge on high-risk transactions | Pass/fail |
-| Custom rules | Stripe Radar rules engine | Configurable |
-| Manual review | Dashboard for flagged orders | Operator review |
-
----
-
-## 6. Scaling Thresholds
-
-| Metric | Current | Warning | Critical | Action |
-|---|---|---|---|---|
-| Transactions/min | — | 50 | 200 | Scale payment processing |
-| Monthly transactions | — | 5,000 | 20,000 | Upgrade subscription platform |
-| Subscription count | — | 1,000 | 5,000 | Scale billing infrastructure |
-| CRM records | — | 80% of tier | 95% of tier | Archive or upgrade |
-| Concurrent checkouts | — | 100 | 500 | Add checkout CDN/caching |
-
----
-
-## 7. Backup & Recovery
-
-| Data | Backup Frequency | Retention | Recovery Method |
-|---|---|---|---|
-| Orders & transactions | Real-time (Stripe) | 7+ years | Stripe dashboard + API |
-| Customer records | Real-time (CRM) | 7 years | CRM restore |
-| Subscription data | Real-time (Recurly) | Duration + 2 years | Recurly restore |
-| Invoices | Real-time | 7 years (tax requirement) | PDF archive + API |
-| Contracts/signatures | Real-time | 7 years | DocuSign + local archive |
-
----
-
-## 8. Infrastructure Requirements
-
-| Resource | Recommended | Notes |
-|---|---|---|
-| Payment gateway | Stripe (primary) + PayPal (secondary) | Auto-failover configured |
-| Subscription platform | Recurly or Chargebee | If recurring revenue >$10K/mo |
-| CRM | Professional tier | Pipeline mgmt, automation, API |
-| E-signature | DocuSign or HelloSign | Contract execution |
-| Tax compliance | Stripe Tax or TaxJar | Automated calculation + filing |
-| Order hosting | CDN-backed checkout | Minimize load time, maximize CVR |
+| File | Path |
+|------|------|
+| Email client | `Production/Email-Sales-Pipeline/email_client.py` |
+| Sequence engine | `Production/Email-Sales-Pipeline/email_sequences.py` |
+| Email log | `Production/Email-Sales-Pipeline/email_log.py` |
+| Lead library | `Scripts/email_lib.py` |
+| Queue worker | `Scripts/email_queue_worker.py` |
+| Netlify function | `Operations/Deploy/netlify/functions/capture-email.js` |
+| Lead data | `Sales/Leads/leads.jsonl` |
+| Sequence state | `Production/Email-Sales-Pipeline/sequences.json` |

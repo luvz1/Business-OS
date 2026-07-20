@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-16",
+  "decision_id": "ddc-016-instagram-3a2f1756",
+  "platform": "instagram",
+  "topic": "Cognitive Restructuring",
+  "format": "instagram_carousel",
+  "content_type": "education",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "authoritative, detailed",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "How Cognitive Restructuring works as a practical, science-backed skill for anxiety relief.",
+  "key_points": [
+    "What Cognitive Restructuring actually does to your nervous system",
+    "Step-by-step: How to practice Cognitive Restructuring",
+    "Real example: Cognitive Restructuring in action for anxiety relief",
+    "Common mistakes people make with Cognitive Restructuring",
+    "Key takeaway: making Cognitive Restructuring a daily habit"
+  ],
+  "hook_direction": "education",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image"
+  }
+}

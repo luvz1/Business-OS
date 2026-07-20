@@ -4,7 +4,7 @@
   "queue": {
     "total": 0,
     "by_platform": {},
-    "days": 11
+    "days": 5
   },
   "posts": {
     "today": 0,
@@ -18,5 +18,5 @@
     "today_completed": 7
   },
   "notes": "Auto-collected by monitor.py",
-  "last_update": "2026-07-19 04:35:33"
+  "last_update": "2026-07-19 22:11:15"
 }

@@ -292,6 +292,49 @@ def _generic_email(data: dict) -> str:
     """)
 
 
+def _lead_nurture(data: dict) -> str:
+    """Lead nurture sequence email — day-specific content for 7-day sequence.
+
+    Template data expected:
+      - body_html: The day's main content (HTML)
+      - day_number: 1-7 for tracking
+      - cta_text: Optional CTA button label
+      - cta_url: Optional CTA button URL
+      - subject: Email subject line (shown as H2)
+    """
+    body_html = data.get("body_html", "")
+    cta_text = data.get("cta_text", "")
+    cta_url = data.get("cta_url", "")
+    subject = data.get("subject", "Daily Calm")
+
+    cta_section = ""
+    if cta_text and cta_url:
+        cta_section = f"""
+    <table cellpadding="0" cellspacing="0" style="margin:24px 0;">
+      <tr>
+        <td style="background-color:#2D2A26;border-radius:8px;padding:14px 32px;">
+          <a href="{cta_url}" style="color:#E8A87C;font-size:15px;text-decoration:none;font-weight:bold;">
+            {cta_text} &rarr;
+          </a>
+        </td>
+      </tr>
+    </table>"""
+
+    return _base_template(f"""
+    <h2 style="color:#2D2A26;font-size:20px;margin:0 0 16px 0;">
+      {subject}
+    </h2>
+    <div style="color:#2D2A26;font-size:15px;line-height:1.6;margin:0 0 16px 0;">
+      {body_html}
+    </div>
+    {cta_section}
+    <hr style="border:none;border-top:1px solid #eee;margin:24px 0;">
+    <p style="color:#8CBEB2;font-size:13px;line-height:1.5;margin:0;">
+      Day {data.get("day_number", "")} of 7 — {data.get("series_name", "Daily Calm")}
+    </p>
+    """, headline=f"Day {data.get('day_number', '')} of 7")
+
+
 # Template registry
 TEMPLATES = {
     "post_purchase_welcome": _post_purchase_welcome,
@@ -299,6 +342,7 @@ TEMPLATES = {
     "post_purchase_review": _post_purchase_review,
     "lead_magnet_delivery": _lead_magnet_delivery,
     "abandoned_checkout": _abandoned_checkout,
+    "lead_nurture": _lead_nurture,
     "generic": _generic_email,
 }
 
@@ -308,6 +352,7 @@ TEMPLATE_LABELS = {
     "post_purchase_review": "Day 7 — Review Request + Upsell",
     "lead_magnet_delivery": "Lead Magnet Delivery",
     "abandoned_checkout": "Abandoned Checkout Recovery",
+    "lead_nurture": "Lead Nurture — 7-Day Sequence",
     "generic": "Generic Email",
 }
 

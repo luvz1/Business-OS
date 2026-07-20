@@ -1,0 +1,97 @@
+{
+  "script_id": "sfv-36f89eae",
+  "brief_id": "36f89eae-97f2-4489-97a7-cde289557daf",
+  "platform": "tiktok",
+  "content_type": "discovery",
+  "script_body": "Most people think Breathing Techniques, but here's what actually happens...\n\nBreathing Techniques is one of the most effective tools for calming an overactive nervous system\n\nMost people overcomplicate Breathing Techniques \u2014 the real power is in consistency, not intensity\n\nResearch shows Breathing Techniques activates the parasympathetic nervous system within 2-5 minutes\n\nBreathing Techniques works best when integrated into a complete anxiety management system\n\nDrop a \ud83e\uddd8 if this resonates with you",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "Most people think Breathing Techniques, but here's what actually happens...",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "Opening visual hook",
+        "Text overlay: Most people think Breathing Techniques, but here's what actu"
+      ],
+      "audio_cues": [
+        "Hook music/beat drop",
+        "Voiceover: Most people think Breathing Techniques, but here's what actually happens..."
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Breathing Techniques is one of the most effective tools for calming an overactive nervous system",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Breathing Techniques is one of the most effective tools for calming an overactive nervous system",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Breathing Techniques is one of the most effective tools for calming an overactive nervous system"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Most people overcomplicate Breathing Techniques \u2014 the real power is in consistency, not intensity",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Most people overcomplicate Breathing Techniques \u2014 the real power is in consistency, not intensity",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Most people overcomplicate Breathing Techniques \u2014 the real power is in consistency, not intensity"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Research shows Breathing Techniques activates the parasympathetic nervous system within 2-5 minutes",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Research shows Breathing Techniques activates the parasympathetic nervous system within 2-5 minutes",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Research shows Breathing Techniques activates the parasympathetic nervous system within 2-5 minutes"
+      ]
+    },
+    {
+      "type": "body",
+      "text": "Breathing Techniques works best when integrated into a complete anxiety management system",
+      "duration_seconds": 11,
+      "visual_cues": [
+        "Visual: Breathing Techniques works best when integrated into a complete anxiety management system",
+        "Text overlay highlighting key phrase"
+      ],
+      "audio_cues": [
+        "Background music continues",
+        "Voiceover: Breathing Techniques works best when integrated into a complete anxiety management system"
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Drop a \ud83e\uddd8 if this resonates with you",
+      "duration_seconds": 5,
+      "visual_cues": [
+        "CTA overlay",
+        "Follow/comment animation"
+      ],
+      "audio_cues": [
+        "CTA voiceover",
+        "End screen music"
+      ]
+    }
+  ],
+  "visual_cues": [
+    "Visual: Breathing Techniques is one of the most effective tools for calming an overactive nervous system",
+    "Visual: Most people overcomplicate Breathing Techniques \u2014 the real power is in consistency, not intensity",
+    "Visual: Research shows Breathing Techniques activates the parasympathetic nervous system within 2-5 minutes",
+    "Visual: Breathing Techniques works best when integrated into a complete anxiety management system"
+  ],
+  "estimated_duration_seconds": 54,
+  "character_count": 501,
+  "status": "completed",
+  "created_at": "2026-07-19T12:00:15.707749+00:00"
+}

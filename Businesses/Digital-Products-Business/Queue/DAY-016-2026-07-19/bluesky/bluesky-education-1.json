@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-bfd996a7",
+  "brief_id": "bfd996a7-cf67-401a-beb3-3c9249a8b767",
+  "source_brief": "bfd996a7-cf67-401a-beb3-3c9249a8b767",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "The truth about Cognitive Restructuring that nobody talks about.\n\nCognitive Restructuring is one of the most effective tools for calming an overactive nervous system\n\nFollow @thecalmmindz for more science-backed calm tips",
+  "hook": "The truth about Cognitive Restructuring that nobody talks about.",
+  "cta": "Follow @thecalmmindz for more science-backed calm tips",
+  "references": [],
+  "content_type": "education",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "The truth about Cognitive Restructuring that nobody talks about."
+    },
+    {
+      "type": "body",
+      "text": "Cognitive Restructuring is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Follow @thecalmmindz for more science-backed calm tips"
+    }
+  ],
+  "character_count": 221,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-19T14:00:02.746104+00:00"
+}

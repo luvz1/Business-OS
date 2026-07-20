@@ -2,20 +2,29 @@
 name: crosspost
 source: ecc
 reference: Skills/ecc/crosspost/
-purpose: Multi-platform offer promotion and sales content distribution.
+purpose: Cross-post sales content across social platforms via Publishing Department.
 ---
-
 # Crosspost (Sales)
 
-> **Purpose:** Promote offers and sales content across multiple platforms.
+> **Purpose:** Route sales content to social platforms through the Publishing Department.
 
-## Workflow
-1. Prepare offer or listing content
-2. Adapt format per platform requirements
-3. Target relevant audiences per platform
-4. Schedule and distribute
-5. Track engagement and conversion
+## Operational Path
 
-## Dependencies
-- Offer content from Product-Agent
-- Funnel Scoring for targeting
+Sales content for social distribution flows through:
+
+1. Article-Writer agent generates sales-oriented content
+2. Publishing Department bridge routes to social platforms (TikTok, Instagram, Pinterest, YouTube, Bluesky)
+3. Queue worker or daily pipeline handles scheduling and posting
+
+## Integration Points
+
+| Publishing Component | Sales Use |
+|---------------------|-----------|
+| `Publishing/publishing_bridge.py` | Routes sales content to platform posters |
+| `Publishing/scripts/daily_publish.py` | Orchestrates daily publishing cycle |
+| WoopSocial API | TikTok, Instagram, Pinterest posting |
+| Buffer API | YouTube, Bluesky posting |
+
+## Note
+
+Sales-specific content creation is not yet automated. Content currently flows through the Research → Article-Writer → Publishing pipeline.

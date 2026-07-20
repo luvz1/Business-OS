@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-0a6f1f2e",
+  "brief_id": "0a6f1f2e-ae7e-4704-bc32-ce40b1f37009",
+  "source_brief": "0a6f1f2e-ae7e-4704-bc32-ce40b1f37009",
+  "platform": "reddit",
+  "format": "reddit_post",
+  "script_body": "The truth about Breathing Techniques that nobody talks about.\n\n\u2022 Breathing Techniques is one of the most effective tools for calming an overactive nervous system\n\u2022 Most people overcomplicate Breathing Techniques \u2014 the real power is in consistency, not intensity\n\u2022 Research shows Breathing Techniques activates the parasympathetic nervous system within 2-5 minutes\n\u2022 Breathing Techniques works best when integrated into a complete anxiety management system\n\u2022 The surprising stat or hook that grabs attention\n\n\n\nShare this with someone who needs to hear it",
+  "hook": "The truth about Breathing Techniques that nobody talks about.",
+  "cta": "Share this with someone who needs to hear it",
+  "references": [],
+  "content_type": "discovery",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "The truth about Breathing Techniques that nobody talks about."
+    },
+    {
+      "type": "body",
+      "text": "\u2022 Breathing Techniques is one of the most effective tools for calming an overactive nervous system\n\u2022 Most people overcomplicate Breathing Techniques \u2014 the real power is in consistency, not intensity\n\u2022 Research shows Breathing Techniques activates the parasympathetic nervous system within 2-5 minutes\n\u2022 Breathing Techniques works best when integrated into a complete anxiety management system\n\u2022 The surprising stat or hook that grabs attention"
+    },
+    {
+      "type": "cta",
+      "text": "\n\nShare this with someone who needs to hear it"
+    }
+  ],
+  "character_count": 554,
+  "formatting_notes": "Story format with paragraphs. Subreddit-specific tone. Value-first.",
+  "status": "completed",
+  "created_at": "2026-07-19T12:00:14.500820+00:00"
+}
