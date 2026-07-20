@@ -166,7 +166,7 @@ class TestUpload:
         f1 = tmp_path / "batch1.mp4"
         f2 = tmp_path / "batch2.mp4"
         f1.write_bytes(b"\x00" * 100)
-        f2.write_bytes(b"\x00" * 100)
+        f2.write_bytes(b"\x01" * 100)  # different content = different hash
 
         with patch.object(media_manager, "_upload_to_woop") as mock_upload:
             mock_upload.return_value = "media-001"
@@ -253,6 +253,8 @@ class TestChunkedUpload:
 
     def test_chunked_upload_part_fails(self, media_manager, large_file):
         """If a part upload fails, returns None."""
+        import requests as req_lib
+
         session_resp = Mock()
         session_resp.status_code = 201
         session_resp.json.return_value = {
@@ -263,7 +265,7 @@ class TestChunkedUpload:
         }
 
         with patch("requests.post", return_value=session_resp):
-            with patch("requests.put", side_effect=Exception("Upload failed")):
+            with patch("requests.put", side_effect=req_lib.RequestException("Upload failed")):
                 media_id = media_manager._chunked_upload(large_file, "proj-test-001")
                 assert media_id is None
 
@@ -451,7 +453,7 @@ class TestUtility:
 class TestLogging:
     """Media operation logging."""
 
-    def test_log_operation(self, media_manager, tmp_path):
+    def test_log_operation(self, media_manager, monkeypatch, tmp_path):
         """_log_operation appends to JSONL log."""
         from media_manager import MEDIA_LOG
 
@@ -519,9 +521,12 @@ class TestCLI:
     def test_cli_help(self):
         """CLI --help exits with 0."""
         import subprocess, sys
+        from pathlib import Path
+
+        script = Path(__file__).resolve().parent.parent / "Media-Manager" / "media_manager.py"
 
         result = subprocess.run(
-            [sys.executable, "-m", "media_manager", "--help"],
+            [sys.executable, str(script), "--help"],
             capture_output=True,
             text=True,
             timeout=10,
@@ -531,9 +536,12 @@ class TestCLI:
     def test_cli_stats(self, monkeypatch, tmp_path):
         """CLI --stats runs without error."""
         import subprocess, sys
+        from pathlib import Path
+
+        script = Path(__file__).resolve().parent.parent / "Media-Manager" / "media_manager.py"
 
         result = subprocess.run(
-            [sys.executable, "-m", "media_manager", "--stats"],
+            [sys.executable, str(script), "--stats"],
             capture_output=True,
             text=True,
             timeout=10,

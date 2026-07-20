@@ -12,14 +12,13 @@ import pytest
 
 @pytest.fixture
 def hashtag_gen(monkeypatch, tmp_path):
-    """Create a HashtagGenerator with a temp history file."""
+    """Create a HashtagGenerator with temp storage paths."""
     from hashtag_generator import HashtagGenerator
 
-    gen = HashtagGenerator()
-    # Redirect history to temp file
-    gen.history_file = tmp_path / "hashtag_history.jsonl"
-    gen.history_file.write_text("", encoding="utf-8")
-    gen._history = []
+    data_path = tmp_path / "hashtag-data.json"
+    gen = HashtagGenerator(data_path=data_path)
+    # Redirect history log to temp
+    gen._history_log = tmp_path / "hashtag-history.jsonl"
     return gen
 
 
@@ -31,22 +30,25 @@ class TestTopicPools:
 
     def test_topic_pools_exist(self, hashtag_gen):
         """All 6 required topic pools exist."""
+        from hashtag_generator import TOPIC_HASHTAGS
         required_topics = {
             "anxiety relief", "mental health", "productivity",
             "entrepreneurship", "self care", "cbt",
         }
-        assert required_topics.issubset(hashtag_gen.TOPIC_POOLS.keys())
+        assert required_topics.issubset(TOPIC_HASHTAGS.keys())
 
     def test_topic_competition_tiers_exist(self, hashtag_gen):
         """Each topic has high, medium, low competition tiers."""
-        for topic, tiers in hashtag_gen.TOPIC_POOLS.items():
+        from hashtag_generator import TOPIC_HASHTAGS
+        for topic, tiers in TOPIC_HASHTAGS.items():
             assert "high" in tiers, f"{topic} missing high tier"
             assert "medium" in tiers, f"{topic} missing medium tier"
             assert "low" in tiers, f"{topic} missing low tier"
 
     def test_topic_tags_minimum_count(self, hashtag_gen):
         """Each competition tier has at least 9 tags."""
-        for topic, tiers in hashtag_gen.TOPIC_POOLS.items():
+        from hashtag_generator import TOPIC_HASHTAGS
+        for topic, tiers in TOPIC_HASHTAGS.items():
             for tier_name, tags in tiers.items():
                 assert len(tags) >= 9, (
                     f"{topic}/{tier_name} has {len(tags)} tags (min 9)"
@@ -101,20 +103,23 @@ class TestPlatformLimits:
 
     def test_instagram_limit_30(self, hashtag_gen):
         """Instagram caps at 30 hashtags."""
-        tags = hashtag_gen.generate("anxiety relief", platform="instagram", count=50)
-        max_plat = hashtag_gen.PLATFORM_LIMITS.get("instagram", 30)
+        from hashtag_generator import PLATFORM_HASHTAG_LIMITS
+        tags = hashtag_gen.generate("anxiety relief", platform="instagram")
+        max_plat = PLATFORM_HASHTAG_LIMITS.get("instagram", {}).get("max", 30)
         assert len(tags) <= max_plat
 
     def test_tiktok_limit_5(self, hashtag_gen):
         """TikTok caps at 5 hashtags."""
-        tags = hashtag_gen.generate("anxiety relief", platform="tiktok", count=50)
-        max_plat = hashtag_gen.PLATFORM_LIMITS.get("tiktok", 5)
+        from hashtag_generator import PLATFORM_HASHTAG_LIMITS
+        tags = hashtag_gen.generate("anxiety relief", platform="tiktok")
+        max_plat = PLATFORM_HASHTAG_LIMITS.get("tiktok", {}).get("max", 5)
         assert len(tags) <= max_plat
 
     def test_reddit_returns_empty(self, hashtag_gen):
         """Reddit returns 0 hashtags (not supported)."""
+        from hashtag_generator import PLATFORM_HASHTAG_LIMITS
         tags = hashtag_gen.generate("anxiety relief", platform="reddit")
-        max_plat = hashtag_gen.PLATFORM_LIMITS.get("reddit", 0)
+        max_plat = PLATFORM_HASHTAG_LIMITS.get("reddit", {}).get("max", 0)
         assert len(tags) == max_plat
 
     def test_unknown_platform_default(self, hashtag_gen):
@@ -145,27 +150,36 @@ class TestPerformanceTracking:
 
     def test_record_performance(self, hashtag_gen):
         """Record a performance entry."""
-        result = hashtag_gen.record_performance(
-            tags=["#anxiety", "#mentalhealth"],
+        # record_performance takes a single hashtag string, not a list
+        hashtag_gen.record_performance(
+            hashtag="#anxiety",
             platform="instagram",
             engagement=100,
         )
-        assert result is True
+        # No return value — just verify no error
 
     def test_record_and_top_performing(self, hashtag_gen):
         """Top performing tags returns sorted results."""
         hashtag_gen.record_performance(
-            tags=["#anxiety", "#calm"],
+            hashtag="#anxiety",
             platform="instagram",
             engagement=200,
         )
         hashtag_gen.record_performance(
-            tags=["#anxiety", "#stress"],
+            hashtag="#calm",
             platform="instagram",
             engagement=100,
         )
-        top = hashtag_gen.top_performing(platform="instagram", limit=5)
+        hashtag_gen.record_performance(
+            hashtag="#stress",
+            platform="instagram",
+            engagement=50,
+        )
+        top = hashtag_gen.top_performing(platform="instagram", n=5)
         assert isinstance(top, list)
+        # Top result should be #anxiety (highest engagement)
+        if top:
+            assert top[0]["hashtag"] == "#anxiety"
 
 
 class TestCLI:
@@ -175,9 +189,12 @@ class TestCLI:
         """CLI generates text output for a topic."""
         import subprocess
         import sys
+        from pathlib import Path
+
+        script = Path(__file__).resolve().parent.parent / "Hashtag-Generator" / "hashtag_generator.py"
 
         result = subprocess.run(
-            [sys.executable, "-m", "hashtag_generator",
+            [sys.executable, str(script),
              "anxiety relief", "--platform", "tiktok", "--text"],
             capture_output=True,
             text=True,

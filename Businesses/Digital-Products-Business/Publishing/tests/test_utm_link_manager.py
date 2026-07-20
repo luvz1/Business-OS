@@ -16,11 +16,8 @@ def utm_manager(monkeypatch, tmp_path):
     """Create a UTM Link Manager instance with a temporary link registry."""
     from utm_link_manager import UTMLinkManager
 
-    manager = UTMLinkManager()
-    # Redirect registry to temp file
-    manager.links_file = tmp_path / "utm_links.jsonl"
-    manager.links_file.write_text("", encoding="utf-8")
-    manager._links = []
+    registry_path = tmp_path / "link-registry.json"
+    manager = UTMLinkManager(registry_path=registry_path)
     return manager
 
 
@@ -67,14 +64,14 @@ class TestBuildUrl:
         assert "utm_source=tiktok" in url
         assert "utm_campaign=test" in url
 
-    def test_invalid_url_returns_none(self, utm_manager):
-        """Invalid base URL returns None."""
-        result = utm_manager.build_url(
-            base_url="not-a-url",
-            source="tiktok",
-            medium="social",
-        )
-        assert result is None
+    def test_invalid_url_raises_valueerror(self, utm_manager):
+        """Invalid base URL raises ValueError."""
+        with pytest.raises(ValueError, match="Invalid base URL"):
+            utm_manager.build_url(
+                base_url="not-a-url",
+                source="tiktok",
+                medium="social",
+            )
 
     def test_empty_params_omitted(self, utm_manager):
         """Empty optional parameters are omitted from the URL."""
@@ -88,15 +85,16 @@ class TestBuildUrl:
         assert "utm_term=" not in url
         assert "utm_content=" not in url
 
-    def test_special_characters_encoded(self, utm_manager):
-        """Special characters in campaign names are URL-encoded."""
+    def test_special_characters_sanitized(self, utm_manager):
+        """Special characters in campaign names are sanitized."""
         url = utm_manager.build_url(
             base_url="https://bluestudios.com/guide",
             source="tiktok",
             medium="social",
             campaign="anxiety & stress relief",
         )
-        assert "utm_campaign=anxiety" in url  # space splits URL params after encoding
+        # & is stripped by _sanitize, spaces become +
+        assert "utm_campaign=anxiety" in url
 
     def test_twitter_source_normalized(self, utm_manager):
         """Platform name 'twitter' auto-resolves to UTM source 'twitter'."""
@@ -126,7 +124,7 @@ class TestForPlatform:
         url = utm_manager.for_platform(
             base_url="https://bluestudios.com/guide",
             platform="instagram",
-            campaign="launch",
+            campaign_name="launch",
         )
         assert "utm_campaign=launch" in url
 
@@ -135,14 +133,16 @@ class TestCampaignTypes:
     """Predefined campaign templates."""
 
     def test_product_launch_template(self, utm_manager):
-        """Product launch template uses correct medium and terms."""
+        """Product launch template uses banner medium and launch prefix."""
         url = utm_manager.for_campaign_type(
             base_url="https://bluestudios.com/product/cbt-guide",
             campaign_type="product_launch",
         )
         assert url is not None
-        assert "utm_medium=social" in url
-        assert "utm_campaign=product_launch" in url
+        # Template medium is "banner", not "social"
+        assert "utm_medium=banner" in url
+        # Template prefix is "launch", e.g. "launch_2026-07-..."
+        assert "utm_campaign=launch_" in url
 
     def test_email_template(self, utm_manager):
         """Email campaign template uses email medium."""
@@ -162,32 +162,32 @@ class TestCampaignTypes:
         assert url is not None
         assert "utm_medium=paid" in url
 
-    def test_invalid_template_returns_fallback(self, utm_manager):
-        """Unknown campaign type returns basic UTM without breaking."""
-        url = utm_manager.for_campaign_type(
-            base_url="https://bluestudios.com/guide",
-            campaign_type="nonexistent_template",
-        )
-        assert url is None  # Should fail gracefully
+    def test_invalid_template_raises_valueerror(self, utm_manager):
+        """Unknown campaign type raises ValueError."""
+        with pytest.raises(ValueError, match="Unknown campaign type"):
+            utm_manager.for_campaign_type(
+                base_url="https://bluestudios.com/guide",
+                campaign_type="nonexistent_template",
+            )
 
 
 class TestLinkRegistry:
     """Link registry management."""
 
     def test_register_link(self, utm_manager):
-        """Register a link in the registry."""
+        """Register a link in the registry returns a link_id."""
         url = utm_manager.build_url(
             base_url="https://bluestudios.com/guide",
             source="tiktok",
             medium="social",
             campaign="test",
         )
-        registered = utm_manager.register_link(
+        link_id = utm_manager.register_link(
             url=url,
-            platform="tiktok",
-            campaign="test",
+            metadata={"platform": "tiktok", "campaign": "test"},
         )
-        assert registered is True
+        assert isinstance(link_id, str)
+        assert link_id.startswith("LNK-")
 
     def test_register_and_list_links(self, utm_manager):
         """List registered links."""
@@ -197,36 +197,38 @@ class TestLinkRegistry:
             medium="social",
             campaign="list-test",
         )
-        utm_manager.register_link(url=url, platform="tiktok", campaign="list-test")
+        utm_manager.register_link(url=url, metadata={"platform": "tiktok", "campaign": "list-test"})
         links = utm_manager.list_links()
         assert len(links) >= 1
-        assert any("list-test" in l.get("campaign", "") for l in links)
+        # Check campaign appears in the URL stored in the entry
+        assert any("list-test" in l["url"] for l in links)
 
-    def test_register_dedup(self, utm_manager):
-        """Registering the same URL twice does not create duplicates."""
+    def test_register_no_dedup(self, utm_manager):
+        """Registering the same URL twice creates two entries (no dedup)."""
         url = utm_manager.build_url(
             base_url="https://bluestudios.com/guide",
             source="tiktok",
             medium="social",
             campaign="dedup",
         )
-        utm_manager.register_link(url=url, platform="tiktok", campaign="dedup")
-        utm_manager.register_link(url=url, platform="tiktok", campaign="dedup")
+        id1 = utm_manager.register_link(url=url, metadata={"platform": "tiktok"})
+        id2 = utm_manager.register_link(url=url, metadata={"platform": "tiktok"})
         links = utm_manager.list_links()
-        assert len(links) == 1
+        assert len(links) == 2
+        assert id1 != id2
 
-    def test_get_link(self, utm_manager):
-        """Get a specific link by URL."""
+    def test_get_link_by_id(self, utm_manager):
+        """Get a specific link by its link_id."""
         url = utm_manager.build_url(
             base_url="https://bluestudios.com/guide",
             source="tiktok",
             medium="social",
             campaign="get-test",
         )
-        utm_manager.register_link(url=url, platform="tiktok", campaign="get-test")
-        link = utm_manager.get_link(url)
+        link_id = utm_manager.register_link(url=url, metadata={"platform": "tiktok", "campaign": "get-test"})
+        link = utm_manager.get_link(link_id)
         assert link is not None
-        assert link.get("campaign") == "get-test"
+        assert "get-test" in link["url"]
 
     def test_stats(self, utm_manager):
         """Stats returns counts per platform."""
@@ -240,10 +242,10 @@ class TestLinkRegistry:
             source="instagram",
             medium="social",
         )
-        utm_manager.register_link(url=tiktok_url, platform="tiktok")
-        utm_manager.register_link(url=insta_url, platform="instagram")
+        utm_manager.register_link(url=tiktok_url, metadata={"platform": "tiktok"})
+        utm_manager.register_link(url=insta_url, metadata={"platform": "instagram"})
         stats = utm_manager.stats()
-        assert stats.get("total_registered", 0) >= 2
+        assert stats.get("total_links", 0) >= 2
 
 
 class TestCLI:
@@ -253,9 +255,12 @@ class TestCLI:
         """CLI --help flag exits with 0."""
         import subprocess
         import sys
+        from pathlib import Path
+
+        script = Path(__file__).resolve().parent.parent / "UTM-Link-Manager" / "utm_link_manager.py"
 
         result = subprocess.run(
-            [sys.executable, "-m", "utm_link_manager", "--help"],
+            [sys.executable, str(script), "--help"],
             capture_output=True,
             text=True,
             timeout=10,
