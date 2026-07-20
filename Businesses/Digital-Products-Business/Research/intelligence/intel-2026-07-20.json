@@ -1,0 +1,212 @@
+{
+  "generated_at": "2026-07-20T13:20:02Z",
+  "departments": {
+    "Executive": {
+      "agents": [
+        "Automation-Agent",
+        "CEO-Agent",
+        "COO-Agent",
+        "CSO-Agent",
+        "Dev-Agent",
+        "HR-Agent",
+        "Master-Intelligence-Agent",
+        "Operations-Agent",
+        "Security-Agent",
+        "Strategy-Agent",
+        "UX-Agent"
+      ],
+      "metrics": {
+        "total_agents": 99
+      },
+      "intelligence": []
+    },
+    "Product": {
+      "agents": [
+        "Comment-Mining-Agent",
+        "Competition-Mining-Agent",
+        "Demand-Discovery-Agent",
+        "Gap-Analysis-Agent",
+        "Offer-Creation-Agent",
+        "Product-Agent",
+        "Product-Builder-Agent",
+        "Product-Opportunity-Agent",
+        "Voice-of-Customer-Agent"
+      ],
+      "intelligence": []
+    },
+    "Content Research & Intelligence": {
+      "agents": [
+        "Competitor-Account-Scanner-Agent",
+        "Competitor-Intelligence-Agent",
+        "Content-Template-Mining-Agent",
+        "Deep-Research-Agent",
+        "Platform-Viral-Analyzer-Agent",
+        "Social-Intelligence-Agent",
+        "Trend-Monitoring-Agent",
+        "Trend-Research-Agent",
+        "Viral-Pattern-Research-Agent"
+      ],
+      "intelligence": []
+    },
+    "Content Strategy": {
+      "agents": [
+        "Content-Strategy-Agent",
+        "Hooks-Scripts-Agent",
+        "Ideas-Agent",
+        "Planner-Analyst-Agent"
+      ],
+      "intelligence": []
+    },
+    "Content Creation": {
+      "agents": [
+        "Content-Agent",
+        "Content-Auditor",
+        "Content-Writing-Agent",
+        "Copywriting-Agent",
+        "GEO-Agent",
+        "SEO-Agent"
+      ],
+      "intelligence": []
+    },
+    "Video & Visual": {
+      "agents": [
+        "Creative-Agent",
+        "KIE-Agent",
+        "Thumbnail-Agent",
+        "Video-Agent",
+        "Viral-Content-Generator-Agent",
+        "YouTube-Script-Agent"
+      ],
+      "intelligence": []
+    },
+    "Publishing": {
+      "agents": [
+        "Bluesky-Publisher-Agent",
+        "Instagram-Publisher-Agent",
+        "Medium-Publisher-Agent",
+        "Multi-Platform-Publishing-Agent",
+        "Pinterest-Publisher-Agent",
+        "Quora-Publisher-Agent",
+        "Reddit-Publisher-Agent",
+        "TikTok-Publisher-Agent"
+      ],
+      "metrics": {
+        "total_posts": 0,
+        "successes": 0,
+        "failures": 0
+      },
+      "intelligence": []
+    },
+    "Viral Optimization": {
+      "agents": [
+        "Bluesky-Viral-Agent",
+        "Instagram-Viral-Agent",
+        "Medium-Viral-Agent",
+        "Pinterest-Viral-Agent",
+        "Quora-Viral-Agent",
+        "Reddit-Viral-Agent",
+        "TikTok-Viral-Agent"
+      ],
+      "intelligence": []
+    },
+    "Marketing": {
+      "agents": [
+        "Ads-Agent",
+        "Community-Manager-Agent",
+        "DM-Manager-Agent",
+        "Ecommerce-Agent",
+        "Education-Agent",
+        "Email-Agent",
+        "Funnel-Agent",
+        "Loyalty-Agent",
+        "Marketing-Agent",
+        "Onboarding-Agent",
+        "Partnerships-Agent",
+        "Revenue-Agent",
+        "Sales-Agent",
+        "Social-Media-Agent"
+      ],
+      "intelligence": []
+    },
+    "Support": {
+      "agents": [
+        "Customer-Support-Agent",
+        "Support-Agent"
+      ],
+      "intelligence": []
+    },
+    "Finance & Intelligence": {
+      "agents": [
+        "Analytics-Agent",
+        "Finance-Agent",
+        "Launch-Agent"
+      ],
+      "intelligence": []
+    },
+    "Research": {
+      "agents": [
+        "Competitor-Intelligence-Agent",
+        "Research-Agent",
+        "Social-Intelligence-Agent",
+        "Trend-Research-Agent"
+      ],
+      "intelligence": []
+    },
+    "Operations & Infrastructure": {
+      "agents": [
+        "Automation-Agent",
+        "Dev-Agent",
+        "HR-Agent",
+        "Operations-Agent",
+        "Security-Agent",
+        "UX-Agent"
+      ],
+      "intelligence": []
+    }
+  },
+  "insights": [
+    {
+      "type": "posting_performance",
+      "message": "No posting activity recorded",
+      "severity": "info"
+    },
+    {
+      "type": "queue_health",
+      "message": "Queue active: 12 days, 38 items, latest: DAY-030-2026-07-18",
+      "severity": "good"
+    },
+    {
+      "type": "agent_health",
+      "message": "All 99 agents fully documented",
+      "severity": "good"
+    },
+    {
+      "type": "mcp_health",
+      "message": "0/8 MCP servers healthy",
+      "severity": "warning"
+    },
+    {
+      "type": "revenue",
+      "message": "7 active revenue streams",
+      "severity": "good"
+    }
+  ],
+  "summary": {
+    "total_agents": 99,
+    "complete_agents": 99,
+    "queue_days": 12,
+    "queue_items": 38,
+    "posts_today": 0,
+    "posts_success": 0,
+    "posts_failed": 0,
+    "revenue_streams": 7,
+    "tracked_revenue": 0.0,
+    "tracked_sales": 0,
+    "leads_total": 0,
+    "leads_new_week": 0,
+    "emails_sent": 0,
+    "mcp_health": "\u26a0\ufe0f 0/8 healthy (6 failed) \u2014 Playwright (unknown), Chrome DevTools (unknown), GitHub",
+    "monitoring_events": 0,
+    "insight_count": 5
+  }
+}

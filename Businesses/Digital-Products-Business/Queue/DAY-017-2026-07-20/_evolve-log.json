@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:05.978459",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:05.980213",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:05.981586",
+        "brief_id": "b27dcf6f-5c5b-48e9-be86-81134670460c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.116786",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-b27dcf6f"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.238441",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:05.978443"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.240502",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.241435",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.241692",
+        "brief_id": "78ae5006-b251-471a-a497-904ea8e15f9e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.354905",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-78ae5006"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.472498",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:06.240496"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.476071",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.477121",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.477368",
+        "brief_id": "97cc434a-49f4-4dd0-9212-a9cbf5d850e1"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.591356",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-97cc434a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.713595",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:06.476064"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.716034",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.717063",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.717337",
+        "brief_id": "8d573a28-1803-4eaf-8b57-8bc344a7e827"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.832037",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-8d573a28"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.949295",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:06.716026"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.951751",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.953072",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:06.953416",
+        "brief_id": "875a5669-b730-4111-ac06-9eec596f9d55"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.085837",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-875a5669"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.205376",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:06.951745"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.207738",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.208597",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.208861",
+        "brief_id": "31e85ead-ad4a-4cbf-9cbe-482f634bf365"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.323437",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-31e85ead"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.440162",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:07.207728"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.444216",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.445039",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.445283",
+        "brief_id": "0a8c3e13-c59e-454c-8a3c-cf5494cabf8c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.560365",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-0a8c3e13"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.687430",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:07.444206"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.690082",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.691249",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.691527",
+        "brief_id": "b42f2919-93bc-43fa-8b28-acd84de52d61"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.813730",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-b42f2919"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.930620",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:07.690075"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.936025",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.936849",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:07.937087",
+        "brief_id": "e1bc0f78-5b83-45ec-9f10-cb59242e8485"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.053903",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-e1bc0f78"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.179268",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:07.936018"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.181635",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.182543",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.182802",
+        "brief_id": "739daf0a-3667-485b-90e1-ca690b46cd51"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.297066",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-739daf0a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.414642",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:08.181628"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.417107",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.418268",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.418556",
+        "brief_id": "5f0f575d-fac2-4605-ba8f-22588bb8c209"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.537293",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-5f0f575d"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.656509",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:08.417101"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.659243",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.660175",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.660438",
+        "brief_id": "fafdf8fd-e77a-44ad-a467-b36c8ffef438"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.776564",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-fafdf8fd"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.945069",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:08.659233"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.948003",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.948803",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:08.949043",
+        "brief_id": "c522a588-eb92-451f-99d8-306a7b2dfbe5"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.064070",
+        "writer": "Article-Writer",
+        "script_id": "art-c522a588"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.189813",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:08.947996"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.192839",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.193653",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.193950",
+        "brief_id": "ae03bdca-2218-4808-b0d6-1920290dc73a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.312670",
+        "writer": "Article-Writer",
+        "script_id": "art-ae03bdca"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.430928",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:09.192833"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.434016",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.434890",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.435148",
+        "brief_id": "e2044dff-eb0e-4343-964d-d5e7e871bac6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.548865",
+        "writer": "Article-Writer",
+        "script_id": "art-e2044dff"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.669026",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:09.434008"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.671915",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.672739",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.672999",
+        "brief_id": "6503f75c-32fc-4574-9fa3-ab3912337c90"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.788962",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-6503f75c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.906759",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:09.671905"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.909361",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.910392",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:09.910639",
+        "brief_id": "e7b9b70a-f985-4633-8065-9a69aaf6ec2c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.026164",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-e7b9b70a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.143964",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:09.909355"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.148796",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.149861",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.150191",
+        "brief_id": "f36a7816-7794-4861-ab57-a5b02cab59ce"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.270551",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f36a7816"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.393339",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:10.148790"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.396044",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.396857",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.397247",
+        "brief_id": "458e1d9c-70a9-4622-8e13-9bf7d945e23f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.512360",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-458e1d9c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.631427",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:10.396037"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.635151",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.636070",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.636382",
+        "brief_id": "e8b90f35-bb12-4a2c-bf1f-5b6d18835c33"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.752070",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-e8b90f35"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.872790",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:10.635143"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.875437",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.876282",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.876508",
+        "brief_id": "55632b1b-2c66-4e66-bd1c-20bf0d2ac276"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:10.992504",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-55632b1b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.111784",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:10.875427"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.114820",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.115967",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.116251",
+        "brief_id": "3474a0b6-ded6-4a5f-bf82-9b7f4b579a62"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.233045",
+        "writer": "Article-Writer",
+        "script_id": "art-3474a0b6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.358943",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:11.114809"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.361563",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.362365",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.362605",
+        "brief_id": "a8309c22-a648-4a13-8274-3bba8c9d7372"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.489968",
+        "writer": "Article-Writer",
+        "script_id": "art-a8309c22"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.617537",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:11.361557"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.622539",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.623351",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.623597",
+        "brief_id": "cb468887-09bf-4664-952e-67bacd123b7a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.741750",
+        "writer": "Article-Writer",
+        "script_id": "art-cb468887"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.859213",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:11.622533"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.861774",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.862513",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.862735",
+        "brief_id": "5841c7d7-acc7-404a-982c-ed04329e430d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:11.977264",
+        "writer": "Article-Writer",
+        "script_id": "art-5841c7d7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.097384",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:11.861768"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.100632",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.104434",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.104736",
+        "brief_id": "874a6934-bd33-457e-99ad-f28f8139cb64"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.220315",
+        "writer": "Article-Writer",
+        "script_id": "art-874a6934"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.338171",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:12.100626"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.341271",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.342076",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.342347",
+        "brief_id": "71c4dafe-9951-45c1-8a67-f887e6c7db2f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.466274",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-71c4dafe"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.582045",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:12.341259"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.585619",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.586526",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.586821",
+        "brief_id": "a7d65224-61a3-4b2e-b1e3-78b7e4a3d034"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.701375",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-a7d65224"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.818275",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:12.585612"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.823757",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.824508",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.824737",
+        "brief_id": "63318520-461e-4f3e-8d78-579e85ae1017"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:12.939821",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-63318520"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.060423",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:12.823751"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.063152",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.064289",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.064615",
+        "brief_id": "16bec0b0-6d20-4bd0-a8bd-eb1b9ece67ce"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.179524",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-16bec0b0"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.295807",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:13.063146"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.298965",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.299733",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.299969",
+        "brief_id": "91d9ef77-167e-40b5-966c-6cc7c3cb6c27"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.414019",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-91d9ef77"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.540210",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:13.298959"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.543460",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.544429",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.544727",
+        "brief_id": "4888a0cb-6f22-4727-a699-6bcb5c12308e"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.658634",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-4888a0cb"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.779016",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:13.543454"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.785136",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.786320",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.786554",
+        "brief_id": "1bc85d65-56c0-4abf-9cc6-e1321f13b2d9"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:13.899290",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-1bc85d65"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.019709",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:13.785118"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.022696",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.024906",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.025205",
+        "brief_id": "6ef1b864-c0bf-4db1-a95c-85429989892f"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.153702",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-6ef1b864"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.284487",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:14.022689"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.289421",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.290226",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.290478",
+        "brief_id": "659b03ec-d971-46f9-984b-43eecedd0c3a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.406232",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-659b03ec"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.536269",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:14.289415"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.540341",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.542491",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.543086",
+        "brief_id": "bfd26f5e-d27c-41b5-b29f-33056ad9aa56"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.658491",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-bfd26f5e"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.778944",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:14.540334"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.782285",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.783079",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.783391",
+        "brief_id": "35f4609a-5eca-474e-8e73-e8045cb0a8ad"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:14.897133",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-35f4609a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:15.015212",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:14.782279"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Emotional Processing",
+    "day": 17,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:15.018457",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:15.019268",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-017-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:15.019522",
+        "brief_id": "2830a8ec-7c23-4497-95d5-52cab0046945"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:15.131773",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-2830a8ec"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T05:00:15.332669",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T05:00:15.018451"
+  }
+]

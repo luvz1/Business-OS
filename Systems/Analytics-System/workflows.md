@@ -1,196 +1,213 @@
-# 📊 Analytics-System — Workflows
+# Analytics-System — Workflows
+
+> **Purpose:** Standard operating workflows for the real analytics pipeline.
+> **Owner:** Analytics-Agent
 
 ---
 
-## 1. Recurring Workflows
+## 1. Analytics Full Cycle
 
-| Workflow | Frequency | Description |
-|---|---|---|
-| **Daily KPI Refresh** | Daily | Refresh all system dashboards with latest data |
-| **Revenue Reconciliation** | Daily | Verify revenue data across Sales and payment systems |
-| **Attribution Update** | Daily | Recalculate attribution models with latest conversion data |
-| **Funnel Performance Review** | Daily | Analyze conversion funnels, identify bottlenecks |
-| **Anomaly Detection Scan** | Daily | Run statistical anomaly detection on all KPI time series |
-| **Weekly Business Review** | Weekly | Comprehensive performance review across all systems |
-| **Forecast Generation** | Weekly | Generate 4-week forward forecasts for key metrics |
-| **Cohort Analysis Update** | Weekly | Refresh retention and churn cohorts |
-| **Campaign Performance Report** | Weekly | Analyze campaign attribution and ROI |
-| **Growth Analysis** | Weekly | Month-over-month growth rates by channel and segment |
-| **Executive Summary Prep** | Monthly | Prepare board-ready executive summary with trends and insights |
-| **Data Quality Audit** | Monthly | Validate data completeness, accuracy, and consistency |
-| **Model Retraining** | Quarterly | Retrain forecasting and anomaly detection models |
+**Entry point:** `python Scripts/analytics_pipeline.py` (or `python Agents/Analytics-Agent/agent.py --full-cycle`)
+
+```
+1. INGESTION (stage_ingest)
+   ├── AnalyticsCollector scans all 3 log directories
+   ├── Deduplicates by (post_id, action, timestamp)
+   ├── Normalizes events to standard actions
+   └── Writes analytics-store.json
+
+2. KPI AGGREGATION (stage_kpi)
+   ├── Reads analytics-store.json
+   ├── Counts: total, today, successes, failures
+   ├── Aggregates: per-platform stats
+   ├── Writes: kpi-{date}.json, live-metrics.json
+   └── Updates: kpi-history.json (90-day rolling)
+
+3. DASHBOARD GENERATION (generate_dashboard)
+   ├── Segments records into 7-day and 30-day windows
+   ├── Computes success rates per window
+   ├── Ranks top 10 platforms by activity
+   ├── Builds daily breakdown (last 14 days)
+   ├── Saves: performance-dashboard-{date}.json
+   └── Saves: analytics-dashboard-{date}.md
+
+4. TREND ANALYSIS (analyze_trends)
+   ├── Compares this week vs last week activity
+   ├── Computes absolute and percentage change
+   ├── Aggregates per-platform 7-day and 30-day stats
+   └── Saves: trend-analysis-{date}.json
+
+5. SUMMARY (print_summary)
+   ├── Tabular output: platform, total, success, fail, rate
+   ├── Last 7 days daily breakdown
+   └── Data quality flags (missing fields)
+```
 
 ---
 
-## 2. Trigger Conditions
+## 2. Ingestion Workflow
 
-| Trigger | Action |
-|---|---|
-| New data batch loaded from any system | Run ETL validation, update dependent dashboards |
-| KPI crosses alert threshold | Trigger alert engine, notify relevant agent |
-| Anomaly detected in time series | Classify anomaly, log for review, alert if significant |
-| Attribution model parameter changed | Recalculate all attribution, update dependent reports |
-| New campaign launched | Create campaign tracking dashboard, set baseline metrics |
-| Monthly close complete | Generate monthly executive report, archive period data |
-| Data quality issue detected | Quarantine affected data, notify data steward |
-| Forecast confidence drops below threshold | Flag for manual review, identify contributing factors |
-| Dashboard requested (agent or operator) | Generate dashboard with current data on demand |
-| Cohort reaches maturity milestone | Generate cohort performance report |
+**Entry point:** `python Scripts/analytics_pipeline.py --ingest-only`
+
+```
+1. DISCOVER LOG FILES
+   ├── Scan Businesses/DPB/Analytics/posting-logs/ for post-log-*.jsonl
+   ├── Scan Businesses/DPB/Analytics/publishing-logs/ for publish-*.jsonl
+   ├── Scan root Analytics/publishing-logs/ for publish-*.jsonl
+   └── Also: DPB posting-logs/publish-log.jsonl
+
+2. FOR EACH LOG FILE:
+   ├── Parse JSONL lines
+   ├── Extract: timestamp, platform, action/status, postId/detail
+   ├── Normalize: map status/level/action → standard action
+   └── Skip: empty lines, malformed JSON
+
+3. DEDUPLICATE
+   ├── Key: (post_id, action, timestamp)
+   ├── First occurrence wins
+   └── Updates existing record if id/timestamp match
+
+4. WRITE STORE
+   └── analytics-store.json with record count + timestamp
+```
 
 ---
 
-## 3. Step-by-Step Execution Processes
+## 3. KPI Generation Workflow
 
-### Daily KPI Refresh
-
-```
-1. DATA COLLECTION
-   - Pull data from all systems via API or direct DB connection
-   - For each system:
-     - Check last data timestamp (freshness check)
-     - Pull incremental changes since last refresh
-     - Validate: row count within expected range, no null key fields
-   - Log: data sources, rows ingested, timestamp range
-
-2. DATA TRANSFORMATION
-   - Normalize: standardize field names, date formats, currency
-   - Enrich: join with dimension tables (campaign, content, customer)
-   - Aggregate: roll up to hourly/daily level per KPI
-   - Calculate: derived metrics (rates, ratios, percentages)
-   - Validate: totals match source, no negative values where impossible
-
-3. ATTRIBUTION UPDATE
-   - Run attribution model against new conversion data
-   - Apply: first-touch, last-touch, multi-touch weighting
-   - Update: channel value, campaign value, content value scores
-   - Validate: attribution totals match overall conversion numbers
-
-4. DASHBOARD UPDATE
-   - Write aggregated data to dashboard data store (ClickHouse / PostgreSQL)
-   - Refresh dashboard cache
-   - Verify: dashboard renders, all panels show data, no null values
-   - Log: dashboard refresh timestamp, panels updated
-
-5. ALERT CHECK
-   - Run KPI values against alert thresholds
-   - For each threshold breach:
-     - Verify sustained (not one-time spike)
-     - Log alert with context (metric, value, threshold, trend)
-     - Route to appropriate notification channel
-
-6. REPORT GENERATION
-   - Check scheduled reports due today
-   - Generate report with latest data
-   - Distribute via configured channel (email, Slack, dashboard)
-   - Log: report name, recipients, delivery confirmation
-```
-
-### Funnel Analysis
+**Entry point:** `python Scripts/analytics_pipeline.py --kpi-only`
 
 ```
-1. DEFINE FUNNEL
-   - Select funnel scope: acquisition, conversion, retention
-   - Identify stages: from source system data
-   - Set conversion event: what counts as "completed"?
-   - Define time window: 7-day, 30-day, custom
-   - Filter: segment (channel, campaign, customer type)
+1. READ STORE
+   ├── Load analytics-store.json
+   └── Total records available
 
-2. EXTRACT STAGE DATA
-   - For each funnel stage:
-     - Count: unique entities entering this stage
-     - Count: unique entities converting to next stage
-     - Calculate: stage conversion rate
-     - Measure: time spent in stage (median, P95)
-   - Compile: full funnel with all stages
+2. COMPUTE TODAY'S POSTS
+   ├── by_date(days=1) from collector
+   └── Sum: success + fail + attempt
 
-3. IDENTIFY BOTTLENECKS
-   - Rank stages by conversion rate (lowest first)
-   - Flag stages with conversion rate < 50% of preceding stage
-   - Measure drop-off magnitude (absolute and relative)
-   - Compare to historic baseline (is this normal?)
-   - Identify: demographic/segment correlates of drop-off
+3. COMPUTE ALL-TIME STATS
+   ├── summary() for total/success/fail
+   └── by_platform() for per-platform breakdown
 
-4. DEEP DIVE ON BOTTLENECK
-   - For each flagged stage:
-     - Segment by: traffic source, device, time of day, customer type
-     - Identify: which segments convert vs drop
-     - Find: common exit page, error, or trigger
-     - Estimate: revenue impact of fixing bottleneck
+4. COLLECT SYSTEM METRICS
+   ├── check_orchestrator_state() from monitor.py
+   ├── count_queue_items() from monitor.py
+   └── check_disk_usage() from monitor.py
 
-5. RECOMMEND & TRACK
-   - Generate: optimization suggestions per bottleneck
-   - Assign: owner for each recommendation
-   - Track: bottleneck resolution in next funnel run
-   - Report: projected improvement if bottleneck resolved
+5. WRITE OUTPUTS
+   ├── kpi-{date}.json — daily snapshot
+   ├── live-metrics.json — real-time snapshot
+   └── kpi-history.json — 90-day rolling history
 ```
 
-### Revenue Reconciliation
+---
+
+## 4. Dashboard Generation Workflow
+
+**Entry point:** `python Agents/Analytics-Agent/agent.py --dashboard`
 
 ```
-1. COLLECT REVENUE DATA
-   - Payment processor: gross revenue, fees, net, refunds
-   - Sales-System: orders, subscriptions, one-time purchases
-   - Offer-System: pricing, discounts, coupon usage
-   - Ledger: bank deposits (weekly/monthly reconciliation)
+1. LOAD ANALYTICS STORE
+   ├── Auto-ingest if store is empty
+   └── Load all records
 
-2. CROSS-VALIDATE
-   - Sales orders vs payment processor charges
-   - Subscriptions active vs payment processor recurring charges
-   - Refunds issued vs refunds in payment processor
-   - Discount codes vs revenue impact
-   - Expected vs actual bank deposits
+2. COMPUTE OVERVIEW
+   ├── Total records, successes, failures, rate
+   ├── Unique platforms
+   └── Last activity timestamp
 
-3. FLAG DISCREPANCIES
-   - Transaction count mismatch (±0.5%)
-   - Revenue amount mismatch (±1%)
-   - Missing transactions (in Sales but not in payment)
-   - Phantom transactions (in payment but not in Sales)
+3. TIME SEGMENTATION
+   ├── Last 7 days: sliding window from now
+   ├── Last 30 days: sliding window from now
+   └── Per-window: total, success, failed, rate
 
-4. RESOLVE DISCREPANCIES
-   - Auto-match known patterns (timezone offset, rounding)
-   - Flag unmatched for manual review
-   - Adjust revenue reporting to use payment processor as source of truth
-   - Log: discrepancy type, magnitude, resolution
+4. PLATFORM RANKING
+   ├── Sort platforms by total activity
+   └── Top 10 platforms
 
-5. UPDATE REPORTING
-   - Revenue dashboards with reconciled numbers
-   - Financial reports for accounting
-   - Investor/board report data
-   - MRR/ARR calculation update
+5. DAILY BREAKDOWN
+   └── Last 14 days: per-day totals
+
+6. WRITE OUTPUTS
+   ├── JSON: Analytics/performance-dashboard-{date}.json
+   └── Markdown: Dashboard/analytics-dashboard-{date}.md
 ```
 
-### Forecasting
+---
+
+## 5. Trend Analysis Workflow
+
+**Entry point:** `python Agents/Analytics-Agent/agent.py --trends`
 
 ```
-1. PREPARE HISTORICAL DATA
-   - Extract: 12+ months of daily metric values
-   - Clean: remove outliers, fill gaps (interpolation)
-   - Decompose: trend, seasonal, residual components
-   - Validate: sufficient data quality for forecasting
+1. DEFINE WINDOWS
+   ├── This week: [now - 7 days, now]
+   └── Last week: [now - 14 days, now - 7 days]
 
-2. SELECT FORECAST MODEL
-   - Short-term (1-4 weeks): ARIMA or exponential smoothing
-   - Medium-term (1-3 months): Prophet or seasonal decomposition
-   - Long-term (3-12 months): Linear regression with seasonality
-   - ML-based: LSTM or gradient boosting (if sufficient data)
-   - Default: Prophet for general purpose (handles seasonality well)
+2. COUNT PER WINDOW
+   ├── Per window: total, success, failed
+   └── Classify by action type
 
-3. GENERATE FORECAST
-   - Run model(s) on historical data
-   - Generate: point forecast + confidence intervals (80%, 95%)
-   - Calculate: prediction error metrics (MAE, RMSE, MAPE)
-   - Compare: model accuracy on holdout period if available
-   - Ensemble: average multiple models if they agree
+3. COMPUTE CHANGE
+   ├── Absolute delta (this_week - last_week)
+   └── Percentage change (delta / last_week * 100)
 
-4. VALIDATE
-   - Check: forecast within bounds (no negative revenue)
-   - Check: forecast consistent with known upcoming events
-   - Flag: high uncertainty (wide confidence intervals)
-   - Review: manual adjustments for known events (launches, campaigns)
+4. PLATFORM ANALYSIS
+   ├── by_platform() for all-time
+   ├── last_7_days() for recent activity
+   └── last_30_days() for medium window
 
-5. PUBLISH
-   - Update dashboard forecast panels
-   - Add to weekly business review report
-   - Notify: stakeholders if forecast significantly changed
-   - Track: forecast vs actual in next period (improvement feedback loop)
+5. SAVE + REPORT
+   ├── trend-analysis-{date}.json
+   └── Console summary: counts, change, platform count
 ```
+
+---
+
+## 6. Monitor Health Check
+
+**Entry point:** `python Systems/Execution-Engine/monitor.py`
+
+```
+1. COLLECT METRICS
+   ├── Queue item count from manifest.json
+   ├── Post counts from analytics store
+   ├── Orchestrator state from .orchestrator-state.json
+   └── MCP server health (ping each server)
+
+2. UPDATE DASHBOARD FILES
+   ├── system-overview.md (if not existing)
+   ├── health-summary.md
+   └── live-metrics.json
+
+3. CACHE STATE
+   └── .monitor-cache.json with timestamp
+
+SCHEDULE: Every 15 minutes via Windows Task Scheduler
+```
+
+---
+
+## 7. CEO Dashboard Generation
+
+**Entry point:** `python Businesses/DPB/CEO-Dashboard/ceo_dashboard.py`
+
+```
+1. READ KPI FILES
+   ├── Latest kpi-{date}.json for current snapshot
+   └── kpi-history.json for historical trends
+
+2. GENERATE BRIEFING
+   ├── Daily KPI summary
+   ├── Department health status
+   ├── Queue status
+   └── Publisher performance
+
+3. WRITE
+   └── Dashboard/ceo-dashboard-{date}.md
+```
+
+---
+
+*Last updated: 2026-07-20*

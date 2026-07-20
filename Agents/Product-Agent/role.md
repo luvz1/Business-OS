@@ -45,6 +45,9 @@ To design, validate, and evolve products that deliver measurable customer value 
 | **Marketing-Agent** | Delivers positioning, target segments, and competitive differentiators |
 | **Operations-Agent** | Specifies operational requirements for product launches and scaling |
 | **Automation-Agent** | Flags product features requiring automation or integration support |
+| **Product-Builder-Agent** | Coordinates on rendered product outputs — Products/Factory writes product definitions to `Businesses/Digital-Products-Business/Products/Factory/output/` and triggers Design engine rendering (covers, interiors, templates, exports, mockups) |
+
+> **Cross-reference:** The Product Factory (`Products/Factory/product_factory.py`) generates all 16 product types, triggers Design engine rendering, runs quality gates, and publishes to Gumroad. Outputs land at `Businesses/Digital-Products-Business/Products/Factory/output/` (PROD JSON), and `Businesses/Digital-Products-Business/Design/output/` (rendered assets). Product-Builder-Agent owns product creation; Product-Opportunity-Agent provides demand signals. See `Businesses/Digital-Products-Business/Products/Factory/` for the full pipeline.
 
 ---
 

@@ -1,7 +1,7 @@
 {
   "techniques_used": {
-    "tiktok": 80,
-    "unknown": 88
+    "tiktok": 100,
+    "unknown": 110
   },
   "hooks_used": [
     "30-second breathing stops panic attacks?",
@@ -34,7 +34,7 @@
     "the 30-second breathing",
     "the physiological sigh"
   ],
-  "last_generated": "2026-07-19T14:00:02Z",
+  "last_generated": "2026-07-20T14:00:02Z",
   "quality_history": [
     {
       "iteration": 1,
@@ -63,13 +63,20 @@
       "average_score": 0,
       "total_runs": 0,
       "trend": "no_data"
+    },
+    {
+      "iteration": 5,
+      "date": "2026-07-20",
+      "average_score": 0,
+      "total_runs": 0,
+      "trend": "no_data"
     }
   ],
-  "learning_iterations": 4,
+  "learning_iterations": 5,
   "recommendations": [
     {
-      "iteration": 4,
-      "date": "2026-07-19",
+      "iteration": 5,
+      "date": "2026-07-20",
       "recommendations": [
         {
           "priority": "info",

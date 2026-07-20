@@ -833,6 +833,11 @@ def _run_department(department_key: str) -> dict:
             "script": BUSINESS_DIR / "CEO-Dashboard" / "ceo_dashboard.py",
             "args": ["--briefing-only"],
         },
+        "analytics": {
+            "script": ROOT_DIR / "Scripts" / "analytics_pipeline.py",
+            "args": [],
+            "timeout": 120,
+        },
     }
 
     if department_key not in dispatch_map:

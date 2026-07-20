@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-91d9ef77",
+  "brief_id": "91d9ef77-167e-40b5-966c-6cc7c3cb6c27",
+  "source_brief": "91d9ef77-167e-40b5-966c-6cc7c3cb6c27",
+  "platform": "reddit",
+  "format": "reddit_post",
+  "script_body": "I learned this about Emotional Processing the hard way.\n\n\u2022 Emotional Processing is one of the most effective tools for calming an overactive nervous system\n\u2022 Most people overcomplicate Emotional Processing \u2014 the real power is in consistency, not intensity\n\u2022 Research shows Emotional Processing activates the parasympathetic nervous system within 2-5 minutes\n\u2022 Emotional Processing works best when integrated into a complete anxiety management system\n\u2022 Relatable opening scenario\n\n\n\nFollow @thecalmmindz for daily anxiety relief tips",
+  "hook": "I learned this about Emotional Processing the hard way.",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "references": [],
+  "content_type": "trust",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "I learned this about Emotional Processing the hard way."
+    },
+    {
+      "type": "body",
+      "text": "\u2022 Emotional Processing is one of the most effective tools for calming an overactive nervous system\n\u2022 Most people overcomplicate Emotional Processing \u2014 the real power is in consistency, not intensity\n\u2022 Research shows Emotional Processing activates the parasympathetic nervous system within 2-5 minutes\n\u2022 Emotional Processing works best when integrated into a complete anxiety management system\n\u2022 Relatable opening scenario"
+    },
+    {
+      "type": "cta",
+      "text": "\n\nFollow @thecalmmindz for daily anxiety relief tips"
+    }
+  ],
+  "character_count": 532,
+  "formatting_notes": "Story format with paragraphs. Subreddit-specific tone. Value-first.",
+  "status": "completed",
+  "created_at": "2026-07-20T12:00:13.525351+00:00"
+}

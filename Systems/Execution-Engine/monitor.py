@@ -83,22 +83,39 @@ def count_queue_items() -> dict:
 
 
 def count_posts_today() -> dict:
-    """Count posts logged today."""
-    if not POST_LOG.exists():
-        return {"today": 0, "all_time": 0, "by_platform": {}}
-
+    """Count posts logged today using the analytics store."""
     today = datetime.now().strftime("%Y-%m-%d")
     counts = {"today": 0, "all_time": 0, "by_platform": {}}
 
     try:
-        with open(POST_LOG, "r", encoding="utf-8") as f:
-            reader = csv.DictReader(f)
-            for row in reader:
-                counts["all_time"] += 1
-                plat = row.get("platform", "unknown")
-                counts["by_platform"][plat] = counts["by_platform"].get(plat, 0) + 1
-                if row.get("date") == today:
-                    counts["today"] += 1
+        sys.path.insert(0, str(ROOT / "Businesses" / "Digital-Products-Business" / "Publishing" / "Analytics-Collector"))
+        from analytics_collector import AnalyticsCollector
+        ac = AnalyticsCollector()
+        store = ac._store
+        records = store.get("records", [])
+
+        for record in records:
+            counts["all_time"] += 1
+            plat = record.get("platform", "unknown")
+            counts["by_platform"][plat] = counts["by_platform"].get(plat, 0) + 1
+
+            ts = record.get("timestamp", "")
+            if ts.startswith(today):
+                counts["today"] += 1
+    except ImportError:
+        # Fallback: check if CSV post-log exists (legacy)
+        if POST_LOG.exists():
+            try:
+                with open(POST_LOG, "r", encoding="utf-8") as f:
+                    reader = csv.DictReader(f)
+                    for row in reader:
+                        counts["all_time"] += 1
+                        plat = row.get("platform", "unknown")
+                        counts["by_platform"][plat] = counts["by_platform"].get(plat, 0) + 1
+                        if row.get("date") == today:
+                            counts["today"] += 1
+            except Exception:
+                pass
     except Exception:
         pass
 
@@ -131,19 +148,12 @@ def check_mcp_health() -> dict:
     except ImportError:
         status["mcp_client"] = {"status": "unavailable"}
 
-    # Check engine.py
-    try:
-        result = subprocess.run(
-            [sys.executable, str(ROOT / "engine.py"), "--research"],
-            capture_output=True, text=True, timeout=30,
-        )
-        status["content_engine"] = {
-            "status": "online" if result.returncode == 0 else "error",
-        }
-    except subprocess.TimeoutExpired:
-        status["content_engine"] = {"status": "timeout"}
-    except Exception:
-        status["content_engine"] = {"status": "offline"}
+    # Check analytics pipeline script existence
+    analytics_script = ROOT / "Scripts" / "analytics_pipeline.py"
+    status["analytics_pipeline"] = {
+        "status": "online" if analytics_script.exists() else "missing",
+        "path": str(analytics_script),
+    }
 
     return status
 

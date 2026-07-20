@@ -1,129 +1,125 @@
-# 📊 Analytics-System — Overview
+# Analytics-System — Overview
+
+> **Purpose:** Real-world analytics pipeline that ingests publishing logs, normalizes events, aggregates KPIs, and powers dashboards.
+> **Owner:** Analytics-Agent / Master-Orchestrator
 
 ---
 
 ## 1. System Purpose
 
-The Analytics-System is the central nervous system for data, metrics, and insights across the entire Business-OS. It ingests data from every system, transforms it into actionable KPIs, powers all dashboards, performs attribution modeling, generates forecasts, and drives data-informed decision-making across the organization.
+The Analytics-System collects, normalizes, and aggregates publishing performance data from all social media platforms. It provides the data backbone for the CEO Dashboard, department health checks, and automated KPI reporting.
 
 ---
 
 ## 2. System Architecture
 
 ```
-DATA SOURCES (All Systems)
+DATA SOURCES
 ─────────────────────────────────────
-Content-System ──► content performance, SEO, email metrics
-Lead-Gen-System ──► lead volume, conversion, cost metrics
-Sales-System ────► revenue, transactions, customer metrics
-Offer-System ────► pricing, conversion, A/B test data
-Distribution-System ──► platform reach, engagement, traffic
-Client-Acquisition-System ──► outreach, pipeline, appointment data
-Automation-System ──► execution metrics, uptime, error rates
-    │
+Posting Engines ──► JSONL log files (post-log-*.jsonl)
+Publishing Bridge ──► JSONL log files (publish-*.jsonl)
+WoopSocial / Buffer ──► Delivery status logs
+     │
 INGESTION LAYER
 ─────────────────────────────────────
-Event Stream (Kafka / RabbitMQ)
-Batch Import (Scheduled ETL)
-API Pulls (System data endpoints)
-Webhook Receivers (Real-time events)
-    │
-DATA WAREHOUSE
-─────────────────────────────────────
-Raw Data Lake (S3 / Blob Storage)
-Staging Area (Cleaned, normalized)
-Data Warehouse (PostgreSQL / ClickHouse)
-Data Marts (Per-system aggregated views)
-    │
+AnalyticsCollector (analytics_collector.py)
+  - Scans: posting-logs/, publishing-logs/
+  - Deduplicates by (post_id, action, timestamp)
+  - Normalizes status/level → standard actions
+  - Writes: analytics-store.json
+     │
 ANALYTICS ENGINE
 ─────────────────────────────────────
-Attribution Models (First-touch, multi-touch, time-decay)
-Funnel Analyzer (Conversion rates, drop-off, velocity)
-Forecasting Engine (Time series, trend projection)
-Cohort Analyzer (Retention, churn, LTV)
-Revenue Analyzer (MRR, ARPU, segment breakdown)
-Growth Analyzer (MoM growth, channel comparison)
-    │
+analytics_pipeline.py
+  - Runs ingestion → KPI aggregation
+  - Generates: kpi-{date}.json, live-metrics.json, kpi-history.json
+  - Callable via orchestrator dispatch or standalone CLI
+
+Analytics-Agent agent.py
+  - Performance dashboard generation
+  - Trend analysis (week-over-week)
+  - KPI reporting
+  - CLI: --dashboard, --trends, --kpi, --full-cycle
+     │
 OUTPUT LAYER
 ─────────────────────────────────────
-Executive Dashboard (Grafana / Metabase)
-Per-System Dashboards
-Automated Reports (Email, Slack)
-Alert Engine (Threshold breaches, anomaly detection)
-Data Export (CSV, API, Webhooks)
-    │
+CEO Dashboard (ceo_dashboard.py)
+  - Reads kpi-*.json from Analytics/
+  - Generates CEO briefing markdown
+  - Department health, KPIs, alerts
+
+Dashboard files
+  - Dashboard/analytics-dashboard-{date}.md
+  - Analytics/kpi-*.json (programmatic access)
+  - Analytics/live-metrics.json (real-time snapshot)
+     │
 CONSUMERS
 ─────────────────────────────────────
+Master-Orchestrator (department dispatch)
+CEO Dashboard (daily briefing)
 All Agents (data-informed decisions)
-All Systems (KPI targets, performance feedback)
-Operator (strategic oversight, health monitoring)
-External Stakeholders (investor reports, board decks)
 ```
 
 ---
 
 ## 3. Key Components
 
-| Component | Description |
-|---|---|
-| **Data Ingestion Pipeline** | Collects data from all systems via push, pull, and batch |
-| **Data Warehouse** | Centralized, normalized data store with per-system data marts |
-| **Attribution Engine** | Multi-model attribution (first-touch, last-touch, linear, time-decay, U-shaped) |
-| **Funnel Analyzer** | Cross-system funnel mapping with conversion rates and drop-off analysis |
-| **Forecasting Module** | Statistical and ML-based forecasting for revenue, traffic, leads |
-| **Cohort Analyzer** | Customer retention, churn, and LTV analysis by cohort |
-| **Revenue Analytics** | MRR, ARR, ARPU, LTV, churn rate, expansion revenue |
-| **Dashboard Engine** | Real-time and scheduled dashboard generation for executive and per-system views |
-| **Alert Engine** | Threshold-based and anomaly-detection alerting on all KPIs |
-| **Report Generator** | Automated report creation and distribution on cadence |
+| Component | Location | Description |
+|---|---|---|
+| **Analytics Collector** | `Publishing/Analytics-Collector/analytics_collector.py` | Ingests JSONL logs, deduplicates, normalizes to standard schema |
+| **Analytics Store** | `Publishing/Analytics-Collector/analytics-store.json` | Single source of truth — normalized event records |
+| **Analytics Pipeline** | `Scripts/analytics_pipeline.py` | Orchestrated pipeline — ingest → aggregate → write KPIs |
+| **Monitor** | `Systems/Execution-Engine/monitor.py` | 15-minute health checks, legacy KPI aggregation (now reads analytics store) |
+| **Analytics-Agent** | `Agents/Analytics-Agent/agent.py` | Automated dashboards, trend analysis, KPI reporting |
+| **CEO Dashboard** | `Businesses/DPB/CEO-Dashboard/ceo_dashboard.py` | Executive daily briefing |
 
 ---
 
-## 4. Agent Interactions
+## 4. Data Flow
+
+1. **Log files written**: Publishing engines write JSONL to `Analytics/posting-logs/` and `Analytics/publishing-logs/`
+2. **Ingestion**: `analytics_collector.py` scans log dirs, deduplicates, normalizes → writes `analytics-store.json`
+3. **KPI aggregation**: `analytics_pipeline.py` reads analytics store → computes daily KPIs → writes `kpi-{date}.json`
+4. **Dashboard generation**: `ceo_dashboard.py` reads KPI files → generates Markdown briefing
+5. **Analytics agent**: `agent.py --full-cycle` runs ingest → dashboard → trends → KPI reports
+
+---
+
+## 5. Agent Interactions
 
 | Agent | Role |
 |---|---|
-| **All Agents** | Consume analytics for data-driven decision making |
-| **Operations-Agent** | Monitors system health metrics, triggers alerts |
-| **Automation-Agent** | Powers automated reporting, dashboard syncing |
-| **Marketing-Agent** | Uses attribution and campaign analytics for budget allocation |
+| **Analytics-Agent** | Owns the analytics pipeline, generates dashboards and trend analysis |
+| **Master-Orchestrator** | Dispatches analytics department daily via `dispatch_map` |
+| **CEO Dashboard** | Consumes KPI files for executive briefing |
+| **All Agents** | Consume dashboard files for data-informed decisions |
 
 ---
 
-## 5. Cross-System Integration
+## 6. File Locations
 
-| System | Data Flow |
+| Path | Content |
 |---|---|
-| **Content-System** | Receives content performance data, SEO rankings, engagement metrics |
-| **Lead-Gen-System** | Receives lead quality scores, conversion funnel data, cost per lead |
-| **Sales-System** | Receives revenue data, transaction analytics, customer LTV |
-| **Offer-System** | Receives A/B test results, pricing elasticity data |
-| **Distribution-System** | Receives platform reach, engagement, traffic attribution |
-| **Client-Acquisition-System** | Receives outreach performance, pipeline velocity, appointment data |
-| **Automation-System** | Receives execution metrics, uptime, error rate data |
+| `Analytics/posting-logs/` | Raw JSONL posting logs (per-day and consolidated) |
+| `Analytics/publishing-logs/` | Raw JSONL publishing logs (per-day) |
+| `Publishing/Analytics-Collector/analytics-store.json` | Normalized, deduplicated event store |
+| `Analytics/kpi-{date}.json` | Daily KPI snapshots |
+| `Analytics/kpi-history.json` | Historical KPI tracker (90-day rolling) |
+| `Analytics/live-metrics.json` | Real-time metrics snapshot |
+| `Dashboard/analytics-dashboard-{date}.md` | Human-readable analytics dashboards |
+| `Analytics/performance-dashboard-{date}.json` | Machine-readable performance data |
 
 ---
 
-## 6. Scalability Strategy
+## 7. Future Roadmap
 
-| Phase | Capacity | Strategy |
-|---|---|---|
-| **Startup** | 10K events/day | Single PostgreSQL, basic dashboards, manual reporting |
-| **Growth** | 100K events/day | Dedicated data warehouse, scheduled ETL, per-system dashboards |
-| **Scale** | 1M+ events/day | ClickHouse/TimescaleDB, streaming ingestion, ML forecasting |
-| **Enterprise** | 10M+ events/day | Data lake + warehouse, real-time streaming, custom ML models |
-
----
-
-## 7. Governance Rules
-
-| Rule | Description |
+| Phase | Description |
 |---|---|
-| Data Freshness SLA | All dashboards must reflect data within 1 hour of event time |
-| Metric Definitions | Every KPI must have a documented definition, formula, and source |
-| Data Retention | Raw events retained 90 days, aggregated data retained 2 years |
-| Access Control | Dashboard access scoped by role (executive, system, operator) |
-| Anomaly Validation | All alerts must be validated before notification (false positive reduction) |
-| Attribution Consistency | All systems must use same attribution model for shared metrics |
-| Forecast Accuracy | Forecasts must include confidence intervals and error margins |
-| Auditable Sources | Every dashboard metric must link to its source query and raw data |
+| **Current** | JSONL logs → AnalyticsCollector → JSON store → KPIs |
+| **Near-term** | Add database backend (SQLite) for query performance |
+| **Medium-term** | ClickHouse for time-series analytics on high-volume data |
+| **Long-term** | Real-time streaming ingestion, alert engine, per-system dashboards |
+
+---
+
+*Last updated: 2026-07-20*

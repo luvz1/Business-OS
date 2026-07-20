@@ -1,151 +1,173 @@
-# 📊 Analytics-System — Operations & Protocols
+# Analytics-System — Operations & Protocols
 
-> **System ID:** AS-01 · **Business-OS Layer:** Intelligence & Reporting  
-> **Derived From:** `Systems/analytics-system.md` (merged into subdirectory)
+> **Purpose:** Operational procedures for running and maintaining the real analytics pipeline.
+> **Owner:** Analytics-Agent
 
 ---
 
-## 1. Daily KPI Refresh & Dashboard Update
+## 1. Daily Operations
 
-```
-1. TRIGGER: Daily schedule (4:00 AM)
-2. EXTRACT:
-   ├── Connect to each system's data source
-   ├── Pull incremental data since last refresh
-   ├── Validate: row counts, timestamps, schema compliance
-   └── Log: source, rows, time range
-3. TRANSFORM:
-   ├── Normalize field names, date formats, currencies
-   ├── Calculate derived metrics (rates, ratios, percentages)
-   ├── Apply attribution weighting to new conversions
-   └── Build daily aggregation tables
-4. LOAD:
-   ├── Write to data warehouse fact + dimension tables
-   ├── Update materialized views for dashboard queries
-   ├── Validate: totals match source, no nulls in key fields
-   └── Log: warehouse update timestamp
-5. DASHBOARD:
-   ├── Refresh dashboard panels
-   ├── Verify: all panels show data, no error states
-   └── Log: dashboard refresh complete
-6. ALERT CHECK:
-   ├── Run all metric thresholds against new data
-   ├── Execute anomaly detection (z-score, moving average)
-   └── Route alerts: critical → immediate, warning → digest, info → log
+### Full Analytics Pipeline
+
+```bash
+# Run the full cycle manually
+python Scripts/analytics_pipeline.py
+
+# Or use the Analytics-Agent for dashboards + trends too
+python Agents/Analytics-Agent/agent.py --full-cycle
 ```
 
-## 2. Attribution Modeling
-
+**Expected output:**
 ```
-1. DATA COLLECTION:
-   ├── Touchpoints: all customer interactions across systems
-   ├── Conversions: all completed purchases/signups
-   ├── Time window: 90-day lookback for attribution
-   └── Tags: UTM parameters, campaign IDs, content IDs
-2. MODEL SELECTION:
-   ├── First-touch: credit to initial touchpoint (acquisition focus)
-   ├── Last-touch: credit to final touchpoint (conversion focus)
-   ├── Linear: equal credit to all touchpoints
-   ├── Time-decay: more credit to recent touchpoints
-   └── U-shaped: 40% first-touch, 40% last-touch, 20% middle
-3. CALCULATION:
-   ├── Apply selected model(s) to touchpoint data
-   ├── Value each channel, campaign, and content piece
-   ├── Normalize: attribution totals match actual revenue
-   └── Compare: model agreement, divergence flagging
-4. REPORT:
-   ├── Channel value ranking (revenue attributed per channel)
-   ├── Campaign ROI (revenue attributed / campaign cost)
-   ├── Content performance (conversions attributed per piece)
-   └── Recommendations: budget allocation by channel
+[ANALYTICS] ================================================
+[ANALYTICS] ANALYTICS PIPELINE
+[ANALYTICS] Stage 1: Ingesting log files...
+[ANALYTICS]   Sources processed: 4
+[ANALYTICS]   DPB posting-logs: 12 records
+[ANALYTICS]   DPB publishing-logs: 8 records
+[ANALYTICS]   Root publishing-logs: 25 records
+[ANALYTICS]   Total records in store: 45
+[ANALYTICS] Stage 2: Aggregating daily KPIs...
+[ANALYTICS]   Live metrics saved: C:\...\Analytics\live-metrics.json
+[ANALYTICS]   KPI file saved: C:\...\Analytics\kpi-2026-07-20.json
+[ANALYTICS]   KPI history updated (N entries)
+[ANALYTICS] Ingested 45 total records
+[ANALYTICS] Posts today: 12, Total: 45, Days automated: 4
+[ANALYTICS] Analytics pipeline complete.
 ```
 
-## 3. Forecasting Process
+### Check Analytics Summary
 
-```
-1. HISTORICAL DATA PREP:
-   ├── Extract 12+ months of daily metric values
-   ├── Clean: remove outliers, impute missing values
-   ├── Decompose: trend, seasonal, residual components
-   └── Validate: sufficient quality for forecasting
-2. MODEL SELECTION:
-   ├── Short-term (1-4 weeks): ARIMA or exponential smoothing
-   ├── Medium-term (1-3 months): Prophet or seasonal decomposition
-   ├── Long-term (3-12 months): Linear regression with seasonality
-   └── Ensemble: average multiple models if they agree
-3. GENERATE:
-   ├── Point forecast + 80% and 95% confidence intervals
-   ├── Calculate error metrics (MAE, RMSE, MAPE) against holdout
-   └── Flag: high uncertainty (wide confidence intervals)
-4. VALIDATE:
-   ├── Check: forecast within reasonable bounds
-   ├── Adjust for known events (launches, campaigns, seasonality)
-   └── Flag: manual review if forecast differs significantly from prior
-5. PUBLISH:
-   ├── Update forecast panels on dashboards
-   ├── Include in weekly business review
-   └── Track: forecast vs actual for continuous improvement
+```bash
+python Scripts/analytics_pipeline.py --summary
 ```
 
-## 4. Analytics Schema
+### Generate Dashboard Only
 
-```json
-{
-  "metric": {
-    "id": "uuid",
-    "name": "string",
-    "category": "revenue | acquisition | engagement | retention | operations",
-    "value": "float",
-    "unit": "currency | percentage | count | ratio",
-    "period": "hourly | daily | weekly | monthly | quarterly",
-    "timestamp": "timestamp",
-    "sourceSystem": "string",
-    "dimensions": {
-      "channel": "string",
-      "segment": "string",
-      "campaign": "string",
-      "product": "string"
-    },
-    "forecast": {
-      "value": "float",
-      "lowerBound80": "float",
-      "upperBound80": "float",
-      "confidence": "float"
-    }
-  }
-}
+```bash
+python Agents/Analytics-Agent/agent.py --dashboard
 ```
 
-## 5. Quality Gates
+---
+
+## 2. Monitor Operations
+
+The monitor runs automatically every 15 minutes via Windows Task Scheduler.
+
+### Manual health check
+
+```bash
+python Systems/Execution-Engine/monitor.py
+```
+
+### Quick check (skip MCP health, disk usage)
+
+```bash
+python Systems/Execution-Engine/monitor.py --quick
+```
+
+### Update dashboard files only
+
+```bash
+python Systems/Execution-Engine/monitor.py --dashboard
+```
+
+### Daily KPI aggregation (scheduled at 4 AM)
+
+```bash
+python Systems/Execution-Engine/monitor.py --daily-kpi
+```
+
+---
+
+## 3. Troubleshooting
+
+### Analytics store is empty
+
+```bash
+# Manual ingestion
+python Scripts/analytics_pipeline.py --ingest-only
+
+# Check if log files exist
+ls Businesses/DPB/Analytics/posting-logs/
+ls Businesses/DPB/Analytics/publishing-logs/
+ls Analytics/publishing-logs/
+```
+
+### KPI files not being generated
+
+```bash
+# Regenerate from existing store
+python Scripts/analytics_pipeline.py --kpi-only
+```
+
+### Dashboard markdown not updating
+
+```bash
+python Agents/Analytics-Agent/agent.py --dashboard
+```
+
+### Monitor errors about missing modules
+
+Check the monitor's import fallback:
+```bash
+# The monitor tries to import AnalyticsCollector
+# If unavailable, it falls back to CSV (legacy)
+# Make sure Publishing/Analytics-Collector is accessible
+```
+
+---
+
+## 4. Quality Gates
 
 | Gate | Check | Action on Failure |
 |------|-------|-------------------|
-| Data freshness | All sources updated within SLA | Alert, escalate |
-| Cross-system consistency | Totals reconcile across sources | Flag discrepancy |
-| Outlier detection | Values within expected range | Investigate, log |
-| Schema compliance | Fields match defined schema | Quarantine batch |
-| Forecast accuracy | Within confidence interval | Update model |
-| Report completeness | All sections populated | Partial report, note gaps |
+| Data freshness | Today's records exist in store | Run ingestion |
+| Cross-source consistency | Records from all 3 log dirs present | Check each log dir |
+| KPI file existence | kpi-{date}.json exists | Run kpi aggregation |
+| Dashboard generation | analytics-dashboard-{date}.md exists | Run agent.py --dashboard |
+| Monitor health | monitor.py exits 0 | Check error logs |
+| Trend analysis | trend-analysis-{date}.json exists | Run agent.py --trends |
 
-## 6. Escalation Paths
+---
+
+## 5. Escalation Paths
 
 | Scenario | Detection | Auto-Response | Escalate To |
 |----------|-----------|---------------|-------------|
-| Data source unavailable | Connection timeout | Retry 3x, use cached data | Operations |
-| Data quality failure | Validation rules fail | Quarantine, alert steward | Operations |
-| Dashboard render failure | Query timeout | Serve cached version | Automation System |
-| Forecast model divergence | Error metrics spike | Revert to simpler model | Analytics |
-| Alert volume > threshold | Alert dedup detection | Suppress, group by root cause | Operations |
-| Attribution totals mismatch | Revenue ≠ attribution sum | Normalize, flag divergence | Analytics |
+| All log files missing | Ingestion returns 0 records | Warning in logs | Operations: check publishing engine |
+| Store corruption | JSON parse error on load | Rebuild from logs | Operations: verify logs |
+| Pipeline script error | ImportError or runtime exception | Log error | Development: check dependencies |
+| Monitor failing repeatedly | Monitor exit code != 0 | None (task scheduler fails) | Operations: restart service |
+| KPI values unchanged for days | kpi-history shows flat data | Warning in logs | Operations: check publishing |
+| Disk space low on Analytics | check_disk_usage() reports >90% | Warning in health check | Infrastructure: clean up old logs |
 
-## 7. Data Integration Map
+---
 
-| Source System | Key Metrics | Sync Cadence | Retention |
-|--------------|-------------|--------------|-----------|
-| Acquisition | Lead volume, source, conversion | Hourly | 90 days raw |
-| Content Engine | Output, SEO, engagement | Hourly | 90 days raw |
-| Sales System | Revenue, orders, subscriptions | Real-time | 2 years |
-| Fulfillment | Delivery time, satisfaction | Hourly | 90 days raw |
-| Monetization | MRR, ARPU, churn, LTV | Daily | 2 years |
-| Distribution | Reach, engagement, traffic | Daily | 90 days raw |
-| Automation | Executions, uptime, errors | Hourly | 30 days raw |
+## 6. Data Integration Map
+
+| Source | Key Data | Access Method | Updated |
+|--------|----------|---------------|---------|
+| DPB Posting Logs | Per-post publishing status | File read (JSONL) | Per publish event |
+| DPB Publishing Logs | Publishing session results | File read (JSONL) | Per publish session |
+| Root Publishing Logs | Consolidated publishing events | File read (JSONL) | Per publish event |
+| Queue Manifests | Content queue status | File read (JSON) | Per content day |
+| Orchestrator State | Automation run history | File read (JSON) | Per daily cycle |
+
+---
+
+## 7. Archive & Retention
+
+| Data | Retention | Action |
+|------|-----------|--------|
+| Raw JSONL logs | Indefinite | Source of truth, never deleted |
+| analytics-store.json | Latest only | Rebuilt on each ingestion |
+| kpi-{date}.json | Latest day | Previous day's file overwritten |
+| kpi-history.json | 90-day rolling | Auto-pruned by pipeline |
+| Dashboard files | Latest + current | Replaced each generation |
+| Trend reports | Latest | Replaced each analysis |
+| Health cache | Transient | Replaced each cycle |
+
+---
+
+*Last updated: 2026-07-20*

@@ -1,0 +1,1674 @@
+[
+  {
+    "asset": "bluesky/education-1",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:02.461101",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\bluesky-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:02.462552",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:02.463637",
+        "brief_id": "a7d96893-518e-4fea-900b-2d8039cb1c79"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:02.623921",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-a7d96893"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:02.781770",
+        "md_path": "bluesky/bluesky-education-1.md",
+        "json_path": "bluesky/bluesky-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:02.461087"
+  },
+  {
+    "asset": "bluesky/education-2",
+    "platform": "bluesky",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:02.784666",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\bluesky-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:02.786758",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:02.787284",
+        "brief_id": "eef6aa57-0957-41b7-ba76-62ba667c350d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:02.936690",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-eef6aa57"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.108176",
+        "md_path": "bluesky/bluesky-education-2.md",
+        "json_path": "bluesky/bluesky-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:02.784650"
+  },
+  {
+    "asset": "bluesky/discovery-1",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.111296",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\bluesky-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.112666",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.113113",
+        "brief_id": "f9a19164-c944-4c0f-b0cd-135fed66742a"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.268911",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f9a19164"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.439965",
+        "md_path": "bluesky/bluesky-discovery-1.md",
+        "json_path": "bluesky/bluesky-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:03.111286"
+  },
+  {
+    "asset": "bluesky/discovery-2",
+    "platform": "bluesky",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.443074",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\bluesky-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.444246",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.444673",
+        "brief_id": "9530f991-db4f-4ce1-ba4a-1dac6af9aada"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.566418",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-9530f991"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.684500",
+        "md_path": "bluesky/bluesky-discovery-2.md",
+        "json_path": "bluesky/bluesky-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:03.443060"
+  },
+  {
+    "asset": "bluesky/trust-1",
+    "platform": "bluesky",
+    "category": "trust",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.687142",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\bluesky-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.688045",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.688287",
+        "brief_id": "97e38b53-db8d-4676-9d41-ee0ac0398e23"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.804045",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-97e38b53"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.921982",
+        "md_path": "bluesky/bluesky-trust-1.md",
+        "json_path": "bluesky/bluesky-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:03.687135"
+  },
+  {
+    "asset": "bluesky/product-1",
+    "platform": "bluesky",
+    "category": "product",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.924118",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\bluesky-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.924973",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:03.925208",
+        "brief_id": "67b10947-84be-457f-a79e-0803f4415c7c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.053220",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-67b10947"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.186330",
+        "md_path": "bluesky/bluesky-product-1.md",
+        "json_path": "bluesky/bluesky-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:03.924113"
+  },
+  {
+    "asset": "instagram/education-1",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.191997",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\instagram-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.193008",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.193430",
+        "brief_id": "bcffe7f4-1d11-44e4-a82b-2f671b9f7fbc"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.324778",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-bcffe7f4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.480850",
+        "md_path": "instagram/instagram-education-1.md",
+        "json_path": "instagram/instagram-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:04.191978"
+  },
+  {
+    "asset": "instagram/education-2",
+    "platform": "instagram",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.483223",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\instagram-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.484055",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.484376",
+        "brief_id": "b9032bc4-3343-41ae-8370-39df853121a3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.614582",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-b9032bc4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.747186",
+        "md_path": "instagram/instagram-education-2.md",
+        "json_path": "instagram/instagram-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:04.483217"
+  },
+  {
+    "asset": "instagram/discovery-1",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.752024",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\instagram-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.753376",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.753969",
+        "brief_id": "8b69555b-46f2-4205-ae2b-9557c2b9f9c3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:04.891954",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-8b69555b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.015151",
+        "md_path": "instagram/instagram-discovery-1.md",
+        "json_path": "instagram/instagram-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:04.752017"
+  },
+  {
+    "asset": "instagram/discovery-2",
+    "platform": "instagram",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.017604",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\instagram-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.018548",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.019265",
+        "brief_id": "c3af410a-87e0-4ab7-930c-dea32029f2e7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.134428",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-c3af410a"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.270880",
+        "md_path": "instagram/instagram-discovery-2.md",
+        "json_path": "instagram/instagram-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:05.017596"
+  },
+  {
+    "asset": "instagram/trust-1",
+    "platform": "instagram",
+    "category": "trust",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.273708",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\instagram-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.274468",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.274788",
+        "brief_id": "25d6a1b7-5b64-49a2-b4e9-186fdc91063d"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.392913",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-25d6a1b7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.523649",
+        "md_path": "instagram/instagram-trust-1.md",
+        "json_path": "instagram/instagram-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:05.273702"
+  },
+  {
+    "asset": "instagram/product-1",
+    "platform": "instagram",
+    "category": "product",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.526324",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\instagram-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.527361",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.527671",
+        "brief_id": "3900def6-9b20-4c07-9753-5cf062766ab1"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.647112",
+        "writer": "Carousel-Copy-Writer",
+        "script_id": "car-3900def6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.764292",
+        "md_path": "instagram/instagram-product-1.md",
+        "json_path": "instagram/instagram-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:05.526315"
+  },
+  {
+    "asset": "medium/education-1",
+    "platform": "medium",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.767249",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\medium-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.768226",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.768538",
+        "brief_id": "7c63d4f3-a56e-4d7e-bd48-42f1ff63c739"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:05.897187",
+        "writer": "Article-Writer",
+        "script_id": "art-7c63d4f3"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.030236",
+        "md_path": "medium/medium-education-1.md",
+        "json_path": "medium/medium-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:05.767240"
+  },
+  {
+    "asset": "medium/discovery-1",
+    "platform": "medium",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.033512",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\medium-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.034781",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.035370",
+        "brief_id": "80fc34c3-36d9-4b07-9d35-fe47dd3d8189"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.181065",
+        "writer": "Article-Writer",
+        "script_id": "art-80fc34c3"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.305233",
+        "md_path": "medium/medium-discovery-1.md",
+        "json_path": "medium/medium-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:06.033504"
+  },
+  {
+    "asset": "medium/trust-1",
+    "platform": "medium",
+    "category": "trust",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.308627",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\medium-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.309478",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.309790",
+        "brief_id": "0569fad0-6da6-49bf-8ede-054451d606f4"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.434666",
+        "writer": "Article-Writer",
+        "script_id": "art-0569fad0"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.614995",
+        "md_path": "medium/medium-trust-1.md",
+        "json_path": "medium/medium-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:06.308621"
+  },
+  {
+    "asset": "pinterest/education-1",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.618304",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\pinterest-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.619097",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.619318",
+        "brief_id": "db79f11c-ff8d-4646-9cb4-80c35808f2d7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.733637",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-db79f11c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.850697",
+        "md_path": "pinterest/pinterest-education-1.md",
+        "json_path": "pinterest/pinterest-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:06.618296"
+  },
+  {
+    "asset": "pinterest/education-2",
+    "platform": "pinterest",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.853814",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\pinterest-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.856864",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.857097",
+        "brief_id": "2e19d4e6-9b15-4290-aa54-955a2764d8ce"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:06.974314",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-2e19d4e6"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.094525",
+        "md_path": "pinterest/pinterest-education-2.md",
+        "json_path": "pinterest/pinterest-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:06.853803"
+  },
+  {
+    "asset": "pinterest/discovery-1",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.098516",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\pinterest-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.099337",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.099575",
+        "brief_id": "815acf8e-d1ac-4516-93c9-a22bff77357b"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.217062",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-815acf8e"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.345433",
+        "md_path": "pinterest/pinterest-discovery-1.md",
+        "json_path": "pinterest/pinterest-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:07.098510"
+  },
+  {
+    "asset": "pinterest/discovery-2",
+    "platform": "pinterest",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.348511",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\pinterest-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.349421",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.349679",
+        "brief_id": "b6c668c5-d716-456a-a8d0-2ddff147f15c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.474710",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-b6c668c5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.594607",
+        "md_path": "pinterest/pinterest-discovery-2.md",
+        "json_path": "pinterest/pinterest-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:07.348504"
+  },
+  {
+    "asset": "pinterest/trust-1",
+    "platform": "pinterest",
+    "category": "trust",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.597191",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\pinterest-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.597940",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.598182",
+        "brief_id": "474b8caa-0177-45fd-8cd0-4c7a984ff2a7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.725644",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-474b8caa"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.843000",
+        "md_path": "pinterest/pinterest-trust-1.md",
+        "json_path": "pinterest/pinterest-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:07.597185"
+  },
+  {
+    "asset": "pinterest/product-1",
+    "platform": "pinterest",
+    "category": "product",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.845487",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\pinterest-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.846272",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.846525",
+        "brief_id": "d1459147-01b1-4139-aa94-4039ccd84d02"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:07.963597",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-d1459147"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.099710",
+        "md_path": "pinterest/pinterest-product-1.md",
+        "json_path": "pinterest/pinterest-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:07.845478"
+  },
+  {
+    "asset": "quora/education-1",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.103282",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\quora-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.104690",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.105172",
+        "brief_id": "f32cd783-bccc-42a6-8c21-51ad4b65348c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.227757",
+        "writer": "Article-Writer",
+        "script_id": "art-f32cd783"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.345619",
+        "md_path": "quora/quora-education-1.md",
+        "json_path": "quora/quora-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:08.103273"
+  },
+  {
+    "asset": "quora/education-2",
+    "platform": "quora",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.348282",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\quora-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.349416",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.349802",
+        "brief_id": "b2124cc3-f913-47db-976d-c6c27b40bab6"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.466765",
+        "writer": "Article-Writer",
+        "script_id": "art-b2124cc3"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.593109",
+        "md_path": "quora/quora-education-2.md",
+        "json_path": "quora/quora-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:08.348275"
+  },
+  {
+    "asset": "quora/discovery-1",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.597191",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\quora-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.598121",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.598380",
+        "brief_id": "4942245c-fd67-4b03-930b-66d295e4f286"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.740861",
+        "writer": "Article-Writer",
+        "script_id": "art-4942245c"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.859912",
+        "md_path": "quora/quora-discovery-1.md",
+        "json_path": "quora/quora-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:08.597185"
+  },
+  {
+    "asset": "quora/discovery-2",
+    "platform": "quora",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.862480",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\quora-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.863265",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.863518",
+        "brief_id": "1524d6b7-8a37-4dc1-adb1-eccff83c3e81"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:08.979690",
+        "writer": "Article-Writer",
+        "script_id": "art-1524d6b7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.113056",
+        "md_path": "quora/quora-discovery-2.md",
+        "json_path": "quora/quora-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:08.862473"
+  },
+  {
+    "asset": "quora/trust-1",
+    "platform": "quora",
+    "category": "trust",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.116307",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\quora-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.117674",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.117990",
+        "brief_id": "921155d5-f29a-4d81-9954-2fab8b587da7"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.233971",
+        "writer": "Article-Writer",
+        "script_id": "art-921155d5"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.350996",
+        "md_path": "quora/quora-trust-1.md",
+        "json_path": "quora/quora-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:09.116300"
+  },
+  {
+    "asset": "reddit/education-1",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.354029",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\reddit-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.354838",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.355083",
+        "brief_id": "c821cebe-b2bd-45c1-872a-f7925b1a28c3"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.470578",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-c821cebe"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.588526",
+        "md_path": "reddit/reddit-education-1.md",
+        "json_path": "reddit/reddit-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:09.354021"
+  },
+  {
+    "asset": "reddit/education-2",
+    "platform": "reddit",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.591408",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\reddit-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.592218",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.592559",
+        "brief_id": "fad20ea7-1a13-4178-b901-b9633cf4acc0"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.709799",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-fad20ea7"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.842029",
+        "md_path": "reddit/reddit-education-2.md",
+        "json_path": "reddit/reddit-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:09.591402"
+  },
+  {
+    "asset": "reddit/discovery-1",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.846276",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\reddit-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.847096",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.847415",
+        "brief_id": "8bcfa58b-deaa-45f9-a87e-3f7435c325e0"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:09.966619",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-8bcfa58b"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.103126",
+        "md_path": "reddit/reddit-discovery-1.md",
+        "json_path": "reddit/reddit-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:09.846270"
+  },
+  {
+    "asset": "reddit/discovery-2",
+    "platform": "reddit",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.106431",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\reddit-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.107320",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.107583",
+        "brief_id": "f365fa19-bd7f-4de0-9ff4-d0e8579b53aa"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.239638",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-f365fa19"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.371757",
+        "md_path": "reddit/reddit-discovery-2.md",
+        "json_path": "reddit/reddit-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:10.106424"
+  },
+  {
+    "asset": "reddit/trust-1",
+    "platform": "reddit",
+    "category": "trust",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.375238",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\reddit-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.376450",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.376820",
+        "brief_id": "fcaf8eab-2f06-43ae-9334-4c00670bd01c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.514780",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-fcaf8eab"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.644665",
+        "md_path": "reddit/reddit-trust-1.md",
+        "json_path": "reddit/reddit-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:10.375229"
+  },
+  {
+    "asset": "reddit/product-1",
+    "platform": "reddit",
+    "category": "product",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.649438",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\reddit-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.650866",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.651136",
+        "brief_id": "598d69d8-ec65-4d97-b757-576f0fcfd1c0"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.809548",
+        "writer": "Social-Copy-Writer",
+        "script_id": "soc-598d69d8"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.975157",
+        "md_path": "reddit/reddit-product-1.md",
+        "json_path": "reddit/reddit-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:10.649430"
+  },
+  {
+    "asset": "tiktok/education-1",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.979310",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\tiktok-education-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.980503",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:10.980894",
+        "brief_id": "9e54e542-c1c2-4dc9-ad73-63cabde05e13"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.145553",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-9e54e542"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.294961",
+        "md_path": "tiktok/tiktok-education-1.md",
+        "json_path": "tiktok/tiktok-education-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:10.979300"
+  },
+  {
+    "asset": "tiktok/education-2",
+    "platform": "tiktok",
+    "category": "education",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.299402",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\tiktok-education-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.302190",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.302702",
+        "brief_id": "10ef7974-8179-435c-b467-9840048cde58"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.462006",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-10ef7974"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.616382",
+        "md_path": "tiktok/tiktok-education-2.md",
+        "json_path": "tiktok/tiktok-education-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:11.299392"
+  },
+  {
+    "asset": "tiktok/discovery-1",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.620856",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\tiktok-discovery-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.621644",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.621925",
+        "brief_id": "8d6736ba-fd27-4c5e-bd3c-87c9731b692c"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.746443",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-8d6736ba"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.865593",
+        "md_path": "tiktok/tiktok-discovery-1.md",
+        "json_path": "tiktok/tiktok-discovery-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:11.620850"
+  },
+  {
+    "asset": "tiktok/discovery-2",
+    "platform": "tiktok",
+    "category": "discovery",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.868825",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\tiktok-discovery-2.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.869729",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.869985",
+        "brief_id": "3c506562-34bf-44d4-9fc3-d7a9deac0221"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:11.995176",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-3c506562"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:12.136588",
+        "md_path": "tiktok/tiktok-discovery-2.md",
+        "json_path": "tiktok/tiktok-discovery-2.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:11.868819"
+  },
+  {
+    "asset": "tiktok/trust-1",
+    "platform": "tiktok",
+    "category": "trust",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:12.140011",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\tiktok-trust-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:12.140999",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:12.141286",
+        "brief_id": "5046dfb4-8396-4286-89cf-acc9976c2b71"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:12.260412",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-5046dfb4"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:12.380488",
+        "md_path": "tiktok/tiktok-trust-1.md",
+        "json_path": "tiktok/tiktok-trust-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:12.140004"
+  },
+  {
+    "asset": "tiktok/product-1",
+    "platform": "tiktok",
+    "category": "product",
+    "topic": "Digital Boundaries",
+    "day": 19,
+    "pipeline": "evolve",
+    "stages": [
+      {
+        "stage": "build-pde",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:12.385046",
+        "pde_path": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\pde\\tiktok-product-1.json"
+      },
+      {
+        "stage": "ensure-research",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:12.385810",
+        "research_dir": "Businesses\\Digital-Products-Business\\Queue\\DAY-019-2026-07-20\\research"
+      },
+      {
+        "stage": "content-agent-brief",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:12.386050",
+        "brief_id": "6160f763-03d5-4784-b338-e0bb8bd3c220"
+      },
+      {
+        "stage": "run-writer",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:12.513700",
+        "writer": "Short-Form-Video-Writer",
+        "script_id": "sfv-6160f763"
+      },
+      {
+        "stage": "save-asset",
+        "status": "passed",
+        "timestamp": "2026-07-20T07:00:12.633870",
+        "md_path": "tiktok/tiktok-product-1.md",
+        "json_path": "tiktok/tiktok-product-1.json"
+      }
+    ],
+    "overall_status": "success",
+    "timestamp": "2026-07-20T07:00:12.385039"
+  }
+]

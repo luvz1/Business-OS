@@ -1,113 +1,95 @@
-# 📊 Analytics-System — Integrations
+# Analytics-System — Integrations
+
+> **Purpose:** Connected systems and data flows within the real analytics pipeline.
+> **Owner:** Analytics-Agent
 
 ---
 
-## 1. Core Integration Inventory
-
-| System / Tool | Purpose | Data Flow | Sync Type | Method |
-|---|---|---|---|---|---|
-| **Content-System** | Content performance, SEO, email metrics | Pull (content metrics) | Scheduled | Internal API / DB |
-| **Lead-Gen-System** | Lead volume, quality, conversion, cost | Pull (lead metrics) | Scheduled | Internal API / DB |
-| **Sales-System** | Revenue, transactions, subscriptions, refunds | Pull (sales metrics) | Scheduled | Internal API / DB |
-| **Offer-System** | Pricing, A/B test data, offer performance | Pull (offer metrics) | Scheduled | Internal API / DB |
-| **Distribution-System** | Platform reach, engagement, traffic | Pull (distribution metrics) | Scheduled | Internal API / DB |
-| **Client-Acquisition-System** | Outreach, pipeline, appointments | Pull (acquisition metrics) | Scheduled | Internal API / DB |
-| **Automation-System** | Execution metrics, uptime, error rates | Pull (automation metrics) | Scheduled | Internal API / DB |
-| **Payment Processor** | Transaction revenue, fees, refunds | Pull (transaction data) | Daily batch | API |
-| **Email Service (SendGrid)** | Email delivery, opens, clicks, bounces | Pull (email analytics) | Hourly | API |
-| **Social Platform APIs** | Engagement, reach, follower data | Pull (platform metrics) | Daily | OAuth |
-| **Google Analytics** | Website traffic, conversions, user behavior | Pull (web analytics) | Daily | OAuth |
-| **Data Warehouse** | Centralized storage for all analytics | Bi-directional (read/write) | Real-time | SQL |
-| **Dashboard Tool (Grafana/Metabase)** | Visualization and reporting | Push (data queries) | Real-time | SQL / API |
-| **Slack / Email** | Report distribution and alerting | Push (reports, alerts) | Scheduled / Real-time | Webhook / SMTP |
-| **S3 / Cloud Storage** | Data lake, exports, archives | Push (raw data, exports) | Scheduled | SDK |
-
----
-
-## 2. Integration Architecture
+## 1. Integration Map
 
 ```
-SYSTEM DATA SOURCES
-─────────────────────────────────────
-Content DB ──── Lead-Gen DB ──── Sales DB
-Offer DB ────── Distribution DB ─ Acquisition DB
-Automation DB ─ Payment API ─── Platform APIs
-    │
-DATA INGESTION (Pull-based)
-─────────────────────────────────────
-ETL Workers (scheduled data pulls)
-Event Ingestion (Kafka stream consumers)
-API Fetchers (external platform data)
-    │
-CENTRAL DATA WAREHOUSE
-─────────────────────────────────────
-Raw Tables → Staging → Data Marts
-    │
-ANALYTICS ENGINE
-─────────────────────────────────────
-Attribution ──── Funnel ──── Forecast
-Cohort ───────── Revenue ──── Growth
-    │
-OUTPUTS
-─────────────────────────────────────
-Dashboards (Grafana/Metabase)
-Automated Reports (Email, Slack)
-Alert Notifications
-Data Exports
+LOGGING SYSTEMS                    ANALYTICS SYSTEM                    CONSUMERS
+─────────────────────────       ──────────────────────       ──────────────────────
+
+Publishing Engine                AnalyticsCollector ─────▶   Master-Orchestrator
+  │  (JSONL logs)                  (ingests & normalizes)      (department dispatch)
+  │                                  │
+  ├─ post-log-*.jsonl               ▼                        Analytics-Agent
+  │                              analytics-store.json          (dashboards, trends,
+  │                                  │                         KPI reports)
+  ├─ publish-*.jsonl                │
+  │                                 ▼                        CEO Dashboard
+  ├─ publish-log.jsonl           analytics_pipeline.py          (daily briefing)
+  │                                  │
+  │                                 ├── kpi-{date}.json       Monitor
+  │                                 ├── live-metrics.json       (health checks,
+  └─ publishing-logs/               └── kpi-history.json       15-min cycle)
 ```
 
 ---
 
-## 3. Data Schema Integration
+## 2. Connected Systems
 
-| System | Key Tables | Sync Cadence | Retention |
-|---|---|---|---|
-| Content | content_items, content_metrics, seo_data | Hourly | 90 days raw |
-| Lead-Gen | leads, lead_conversions, lead_sources | Hourly | 90 days raw |
-| Sales | orders, subscriptions, refunds, customers | Hourly | 2 years |
-| Offer | offers, price_tests, offer_conversions | Hourly | 90 days raw |
-| Distribution | posts, post_metrics, platform_stats | Daily | 90 days raw |
-| Acquisition | outreach_campaigns, pipeline_stages | Hourly | 90 days raw |
-| Automation | executions, errors, queue_metrics | Hourly | 30 days raw |
-| Payment | transactions, payouts, fees | Daily | 2 years |
+| System | Integration Type | Data Direction | Details |
+|--------|-----------------|----------------|---------|
+| **Publishing Engine** | File system (JSONL) | Write → Analytics | Post and publish logs written to shared directories |
+| **Master-Orchestrator** | Subprocess dispatch | Invoke → Analytics | Calls analytics_pipeline.py during daily cycle |
+| **Analytics-Agent** | Python module | Invoke → All | Wraps pipeline + dashboard + trends in single CLI |
+| **CEO Dashboard** | File system (JSON) | Read ← Analytics | Reads kpi-*.json and kpi-history.json for briefing |
+| **Monitor** | Python module + subprocess | Read ← Analytics | Reads analytics store for post counts |
 
 ---
 
-## 4. Data Quality Checks
+## 3. File-Based Integration Points
+
+| Output File | Producer | Consumer(s) | Format |
+|-------------|----------|-------------|--------|
+| `analytics-store.json` | AnalyticsCollector | analytics_pipeline.py, agent.py, monitor.py | JSON |
+| `kpi-{date}.json` | analytics_pipeline.py | CEO Dashboard, agent.py | JSON |
+| `live-metrics.json` | analytics_pipeline.py, monitor.py | CEO Dashboard, dashboard tools | JSON |
+| `kpi-history.json` | analytics_pipeline.py, monitor.py | CEO Dashboard, trend analysis | JSON array |
+| `performance-dashboard-{date}.json` | Analytics-Agent | Automated reporting | JSON |
+| `analytics-dashboard-{date}.md` | Analytics-Agent | Human readers, dashboard index | Markdown |
+| `trend-analysis-{date}.json` | Analytics-Agent | Automated reporting | JSON |
+| `health-summary.md` | Monitor | Dashboard, health checks | Markdown |
+| `.monitor-cache.json` | Monitor | Monitor (internal) | JSON |
+
+---
+
+## 4. Log Source Details
+
+| Log Source | Path Pattern | Records Per File | Content |
+|------------|-------------|-----------------|---------|
+| DPB Posting Logs | `Businesses/DPB/Analytics/posting-logs/post-log-*.jsonl` | 1–50 | Per-post status, platform, timestamp |
+| DPB Publish Logs | `Businesses/DPB/Analytics/publishing-logs/publish-*.jsonl` | 1–20 | Publish session results |
+| DPB Daily Log | `Businesses/DPB/Analytics/posting-logs/publish-log.jsonl` | 1–8 | Daily summary per platform |
+| Root Publish Logs | `Analytics/publishing-logs/publish-*.jsonl` | 1–50 | Consolidated publish events |
+
+---
+
+## 5. Data Quality Checks
 
 | Check | Rule | Action on Failure |
-|---|---|---|
-| Freshness | Data loaded within expected interval | Alert, use previous period fallback |
-| Completeness | All expected fields present | Quarantine, log missing fields |
-| Consistency | Cross-system totals match within tolerance | Flag discrepancy, use primary source |
-| Range | Values within expected min/max | Clip extreme outliers, log warning |
-| Uniqueness | No duplicate primary keys | Deduplicate, keep latest, log duplicates |
-| Referential | Foreign keys exist in dimension tables | Orphan records flagged for review |
-| Volume | Row count within expected range (±20%) | Alert on significant deviation |
-| Trend | No sudden step changes without context | Flag for anomaly review |
+|-------|------|-------------------|
+| Timestamp format | Valid ISO 8601 | Skip record, log warning |
+| Platform present | Non-empty string | Skip record, log count |
+| Action present | One of standard actions | Normalize via `_normalize_event()` |
+| Deduplication | No duplicate (post_id, action, timestamp) | Keep first occurrence |
+| Store integrity | Valid JSON on load | Rebuild from log files |
 
 ---
 
-## 5. Rate Limiting & Quotas
+## 6. Integration Lifecycle
 
-| Integration | Data Volume Limit | Fetch Window | Backoff |
-|---|---|---|---|
-| Internal System APIs | 10K rows/request | Every hour | Exponential (3 retries) |
-| Payment Processor API | 100 requests/min | Daily batch | Linear backoff |
-| Google Analytics API | 200K requests/day | Daily | Queue for next day |
-| Social Platform APIs | Varies per platform | Daily | Per platform Retry-After |
-| Email Service API | 10K events/pull | Every 15 min | Exponential backoff |
-| Data Warehouse | 100 concurrent queries | Real-time | Queue, throttle |
+| Phase | What Happens | Responsible |
+|-------|-------------|-------------|
+| **Log Written** | Publishing engine writes JSONL to log directory | Publishing Engine |
+| **Ingestion** | AnalyticsCollector scans directories | analytics_collector.py |
+| **Storage** | Normalized records written to analytics-store.json | AnalyticsCollector |
+| **Aggregation** | KPI calculations from stored records | analytics_pipeline.py |
+| **Distribution** | KPI files consumed by dashboards and agents | CEO Dashboard, Analytics-Agent |
+| **Health** | Monitor checks data freshness and system status | monitor.py |
 
 ---
 
-## 6. Auth & Security
-
-| Integration | Auth Method | Rotation | Scope |
-|---|---|---|---|
-| Internal System APIs | Service account tokens | Monthly | Read-only analytics |
-| Payment Processor | API Key + Signature | Quarterly | Transaction read |
-| Google Analytics | OAuth 2.0 / Service Account | Annual | Analytics read |
-| Social Platforms | OAuth 2.0 | Per token expiry | Analytics read |
-| Email Service | API Key | Quarterly | Analytics read |
-| Data Warehouse | Database credentials | Quarterly | Read-only schema |
+*Last updated: 2026-07-20*

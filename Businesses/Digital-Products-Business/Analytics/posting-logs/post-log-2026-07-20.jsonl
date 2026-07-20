@@ -1,0 +1,22 @@
+{"timestamp": "2026-07-20T13:30:32.834745Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Sleep & Recovery that nobody talks"}
+{"timestamp": "2026-07-20T13:30:46.674544Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Sleep & Recovery: What Nobody Tell"}
+{"timestamp": "2026-07-20T14:00:05.881076Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-20T14:00:08.321603Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-20T14:00:10.725199Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-20T14:00:13.405885Z", "platform": "Instagram Story", "postId": "152776740370907136", "status": "success", "error": ""}
+{"timestamp": "2026-07-20T14:00:15.199217Z", "platform": "Instagram Story", "postId": "152776748004540416", "status": "success", "error": ""}
+{"timestamp": "2026-07-20T14:00:17.327673Z", "platform": "Instagram Story", "postId": "152776756804190208", "status": "success", "error": ""}
+{"timestamp": "2026-07-20T14:00:19.445158Z", "platform": "Instagram Story", "postId": "152776765792583680", "status": "success", "error": ""}
+{"timestamp": "2026-07-20T14:00:21.293624Z", "platform": "Instagram Story", "postId": "152776773480742912", "status": "success", "error": ""}
+{"timestamp": "2026-07-20T14:00:23.476176Z", "platform": "Instagram Story", "postId": "152776782565605376", "status": "success", "error": ""}
+{"timestamp": "2026-07-20T16:00:32.212286Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Sleep & Recovery that nobody talks"}
+{"timestamp": "2026-07-20T16:00:45.980636Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Sleep & Recovery: What Nobody Tell"}
+{"timestamp": "2026-07-20T16:00:48.888372Z", "platform": "Pinterest", "postId": "152807088186195968", "status": "success", "error": ""}
+{"timestamp": "2026-07-20T18:00:33.595950Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Sleep & Recovery that nobody talks"}
+{"timestamp": "2026-07-20T18:00:48.000401Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Sleep & Recovery: What Nobody Tell"}
+{"timestamp": "2026-07-20T19:30:05.326110Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-20T19:30:07.659909Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-20T19:30:09.726467Z", "platform": "TikTok", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok video posts require at least one video.\"}]}"}
+{"timestamp": "2026-07-20T20:30:32.971082Z", "platform": "reddit", "status": "failed", "detail": "Post may not have gone through: The truth about Sleep & Recovery that nobody talks"}
+{"timestamp": "2026-07-20T20:30:47.320171Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Sleep & Recovery: What Nobody Tell"}
+{"timestamp": "2026-07-20T20:30:51.582983Z", "platform": "Pinterest", "postId": "152875046291898368", "status": "success", "error": ""}

@@ -35,9 +35,17 @@ logger = logging.getLogger(__name__)
 # ── Paths ───────────────────────────────────────────────────────────────────
 ANALYTICS_DIR = Path(__file__).resolve().parent
 PUBLISHING_DIR = ANALYTICS_DIR.parent
+BUSINESS_DIR = PUBLISHING_DIR.parent  # Digital-Products-Business root
+ROOT_DIR = BUSINESS_DIR.parent.parent  # Business-OS root
+
 LOGS_DIR = PUBLISHING_DIR / "Logs"
 STORE_PATH = ANALYTICS_DIR / "analytics-store.json"
 EVENTS_LOG = ANALYTICS_DIR / "events.jsonl"
+
+# Actual log locations (where publishing engines write JSONL logs)
+DPB_POSTING_LOGS = BUSINESS_DIR / "Analytics" / "posting-logs"
+DPB_PUBLISHING_LOGS = BUSINESS_DIR / "Analytics" / "publishing-logs"
+ROOT_PUBLISHING_LOGS = ROOT_DIR / "Analytics" / "publishing-logs"
 
 for d in [ANALYTICS_DIR]:
     d.mkdir(parents=True, exist_ok=True)
@@ -107,6 +115,35 @@ class AnalyticsCollector:
         for log in decision_logs:
             n = self._ingest_jsonl(log, source="decision_gate")
             counts[f"decision_gate:{log.name}"] = n
+
+        # 5. DPB posting logs (per-day post-log files)
+        if DPB_POSTING_LOGS.exists():
+            post_logs = sorted(DPB_POSTING_LOGS.glob("post-log-*.jsonl"))
+            for log in post_logs:
+                n = self._ingest_jsonl(log, source=f"posting_log:{log.stem}")
+                if n:
+                    counts[f"posting_log:{log.name}"] = n
+            # Also ingest the publish-log.jsonl consolidated file
+            consolidated = DPB_POSTING_LOGS / "publish-log.jsonl"
+            if consolidated.exists():
+                n = self._ingest_jsonl(consolidated, source="posting_consolidated")
+                counts["posting_consolidated"] = n
+
+        # 6. DPB publishing logs (per-day publish files)
+        if DPB_PUBLISHING_LOGS.exists():
+            pub_logs = sorted(DPB_PUBLISHING_LOGS.glob("publish-*.jsonl"))
+            for log in pub_logs:
+                n = self._ingest_jsonl(log, source=f"dpb_publishing_log:{log.stem}")
+                if n:
+                    counts[f"dpb_publishing_log:{log.name}"] = n
+
+        # 7. Root-level publishing logs
+        if ROOT_PUBLISHING_LOGS.exists():
+            root_logs = sorted(ROOT_PUBLISHING_LOGS.glob("publish-*.jsonl"))
+            for log in root_logs:
+                n = self._ingest_jsonl(log, source=f"root_publishing_log:{log.stem}")
+                if n:
+                    counts[f"root_publishing_log:{log.name}"] = n
 
         # Save after ingestion
         self._save_store()
