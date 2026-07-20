@@ -34,10 +34,13 @@
 | Product-Builder-Agent | Product creation, content development, asset production | 🟢 Active | `Agents/Product-Builder-Agent/` |
 | Product-Opportunity-Agent | Product opportunity research, trend analysis, demand signals | 🟢 Active | `Agents/Product-Opportunity-Agent/` |
 | Marketing-Agent | Campaign execution, channel management, email | 🟢 Active | `Agents/Marketing-Agent/` |
+| Onboarding-Agent | Customer onboarding, welcome sequences, tutorial creation, progress tracking | 🟢 Active | `Agents/Onboarding-Agent/` |
 | Operations-Agent | Process audits, compliance, resource management | 🟢 Active | `Agents/Operations-Agent/` |
 | Automation-Agent | Workflow automation, integrations, system health | 🟢 Active | `Agents/Automation-Agent/` |
 | Launch-Agent | Product and campaign launch coordination | 🟢 Active | `Agents/Launch-Agent/` |
+| Loyalty-Agent | Retention programs, referral systems, win-back campaigns, NPS surveys | 🟢 Active | `Agents/Loyalty-Agent/` |
 | Sales-Agent | Sales pipeline, affiliate management, client acquisition | 🟢 Active | `Agents/Sales-Agent/` |
+| Support-Agent | Customer support, ticket resolution, refund retention, KB management | 🟢 Active | `Agents/Support-Agent/` |
 | Video-Agent | Video production, scripting, frame analysis | 🟢 Active | `Agents/Video-Agent/` |
 | ViMax-Agent | Multi-agent video generation pipeline (Script2Video) | 🟡 Idle | `Agents/ViMax-Agent/` |
 | Finance-Agent | Cost analysis, revenue tracking, budget planning | 🟢 Active | `Agents/Finance-Agent/` |

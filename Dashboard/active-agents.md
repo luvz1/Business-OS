@@ -14,12 +14,16 @@
 | Content-Agent | :writing_hand: | `{{agent_status.content}}` | Content creation, editorial calendar, brand voice | `{{agent_workload_summary.content}}` | `{{agent_health.content}}` |
 | Content-Auditor | :white_check_mark: | `{{agent_status.auditor}}` | Content quality review, brand voice compliance | `{{agent_workload_summary.auditor}}` | `{{agent_health.auditor}}` |
 | Marketing-Agent | :loudspeaker: | `{{agent_status.marketing}}` | Campaign execution, channel management, analytics | `{{agent_workload_summary.marketing}}` | `{{agent_health.marketing}}` |
+| Onboarding-Agent | :wave: | `{{agent_status.onboarding}}` | Customer onboarding, welcome sequences, tutorial creation | `{{agent_workload_summary.onboarding}}` | `{{agent_health.onboarding}}` |
+| Operations-Agent | :gear: | `{{agent_status.operations}}` | Process management, task routing, compliance | `{{agent_workload_summary.operations}}` | `{{agent_health.operations}}` |
 | Product-Builder-Agent | :building_construction: | 🟢 Active | Product creation, content development, asset production | — | — |
 | Product-Opportunity-Agent | :bulb: | 🟢 Active | Product opportunity research, trend analysis, demand signals | — | — |
 | Operations-Agent | :gear: | `{{agent_status.operations}}` | Process management, task routing, compliance | `{{agent_workload_summary.operations}}` | `{{agent_health.operations}}` |
 | Automation-Agent | :robot: | `{{agent_status.automation}}` | Workflow automation, integrations, system health | `{{agent_workload_summary.automation}}` | `{{agent_health.automation}}` |
 | Launch-Agent | :rocket: | `{{agent_status.launch}}` | Product and campaign launch coordination | `{{agent_workload_summary.launch}}` | `{{agent_health.launch}}` |
+| Loyalty-Agent | :star: | `{{agent_status.loyalty}}` | Retention programs, referral systems, win-back campaigns, NPS | `{{agent_workload_summary.loyalty}}` | `{{agent_health.loyalty}}` |
 | Sales-Agent | :moneybag: | `{{agent_status.sales}}` | Sales pipeline, affiliate management, acquisition | `{{agent_workload_summary.sales}}` | `{{agent_health.sales}}` |
+| Support-Agent | :headphones: | `{{agent_status.support}}` | Customer support, ticket resolution, refund retention, KB management | `{{agent_workload_summary.support}}` | `{{agent_health.support}}` |
 | Video-Agent | :clapper: | `{{agent_status.video}}` | Video production, scripting, frame analysis | `{{agent_workload_summary.video}}` | `{{agent_health.video}}` |
 | ViMax-Agent | :film_strip: | `{{agent_status.vimax}}` | Multi-agent video generation (Script2Video pipeline) | `{{agent_workload_summary.vimax}}` | `{{agent_health.vimax}}` |
 | Finance-Agent | :bar_chart: | `{{agent_status.finance}}` | Cost analysis, revenue tracking, budget planning | `{{agent_workload_summary.finance}}` | `{{agent_health.finance}}` |
