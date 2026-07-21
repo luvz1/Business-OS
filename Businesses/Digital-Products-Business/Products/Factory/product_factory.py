@@ -1043,15 +1043,13 @@ class ProductFactory:
         slug = _sanitize_filename(product["title"])
 
         DESIGN_DIR = BUSINESS_DIR / "Design"
-        covers_dir = DESIGN_DIR / "output" / "images" / "covers"
         interiors_dir = DESIGN_DIR / "output" / "interiors"
         exports_dir = DESIGN_DIR / "output" / "exports"
 
-        # Cover engine saves {slug}-cover-preview.html (not .png)
-        cover_pattern = f"{slug}-cover-preview.html"
-        cover_exists = any(
-            f.name == cover_pattern for f in covers_dir.iterdir()
-        ) if covers_dir.exists() else False
+        # Cover engine saves to Products/Assets/{slug}-cover.png
+        assets_dir = PRODUCTS_DIR / "Assets"
+        cover_png_path = assets_dir / f"{slug}-cover.png"
+        cover_exists = cover_png_path.exists() if assets_dir.exists() else False
 
         interior_path = interiors_dir / f"{slug}.pdf"
         interior_exists = interior_path.exists()
@@ -1140,9 +1138,9 @@ class ProductFactory:
         exports_dir = DESIGN_DIR / "output" / "exports"
         mockups_dir = DESIGN_DIR / "output" / "mockups"
 
-        cover_html = covers_dir / f"{slug}-cover-preview.html"
-        if cover_html.exists():
-            assets["cover_html"] = str(cover_html)
+        cover_png_design = covers_dir / f"{slug}-cover.png"
+        if cover_png_design.exists():
+            assets["cover_png_design"] = str(cover_png_design)
 
         interior_pdf = interiors_dir / f"{slug}.pdf"
         if interior_pdf.exists():

@@ -99,6 +99,18 @@ CANONICAL_TYPE_MAP = {
     "progress_system": "tracker",
     "template_pack": "checklist",
     "quick_start": "guide",
+    # Products/Factory 16-type coverage
+    "prompt_pack": "guide",
+    "printable": "checklist",
+    "canva_template": "sop",
+    "notion_template": "sop",
+    "business_template": "sop",
+    "cheat_sheet": "cheatsheet",
+    "mini_guide": "guide",
+    "digital_toolkit": "guide",
+    "swipe_file": "checklist",
+    "lead_magnet": "guide",
+    "course_outline": "guide",
 }
 
 
