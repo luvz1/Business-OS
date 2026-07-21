@@ -1,35 +1,15 @@
-name: Daily Engine Pipeline
+name: Daily Business Pipeline
 
 on:
   schedule:
     # Run after research completes (research runs at 6:00 AM UTC)
-    # Content generation + media → prepare for publishing cycles
-    - cron: '30 7 * * 1-5'   # Weekdays: 7:30 AM UTC (business start)
+    - cron: '30 7 * * 1-5'   # Weekdays: 7:30 AM UTC
   workflow_dispatch:
     # Allow manual trigger for testing
-    inputs:
-      day:
-        description: 'Business day number (auto-computed if empty)'
-        required: false
-        type: string
-      topics:
-        description: 'Comma-separated topics (auto-loaded from research if empty)'
-        required: false
-        type: string
-        default: ''
-      dry_run:
-        description: 'Validate pipeline plan without executing agents'
-        required: false
-        type: boolean
-        default: false
-      status:
-        description: 'Show pipeline status for a given day number (no execution)'
-        required: false
-        type: string
 
 jobs:
-  engine:
-    name: Run Full Content Pipeline
+  orchestrate:
+    name: Run Full Company Cycle
     runs-on: ubuntu-latest
 
     steps:
@@ -50,116 +30,50 @@ jobs:
 
       - name: Inject environment variables
         env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           WOOP_API_KEY: ${{ secrets.WOOP_API_KEY }}
         run: |
+          echo "OPENAI_API_KEY=$OPENAI_API_KEY" >> .env
+          echo "ANTHROPIC_API_KEY=$ANTHROPIC_API_KEY" >> .env
           echo "NVIDIA_API_KEY=$NVIDIA_API_KEY" >> .env
           echo "OPENROUTER_API_KEY=$OPENROUTER_API_KEY" >> .env
           echo "GEMINI_API_KEY=$GEMINI_API_KEY" >> .env
           echo "FIRECRAWL_API_KEY=$FIRECRAWL_API_KEY" >> .env
           echo "WOOP_API_KEY=$WOOP_API_KEY" >> .env
 
-      - name: Compute business day and topics
-        id: compute
+      - name: Run Master Orchestrator (full company cycle)
+        id: cycle
         run: |
-          # If --status was requested via workflow_dispatch, skip computation
-          if [ -n "${{ inputs.status }}" ]; then
-            echo "day=${{ inputs.status }}" >> $GITHUB_OUTPUT
-            echo "date=$(date +%Y-%m-%d)" >> $GITHUB_OUTPUT
-            echo "topics=''" >> $GITHUB_OUTPUT
-            exit 0
-          fi
+          python "Businesses/Digital-Products-Business/Master-Orchestrator/orchestrator.py" --run | tee orchestrator-output.txt
+          echo "exit_code=$?" >> $GITHUB_OUTPUT
 
-          # Compute business day number (weekdays since March 1, 2026)
-          if [ -n "${{ inputs.day }}" ]; then
-            DAY=${{ inputs.day }}
-          else
-            DAY=$(python3 -c "
-from datetime import date, timedelta
-start = date(2026, 3, 1)
-today = date.today()
-delta = today - start
-# Count weekdays only
-business_days = sum(1 for i in range(delta.days + 1)
-    if (start + timedelta(days=i)).weekday() < 5)
-print(business_days)
-")
-          fi
-
-          echo "day=$DAY" >> $GITHUB_OUTPUT
-          echo "date=$(date +%Y-%m-%d)" >> $GITHUB_OUTPUT
-
-          # Try to load topics from the latest research output
-          TOPICS="${{ inputs.topics }}"
-          if [ -z "$TOPICS" ]; then
-            RESEARCH_OUTPUT=$(ls -t Businesses/Digital-Products-Business/Research/output/topics*.json 2>/dev/null | head -1)
-            if [ -n "$RESEARCH_OUTPUT" ]; then
-              TOPICS=$(python3 -c "
-import json
-data = json.load(open('$RESEARCH_OUTPUT'))
-topics = data.get('topics', data.get('research_topics', []))
-if topics:
-    print(','.join(t['topic'] if isinstance(t, dict) else str(t) for t in topics[:5]))
-else:
-    print('')
-" 2>/dev/null || echo '')
-            fi
-          fi
-
-          # Fallback default topics if nothing loaded
-          if [ -z "$TOPICS" ]; then
-            TOPICS="digital products,productivity,automation,business systems,AI tools"
-          fi
-
-          echo "topics=$TOPICS" >> $GITHUB_OUTPUT
-
-          echo "Day: $DAY"
-          echo "Date: $(date +%Y-%m-%d)"
-          echo "Topics: $TOPICS"
-
-      - name: Run Engine Pipeline (--status mode)
-        if: inputs.status != ''
+      - name: Sync orchestration state
+        if: always()
         run: |
-          python Engine/orchestrator.py --status ${{ steps.compute.outputs.day }}
+          python "Businesses/Digital-Products-Business/Master-Orchestrator/orchestrator.py" --sync
 
-      - name: Run Engine Pipeline (--dry-run mode)
-        if: inputs.status == '' && inputs.dry_run == 'true'
+      - name: Generate CEO report
+        if: always()
         run: |
-          python Engine/orchestrator.py \
-            --day ${{ steps.compute.outputs.day }} \
-            --date ${{ steps.compute.outputs.date }} \
-            --topics "${{ steps.compute.outputs.topics }}" \
-            --dry-run
+          python "Businesses/Digital-Products-Business/Master-Orchestrator/orchestrator.py" --report
 
-      - name: Run Engine Pipeline (full execution)
-        if: inputs.status == '' && inputs.dry_run != 'true'
-        id: pipeline
-        run: |
-          python Engine/orchestrator.py \
-            --day ${{ steps.compute.outputs.day }} \
-            --date ${{ steps.compute.outputs.date }} \
-            --topics "${{ steps.compute.outputs.topics }}"
-
-      - name: Upload pipeline state
+      - name: Upload pipeline artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: engine-pipeline-state
+          name: pipeline-artifacts
           path: |
-            Queue/_pipeline_state.json
-            Engine/output/
-          retention-days: 14
-
-      - name: Upload content and media artifacts
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: pipeline-content
-          path: |
+            orchestrator-output.txt
             Businesses/Digital-Products-Business/Queue/
+            Businesses/Digital-Products-Business/Master-Orchestrator/state.json
+            Businesses/Digital-Products-Business/CEO-Dashboard/orchestrator-briefing.json
             Businesses/Digital-Products-Business/Production/Content-Factory/output/
             Businesses/Digital-Products-Business/Design/output/
+            Analytics/kpi-history.json
+            Analytics/reports/
           retention-days: 7

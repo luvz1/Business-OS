@@ -294,8 +294,8 @@
         "content-factory",
         "publishing"
       ],
-      "health": "unknown",
-      "last_run": null,
+      "health": "healthy",
+      "last_run": "2026-07-21T14:07:51Z",
       "next_run": null,
       "average_runtime_s": 0,
       "success_rate": 0.0,

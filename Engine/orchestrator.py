@@ -78,9 +78,7 @@ class DailyOrchestrator:
                 name="research",
                 agent="Research-Agent",
                 args=[
-                    "--action", "research",
-                    "--topic", self._topic_args(),
-                    "--platform", "all",
+                    "--niche", self._topic_args(),
                     "--output", str(self._research_dir()),
                 ],
                 timeout_s=600,
@@ -92,12 +90,11 @@ class DailyOrchestrator:
                 name="content",
                 agent="Content-Agent",
                 args=[
-                    "--platform", "all",
-                    "--topic", self._topic_args(),
-                    "--strategy-file", str(self._metadata_file()),
+                    "produce",
+                    "--pde", str(self._research_dir()),
                     "--research-dir", str(self._research_dir()),
-                    "--output", str(self._queue_dir()),
-                    "--count", str(SCHEDULE["posts_per_platform"]),
+                    "--output-dir", str(self._queue_dir()),
+                    "--timeout", "4",
                 ],
                 timeout_s=600,
                 retries=2,
@@ -109,9 +106,9 @@ class DailyOrchestrator:
                 name="media",
                 agent="Media-Agent",
                 args=[
-                    "--action", "full",  # plan + generate + upload
+                    "--action", "all",  # plan + generate + upload
                     "--master-content", str(self._master_content_file()),
-                    "--output", str(self._queue_dir()),
+                    "--output-dir", str(self._queue_dir()),
                 ],
                 timeout_s=1200,  # Media generation is slow
                 retries=1,
@@ -174,9 +171,8 @@ class DailyOrchestrator:
                 name="analytics",
                 agent="Analytics-Agent",
                 args=[
-                    "--action", "daily",
-                    "--day", str(self.day),
-                    "--date", self.date_str,
+                    "--full-cycle",
+                    "--summary",
                 ],
                 timeout_s=300,
                 retries=1,
