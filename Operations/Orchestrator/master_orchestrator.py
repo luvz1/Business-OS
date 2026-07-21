@@ -305,10 +305,37 @@ def _run_env_validation() -> dict:
         _log(f"[OPS] Env validation: {result.get('status')}")
     return result
 
-def _log_audit_event(event_type: str, detail: str, status: str = "info"):
+def _run_monitor() -> dict:
+    """Run Operations/Monitor/monitor.py --json."""
+    result = _run_ops_tool(MONITOR_HEALTH, ["--json"], timeout=30)
+    if result["status"] == "completed":
+        _log("[OPS] Monitor check completed")
+    elif result["status"] != "not_found":
+        _log(f"[OPS] Monitor: {result.get('status')}")
+    return result
+
+def _run_structured_logging() -> dict:
+    """Run Operations/Logging/structured_logger.py — verify logger is operational."""
+    result = _run_ops_tool(STRUCTURED_LOGGER, timeout=30)
+    if result["status"] == "completed":
+        _log("[OPS] Structured logger verified")
+    elif result["status"] != "not_found":
+        _log(f"[OPS] Structured logger: {result.get('status')}")
+    return result
+
+def _run_key_rotation() -> dict:
+    """Run Operations/API-Management/key_rotator.py --dry-run."""
+    result = _run_ops_tool(KEY_ROTATOR, ["--dry-run"], timeout=30)
+    if result["status"] == "completed":
+        _log("[OPS] Key rotation check completed")
+    elif result["status"] != "not_found":
+        _log(f"[OPS] Key rotation: {result.get('status')}")
+    return result
+
+def _log_audit_event(event_type: str, detail: str, severity: str = "INFO"):
     """Log an audit event via Operations/Security/audit_trail.py."""
-    result = _run_ops_tool(
-        AUDIT_TRAIL, ["--log", event_type, "--detail", detail, "--status", status], timeout=15
+    _run_ops_tool(
+        AUDIT_TRAIL, ["--event", event_type, detail, "--severity", severity], timeout=15
     )
 
 def _run_post_cycle_ops() -> dict:
@@ -324,6 +351,9 @@ def _run_post_cycle_ops() -> dict:
         "security_scan": _run_security_scan(),
         "api_check": _run_api_check(),
         "env_validation": _run_env_validation(),
+        "monitor": _run_monitor(),
+        "structured_logging": _run_structured_logging(),
+        "key_rotation": _run_key_rotation(),
     }
     _log("[OPS] Post-cycle operations complete")
     _log("=" * 50)
@@ -414,6 +444,7 @@ def execute_phase_with_retry(phase_num: int) -> dict:
 
     error_msg = f"Phase {phase_num} failed after {max_retries + 1} attempts"
     _log(f"  [FAIL] {error_msg}")
+    _log_audit_event("phase_failure", f"Phase {phase_num}: {PHASES.get(phase_num, {}).get('name', '?')}: {error_msg}", severity="ERROR")
     return {"phase": phase_num, "status": "failed", "error": error_msg}
 
 # ── Operational Modes ────────────────────────────────────────────────
@@ -487,6 +518,10 @@ def run_oneshot():
     skipped = sum(1 for r in phase_results.values() if r.get("status") == "skipped")
     failed = sum(1 for r in phase_results.values() if r.get("status") == "failed")
     _log(f"\nCompleted: {completed} | Skipped: {skipped} | Failed: {failed}")
+    if failed > 0:
+        _log_audit_event("oneshot_failures", f"{failed} phase(s) failed ({completed} completed, {skipped} skipped)", severity="WARN")
+    else:
+        _log_audit_event("oneshot_complete", f"All phases completed ({completed} done, {skipped} skipped)", severity="INFO")
     return state
 
 def run_daemon():
@@ -499,6 +534,7 @@ def run_daemon():
 
     write_pid()
     write_heartbeat(action="startup")
+    _log_audit_event("daemon_start", "Orchestrator daemon started", severity="INFO")
 
     last_health = datetime.min
     last_oneshot = datetime.min
