@@ -1,0 +1,17 @@
+{
+  "active_alerts": [
+    {
+      "check": "disk_usage",
+      "severity": "WARN",
+      "detail": "Disk 81% used, only 37.1GB free",
+      "first_seen": "2026-07-21T04:35:36.507395"
+    },
+    {
+      "check": "logs_activity",
+      "severity": "WARN",
+      "detail": "No recent log updates: Dashboard-Server.log last updated 496381s ago",
+      "first_seen": "2026-07-21T04:35:36.507399"
+    }
+  ],
+  "updated_at": "2026-07-21T04:35:36.507389"
+}

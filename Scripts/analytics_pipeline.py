@@ -108,7 +108,7 @@ def stage_kpi() -> dict:
     kpi_path.write_text(json.dumps(kpi, indent=2), encoding="utf-8")
     log(f"  KPI file saved: {kpi_path}")
 
-    # Update KPI history
+    # Update KPI history (upsert by date — replace existing entry for today rather than duplicating)
     history_path = ROOT / "Analytics" / "kpi-history.json"
     history = []
     if history_path.exists():
@@ -117,13 +117,21 @@ def stage_kpi() -> dict:
         except Exception:
             history = []
 
-    history.append({
+    entry = {
         "date": today,
         "queue_total": queue["total"],
         "posts_today": posts_today,
         "posts_all_time": total_posts,
         "days_automated": orchestrator["days_run"],
-    })
+    }
+    updated = False
+    for i, h in enumerate(history):
+        if isinstance(h, dict) and h.get("date") == today:
+            history[i] = entry
+            updated = True
+            break
+    if not updated:
+        history.append(entry)
     history = history[-90:]
     history_path.write_text(json.dumps(history, indent=2), encoding="utf-8")
     log(f"  KPI history updated ({len(history)} entries)")
@@ -133,6 +141,47 @@ def stage_kpi() -> dict:
         "total_posts": total_posts,
         "days_automated": orchestrator["days_run"],
     }
+
+
+def stage_anomaly_scan() -> dict:
+    """Stage 3: Run anomaly detection and create alerts."""
+    log("Stage 3: Running anomaly detection...")
+    sys.path.insert(0, str(ROOT / "Businesses" / "Digital-Products-Business" / "Analytics"))
+    from anomalies.core import detect_anomalies, print_report
+    from alerts.core import Alerter
+
+    result = detect_anomalies()
+    total = result.get("total_anomalies", 0)
+
+    if total:
+        log(f"  Found {total} anomaly(ies)")
+        for a in result.get("anomalies", []):
+            icon = {"info": "ℹ️", "warn": "⚠️", "critical": "🔴"}.get(a["severity"], "ℹ️")
+            log(f"  {icon} [{a['severity']}] {a['type']} — {a['detail'][:80]}")
+        alerter = Alerter()
+        created = alerter.process_anomalies(result)
+        log(f"  Created {len(created)} alerts")
+    else:
+        log("  ✅ No anomalies detected.")
+
+    return result
+
+
+def stage_dashboard() -> dict:
+    """Stage 4: Generate CEO dashboard."""
+    log("Stage 4: Generating CEO dashboard...")
+    sys.path.insert(0, str(ROOT / "Businesses" / "Digital-Products-Business" / "Analytics"))
+    from dashboards.ceo import generate_ceo_dashboard, save_dashboard
+
+    dashboard = generate_ceo_dashboard()
+    save_dashboard(dashboard)
+
+    o = dashboard["overview"]
+    log(f"  Total posts: {o['total_posts']}, Success rate: {o['success_rate']}%")
+    log(f"  Today: {dashboard['today']['posts']} posts")
+    log(f"  Alerts: {dashboard['alerts']['open_total']} open")
+
+    return dashboard
 
 
 def show_summary():
@@ -159,7 +208,15 @@ def main():
     parser = argparse.ArgumentParser(description="Analytics Pipeline")
     parser.add_argument("--ingest-only", action="store_true", help="Ingestion only")
     parser.add_argument("--kpi-only", action="store_true", help="KPI aggregation only")
+    parser.add_argument("--no-anomaly-scan", action="store_true", help="Skip anomaly detection (full cycle)")
+    parser.add_argument("--no-dashboard", action="store_true", help="Skip CEO dashboard generation (full cycle)")
+    parser.add_argument("--validate", action="store_true", help="Run analytics validation")
+    parser.add_argument("--renormalize", action="store_true", help="Re-normalize existing records (no re-ingest)")
+    parser.add_argument("--reingest", action="store_true", help="Clear store and re-ingest from scratch")
     parser.add_argument("--summary", action="store_true", help="Quick summary (no ingestion)")
+    parser.add_argument("--anomaly-scan", action="store_true", help="Run anomaly detection + create alerts")
+    parser.add_argument("--dashboard", action="store_true", help="Generate CEO dashboard only")
+    parser.add_argument("--events", action="store_true", help="Show event system stats")
     parser.add_argument("--export-csv", action="store_true", help="Export to CSV")
     parser.add_argument("--export-json", action="store_true", help="Export to JSON")
     args = parser.parse_args()
@@ -167,8 +224,69 @@ def main():
     log("=" * 50)
     log("ANALYTICS PIPELINE")
 
+    if args.renormalize:
+        log("Stage: Re-normalizing existing records...")
+        from analytics_collector import AnalyticsCollector
+        ac = AnalyticsCollector()
+        n = ac.renormalize_all()
+        log(f"  Updated {n} records")
+        log("Done.")
+        return
+
+    if args.validate:
+        log("Stage: Running analytics validation...")
+        sys.path.insert(0, str(ROOT / "Businesses" / "Digital-Products-Business" / "Analytics"))
+        from validate.core import validate_store, print_report
+        report = validate_store()
+        print_report(report)
+        log("Done.")
+        return
+
+    if args.reingest:
+        log("Stage: Clearing store and re-ingesting...")
+        from analytics_collector import AnalyticsCollector
+        ac = AnalyticsCollector()
+        counts = ac.clear_and_reingest()
+        log(f"  Re-ingested {len(ac._store.get('records', []))} records")
+        for src, cnt in sorted(counts.items()):
+            if cnt:
+                log(f"    {src}: {cnt}")
+        log("Done.")
+        return
+
     if args.summary:
         show_summary()
+        log("Done.")
+        return
+
+    if args.events:
+        log("Stage: Event system stats...")
+        sys.path.insert(0, str(ROOT / "Businesses" / "Digital-Products-Business" / "Analytics"))
+        from events.core import get_stats
+        stats = get_stats()
+        print(json.dumps(stats, indent=2))
+        log("Done.")
+        return
+
+    if args.anomaly_scan:
+        log("Stage: Running anomaly detection...")
+        sys.path.insert(0, str(ROOT / "Businesses" / "Digital-Products-Business" / "Analytics"))
+        from anomalies.core import detect_anomalies, print_report
+        from alerts.core import Alerter
+        result = detect_anomalies()
+        print_report(result)
+        alerter = Alerter()
+        created = alerter.process_anomalies(result)
+        log(f"  Created {len(created)} alerts from {result['total_anomalies']} anomalies")
+        log("Done.")
+        return
+
+    if args.dashboard:
+        log("Stage: Generating CEO dashboard...")
+        sys.path.insert(0, str(ROOT / "Businesses" / "Digital-Products-Business" / "Analytics"))
+        from dashboards.ceo import generate_ceo_dashboard, save_dashboard
+        dashboard = generate_ceo_dashboard()
+        save_dashboard(dashboard)
         log("Done.")
         return
 
@@ -196,6 +314,16 @@ def main():
         result["kpi"] = stage_kpi()
     else:
         log("Skipping KPI aggregation.")
+
+    if not args.no_anomaly_scan and not args.ingest_only and not args.kpi_only:
+        result["anomaly_scan"] = stage_anomaly_scan()
+    else:
+        log("Skipping anomaly detection.")
+
+    if not args.no_dashboard and not args.ingest_only and not args.kpi_only:
+        result["dashboard"] = stage_dashboard()
+    else:
+        log("Skipping CEO dashboard.")
 
     # Quick output
     if result.get("ingestion"):

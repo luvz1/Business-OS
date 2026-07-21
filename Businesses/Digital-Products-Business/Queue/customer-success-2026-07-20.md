@@ -12,4 +12,4 @@
 - Win-back candidates: (pending)
 
 ---
-*Generated: 2026-07-20T05:00:34.218597*
+*Generated: 2026-07-20T17:00:02.159941*

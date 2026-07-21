@@ -1,0 +1,954 @@
+{
+  "product_id": "PROD-2026-07-21-A7E0F872",
+  "created_at": "2026-07-21T08:52:04Z",
+  "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+  "type": "workbook",
+  "type_label": "Workbook",
+  "topic": "Social Media Marketing Strategy",
+  "description": "You’ll start by mapping your audience’s habits with a step‑by‑step research template grounded in behavioral psychology, so every post speaks to real needs.  \n\nThe workbook then guides you through building a 90‑day content calendar, setting measurable KPIs, and running simple A/B tests that reveal what actually drives engagement on each platform.  \n\nEach exercise includes a quick reflection prompt and a data‑review checklist, helping you iterate confidently without feeling overwhelmed.",
+  "price": 17.0,
+  "currency": "USD",
+  "format": "PDF",
+  "available_formats": [
+    "PDF"
+  ],
+  "page_range": "30-60 pages",
+  "estimated_production_hours": 16,
+  "tags": [
+    "workbook",
+    "social",
+    "social media marketing strategy",
+    "media",
+    "printable",
+    "marketing",
+    "digital product"
+  ],
+  "outline": [
+    {
+      "section_number": 1,
+      "title": "Introduction & How to Use",
+      "description": "Content covering introduction & how to use for social media marketing strategy"
+    },
+    {
+      "section_number": 2,
+      "title": "Core Exercises (6-8)",
+      "description": "Content covering core exercises (6-8) for social media marketing strategy"
+    },
+    {
+      "section_number": 3,
+      "title": "Self-Assessment Quizzes",
+      "description": "Content covering self-assessment quizzes for social media marketing strategy"
+    },
+    {
+      "section_number": 4,
+      "title": "Action Worksheets",
+      "description": "Content covering action worksheets for social media marketing strategy"
+    },
+    {
+      "section_number": 5,
+      "title": "Progress Tracker",
+      "description": "Content covering progress tracker for social media marketing strategy"
+    },
+    {
+      "section_number": 6,
+      "title": "Resource Guide",
+      "description": "Content covering resource guide for social media marketing strategy"
+    },
+    {
+      "section_number": 7,
+      "title": "Glossary",
+      "description": "Content covering glossary for social media marketing strategy"
+    }
+  ],
+  "content_sections": [
+    {
+      "section_number": 1,
+      "title": "Introduction & How to Use",
+      "description": "This section orients you to the workbook's structure and helps you set intentional goals for your social media marketing journey, grounding your efforts in audience insight rather than vanity metrics.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Define your primary business objective for social media (awareness, leads, community, sales)",
+        "Identify your top three audience segments with demographic and psychographic detail",
+        "Choose a 90-day focus period and commit to weekly 30-minute strategy reviews",
+        "Set up a simple tracking spreadsheet for reach, engagement, and conversion per platform"
+      ],
+      "brand_voice_applied": {
+        "tone": "Empathetic and validating",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A clean desk with an open notebook showing a simple framework sketch, a teal pen resting on charcoal paper, warm amber sunlight casting soft shadows across minimal stationery — calm, organized, ready for strategic thinking",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Welcome to Your Social Media Strategy Workbook"
+        },
+        {
+          "type": "body",
+          "text": "This workbook isn't about posting more — it's about posting with purpose. Research shows brands with documented strategies achieve 313% higher success rates (CoSchedule, 2023). You'll move from reactive posting to intentional campaigns that align with your business goals. Each section builds on the last, so work sequentially. Block 30 minutes weekly. Keep a notebook for insights. Progress, not perfection, is the metric."
+        },
+        {
+          "type": "exercise",
+          "prompt": "Write your one-sentence social media mission statement: What specific outcome will your presence create for your audience and business in 90 days?",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "Start with 'We help [audience] achieve [outcome] by [unique approach] so they can [deeper benefit].' Example: 'We help solo consultants attract ideal clients by sharing behind-the-scenes expertise so they can build authority without burnout.'"
+        }
+      ]
+    },
+    {
+      "section_number": 2,
+      "title": "Core Exercises (6-8)",
+      "description": "Eight research-backed exercises guide you through audience mapping, content pillars, platform selection, posting rhythm, engagement systems, and campaign planning — each designed to replace guesswork with evidence-based decisions.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Map your audience's jobs-to-be-done using the 'When I... I want to... So I can...' framework",
+        "Define 3-5 content pillars that intersect audience pain points and your expertise",
+        "Audit current platforms against audience presence data — keep only 2-3 primary channels",
+        "Design a 4-week content calendar with thematic arcs, not random topics"
+      ],
+      "brand_voice_applied": {
+        "tone": "Direct and action-oriented",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A wooden table with index cards arranged in a grid pattern — teal headers, charcoal notes, amber sticky flags — representing content pillars and audience insights, photographed top-down with soft natural light, minimal and methodical",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Exercise 1: Audience Jobs-to-Be-Done Mapping"
+        },
+        {
+          "type": "body",
+          "text": "Most brands guess what their audience wants. High-performing brands uncover the functional, emotional, and social jobs their audience hires content to do. Use the JTBD framework: 'When [situation], I want to [motivation], so I can [outcome].' Interview 5-7 ideal customers or analyze 50+ comments/reviews. Cluster responses into 4-6 core jobs. This becomes your content compass."
+        },
+        {
+          "type": "exercise",
+          "prompt": "List 3 real situations your ideal client faces weekly. For each, complete: 'When ___, I want to ___, so I can ___.' Use their language, not yours.",
+          "lines": 6
+        },
+        {
+          "type": "tip_box",
+          "text": "Look for 'switching triggers' — moments they actively seek solutions. These are your highest-leverage content opportunities. Example: 'When I lose a retainer client, I want to quickly rebuild pipeline, so I can maintain cash flow.'"
+        }
+      ]
+    },
+    {
+      "section_number": 3,
+      "title": "Self-Assessment Quizzes",
+      "description": "Four diagnostic quizzes evaluate your current strategy maturity across audience clarity, content systems, platform effectiveness, and measurement rigor — revealing high-impact gaps without judgment.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Score your audience intelligence: How precisely can you describe a day in their life?",
+        "Rate content operations: Do you have repeatable workflows from ideation to scheduling?",
+        "Assess platform fit: Are you investing where your audience actually engages?",
+        "Evaluate measurement: Can you trace a post to a business outcome within 30 days?"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A single teal questionnaire card on charcoal paper with a warm amber pencil mid-checkmark, soft bokeh background suggesting quiet focus — minimal, introspective, assessment in progress",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Quiz 1: Audience Intelligence Assessment"
+        },
+        {
+          "type": "body",
+          "text": "This isn't a test — it's a mirror. Answer honestly. Each question targets a capability linked to strategy effectiveness in peer-reviewed marketing research. Score 1 (never) to 5 (consistently). Total scores guide which exercises to prioritize. Low audience scores? Start with Exercise 1. Low measurement scores? Jump to Exercise 7. Retake quarterly to track growth."
+        },
+        {
+          "type": "exercise",
+          "prompt": "Rate 1-5: I can name 3 specific challenges my ideal client faced this week. I know which content format they prefer for learning vs. entertainment. I understand their buying committee roles. I track which topics spark DM conversations.",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "A score under 12/20 means audience research is your highest ROI activity. Schedule 3 customer conversations this week. Ask: 'Walk me through the last time you tried to solve [problem]. What happened?'"
+        }
+      ]
+    },
+    {
+      "section_number": 4,
+      "title": "Action Worksheets",
+      "description": "Practical templates transform strategy into execution: content batching calendars, engagement response scripts, UGC collection forms, partnership outreach trackers, and campaign brief templates — ready to duplicate and deploy.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Use the Content Batching Sheet to produce 2 weeks of posts in 90 minutes",
+        "Deploy the Engagement Playbook with 15 response templates for comments, DMs, and mentions",
+        "Track influencer/partner outreach with status columns: identified, contacted, agreed, live, results",
+        "Complete a Campaign Brief for every initiative: goal, audience, hook, format, CTA, success metric"
+      ],
+      "brand_voice_applied": {
+        "tone": "Direct and action-oriented",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "An open binder with printed worksheets — teal headers, charcoal grids, amber highlight rows — a coffee cup beside it, top-down view showing structured templates ready for use, warm morning light",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Worksheet: Weekly Content Batching System"
+        },
+        {
+          "type": "body",
+          "text": "Batching reduces decision fatigue by 40% (McKinsey). This sheet structures one 90-minute session: 15 min review analytics, 20 min ideate from pillars, 30 min write captions, 15 min design/select visuals, 10 min schedule. Columns: Date, Pillar, Format, Hook, CTA, Visual Status, Scheduled. Duplicate weekly. Protect this time — it's your highest-leverage activity."
+        },
+        {
+          "type": "exercise",
+          "prompt": "Fill your first batching row: Next Monday's post. Pillar? Format? Hook (first 125 chars)? CTA? Visual needed? Schedule time?",
+          "lines": 5
+        },
+        {
+          "type": "tip_box",
+          "text": "Batch captions in a Google Doc with character counts per platform. Use 'Save as Draft' in Meta Business Suite or Later. Visuals can wait — text first. Consistency beats perfection: a posted 7/10 beats an unposted 10/10."
+        }
+      ]
+    },
+    {
+      "section_number": 5,
+      "title": "Progress Tracker",
+      "description": "A 90-day dashboard tracks leading indicators (content volume, engagement rate, DM conversations) and lagging indicators (leads, sales, referrals) with weekly reflection prompts to close the loop between effort and outcome.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Log weekly: posts published, total reach, engagement rate, profile visits, link clicks, DM conversations started",
+        "Monthly: calculate cost per lead per platform, attribute revenue to social-sourced deals",
+        "Quarterly: compare against baseline, adjust pillar mix, platform investment, content formats",
+        "Use the 'What worked / What didn't / What next' reflection every Friday for 10 minutes"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A minimalist dashboard on a tablet screen — teal line charts trending upward, charcoal data points, amber highlight on a key metric — resting on a charcoal desk with a teal pen, warm ambient glow suggesting steady progress",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Your 90-Day Progress Dashboard"
+        },
+        {
+          "type": "body",
+          "text": "Tracking without reflection is just noise. This tracker separates activity metrics (what you do) from impact metrics (what changes). Research shows marketers who review weekly are 2.3x more likely to hit goals (HubSpot). Enter data every Monday for prior week. Every Friday, answer the three reflection questions. Monthly, pivot. Quarterly, overhaul. The dashboard lives in Google Sheets — link in Resource Guide."
+        },
+        {
+          "type": "exercise",
+          "prompt": "This week's reflection: What content sparked the most meaningful conversations? Which platform delivered the highest-quality DMs? What one change will you test next week?",
+          "lines": 5
+        },
+        {
+          "type": "tip_box",
+          "text": "Define 'meaningful conversation' as: prospect shares a challenge, asks a buying question, or requests a call. Vanity engagement (likes, fire emojis) doesn't count. Track quality, not quantity."
+        }
+      ]
+    },
+    {
+      "section_number": 6,
+      "title": "Resource Guide",
+      "description": "Curated tools, templates, and learning sources vetted for ROI: scheduling platforms with analytics, AI content assistants that preserve voice, audience research methods, and free courses from platform-certified educators — no affiliate fluff.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Scheduling: Later (visual planning), Metricool (analytics), Buffer (simplicity) — pick one",
+        "AI: Custom GPT trained on your top 50 posts for caption drafting, not replacement",
+        "Research: SparkToro for audience intelligence, AnswerThePublic for content gaps",
+        "Learning: Meta Blueprint, LinkedIn Learning, Google Digital Garage — all free, certified"
+      ],
+      "brand_voice_applied": {
+        "tone": "Authoritative and evidence-based",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A curated bookshelf with minimal spines in teal, charcoal, amber — titles suggested by icons: calendar, chart, magnifying glass, brain — warm side lighting, organized, intentional, no clutter",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Tool Stack: Start Simple, Scale Smart"
+        },
+        {
+          "type": "body",
+          "text": "Tool paralysis kills momentum. You need four capabilities: schedule, analyze, research, learn. Start with free tiers. Upgrade only when you hit a wall. This guide includes direct links, setup time estimates, and 'switching cost' warnings. No affiliate links. Every recommendation has been used in real client work with measurable results. Bookmark the Notion version (link inside) for live updates."
+        },
+        {
+          "type": "exercise",
+          "prompt": "Choose your scheduling tool this week. Set up 3 content pillars as labels. Schedule your first batched week. Note: What friction did you hit?",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "If you manage multiple clients, Metricool's multi-brand view saves 5+ hours/week. Solo? Later's visual grid prevents aesthetic gaps. Test both free tiers for 30 minutes each — decide by Friday."
+        }
+      ]
+    },
+    {
+      "section_number": 7,
+      "title": "Glossary",
+      "description": "Clear, jargon-free definitions for 40+ social media marketing terms — from algorithm signals and content pillars to UGC, CTR, and attribution models — so you speak the language of strategy, not hype.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Distinguish vanity metrics (followers, likes) from value metrics (conversation rate, save rate, click-through)",
+        "Define content pillar, content bucket, and content format — they're not interchangeable",
+        "Clarify attribution: first-touch, last-touch, linear, and data-driven models",
+        "Explain algorithm signals: dwell time, shares, saves, profile visits, DM replies"
+      ],
+      "brand_voice_applied": {
+        "tone": "Authoritative and evidence-based",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "An open dictionary on a wooden stand — teal page edges, charcoal text, amber bookmark ribbon — single definition highlighted, warm focused light, scholarly yet accessible, minimal depth of field",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Key Terms: Speak Strategy Fluently"
+        },
+        {
+          "type": "body",
+          "text": "Precision in language creates precision in strategy. This glossary isn't academic — it's operational. Each term includes a 'Why it matters' line and a 'How to use it' example. Example: 'Save Rate = Saves ÷ Reach. Why: Signals high intent. How: Track per pillar; double down on formats with >2% save rate.' Reference during exercises, quizzes, and client conversations."
+        },
+        {
+          "type": "exercise",
+          "prompt": "Define in your words: Content Pillar vs. Content Bucket. Attribution Model. Conversation Rate. Which one was fuzzy? Re-read that entry.",
+          "lines": 5
+        },
+        {
+          "type": "tip_box",
+          "text": "Print the one-page 'Cheat Sheet' version (in Resource Guide). Keep it visible during batching sessions. When you catch yourself saying 'engagement,' ask: Which metric? Likes? Comments? Shares? Saves? DMs? Precision compounds."
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "brand_name": "Calm Mind Blueprint",
+    "colors": {
+      "primary": {
+        "calm_teal": "#4A9E8E",
+        "soft_sage": "#8CBEB2"
+      },
+      "accent": {
+        "warm_amber": "#E8A87C",
+        "gentle_coral": "#D98A7A"
+      },
+      "neutral": {
+        "off_white": "#F7F5F0",
+        "warm_gray": "#8C8A86",
+        "deep_charcoal": "#2D2A26"
+      },
+      "functional": {
+        "success": "#5CB87A",
+        "info": "#6B9FD2",
+        "warning": "#E8A87C",
+        "error": "#C96B6B"
+      },
+      "rules": [
+        "Primary text MUST be Deep Charcoal #2D2A26 on light backgrounds",
+        "CTA buttons: Calm Teal #4A9E8E default, Warm Amber #E8A87C for high-emphasis",
+        "Never use pure black (#000) or pure white (#FFF)"
+      ]
+    },
+    "typography": {
+      "headings": {
+        "family": "Playfair Display",
+        "fallback": "Georgia, serif",
+        "weight": 700
+      },
+      "body": {
+        "family": "Inter",
+        "fallback": "-apple-system, BlinkMacSystemFont, sans-serif",
+        "weight": 400
+      },
+      "scale": {
+        "h1": "clamp(32px, 5vw, 52px)",
+        "body": "15-17px",
+        "caption": "11-12px"
+      }
+    },
+    "voice_guidelines": {
+      "personality": "Warm, science-literate, direct — like a friend who's a neuroscientist.",
+      "do": [
+        "Use second-person ('you') to create connection",
+        "Name the feeling first — anxiety, overthinking, sleeplessness",
+        "Lead with the problem, then offer the solution",
+        "Keep sentences short and scannable",
+        "Use concrete numbers",
+        "End with a specific, actionable takeaway",
+        "Cite credible sources when making scientific claims"
+      ],
+      "dont": [
+        "Use clinical jargon without explanation",
+        "Promise cures or guaranteed results",
+        "Shame or guilt the reader",
+        "Use toxic positivity",
+        "Make unsupported medical claims",
+        "Minimize the reader's experience"
+      ]
+    }
+  },
+  "quality_gate": {
+    "score": 8.8,
+    "status": "pass",
+    "passed": 15,
+    "total": 17,
+    "failures": [
+      "Interior PDF file exists",
+      "Interior PDF size < 10MB"
+    ],
+    "checks": [
+      {
+        "check": "Product type is valid",
+        "pass": true
+      },
+      {
+        "check": "Title is non-empty",
+        "pass": true
+      },
+      {
+        "check": "Description is non-empty",
+        "pass": true
+      },
+      {
+        "check": "Description uses second-person voice",
+        "pass": true
+      },
+      {
+        "check": "At least 3 content sections",
+        "pass": true
+      },
+      {
+        "check": "No medical claims detected",
+        "pass": true
+      },
+      {
+        "check": "Brand voice 'do' rules applied",
+        "pass": true
+      },
+      {
+        "check": "Brand voice 'dont' rules referenced",
+        "pass": true
+      },
+      {
+        "check": "Price set correctly",
+        "pass": true
+      },
+      {
+        "check": "Formats specified",
+        "pass": true
+      },
+      {
+        "check": "Tags generated",
+        "pass": true
+      },
+      {
+        "check": "Outline has at least 3 sections",
+        "pass": true
+      },
+      {
+        "check": "Cover image file exists",
+        "pass": true
+      },
+      {
+        "check": "Interior PDF file exists",
+        "pass": false
+      },
+      {
+        "check": "Export package has files",
+        "pass": true
+      },
+      {
+        "check": "Interior PDF size < 10MB",
+        "pass": false
+      },
+      {
+        "check": "Gumroad listing not yet published",
+        "pass": true
+      }
+    ]
+  },
+  "status": "rendered",
+  "gumroad_listing": {
+    "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+    "description": "You’ll start by mapping your audience’s habits with a step‑by‑step research template grounded in behavioral psychology, so every post speaks to real needs.  \n\nThe workbook then guides you through building a 90‑day content calendar, setting measurable KPIs, and running simple A/B tests that reveal what actually drives engagement on each platform.  \n\nEach exercise includes a quick reflection prompt and a data‑review checklist, helping you iterate confidently without feeling overwhelmed.",
+    "price": 17.0,
+    "tags": [
+      "workbook",
+      "social",
+      "social media marketing strategy",
+      "media",
+      "printable",
+      "marketing",
+      "digital product"
+    ],
+    "published": false,
+    "url": null
+  },
+  "metadata": {
+    "generator": "ProductFactory v1.0",
+    "generated_at": "2026-07-21T08:52:04Z",
+    "product_type_spec": {
+      "label": "Workbook",
+      "description": "Printable exercise book with activities and exercises",
+      "est_production_hours": 16,
+      "suggested_price": 17.0,
+      "formats": [
+        "PDF"
+      ],
+      "page_range": "30-60 pages",
+      "sections": [
+        "Introduction & How to Use",
+        "Core Exercises (6-8)",
+        "Self-Assessment Quizzes",
+        "Action Worksheets",
+        "Progress Tracker",
+        "Resource Guide",
+        "Glossary"
+      ]
+    }
+  },
+  "interior_content": [
+    {
+      "type": "title_page",
+      "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change"
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Welcome to Your Social Media Strategy Workbook"
+    },
+    {
+      "type": "body",
+      "text": "This workbook isn't about posting more — it's about posting with purpose. Research shows brands with documented strategies achieve 313% higher success rates (CoSchedule, 2023). You'll move from reactive posting to intentional campaigns that align with your business goals. Each section builds on the last, so work sequentially. Block 30 minutes weekly. Keep a notebook for insights. Progress, not perfection, is the metric."
+    },
+    {
+      "type": "exercise",
+      "prompt": "Write your one-sentence social media mission statement: What specific outcome will your presence create for your audience and business in 90 days?",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "Start with 'We help [audience] achieve [outcome] by [unique approach] so they can [deeper benefit].' Example: 'We help solo consultants attract ideal clients by sharing behind-the-scenes expertise so they can build authority without burnout.'"
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Exercise 1: Audience Jobs-to-Be-Done Mapping"
+    },
+    {
+      "type": "body",
+      "text": "Most brands guess what their audience wants. High-performing brands uncover the functional, emotional, and social jobs their audience hires content to do. Use the JTBD framework: 'When [situation], I want to [motivation], so I can [outcome].' Interview 5-7 ideal customers or analyze 50+ comments/reviews. Cluster responses into 4-6 core jobs. This becomes your content compass."
+    },
+    {
+      "type": "exercise",
+      "prompt": "List 3 real situations your ideal client faces weekly. For each, complete: 'When ___, I want to ___, so I can ___.' Use their language, not yours.",
+      "lines": 6
+    },
+    {
+      "type": "tip_box",
+      "text": "Look for 'switching triggers' — moments they actively seek solutions. These are your highest-leverage content opportunities. Example: 'When I lose a retainer client, I want to quickly rebuild pipeline, so I can maintain cash flow.'"
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Quiz 1: Audience Intelligence Assessment"
+    },
+    {
+      "type": "body",
+      "text": "This isn't a test — it's a mirror. Answer honestly. Each question targets a capability linked to strategy effectiveness in peer-reviewed marketing research. Score 1 (never) to 5 (consistently). Total scores guide which exercises to prioritize. Low audience scores? Start with Exercise 1. Low measurement scores? Jump to Exercise 7. Retake quarterly to track growth."
+    },
+    {
+      "type": "exercise",
+      "prompt": "Rate 1-5: I can name 3 specific challenges my ideal client faced this week. I know which content format they prefer for learning vs. entertainment. I understand their buying committee roles. I track which topics spark DM conversations.",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "A score under 12/20 means audience research is your highest ROI activity. Schedule 3 customer conversations this week. Ask: 'Walk me through the last time you tried to solve [problem]. What happened?'"
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Worksheet: Weekly Content Batching System"
+    },
+    {
+      "type": "body",
+      "text": "Batching reduces decision fatigue by 40% (McKinsey). This sheet structures one 90-minute session: 15 min review analytics, 20 min ideate from pillars, 30 min write captions, 15 min design/select visuals, 10 min schedule. Columns: Date, Pillar, Format, Hook, CTA, Visual Status, Scheduled. Duplicate weekly. Protect this time — it's your highest-leverage activity."
+    },
+    {
+      "type": "exercise",
+      "prompt": "Fill your first batching row: Next Monday's post. Pillar? Format? Hook (first 125 chars)? CTA? Visual needed? Schedule time?",
+      "lines": 5
+    },
+    {
+      "type": "tip_box",
+      "text": "Batch captions in a Google Doc with character counts per platform. Use 'Save as Draft' in Meta Business Suite or Later. Visuals can wait — text first. Consistency beats perfection: a posted 7/10 beats an unposted 10/10."
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Your 90-Day Progress Dashboard"
+    },
+    {
+      "type": "body",
+      "text": "Tracking without reflection is just noise. This tracker separates activity metrics (what you do) from impact metrics (what changes). Research shows marketers who review weekly are 2.3x more likely to hit goals (HubSpot). Enter data every Monday for prior week. Every Friday, answer the three reflection questions. Monthly, pivot. Quarterly, overhaul. The dashboard lives in Google Sheets — link in Resource Guide."
+    },
+    {
+      "type": "exercise",
+      "prompt": "This week's reflection: What content sparked the most meaningful conversations? Which platform delivered the highest-quality DMs? What one change will you test next week?",
+      "lines": 5
+    },
+    {
+      "type": "tip_box",
+      "text": "Define 'meaningful conversation' as: prospect shares a challenge, asks a buying question, or requests a call. Vanity engagement (likes, fire emojis) doesn't count. Track quality, not quantity."
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Tool Stack: Start Simple, Scale Smart"
+    },
+    {
+      "type": "body",
+      "text": "Tool paralysis kills momentum. You need four capabilities: schedule, analyze, research, learn. Start with free tiers. Upgrade only when you hit a wall. This guide includes direct links, setup time estimates, and 'switching cost' warnings. No affiliate links. Every recommendation has been used in real client work with measurable results. Bookmark the Notion version (link inside) for live updates."
+    },
+    {
+      "type": "exercise",
+      "prompt": "Choose your scheduling tool this week. Set up 3 content pillars as labels. Schedule your first batched week. Note: What friction did you hit?",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "If you manage multiple clients, Metricool's multi-brand view saves 5+ hours/week. Solo? Later's visual grid prevents aesthetic gaps. Test both free tiers for 30 minutes each — decide by Friday."
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Key Terms: Speak Strategy Fluently"
+    },
+    {
+      "type": "body",
+      "text": "Precision in language creates precision in strategy. This glossary isn't academic — it's operational. Each term includes a 'Why it matters' line and a 'How to use it' example. Example: 'Save Rate = Saves ÷ Reach. Why: Signals high intent. How: Track per pillar; double down on formats with >2% save rate.' Reference during exercises, quizzes, and client conversations."
+    },
+    {
+      "type": "exercise",
+      "prompt": "Define in your words: Content Pillar vs. Content Bucket. Attribution Model. Conversation Rate. Which one was fuzzy? Re-read that entry.",
+      "lines": 5
+    },
+    {
+      "type": "tip_box",
+      "text": "Print the one-page 'Cheat Sheet' version (in Resource Guide). Keep it visible during batching sessions. When you catch yourself saying 'engagement,' ask: Which metric? Likes? Comments? Shares? Saves? DMs? Precision compounds."
+    },
+    {
+      "type": "page_break"
+    }
+  ],
+  "design_rendering": {
+    "status": "completed",
+    "engines": {
+      "cover": {
+        "status": "completed",
+        "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+        "subtitle": "",
+        "product_type": "workbook",
+        "generated_at": "2026-07-21T08:55:24Z",
+        "dimensions": "850x1100px (8.5:11)",
+        "formats": {
+          "digital_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-cover.png",
+          "thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-thumbnail.png",
+          "print_pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-COVER-PRINT.pdf"
+        }
+      },
+      "interior": {
+        "status": "validation_error",
+        "errors": [
+          "Block 5: unknown type 'tip_box'",
+          "Block 10: unknown type 'tip_box'",
+          "Block 15: unknown type 'tip_box'",
+          "Block 20: unknown type 'tip_box'",
+          "Block 25: unknown type 'tip_box'",
+          "Block 30: unknown type 'tip_box'",
+          "Block 35: unknown type 'tip_box'"
+        ],
+        "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+        "product_type": "workbook"
+      },
+      "template": {
+        "status": "completed",
+        "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+        "template_type": "worksheet",
+        "generated_at": "2026-07-21T08:55:24Z",
+        "formats": {
+          "pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change.pdf",
+          "markdown": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change.md"
+        }
+      },
+      "export": {
+        "product_id": "PROD-2026-07-21-A7E0F872",
+        "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+        "product_type": "workbook",
+        "generated_at": "2026-07-21T08:55:24Z",
+        "formats": {
+          "pdf": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las.pdf",
+            "size_bytes": 4767
+          },
+          "epub": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las.epub",
+            "size_bytes": 3890
+          },
+          "docx": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las.docx",
+            "size_bytes": 35545
+          },
+          "html": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las.html",
+            "size_bytes": 2634
+          },
+          "zip": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las-package.zip",
+            "size_bytes": 741615
+          },
+          "print_pdf": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las-PRINT-READY.pdf",
+            "size_bytes": 4892
+          }
+        },
+        "status": "completed"
+      },
+      "mockup": {
+        "status": "completed",
+        "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+        "product_type": "workbook",
+        "generated_at": "2026-07-21T08:55:24Z",
+        "formats": {
+          "device_frame": {
+            "status": "completed",
+            "device_mockups_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-device-mockups.html",
+            "devices": [
+              "iPad Pro",
+              "iPhone 15 Pro",
+              "MacBook Pro 16"
+            ]
+          },
+          "social_preview": {
+            "status": "completed",
+            "social_preview_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-social-preview.png",
+            "dimensions": "1080x1080"
+          },
+          "display": {
+            "status": "completed",
+            "product_display_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-product-display.html"
+          },
+          "thumbnail_variants": {
+            "status": "completed",
+            "gumroad_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-gumroad_thumbnail.png",
+            "square_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-square_thumbnail.png",
+            "email_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-email_thumbnail.png"
+          }
+        }
+      }
+    },
+    "overall_result": {
+      "product_id": "PROD-2026-07-21-A7E0F872",
+      "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+      "type": "workbook",
+      "canonical_type": "workbook",
+      "started_at": "2026-07-21T08:55:18Z",
+      "engines": {
+        "cover": {
+          "status": "completed",
+          "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+          "subtitle": "",
+          "product_type": "workbook",
+          "generated_at": "2026-07-21T08:55:24Z",
+          "dimensions": "850x1100px (8.5:11)",
+          "formats": {
+            "digital_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-cover.png",
+            "thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-thumbnail.png",
+            "print_pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-COVER-PRINT.pdf"
+          }
+        },
+        "interior": {
+          "status": "validation_error",
+          "errors": [
+            "Block 5: unknown type 'tip_box'",
+            "Block 10: unknown type 'tip_box'",
+            "Block 15: unknown type 'tip_box'",
+            "Block 20: unknown type 'tip_box'",
+            "Block 25: unknown type 'tip_box'",
+            "Block 30: unknown type 'tip_box'",
+            "Block 35: unknown type 'tip_box'"
+          ],
+          "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+          "product_type": "workbook"
+        },
+        "template": {
+          "status": "completed",
+          "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+          "template_type": "worksheet",
+          "generated_at": "2026-07-21T08:55:24Z",
+          "formats": {
+            "pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change.pdf",
+            "markdown": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change.md"
+          }
+        },
+        "export": {
+          "product_id": "PROD-2026-07-21-A7E0F872",
+          "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+          "product_type": "workbook",
+          "generated_at": "2026-07-21T08:55:24Z",
+          "formats": {
+            "pdf": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las.pdf",
+              "size_bytes": 4767
+            },
+            "epub": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las.epub",
+              "size_bytes": 3890
+            },
+            "docx": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las.docx",
+              "size_bytes": 35545
+            },
+            "html": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las.html",
+              "size_bytes": 2634
+            },
+            "zip": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las-package.zip",
+              "size_bytes": 741615
+            },
+            "print_pdf": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872\\social-media-marketing-strategy:-a-complete-workbook-for-las-PRINT-READY.pdf",
+              "size_bytes": 4892
+            }
+          },
+          "status": "completed"
+        },
+        "mockup": {
+          "status": "completed",
+          "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+          "product_type": "workbook",
+          "generated_at": "2026-07-21T08:55:24Z",
+          "formats": {
+            "device_frame": {
+              "status": "completed",
+              "device_mockups_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-device-mockups.html",
+              "devices": [
+                "iPad Pro",
+                "iPhone 15 Pro",
+                "MacBook Pro 16"
+              ]
+            },
+            "social_preview": {
+              "status": "completed",
+              "social_preview_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-social-preview.png",
+              "dimensions": "1080x1080"
+            },
+            "display": {
+              "status": "completed",
+              "product_display_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-product-display.html"
+            },
+            "thumbnail_variants": {
+              "status": "completed",
+              "gumroad_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-gumroad_thumbnail.png",
+              "square_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-square_thumbnail.png",
+              "email_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-email_thumbnail.png"
+            }
+          }
+        }
+      },
+      "quality_gate": {
+        "all_engines_ran": true,
+        "issues": [],
+        "total_engines": 5,
+        "failed_engines": 0,
+        "passed": true
+      },
+      "completed_at": "2026-07-21T08:55:25Z",
+      "status": "partial_failure"
+    }
+  }
+}

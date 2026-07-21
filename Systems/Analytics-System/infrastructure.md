@@ -25,7 +25,7 @@ AnalyticsCollector (analytics_collector.py)
 
 ANALYTICS STORE
 ─────────────────────────────────────
-File: Publishing/Analytics-Collector/analytics-store.json
+File: Businesses/Digital-Products-Business/Publishing/Analytics-Collector/analytics-store.json
    Format: {"records": [...], "last_updated": "ISO timestamp"}
    Single JSON file — no database required
    ~1 KB per 100 records at current scale
@@ -62,7 +62,7 @@ Monitor (monitor.py — health checks)
 | Store | Type | Location | Retention |
 |-------|------|----------|-----------|
 | Raw JSONL logs | Append-only files | posting-logs/, publishing-logs/ | Indefinite (source of truth) |
-| Analytics store | Single JSON file | Publishing/Analytics-Collector/analytics-store.json | Rebuilt on ingestion |
+| Analytics store | Single JSON file | Businesses/DPB/Publishing/Analytics-Collector/analytics-store.json | Rebuilt on ingestion |
 | KPI files | JSON per day | Analytics/kpi-{date}.json | 90 days (via kpi-history) |
 | Live metrics | Overwritten JSON | Analytics/live-metrics.json | Latest only |
 | KPI history | Rolling JSON array | Analytics/kpi-history.json | 90-day rolling window |
@@ -186,4 +186,4 @@ python Systems/Execution-Engine/monitor.py
 
 ---
 
-*Last updated: 2026-07-20*
+*Last updated: 2026-07-20 — path corrections*

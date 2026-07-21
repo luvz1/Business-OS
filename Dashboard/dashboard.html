@@ -244,6 +244,15 @@
       </div>
     </div>
 
+    <!-- OPERATIONS HEALTH -->
+    <div class="card ops-border">
+      <div class="card-header" onclick="toggleDept('ops-health')">
+        <span>🛡️ Operations Health</span>
+        <span class="arrow" id="arrow-ops-health">▶</span>
+      </div>
+      <div class="card-body dept-agents open" id="dept-ops-health">Loading...</div>
+    </div>
+
     <!-- QUEUE -->
     <div class="card">
       <div class="card-header" onclick="toggleDept('queue')">
@@ -363,6 +372,9 @@ function render(d) {
     container.innerHTML = html;
   });
 
+  // Operations Health
+  renderOpsHealth(d.operations_health);
+
   // Queue
   const queueContainer = document.getElementById('dept-queue');
   if (queueContainer) {
@@ -397,6 +409,68 @@ function render(d) {
 
   // MCP
   renderMCP(d.mcp_servers);
+}
+
+function renderOpsHealth(ops) {
+  const el = document.getElementById('dept-ops-health');
+  if (!el) return;
+  if (!ops) {
+    el.innerHTML = '<div style="color:#64748b;font-size:12px;padding:8px;">No operations data</div>';
+    return;
+  }
+
+  let html = '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px;padding:4px;">';
+
+  // Health score
+  const hs = ops.health_score !== null ? ops.health_score : '—';
+  const hsColor = ops.health_score >= 90 ? '#22c55e' : ops.health_score >= 70 ? '#eab308' : '#ef4444';
+  html += '<div style="background:rgba(255,255,255,0.03);border-radius:6px;padding:10px;text-align:center;">';
+  html += '<div style="font-size:24px;font-weight:700;color:' + hsColor + ';">' + (typeof hs === 'number' ? hs + '%' : hs) + '</div>';
+  html += '<div style="font-size:10px;color:#64748b;text-transform:uppercase;">Health Score</div></div>';
+
+  // Overall status
+  const statusColor = ops.overall_status === 'PASS' ? '#22c55e' : ops.overall_status === 'WARN' ? '#eab308' : '#ef4444';
+  html += '<div style="background:rgba(255,255,255,0.03);border-radius:6px;padding:10px;text-align:center;">';
+  html += '<div style="font-size:24px;font-weight:700;color:' + statusColor + ';">' + (ops.overall_status || '—') + '</div>';
+  html += '<div style="font-size:10px;color:#64748b;text-transform:uppercase;">System Status</div></div>';
+
+  // Phases
+  html += '<div style="background:rgba(255,255,255,0.03);border-radius:6px;padding:10px;text-align:center;">';
+  html += '<div style="font-size:24px;font-weight:700;color:#3b82f6;">' + (ops.phases_completed || 0) + '/' + (ops.phases_today || 0) + '</div>';
+  html += '<div style="font-size:10px;color:#64748b;text-transform:uppercase;">Phases Today</div></div>';
+
+  // Alerts
+  const alertColor = ops.active_alerts > 0 ? '#ef4444' : '#22c55e';
+  html += '<div style="background:rgba(255,255,255,0.03);border-radius:6px;padding:10px;text-align:center;">';
+  html += '<div style="font-size:24px;font-weight:700;color:' + alertColor + ';">' + (ops.active_alerts || 0) + '</div>';
+  html += '<div style="font-size:10px;color:#64748b;text-transform:uppercase;">Active Alerts</div></div>';
+
+  // Healing actions
+  html += '<div style="background:rgba(255,255,255,0.03);border-radius:6px;padding:10px;text-align:center;">';
+  html += '<div style="font-size:24px;font-weight:700;color:#06b6d4;">' + (ops.healing_actions || 0) + '</div>';
+  html += '<div style="font-size:10px;color:#64748b;text-transform:uppercase;">Heal Actions</div></div>';
+
+  // Days automated
+  html += '<div style="background:rgba(255,255,255,0.03);border-radius:6px;padding:10px;text-align:center;">';
+  html += '<div style="font-size:24px;font-weight:700;color:#a78bfa;">' + (ops.total_days_run || 0) + '</div>';
+  html += '<div style="font-size:10px;color:#64748b;text-transform:uppercase;">Days Auto</div></div>';
+
+  // Last heartbeat
+  const hb = ops.last_heartbeat ? ops.last_heartbeat.substring(11, 19) : '—';
+  html += '<div style="background:rgba(255,255,255,0.03);border-radius:6px;padding:10px;text-align:center;">';
+  html += '<div style="font-size:14px;font-weight:700;color:#94a3b8;">' + hb + '</div>';
+  html += '<div style="font-size:10px;color:#64748b;text-transform:uppercase;">Heartbeat</div></div>';
+
+  html += '</div>';
+
+  // Details row
+  html += '<div style="padding:4px 8px;font-size:11px;color:#64748b;display:flex;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,0.05);margin-top:4px;padding-top:6px;">';
+  if (ops.last_action) html += '<span>Last action: <strong>' + ops.last_action + '</strong></span>';
+  if (ops.healthy_checks !== undefined) html += '<span>Health: <strong>' + ops.healthy_checks + '/' + ops.total_checks + '</strong> checks passing</span>';
+  if (ops.failures_today) html += '<span style="color:#ef4444;">Failures: <strong>' + ops.failures_today + '</strong></span>';
+  html += '</div>';
+
+  el.innerHTML = html;
 }
 
 function renderActivity(activity) {

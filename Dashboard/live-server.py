@@ -56,8 +56,8 @@ DEPARTMENT_MAP = {
         "Community-Manager-Agent", "Onboarding-Agent", "Loyalty-Agent", "Education-Agent"
     ],
     "Operations": [
-        "Operations-Agent", "Automation-Agent", "Dev-Agent",
-        "Security-Agent", "UX-Agent", "Infrastructure-Agent",
+        "Orchestrator-Agent", "Operations-Agent", "Automation-Agent",
+        "Dev-Agent", "Security-Agent", "UX-Agent", "Infrastructure-Agent",
         "Product-Agent", "HR-Agent"
     ],
     "Finance": [
@@ -86,7 +86,7 @@ AGENT_ICONS = {
     "Partnerships-Agent": "🤝", "DM-Manager-Agent": "💬", "Email-Agent": "📧",
     "Ads-Agent": "📢", "Funnel-Agent": "🪜", "Sales-Agent": "💰", "Revenue-Agent": "💵", "Ecommerce-Agent": "🛒",
     "Community-Manager-Agent": "👥", "Onboarding-Agent": "🚀", "Loyalty-Agent": "🌟", "Education-Agent": "🎓",
-    "Operations-Agent": "⚙️", "Automation-Agent": "🤖", "Dev-Agent": "💻",
+    "Operations-Agent": "⚙️", "Orchestrator-Agent": "🚀", "Automation-Agent": "🤖", "Dev-Agent": "💻",
     "Security-Agent": "🛡️", "UX-Agent": "🎨", "Infrastructure-Agent": "🏗️",
     "Product-Agent": "🛠️", "HR-Agent": "👥",
     "Finance-Agent": "💰", "Analytics-Agent": "📈", "Social-Intelligence-Agent": "📊",
@@ -117,7 +117,7 @@ AGENT_TIMES = {
     "Funnel-Agent": "09:00", "Sales-Agent": "10:00", "Revenue-Agent": "14:00", "Ecommerce-Agent": "15:00",
     "Community-Manager-Agent": "11:00", "Onboarding-Agent": "14:00", "Loyalty-Agent": "15:00",
     "Education-Agent": "16:00",
-    "Operations-Agent": "07:00", "Automation-Agent": "09:00", "Dev-Agent": "09:00",
+    "Operations-Agent": "07:00", "Orchestrator-Agent": "06:45", "Automation-Agent": "09:00", "Dev-Agent": "09:00",
     "Security-Agent": "09:00", "UX-Agent": "09:00", "Infrastructure-Agent": "09:00",
     "Product-Agent": "14:00", "HR-Agent": "10:00",
     "Finance-Agent": "09:00",
@@ -273,6 +273,110 @@ def get_mcp_status():
     except:
         return {}
 
+
+def get_operations_health():
+    """Read Operations health report and orchestrator state."""
+    ops_dir = os.path.join(BASE_DIR, "Operations")
+    result = {
+        "health_score": None,
+        "orchestrator_status": "unknown",
+        "phases_today": 0,
+        "phases_completed": 0,
+        "active_alerts": 0,
+        "failures_today": 0,
+        "healing_actions": 0,
+        "last_heartbeat": None,
+    }
+
+    # Health report
+    health_file = os.path.join(ops_dir, "Health", "health-report.json")
+    if os.path.isfile(health_file):
+        try:
+            with open(health_file, "r") as f:
+                health = json.load(f)
+            result["health_score"] = health.get("health_score")
+            result["healthy_checks"] = health.get("healthy", 0)
+            result["total_checks"] = health.get("total", 0)
+            result["overall_status"] = health.get("overall_status")
+        except:
+            pass
+
+    # Active alerts
+    alerts_file = os.path.join(ops_dir, "Health", "active-alerts.json")
+    if os.path.isfile(alerts_file):
+        try:
+            with open(alerts_file, "r") as f:
+                alerts = json.load(f)
+            result["active_alerts"] = len(alerts) if isinstance(alerts, list) else 0
+        except:
+            pass
+
+    # Orchestrator state (new + legacy fallback)
+    state_file = os.path.join(ops_dir, "Orchestrator", ".orchestrator-state.json")
+    legacy_state = os.path.join(BASE_DIR, "Systems", "Execution-Engine", ".orchestrator-state.json")
+    if os.path.isfile(state_file):
+        try:
+            with open(state_file, "r") as f:
+                state = json.load(f)
+            result["orchestrator_status"] = state.get("today_status", "unknown")
+            result["phases_today"] = state.get("today_count", 0)
+            result["phases_completed"] = state.get("today_completed", 0)
+            result["failures_today"] = state.get("today_failures", 0)
+            result["total_days_run"] = state.get("total_days_run", 0)
+            result["last_full_run"] = state.get("last_full_run")
+        except:
+            pass
+    elif os.path.isfile(legacy_state):
+        # Fallback: legacy orchestrator state
+        try:
+            with open(legacy_state, "r") as f:
+                state = json.load(f)
+            result["orchestrator_status"] = "running" if state.get("today", {}).get("started_at") else "idle"
+            result["phases_today"] = len(state.get("today", {}))
+            result["phases_completed"] = sum(
+                1 for v in state.get("today", {}).values()
+                if isinstance(v, dict) and v.get("status") == "completed"
+            )
+            result["total_days_run"] = state.get("total_days_run", 26)
+            result["last_full_run"] = state.get("last_full_run")
+        except:
+            pass
+
+    # Heartbeat (new + legacy fallback)
+    hb_file = os.path.join(ops_dir, "Orchestrator", ".orchestrator-heartbeat.json")
+    legacy_hb = os.path.join(BASE_DIR, "Systems", "Execution-Engine", ".daemon-heartbeat.json")
+    if os.path.isfile(hb_file):
+        try:
+            with open(hb_file, "r") as f:
+                hb = json.load(f)
+            result["last_heartbeat"] = hb.get("timestamp")
+            result["last_action"] = hb.get("action")
+            result["heartbeat_status"] = hb.get("status")
+        except:
+            pass
+    elif os.path.isfile(legacy_hb):
+        # Fallback: legacy daemon heartbeat
+        try:
+            with open(legacy_hb, "r") as f:
+                hb = json.load(f)
+            result["last_heartbeat"] = hb.get("timestamp")
+            result["last_action"] = hb.get("daemon_action", "alive")
+            result["heartbeat_status"] = "active"
+        except:
+            pass
+
+    # Healing log (today's count)
+    heal_file = os.path.join(ops_dir, "Recovery", "heal-log.jsonl")
+    if os.path.isfile(heal_file):
+        try:
+            today = datetime.now().strftime("%Y-%m-%d")
+            with open(heal_file, "r") as f:
+                count = sum(1 for line in f if line.strip() and today in line)
+            result["healing_actions"] = count
+        except:
+            pass
+
+    return result
 
 def get_script_status():
     """Check if operational scripts exist and are runnable."""
@@ -478,6 +582,7 @@ def build_status_response():
         "mcp_servers": get_mcp_status(),
         "scripts": get_script_status(),
         "activity": get_activity_log(),
+        "operations_health": get_operations_health(),
         "uptime_seconds": time.time() - start_time if 'start_time' in globals() else 0
     }
 
@@ -504,6 +609,8 @@ class DashboardHandler(BaseHTTPRequestHandler):
             elif path == "/api/activity":
                 data = build_status_response()
                 self._send_json(data["activity"])
+            elif path == "/api/health":
+                self._send_json(get_operations_health())
             elif path == "/api/platforms":
                 data = build_status_response()
                 self._send_json(data["platforms"])

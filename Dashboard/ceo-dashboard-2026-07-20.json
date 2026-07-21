@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-07-20T22:40:30Z",
+  "date": "2026-07-20",
+  "overview": {
+    "total_posts": 871,
+    "successes": 449,
+    "failures": 325,
+    "attempts": 97,
+    "success_rate": 51.5,
+    "unique_platforms": 11,
+    "platforms": [
+      "Bluesky",
+      "Instagram",
+      "Instagram Story",
+      "Medium",
+      "Pinterest",
+      "Quora",
+      "Reddit",
+      "System",
+      "TikTok",
+      "X",
+      "YouTube"
+    ]
+  },
+  "today": {
+    "posts": 47,
+    "successes": 21,
+    "failures": 26
+  },
+  "platforms": {
+    "TikTok": {
+      "total": 274,
+      "success": 114,
+      "fail": 160,
+      "rate": 41.6
+    },
+    "Instagram Story": {
+      "total": 188,
+      "success": 144,
+      "fail": 44,
+      "rate": 76.6
+    },
+    "Pinterest": {
+      "total": 171,
+      "success": 140,
+      "fail": 31,
+      "rate": 81.9
+    },
+    "Reddit": {
+      "total": 130,
+      "success": 0,
+      "fail": 40,
+      "rate": 0.0
+    },
+    "Quora": {
+      "total": 42,
+      "success": 0,
+      "fail": 40,
+      "rate": 0.0
+    },
+    "Medium": {
+      "total": 33,
+      "success": 24,
+      "fail": 9,
+      "rate": 72.7
+    },
+    "Instagram": {
+      "total": 25,
+      "success": 24,
+      "fail": 1,
+      "rate": 96.0
+    },
+    "System": {
+      "total": 4,
+      "success": 0,
+      "fail": 0,
+      "rate": 0.0
+    },
+    "Bluesky": {
+      "total": 2,
+      "success": 2,
+      "fail": 0,
+      "rate": 100.0
+    },
+    "YouTube": {
+      "total": 1,
+      "success": 1,
+      "fail": 0,
+      "rate": 100.0
+    },
+    "X": {
+      "total": 1,
+      "success": 0,
+      "fail": 0,
+      "rate": 0.0
+    }
+  },
+  "trend": {
+    "days_tracked": 7,
+    "first_day": "2026-07-16",
+    "last_day": "2026-07-20",
+    "posts_today": 21,
+    "posts_all_time": 871,
+    "days_automated": 26
+  },
+  "alerts": {
+    "open_total": 7,
+    "critical": 4,
+    "warnings": 3
+  },
+  "revenue": {
+    "total": 0,
+    "today": 0,
+    "source": "revenue/latest-revenue.json"
+  },
+  "store_updated": "2026-07-20T22:40:29Z"
+}

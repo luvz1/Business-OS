@@ -18,7 +18,7 @@
 | Operations-Agent | :gear: | `{{agent_status.operations}}` | Process management, task routing, compliance | `{{agent_workload_summary.operations}}` | `{{agent_health.operations}}` |
 | Product-Builder-Agent | :building_construction: | 🟢 Active | Product creation, content development, asset production | — | — |
 | Product-Opportunity-Agent | :bulb: | 🟢 Active | Product opportunity research, trend analysis, demand signals | — | — |
-| Operations-Agent | :gear: | `{{agent_status.operations}}` | Process management, task routing, compliance | `{{agent_workload_summary.operations}}` | `{{agent_health.operations}}` |
+| Orchestrator-Agent | :rocket: | 🟢 Active | Cross-agent orchestration, system coordination, master scheduling | — | — |
 | Automation-Agent | :robot: | `{{agent_status.automation}}` | Workflow automation, integrations, system health | `{{agent_workload_summary.automation}}` | `{{agent_health.automation}}` |
 | Launch-Agent | :rocket: | `{{agent_status.launch}}` | Product and campaign launch coordination | `{{agent_workload_summary.launch}}` | `{{agent_health.launch}}` |
 | Loyalty-Agent | :star: | `{{agent_status.loyalty}}` | Retention programs, referral systems, win-back campaigns, NPS | `{{agent_workload_summary.loyalty}}` | `{{agent_health.loyalty}}` |
@@ -30,6 +30,7 @@
 | Analytics-Agent | :chart_with_upwards_trend: | `{{agent_status.analytics}}` | Performance tracking, dashboards, data intelligence | `{{agent_workload_summary.analytics}}` | `{{agent_health.analytics}}` |
 | Education-Agent | :graduate: | `{{agent_status.education}}` | Course creation, curriculum design, lessons | `{{agent_workload_summary.education}}` | `{{agent_health.education}}` |
 | Ecommerce-Agent | :shopping_cart: | `{{agent_status.ecommerce}}` | Product listings, promotions, store optimization | `{{agent_workload_summary.ecommerce}}` | `{{agent_health.ecommerce}}` |
+| Continuous-Learning-Agent | :brain: | 🟢 Active | Cross-departmental learning, pattern detection, improvement generation | — | — |
 | Brand-Guardian | :shield: | 🟢 Active | Brand consistency enforcement & auditing | — | — |
 | Image-Prompt-Engineer | :artist: | 🟢 Active | Structured AI image prompt creation | — | — |
 | UI-Designer | :pencil: | 🟢 Active | UI design & component architecture | — | — |

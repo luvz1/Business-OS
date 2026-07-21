@@ -1,21 +1,41 @@
 {
-  "timestamp": "2026-07-20 14:44:43",
-  "date": "2026-07-20",
+  "timestamp": "2026-07-21 05:03:29",
+  "date": "2026-07-21",
   "queue": {
-    "total": 0,
-    "by_platform": {},
-    "days": 6
+    "total": 570,
+    "by_platform": {
+      "bluesky": 90,
+      "instagram": 90,
+      "medium": 45,
+      "pinterest": 90,
+      "quora": 75,
+      "reddit": 90,
+      "tiktok": 90
+    },
+    "days": 15
   },
   "posts": {
     "today": 0,
-    "all_time": 0,
-    "by_platform": {}
+    "all_time": 871,
+    "by_platform": {
+      "Pinterest": 171,
+      "TikTok": 274,
+      "Instagram Story": 188,
+      "Instagram": 25,
+      "Medium": 33,
+      "Reddit": 130,
+      "Quora": 42,
+      "Bluesky": 2,
+      "System": 4,
+      "YouTube": 1,
+      "X": 1
+    }
   },
   "orchestrator": {
-    "days_run": 26,
-    "last_run": "2026-07-20",
-    "today_status": "8/9 phases completed",
-    "today_completed": 8
+    "days_run": 27,
+    "last_run": "2026-07-21",
+    "today_status": "7/9 phases completed",
+    "today_completed": 7
   },
   "mcp": {
     "mcp_client": {
@@ -27,9 +47,9 @@
     }
   },
   "disk": {
-    "queue": "4509 KB",
-    "agents": "6738 KB",
+    "queue": "5200 KB",
+    "agents": "7199 KB",
     "content": "8 KB",
-    "engine": "219 KB"
+    "engine": "243 KB"
   }
 }

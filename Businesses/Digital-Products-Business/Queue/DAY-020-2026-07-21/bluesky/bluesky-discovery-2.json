@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-f1779d1d",
+  "brief_id": "f1779d1d-ddad-4e22-8e37-49aa17e78550",
+  "source_brief": "f1779d1d-ddad-4e22-8e37-49aa17e78550",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "The truth about Support Systems that nobody talks about.\n\nSupport Systems is one of the most effective tools for calming an overactive nervous system\n\nShare this with someone who needs to hear it",
+  "hook": "The truth about Support Systems that nobody talks about.",
+  "cta": "Share this with someone who needs to hear it",
+  "references": [],
+  "content_type": "discovery",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "The truth about Support Systems that nobody talks about."
+    },
+    {
+      "type": "body",
+      "text": "Support Systems is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Share this with someone who needs to hear it"
+    }
+  ],
+  "character_count": 195,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-21T10:59:43.279732+00:00"
+}

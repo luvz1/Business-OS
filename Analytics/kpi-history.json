@@ -1,37 +1,16 @@
 [
   {
-    "date": "2026-07-16",
-    "queue_total": 0,
-    "posts_today": 0,
-    "posts_all_time": 0,
-    "days_automated": 21
-  },
-  {
-    "date": "2026-07-17",
-    "queue_total": 0,
-    "posts_today": 0,
-    "posts_all_time": 0,
-    "days_automated": 22
-  },
-  {
-    "date": "2026-07-18",
-    "queue_total": 0,
-    "posts_today": 0,
-    "posts_all_time": 0,
-    "days_automated": 23
-  },
-  {
-    "date": "2026-07-19",
-    "queue_total": 0,
-    "posts_today": 0,
-    "posts_all_time": 0,
-    "days_automated": 24
-  },
-  {
     "date": "2026-07-20",
-    "queue_total": 0,
+    "queue_total": 494,
+    "posts_today": 8,
+    "posts_all_time": 871,
+    "days_automated": 26
+  },
+  {
+    "date": "2026-07-21",
+    "queue_total": 532,
     "posts_today": 0,
-    "posts_all_time": 0,
-    "days_automated": 25
+    "posts_all_time": 871,
+    "days_automated": 26
   }
 ]

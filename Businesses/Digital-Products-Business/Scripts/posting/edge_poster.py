@@ -27,7 +27,10 @@ import json
 import os
 import re
 import sys
+import tempfile
 import time
+import urllib.parse
+import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
@@ -107,10 +110,17 @@ def get_day_number(day_dir: Path) -> int:
 
 
 def load_latest_queue() -> Optional[dict]:
-    """Load the most recent day queue."""
+    """Load the most recent day queue by date."""
+    from datetime import datetime as dt
+
+    def _sort_key(d: Path) -> str:
+        """Extract YYYY-MM-DD date from DAY-NNN-YYYY-MM-DD directory name."""
+        parts = d.name.split("-", 2)
+        return parts[-1] if len(parts) == 3 else d.name
+
     day_dirs = sorted(
         [d for d in QUEUE_DIR.glob("DAY-*") if d.is_dir() and d.name.startswith("DAY-")],
-        key=lambda d: d.name,
+        key=_sort_key,
         reverse=True,
     )
     if not day_dirs:
@@ -350,6 +360,25 @@ def post_reddit(file_path: Path, parsed: dict) -> bool:
     page = context.new_page()
     success = False
 
+    def _is_login_page(p: "page") -> bool:
+        """Check if the current page is a Reddit login page."""
+        try:
+            login_text = p.text_content("body") or ""
+            lower = login_text.lower()[:5000]
+            login_indicators = ["sign in", "log in", "login", "password"]
+            return any(ind in lower for ind in login_indicators)
+        except Exception:
+            return False
+
+    def _screenshot_debug(label: str):
+        """Save a debug screenshot."""
+        try:
+            path = str(DPB_ROOT / "Analytics" / f"reddit-{label}.png")
+            page.screenshot(path=path)
+            print(f"  📸 Debug screenshot saved: {label}")
+        except Exception:
+            pass
+
     try:
         # Step 3: Navigate and fill form
         print(f"  [3/4] Navigating to Reddit submission page...")
@@ -365,13 +394,24 @@ def post_reddit(file_path: Path, parsed: dict) -> bool:
 
         current_url = page.url.lower()
 
+        # Check if we got redirected to a login page
+        if _is_login_page(page):
+            print(f"  ⚠️  Reddit login page detected! Session may have expired.")
+            print(f"  Please re-login: python Scripts/posting/edge_setup.py")
+            _screenshot_debug("login-redirect")
+            log("reddit", "failed", "Login required — session expired")
+            page.close()
+            context.close()
+            pw.stop()
+            return False
+
         # Try old Reddit form first — check if elements actually loaded
         on_old_reddit = "old.reddit.com" in current_url
         if on_old_reddit:
             # Verify old Reddit actually has the form (not a login/redirect page)
             has_form = page.query_selector('input[name="title"]') is not None
             if not has_form:
-                print(f"  Old Reddit form not found — likely login page or redirect")
+                print(f"  Old Reddit form not found — trying new Reddit")
                 on_old_reddit = False
 
         if on_old_reddit:
@@ -468,6 +508,17 @@ def post_reddit(file_path: Path, parsed: dict) -> bool:
                 wait_until="domcontentloaded",
             )
             time.sleep(3)
+
+            # Check for login redirect
+            if _is_login_page(page):
+                print(f"  ⚠️  Reddit login page detected! Session may have expired.")
+                print(f"  Please re-login: python Scripts/posting/edge_setup.py")
+                _screenshot_debug("login-redirect-new")
+                log("reddit", "failed", "Login required — session expired")
+                page.close()
+                context.close()
+                pw.stop()
+                return False
 
             # Dismiss any community guidelines / cookie overlays
             page.evaluate("""
@@ -571,13 +622,22 @@ def post_reddit(file_path: Path, parsed: dict) -> bool:
                 })()
             """)
             print(f"  Submit result: {submit_result}")
-            time.sleep(5)
 
-            final_url = page.url.lower()
-            if "submit" not in final_url or "comments" in final_url:
-                success = True
-                print(f"  ✅ Post submitted to Reddit!")
-            else:
+            # Wait longer for Reddit to process — up to 20 seconds
+            for wait_sec in range(20):
+                time.sleep(1)
+                current_url = page.url.lower()
+                if "submit" not in current_url or "comments" in current_url:
+                    success = True
+                    print(f"  ✅ Post submitted to Reddit! (took {wait_sec+1}s)")
+                    break
+                # Check for error indicators
+                if "error" in current_url or "invalid" in current_url:
+                    print(f"  ⚠️  Error URL detected: {current_url[:80]}")
+                    break
+
+            if not success:
+                final_url = page.url.lower()
                 print(f"  ⚠️  May have failed (URL: {final_url[:80]})")
 
         # Step 4: Log result
@@ -668,6 +728,26 @@ def post_quora(file_path: Path, parsed: dict) -> bool:
         time.sleep(4)
         print(f"  URL: {page.url[:80]}")
 
+        # Check for login redirect immediately
+        has_login = page.evaluate("""
+            () => {
+                const body = document.body ? (document.body.textContent || '').toLowerCase().slice(0, 5000) : '';
+                return body.includes('log in') || body.includes('sign in') ||
+                       body.includes('login') || body.includes('email') && body.includes('password');
+            }
+        """)
+        if has_login:
+            print(f"  ⚠️  Quora login page detected! Session may have expired.")
+            try:
+                page.screenshot(path=str(DPB_ROOT / "Analytics" / "quora-login.png"))
+            except Exception:
+                pass
+            log("quora", "failed", "Login required — session expired")
+            page.close()
+            context.close()
+            pw.stop()
+            return False
+
         # Check if we landed on the general answer feed or got redirected
         on_answer_page = "answer" in page.url.lower()
         if not on_answer_page:
@@ -700,33 +780,25 @@ def post_quora(file_path: Path, parsed: dict) -> bool:
         print(f"  Looking for answer button...")
         answer_clicked = page.evaluate("""
             () => {
-                // Try several possible answer button selectors
-                const selectors = [
-                    'button:has-text("Write an answer")',
-                    'a:has-text("Write an answer")',
-                    'button:has-text("Answer")',
-                    'a[href*="/answer"]',
-                    '[data-testid*="answer"]',
-                ];
-                for (const sel of selectors) {
-                    try {
-                        const el = document.querySelector(sel);
-                        if (el && el.offsetWidth > 0 && el.offsetHeight > 0) {
-                            el.click();
-                            return sel;
-                        }
-                    } catch(e) {}
-                }
-                // Manual scan as fallback
-                const allEls = document.querySelectorAll('button, a');
+                // Manual text scanning only — no :has-text() pseudo-selectors
+                // (those are Playwright extensions, not standard CSS)
+                const allEls = document.querySelectorAll('button, a, span, div');
                 for (const el of allEls) {
                     const txt = (el.textContent || '').toLowerCase().trim();
-                    if (txt === 'answer' || txt === 'write an answer' || txt.startsWith('answer (')) {
+                    if (txt === 'answer' || txt === 'write an answer' ||
+                        txt.includes('write an answer') || txt.startsWith('answer (') ||
+                        txt.includes('write answer')) {
                         if (el.offsetWidth > 0 && el.offsetHeight > 0) {
                             el.click();
-                            return 'manual-' + txt;
+                            return 'found-' + txt.slice(0, 30);
                         }
                     }
+                }
+                // Try data-testid as secondary approach
+                const byTestId = document.querySelector('[data-testid*="answer" i]');
+                if (byTestId && byTestId.offsetWidth > 0) {
+                    byTestId.click();
+                    return 'testid';
                 }
                 return 'not-found';
             }
@@ -783,16 +855,41 @@ def post_quora(file_path: Path, parsed: dict) -> bool:
                 }
             """)
             print(f"  Submit: {submit_result}")
-            time.sleep(5)
 
-            # Check if we left the answer page
-            final_url = page.url.lower()
-            if "answer" not in final_url or "question" in final_url:
-                print(f"  ✅ Answer posted to Quora!")
-                success = True
-            else:
-                print(f"  ⚠️  May still be on answer page: {final_url[:60]}")
-                # Take a screenshot
+            # Wait longer for Quora to process — up to 20 seconds
+            for wait_sec in range(20):
+                time.sleep(1)
+                # Check if editor disappeared (answer submitted successfully)
+                editor_still_visible = page.evaluate("""
+                    () => {
+                        const editor = document.querySelector(
+                            'div[contenteditable="true"][role="textbox"], ' +
+                            'div[contenteditable="true"][aria-label*="answer" i]'
+                        );
+                        if (!editor) return 'no-editor';
+                        return editor.offsetWidth > 100 && editor.offsetHeight > 50 ? 'visible' : 'hidden';
+                    }
+                """)
+                current_url = page.url.lower()
+                if editor_still_visible == 'no-editor' or editor_still_visible == 'hidden':
+                    success = True
+                    print(f"  ✅ Answer posted to Quora! (editor closed after {wait_sec+1}s)")
+                    break
+                # Check for success indicators on page
+                has_success = page.evaluate("""
+                    () => {
+                        const body = document.body ? document.body.textContent || '' : '';
+                        return body.includes('answer saved') || body.includes('answer posted') ||
+                               body.includes('thanks for your answer') || body.includes('successfully posted');
+                    }
+                """)
+                if has_success:
+                    success = True
+                    print(f"  ✅ Answer posted to Quora! (success text found after {wait_sec+1}s)")
+                    break
+
+            if not success:
+                print(f"  ⚠️  May still be on answer page")
                 try:
                     page.screenshot(path=str(DPB_ROOT / "Analytics" / "quora-fail.png"))
                 except Exception:
@@ -991,6 +1088,83 @@ def post_medium(file_path: Path, parsed: dict) -> bool:
         print(f"  ✅ Body content written ({len(paragraphs)} paragraphs)")
 
         time.sleep(2)
+
+        # ── Generate & insert article image via Pollinations ──────────────
+        try:
+            print(f"  Generating article image via Pollinations...")
+            # Create image prompt from article title
+            img_prompt = f"Calm serene nature scene, soft gradient colors, mental wellness, meditation, peace, minimalist, {title[:60]}"
+            img_api_url = (
+                "https://image.pollinations.ai/prompt/"
+                f"{urllib.parse.quote(img_prompt)}"
+                "?width=1024&height=768&model=flux&nofeed=true"
+            )
+            resp = urllib.request.urlopen(img_api_url, timeout=30)
+            img_data = resp.read()
+
+            # Save to temporary file
+            tmp_img = tempfile.NamedTemporaryFile(suffix=".png", delete=False)
+            tmp_img.write(img_data)
+            tmp_img.close()
+            tmp_img_path = tmp_img.name
+            print(f"  ✅ Image generated ({len(img_data)} bytes)")
+
+            # Insert image into Medium ProseMirror editor
+            page.keyboard.press("Enter")
+            page.keyboard.press("Enter")
+            time.sleep(1)
+
+            with page.expect_file_chooser(timeout=15000) as fc_info:
+                # Click "+" button in Medium's editor toolbar
+                page.evaluate("""
+                    () => {
+                        const btns = document.querySelectorAll('button');
+                        for (const btn of btns) {
+                            const label = (btn.getAttribute('aria-label') || '').toLowerCase();
+                            if ((label.includes('add') || label.includes('insert')) && btn.offsetWidth > 0) {
+                                btn.click(); return;
+                            }
+                        }
+                    }
+                """)
+                time.sleep(1.5)
+
+                # Click "Image" option in the popup menu
+                page.evaluate("""
+                    () => {
+                        const items = document.querySelectorAll('[role="menuitemradio"], [role="menuitem"], button');
+                        for (const it of items) {
+                            const txt = (it.textContent || '').toLowerCase().trim();
+                            if ((txt === 'image' || txt.includes('image') || txt.includes('photo') || txt.includes('upload')) && it.offsetWidth > 0) {
+                                it.click(); return;
+                            }
+                        }
+                        // Fallback: aria-label
+                        for (const it of items) {
+                            const label = (it.getAttribute('aria-label') || '').toLowerCase();
+                            if ((label === 'image' || label.includes('image')) && it.offsetWidth > 0) {
+                                it.click(); return;
+                            }
+                        }
+                    }
+                """)
+                time.sleep(1.5)
+
+            # Provide image file to the file chooser
+            fc = fc_info.value
+            fc.set_files(tmp_img_path)
+            print(f"  ✅ Image uploaded to Medium editor")
+            time.sleep(6)  # Wait for Medium to upload + embed
+
+            # Clean up temp file
+            try:
+                os.unlink(tmp_img_path)
+            except Exception:
+                pass
+
+        except Exception as e:
+            print(f"  ⚠️  Image generation/upload skipped: {e}")
+            # Non-blocking — article publishes fine without image
 
         # Publish
         print(f"  Publishing...")

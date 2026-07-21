@@ -196,7 +196,7 @@ def load_latest_queue() -> Optional[dict]:
     """Load the most recent day queue."""
     day_dirs = sorted(
         [d for d in QUEUE_DIR.glob("DAY-*") if d.is_dir() and d.name.startswith("DAY-")],
-        key=lambda d: d.name,
+        key=lambda d: d.name.split("-", 2)[-1] or d.name,
         reverse=True,
     )
     if not day_dirs:

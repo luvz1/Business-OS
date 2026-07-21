@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-ffc22bff",
+  "brief_id": "ffc22bff-d5d8-474e-b525-a4b6730fedd7",
+  "source_brief": "ffc22bff-d5d8-474e-b525-a4b6730fedd7",
+  "platform": "reddit",
+  "format": "reddit_post",
+  "script_body": "I learned this about Support Systems the hard way.\n\n\u2022 Support Systems is one of the most effective tools for calming an overactive nervous system\n\u2022 Most people overcomplicate Support Systems \u2014 the real power is in consistency, not intensity\n\u2022 Research shows Support Systems activates the parasympathetic nervous system within 2-5 minutes\n\u2022 Support Systems works best when integrated into a complete anxiety management system\n\u2022 Relatable opening scenario\n\n\n\nFollow @thecalmmindz for daily anxiety relief tips",
+  "hook": "I learned this about Support Systems the hard way.",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "references": [],
+  "content_type": "trust",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "I learned this about Support Systems the hard way."
+    },
+    {
+      "type": "body",
+      "text": "\u2022 Support Systems is one of the most effective tools for calming an overactive nervous system\n\u2022 Most people overcomplicate Support Systems \u2014 the real power is in consistency, not intensity\n\u2022 Research shows Support Systems activates the parasympathetic nervous system within 2-5 minutes\n\u2022 Support Systems works best when integrated into a complete anxiety management system\n\u2022 Relatable opening scenario"
+    },
+    {
+      "type": "cta",
+      "text": "\n\nFollow @thecalmmindz for daily anxiety relief tips"
+    }
+  ],
+  "character_count": 507,
+  "formatting_notes": "Story format with paragraphs. Subreddit-specific tone. Value-first.",
+  "status": "completed",
+  "created_at": "2026-07-21T10:59:50.333369+00:00"
+}

@@ -61,7 +61,7 @@ def count_queue_items() -> dict:
     """Count items in Queue by platform."""
     counts = {"total": 0, "by_platform": {}, "days": 0}
     day_dirs = sorted(
-        [d for d in QUEUE_DIR.iterdir() if d.is_dir() and d.name.startswith("day-")]
+        [d for d in QUEUE_DIR.iterdir() if d.is_dir() and d.name.startswith("DAY-")]
     )
     counts["days"] = len(day_dirs)
 
@@ -363,13 +363,22 @@ def aggregate_daily_kpi():
     else:
         history = []
 
-    history.append({
+    # Upsert: replace existing entry for today rather than duplicating
+    entry = {
         "date": today,
         "queue_total": queue["total"],
         "posts_today": posts["today"],
         "posts_all_time": posts["all_time"],
         "days_automated": orchestrator["days_run"],
-    })
+    }
+    updated = False
+    for i, h in enumerate(history):
+        if isinstance(h, dict) and h.get("date") == today:
+            history[i] = entry
+            updated = True
+            break
+    if not updated:
+        history.append(entry)
     # Keep last 90 days
     history = history[-90:]
     history_path.write_text(json.dumps(history, indent=2), encoding="utf-8")

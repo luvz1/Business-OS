@@ -96,7 +96,7 @@ def load_latest_queue() -> Optional[dict]:
     queue_base = DPB_ROOT / "Queue"
     day_dirs = sorted(
         [d for d in queue_base.glob("DAY-*") if d.is_dir() and d.name.startswith("DAY-")],
-        key=lambda d: d.name,
+        key=lambda d: d.name.split("-", 2)[-1] or d.name,
         reverse=True,
     )
     if not day_dirs:

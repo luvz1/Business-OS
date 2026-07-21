@@ -419,7 +419,7 @@ class AnalyticsCollector:
         """Normalize a raw event dict to the standard schema."""
         record: dict[str, Any] = {
             "post_id": raw.get("post_id") or raw.get("postId") or raw.get("id", ""),
-            "platform": raw.get("platform", ""),
+            "platform": self._normalize_platform(raw.get("platform", "")),
             "action": self._map_action(raw, source),
             "timestamp": raw.get("timestamp") or raw.get("created_at") or raw.get("time", now_iso()),
             "details": {},
@@ -455,6 +455,71 @@ class AnalyticsCollector:
             return "publish_fail"
 
         return "publish_attempt"
+
+    # ── Platform Normalization ────────────────────────────────────────────────
+
+    PLATFORM_ALIASES: dict[str, str] = {
+        # TikTok variants
+        "tiktok": "TikTok",
+        # Pinterest variants
+        "pinterest": "Pinterest",
+        # Instagram variants
+        "instagram": "Instagram",
+        "instagram story": "Instagram Story",
+        "instagram_stories": "Instagram Story",
+        "instagram_reels": "Instagram Reels",
+        "instagram_reel": "Instagram Reels",
+        # Facebook variants
+        "facebook": "Facebook",
+        "facebook_page": "Facebook",
+        # LinkedIn variants
+        "linkedin": "LinkedIn",
+        "linkedin_pages": "LinkedIn",
+        # X/Twitter variants
+        "x": "X",
+        "twitter": "X",
+        # Bluesky variants
+        "bluesky": "Bluesky",
+        # YouTube variants
+        "youtube": "YouTube",
+        # Reddit variants
+        "reddit": "Reddit",
+        # Quora variants
+        "quora": "Quora",
+        # Medium variants
+        "medium": "Medium",
+        # Threads variants
+        "threads": "Threads",
+        # System events
+        "system": "System",
+    }
+
+    def _normalize_platform(self, raw_platform: str) -> str:
+        """Normalize platform name to canonical form."""
+        key = raw_platform.strip().lower()
+        return self.PLATFORM_ALIASES.get(key, raw_platform.strip())
+
+    def renormalize_all(self) -> int:
+        """Re-normalize all existing records (fix platform names, etc.).
+
+        Returns number of records updated.
+        """
+        count = 0
+        for record in self._store.get("records", []):
+            old_platform = record.get("platform", "")
+            new_platform = self._normalize_platform(old_platform)
+            if new_platform != old_platform:
+                record["platform"] = new_platform
+                count += 1
+        if count:
+            self._save_store()
+        return count
+
+    def clear_and_reingest(self) -> dict[str, int]:
+        """Clear store and re-ingest all sources from scratch."""
+        self._store = {"records": [], "last_updated": now_iso()}
+        counts = self.ingest_all()
+        return counts
 
     def _record_event(self, event: dict) -> None:
         """Record a single event into the store."""

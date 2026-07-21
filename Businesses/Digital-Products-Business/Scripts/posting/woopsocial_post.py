@@ -13,12 +13,22 @@ import json
 import os
 import sys
 import argparse
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
 
 import requests
 from dotenv import load_dotenv
+
+# ── Local media card generator for TikTok PHOTO / Instagram Feed ───────────
+MEDIA_GEN_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(MEDIA_GEN_DIR))
+try:
+    from media_card_generator import generate_card
+    HAS_MEDIA_GEN = True
+except ImportError:
+    HAS_MEDIA_GEN = False
 
 # Load environment variables from DPB .env
 _dpb_env = Path(__file__).resolve().parent.parent.parent / ".env"
@@ -64,11 +74,132 @@ def api_headers() -> dict:
     }
 
 
+def api_headers_binary() -> dict:
+    """Headers for binary upload requests (no JSON content-type)."""
+    return {
+        "Authorization": f"Bearer {API_KEY}",
+    }
+
+
+def upload_media(file_path: Path) -> Optional[str]:
+    """Upload a media file to WooSocial and return its media ID.
+
+    Flow:
+      1. Create upload session (POST /media/upload-sessions)
+      2. PUT file bytes to the presigned URL
+      3. Complete session (POST /media/upload-sessions/{id}/complete)
+
+    Returns mediaId string on success, None on failure.
+    """
+    file_size = file_path.stat().st_size if file_path.exists() else 0
+    if file_size == 0:
+        print(f"  [X] Media file empty or missing: {file_path}")
+        return None
+
+    print(f"  [UPLOAD] Creating upload session ({file_size} bytes)...")
+
+    # Step 1: Create upload session
+    try:
+        resp = requests.post(
+            f"{API_BASE}/media/upload-sessions",
+            headers=api_headers(),
+            json={
+                "fileSizeInBytes": file_size,
+                "projectId": PROJECT_ID,
+            },
+        )
+        if resp.status_code not in (200, 201):
+            print(f"  [X] Failed to create upload session: {resp.status_code} {resp.text[:200]}")
+            return None
+
+        session_data = resp.json()
+        session_id = session_data.get("id") or session_data.get("uploadSessionId")
+        parts = session_data.get("parts", [])
+
+        if not session_id:
+            print(f"  [X] No session ID in response: {resp.text[:200]}")
+            return None
+
+        print(f"  [UPLOAD] Session {session_id} created with {len(parts)} part(s)")
+    except Exception as e:
+        print(f"  [X] Upload session error: {e}")
+        return None
+
+    # Step 2: Upload file bytes to each presigned URL
+    with open(file_path, "rb") as f:
+        file_bytes = f.read()
+
+    for i, part in enumerate(parts):
+        upload_url = part.get("uploadUrl")
+        if not upload_url:
+            print(f"  [X] Part {i} has no upload URL")
+            continue
+
+        # Determine byte range for this part
+        part_size = part.get("size") or part.get("partSizeInBytes", file_size)
+        start = i * part_size if part.get("partNumber") else 0
+        chunk = file_bytes[start:start + part_size]
+
+        try:
+            put_resp = requests.put(upload_url, data=chunk, headers=api_headers_binary())
+            if put_resp.status_code not in (200, 201, 204):
+                print(f"  [X] Part {i} upload failed: {put_resp.status_code}")
+                return None
+            print(f"  [UPLOAD] Part {i + 1}/{len(parts)} uploaded")
+        except Exception as e:
+            print(f"  [X] Part {i} upload error: {e}")
+            return None
+
+    # If no presigned URL parts, try single-part upload
+    if not parts:
+        # Some API versions return a single uploadUrl instead of parts array
+        upload_url = session_data.get("uploadUrl")
+        if upload_url:
+            try:
+                put_resp = requests.put(upload_url, data=file_bytes,
+                                        headers=api_headers_binary())
+                if put_resp.status_code not in (200, 201, 204):
+                    print(f"  [X] Single-part upload failed: {put_resp.status_code}")
+                    return None
+                print(f"  [UPLOAD] File uploaded (single part)")
+            except Exception as e:
+                print(f"  [X] Single-part upload error: {e}")
+                return None
+
+    # Step 3: Complete the upload session
+    try:
+        complete_resp = requests.post(
+            f"{API_BASE}/media/upload-sessions/{session_id}/complete",
+            headers=api_headers(),
+        )
+        if complete_resp.status_code not in (200, 201):
+            print(f"  [X] Failed to complete upload: {complete_resp.status_code} {complete_resp.text[:200]}")
+            return None
+
+        media_data = complete_resp.json()
+        # Response shape varies — try multiple keys
+        media_id = (
+            media_data.get("id")
+            or media_data.get("mediaId")
+            or (media_data.get("mediaItem") or {}).get("id")
+            or (media_data.get("data") or {}).get("id")
+        )
+        if media_id:
+            print(f"  [OK] Media uploaded: {media_id}")
+            return media_id
+        else:
+            print(f"  [X] No media ID in completion response: {complete_resp.text[:200]}")
+            return None
+    except Exception as e:
+        print(f"  [X] Upload completion error: {e}")
+        return None
+
+
 def get_today_queue() -> Optional[dict]:
     """Load today's queue manifest."""
     day_dirs = sorted(
         [d for d in QUEUE_DIR.glob("DAY-*") if d.is_dir() and d.name.startswith("DAY-")],
-        key=lambda d: d.name,
+        key=lambda d: d.name.split("-", 2)[-1] or d.name,
         reverse=True,
     )
     if not day_dirs:
@@ -112,14 +243,43 @@ def validate_post(post_data: dict) -> bool:
         return False
 
 
-def post_to_instagram(text: str, media_ids: list[str] | None = None) -> bool:
-    """Post to Instagram -- requires at least one media item."""
+def post_to_instagram(
+    text: str,
+    media_ids: list[str] | None = None,
+    post_type: str = "POST",
+) -> bool:
+    """Post to Instagram Feed or Reel — generates an image card if no media supplied.
+
+    Args:
+        text: Caption text for the post.
+        media_ids: Pre-existing WooSocial media IDs (images for POST, videos for REEL).
+                   When None or empty, generates a branded image and posts as POST.
+        post_type: "POST" (feed images), "REEL" (video), or "STORY". Defaults to POST
+                   when auto-generating media.
+
+    Instagram supports POST (feed images/video), REEL (short-form video), and
+    STORY (ephemeral). When no pre-existing media is supplied, the function
+    generates a branded image card on-the-fly and posts as POST.
+    """
     content: list[dict] = [{}]
     if text:
         content[0]["text"] = text
-    if media_ids:
+
+    resolved_type = post_type
+    resolved_media_ids = list(media_ids) if media_ids else []
+
+    if not resolved_media_ids:
+        # No media supplied — auto-generate a branded image and post as POST
+        resolved_type = "POST"
+        media_id = _generate_and_upload_media(text, "instagram-feed")
+        if media_id:
+            resolved_media_ids = [media_id]
+        elif FALLBACK_MEDIA_IDS:
+            resolved_media_ids = [FALLBACK_MEDIA_IDS[0]]
+
+    if resolved_media_ids:
         content[0]["media"] = [
-            {"type": "MEDIA_LIBRARY", "mediaId": mid} for mid in media_ids
+            {"type": "MEDIA_LIBRARY", "mediaId": mid} for mid in resolved_media_ids
         ]
 
     post_data = {
@@ -129,16 +289,16 @@ def post_to_instagram(text: str, media_ids: list[str] | None = None) -> bool:
             {
                 "platform": "INSTAGRAM",
                 "socialAccountId": ACCOUNTS["instagram"]["id"],
-                "postType": "POST" if media_ids else "TEXT_ONLY",
+                "postType": resolved_type,
             }
         ],
     }
 
-    if not media_ids:
-        print("  [!] Instagram requires media. Skipping text-only post.")
+    if not resolved_media_ids:
+        print("  [!] Instagram Feed requires media. No media available.")
         return False
 
-    return _execute_post(post_data, "Instagram")
+    return _execute_post(post_data, f"Instagram ({resolved_type})")
 
 
 def post_to_pinterest(text: str, board_id: str, media_id: Optional[str] = None) -> bool:
@@ -164,20 +324,73 @@ def post_to_pinterest(text: str, board_id: str, media_id: Optional[str] = None) 
     return _execute_post(post_data, "Pinterest")
 
 
-def post_to_tiktok(text: str, media_ids: list[str] | None = None) -> bool:
-    """Post to TikTok — VIDEO first.
+def _generate_and_upload_media(text: str, platform_tag: str = "tiktok") -> Optional[str]:
+    """Generate a text-overlay card image and upload it to WooSocial.
 
-    TikTok content is always VIDEO-first. No PHOTO carousels.
-    Media is optional — screen recordings, talking head, or text-on-screen
-    animations work without pre-uploaded media assets.
+    Args:
+        text: The text content to render on the card.
+        platform_tag: Tag for the filename (tiktok, instagram, etc.).
+
+    Returns:
+        WooSocial mediaId if successful, None otherwise.
+    """
+    if not HAS_MEDIA_GEN:
+        print(f"  [X] Media card generator not available. Install Pillow: pip install Pillow")
+        return None
+
+    output_dir = ROOT / "Services" / "output" / "media-cards"
+    output_dir.mkdir(parents=True, exist_ok=True)
+    filename = f"{platform_tag}-{uuid.uuid4().hex[:12]}.png"
+    output_path = output_dir / filename
+
+    result = generate_card(text, output_path=output_path)
+    if not result:
+        print(f"  [X] Failed to generate card image")
+        return None
+
+    print(f"  [OK] Card generated: {output_path}")
+    return upload_media(output_path)
+
+
+def post_to_tiktok(
+    text: str,
+    media_ids: list[str] | None = None,
+    post_type: str = "PHOTO",
+) -> bool:
+    """Post to TikTok — supports both VIDEO and PHOTO modes.
+
+    Args:
+        text: Caption text for the post.
+        media_ids: Pre-existing WooSocial media IDs (video files for VIDEO mode,
+                   images for PHOTO mode). When None or empty, generates a branded
+                   text-overlay image and posts as PHOTO.
+        post_type: "VIDEO" or "PHOTO". Determined automatically when media_ids
+                   are provided; defaults to PHOTO with auto-generated image otherwise.
+
+    TikTok supports both VIDEO (requires at least one video in media) and PHOTO
+    (requires at least one image). When no pre-existing media is supplied, the
+    function generates a branded image card on-the-fly and posts as PHOTO.
     """
     content: list[dict] = [{}]
     if text:
         content[0]["text"] = text
-    if media_ids:
+
+    resolved_type = post_type
+    resolved_media_ids = list(media_ids) if media_ids else []
+
+    if resolved_media_ids:
+        # Use provided media as-is
         content[0]["media"] = [
-            {"type": "MEDIA_LIBRARY", "mediaId": mid} for mid in media_ids
+            {"type": "MEDIA_LIBRARY", "mediaId": mid} for mid in resolved_media_ids
         ]
+    else:
+        # No media supplied — auto-generate a branded image and post as PHOTO
+        resolved_type = "PHOTO"
+        media_id = _generate_and_upload_media(text, "tiktok")
+        if media_id:
+            content[0]["media"] = [{"type": "MEDIA_LIBRARY", "mediaId": media_id}]
+        else:
+            print(f"  [WARN] No media available — TikTok will likely reject the post")
 
     post_data = {
         "content": content,
@@ -186,20 +399,20 @@ def post_to_tiktok(text: str, media_ids: list[str] | None = None) -> bool:
             {
                 "platform": "TIKTOK",
                 "socialAccountId": ACCOUNTS["tiktok"]["id"],
-                "postType": "VIDEO",  # Always VIDEO — no PHOTO carousels (avoids ffmpeg corrupt image issues)
+                "postType": resolved_type,
                 "privacyLevel": "PUBLIC_TO_EVERYONE",
                 "allowComment": True,
                 "allowDuet": True,
                 "allowStitch": True,
                 "isYourBrand": True,
                 "isBrandedContent": False,
-                "autoAddMusic": True,  # Trending audio for all video content
+                "autoAddMusic": True,
                 "postMode": "DIRECT_POST",
             }
         ],
     }
 
-    return _execute_post(post_data, "TikTok")
+    return _execute_post(post_data, f"TikTok ({resolved_type})")
 
 
 def _execute_post(post_data: dict, platform_name: str) -> bool:
@@ -358,8 +571,8 @@ def _post_from_package(package_path: Path) -> bool:
     ok = False
 
     if platform == "tiktok":
-        print(f"\n  TikTok VIDEO (from package): {post_text[:80]}...")
-        ok = post_to_tiktok(post_text)  # VIDEO-first — no media required
+        print(f"\n  TikTok (from package): {post_text[:80]}...")
+        ok = post_to_tiktok(post_text)  # Auto-generates PHOTO card when no media provided
     elif platform == "instagram":
         print(f"\n  Instagram (from package): {post_text[:80]}...")
         ok = post_to_instagram(post_text, media_ids=FALLBACK_MEDIA_IDS[:1])
@@ -445,8 +658,8 @@ def main():
             print(f"\n  Pinterest: {args.text[:80]}...")
             ok = post_to_pinterest(args.text, PINTEREST_BOARDS["anxiety-tools"], media_id=fb[0])
         elif args.platform == "tiktok":
-            print(f"\n  TikTok VIDEO: {args.text[:80]}...")
-            ok = post_to_tiktok(args.text)  # VIDEO-first — no media required
+            print(f"\n  TikTok PHOTO: {args.text[:80]}...")
+            ok = post_to_tiktok(args.text)  # Auto-generates PHOTO card when no media provided
         elif args.platform == "instagram":
             print(f"\n  Instagram: {args.text[:80]}...")
             ok = post_to_instagram(args.text, media_ids=fb[:1])
@@ -468,11 +681,11 @@ def main():
 
     print(f"\n  >> Posting Queue: {day_dir.name}")
 
-    # Post TikTok (VIDEO-first — no pre-uploaded media needed)
+    # Post TikTok (PHOTO mode with auto-generated branded image cards)
     if args.platform is None or args.platform == "tiktok":
         tiktok_files = list((day_dir / "tiktok").glob("*.md"))
         if tiktok_files:
-            print(f"\n  TikTok -- {len(tiktok_files)} VIDEO posts")
+            print(f"\n  TikTok -- {len(tiktok_files)} PHOTO posts")
             for tf in tiktok_files[:3]:
                 content = tf.read_text(encoding="utf-8")
                 lines = content.strip().split("\n")
@@ -481,7 +694,7 @@ def main():
                     if l.strip() and not l.startswith("<!--") and not l.startswith("#")
                 )[:500]
                 if caption:
-                    post_to_tiktok(caption)  # VIDEO-first — no media payload
+                    post_to_tiktok(caption)  # Generates image card + uploads as PHOTO
 
     # Post Instagram Stories
     if args.platform is None or args.platform == "story":
@@ -498,6 +711,29 @@ def main():
                         break
                 if caption:
                     post_story(caption)
+
+    # Post Instagram Feed (regular posts, not Stories)
+    # Uses the same instagram/ queue directory as Stories but posts as Feed.
+    if args.platform is None or args.platform == "instagram":
+        ig_feed_files = list((day_dir / "instagram").glob("*.md"))
+        if ig_feed_files:
+            print(f"\n  Instagram Feed -- {len(ig_feed_files)} posts available")
+            for ff in ig_feed_files[:2]:  # Limit to 2 feed posts per cycle
+                content = ff.read_text(encoding="utf-8")
+                lines = content.strip().split("\n")
+                caption = ""
+                for l in lines:
+                    if l.startswith("# "):
+                        caption = l.replace("# ", "").strip()
+                        break
+                if not caption:
+                    for l in lines:
+                        stripped = l.strip()
+                        if stripped and not stripped.startswith("**") and not stripped.startswith("<!--"):
+                            caption = stripped[:300]
+                            break
+                if caption:
+                    post_to_instagram(caption)
 
     # Post Pinterest
     if args.platform is None or args.platform == "pinterest":

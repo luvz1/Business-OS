@@ -1,0 +1,52 @@
+{
+  "date": "2026-07-21",
+  "generated_at": "2026-07-21T04:35:36.731855",
+  "kpis": {
+    "operations_health_score": 57.1,
+    "operations_reliability": 100.0,
+    "phases_completed_today": 0,
+    "total_failures": 0,
+    "automated_days": 7,
+    "active_alerts": 0,
+    "healing_actions": 0
+  },
+  "sources": {
+    "orchestrator_state": {
+      "total_days_run": 7,
+      "total_failures": 0,
+      "last_full_run": "2026-07-21",
+      "phase_history_count": 7,
+      "recent_phases": {
+        "1": "completed",
+        "2": "completed",
+        "3": "completed",
+        "4": "completed",
+        "5": "completed",
+        "6": "completed",
+        "9": "completed"
+      }
+    },
+    "heartbeat": {
+      "last_action": "oneshot_complete",
+      "last_status": "alive",
+      "today_completed": 7,
+      "pid": 29796
+    },
+    "health": {
+      "overall": "WARN",
+      "healthy": 4,
+      "warnings": 2,
+      "failures": 0,
+      "total_checks": 7
+    },
+    "failures": {
+      "total_entries": 0
+    },
+    "healing": {
+      "total_actions": 0
+    },
+    "operations_log": {
+      "entries": 0
+    }
+  }
+}

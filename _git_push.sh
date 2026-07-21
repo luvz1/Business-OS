@@ -2,29 +2,26 @@
 cd "$(dirname "$0")"
 set -e
 
+echo "=== Git Add (CL files only) ==="
+git add .github/workflows/continuous-learning.yml Agents/Continuous-Learning-Agent/ Businesses/Digital-Products-Business/Continuous-Learning/
+
+echo ""
 echo "=== Git Status ==="
 git status --short
 
 echo ""
-echo "=== Git Add ==="
-# Add all new files and modifications
-git add -A
-
-echo ""
-echo "=== Git Diff (summary) ==="
-git diff --cached --stat
-
-echo ""
 echo "=== Git Commit ==="
-git commit -m "fix: Complete Sales-Agent operational + email pipeline wiring
+git commit -m "Complete CL Level 3 upgrades — structured logging, error aggregation, markdown reports, file watcher, improvement feedback loop
 
-- Create Scripts/email_lib.py — shared LeadManager with JSONL/CSV storage
-- Create Scripts/email_queue_worker.py — 15-min cron queue cycle
-- Create Agents/Sales-Agent/agent.py — pipeline orchestrator CLI
-- Rewrite Systems/Sales-System/ — 7 docs from aspirational to operational
-- Rewrite Agents/Sales-Agent/ skills (5) + workflows (1) — real pipeline docs
-- Update email_client.py with lead_nurture template
-- Update email_sequences.py with NURTURE_DAY_CONTENT
+- Add structured logging with RotatingFileHandler replacing all print()
+- Add error aggregation store with source breakdown (500-entry cap)
+- Add JSON-to-Markdown report converter with emoji status icons
+- Add real-time file watcher (--watch flag, polling, 30s interval)
+- Add improvement feedback loop scanning department inboxes
+- Wire feedback into meta-learning (adoption rates, error trends)
+- Wire watcher events into measurement and meta-learning
+- Update certification report to 88/95 (93%) — Level 2+ approaching Level 3
+- Seed .gitkeep files for 8 new subdirectories
 
 Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
 

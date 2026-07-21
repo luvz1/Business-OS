@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-07-21T04:35:36.618438",
+  "files": [
+    {
+      "path": "Operations/Orchestrator/.orchestrator-state.json",
+      "type": "file",
+      "size": 2706
+    },
+    {
+      "path": "Operations/Orchestrator/.orchestrator-heartbeat.json",
+      "type": "file",
+      "size": 272
+    },
+    {
+      "path": "Systems/Execution-Engine/.orchestrator-state.json",
+      "type": "file",
+      "size": 9228
+    },
+    {
+      "path": "Systems/Execution-Engine/.daemon-heartbeat.json",
+      "type": "file",
+      "size": 366
+    },
+    {
+      "path": "Systems/Execution-Engine/.trigger-log.json",
+      "type": "file",
+      "size": 540
+    },
+    {
+      "path": "Systems/Execution-Engine/.monitor-cache.json",
+      "type": "file",
+      "size": 1276
+    },
+    {
+      "path": ".mcp.json",
+      "type": "file",
+      "size": 2215
+    },
+    {
+      "path": ".env.example",
+      "type": "file",
+      "size": 2325
+    }
+  ],
+  "errors": [],
+  "status": "completed",
+  "total_files": 8,
+  "total_errors": 0
+}

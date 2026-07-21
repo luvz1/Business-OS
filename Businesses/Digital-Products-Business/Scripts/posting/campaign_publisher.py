@@ -89,7 +89,7 @@ def find_queue(day: Optional[int] = None) -> Optional[Path]:
     """Find a queue directory by day number (or the latest)."""
     day_dirs = sorted(
         [d for d in QUEUE_DIR.glob("DAY-*") if d.is_dir() and d.name.startswith("DAY-")],
-        key=lambda d: d.name,
+        key=lambda d: d.name.split("-", 2)[-1] or d.name,
         reverse=True,
     )
     if not day_dirs:

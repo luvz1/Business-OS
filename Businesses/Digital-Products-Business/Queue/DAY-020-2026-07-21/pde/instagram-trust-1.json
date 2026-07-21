@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-20",
+  "decision_id": "ddc-020-instagram-34a88c5d",
+  "platform": "instagram",
+  "topic": "Support Systems",
+  "format": "instagram_carousel",
+  "content_type": "trust",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "conversational, relatable",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Building confidence through Support Systems: a transparent, relatable approach to anxiety.",
+  "key_points": [
+    "A relatable moment: when Support Systems clicked for me",
+    "Why Support Systems aligns with how we naturally heal",
+    "Behind the science: Support Systems isn't as complicated as it sounds",
+    "Real stories from people who use Support Systems for anxiety",
+    "An invitation to try Support Systems at your own pace"
+  ],
+  "hook_direction": "story",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 2200,
+    "media_type": "image"
+  }
+}

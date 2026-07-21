@@ -27,7 +27,7 @@ The Publishing Department has been fully mapped, audited, and gap-filled across 
 | 7 | **Queue Directories** | ✅ Complete | 10/10 | `pending-publishes/{reddit,quora,medium}/{pending,approved,archived,errors}/` all seeded with `.gitkeep` |
 | 8 | **Media Manager** | ✅ Complete | 10/10 | `Publishing/Media-Manager/media_manager.py` — upload, validate, cache, chunked upload, CLI interface |
 | 9 | **Hashtag Generator** | ✅ Complete | 10/10 | `Publishing/Hashtag-Generator/hashtag_generator.py` — per-topic, per-platform, 3-tier competition mixing, performance tracking |
-| 10 | **Analytics Collector** | ✅ Complete | 10/10 | `Publishing/Analytics-Collector/analytics_collector.py` — JSONL ingestion, daily/weekly rollups, per-platform stats, CSV/JSON export |
+| 10 | **Analytics Collector** | ✅ Complete | 10/10 | `Businesses/DPB/Publishing/Analytics-Collector/analytics_collector.py` — JSONL ingestion, daily/weekly rollups, per-platform stats, CSV/JSON export |
 | 11 | **Learning Loop** | ✅ Complete | 10/10 | `Publishing/Learning-Loop/learning_loop.py` — timing, CTA, hashtag, content-type optimization with trend analysis |
 | 12 | **UTM/Link Manager** | ✅ Complete | 10/10 | `Publishing/UTM-Link-Manager/utm_link_manager.py` — URL builder, campaign templates, link registry, platform auto-resolve |
 | 13 | **Decision Gate (Hierarchy Approval)** | ✅ Complete | 10/10 | `scripts/decision_gate.py` (566 lines) — LLM-powered matching vs Decision-Executive active decisions |
@@ -197,7 +197,7 @@ All 4 scripts (`decision_gate.py`, `intake_pipeline.py`, `reddit_poster.py`, `qu
 |------|-------|---------|
 | `Publishing/Media-Manager/media_manager.py` | 567 | Media lifecycle management |
 | `Publishing/Hashtag-Generator/hashtag_generator.py` | 280 | Hashtag strategy engine |
-| `Publishing/Analytics-Collector/analytics_collector.py` | 425 | Performance data ingestion |
+| `Businesses/DPB/Publishing/Analytics-Collector/analytics_collector.py` | 425 | Performance data ingestion |
 | `Publishing/Learning-Loop/learning_loop.py` | 460 | Continuous improvement engine |
 | `Publishing/UTM-Link-Manager/utm_link_manager.py` | 390 | Campaign tracking link builder |
 | `Publishing/tests/test_media_manager.py` | 540 | Media manager test suite |
@@ -213,7 +213,7 @@ All 4 scripts (`decision_gate.py`, `intake_pipeline.py`, `reddit_poster.py`, `qu
 | `Production/Content-Factory/tests/__init__.py` | 0 | Package discovery |
 | `Publishing/Media-Manager/.gitkeep` | - | Seed file |
 | `Publishing/Hashtag-Generator/.gitkeep` | - | Seed file |
-| `Publishing/Analytics-Collector/.gitkeep` | - | Seed file |
+| `Businesses/DPB/Publishing/Analytics-Collector/.gitkeep` | - | Seed file |
 | `Publishing/Learning-Loop/.gitkeep` | - | Seed file |
 | `Publishing/UTM-Link-Manager/.gitkeep` | - | Seed file |
 

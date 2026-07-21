@@ -80,7 +80,7 @@ python scripts/decision_gate.py --list-decisions
 1. Verify delivery status (WoopSocial: check social_account_posts_list)
 2. Log completion in publishing-log.md
 3. Move queue item from ready/ to published/
-4. Update Analytics records via `Publishing/Analytics-Collector/analytics_collector.py --ingest`
+4. Update Analytics records via `Businesses/DPB/Publishing/Analytics-Collector/analytics_collector.py --ingest`
 5. Record learning data via `Publishing/Learning-Loop/learning_loop.py --record <post_id> <platform> <action> <likes> <shares> <comments>`
 
 ## New Component Reference
@@ -101,14 +101,14 @@ Generates optimized hashtag sets per platform, topic, and audience.
 - Tracks historical hashtag performance for self-optimization
 - CLI: `python Publishing/Hashtag-Generator/hashtag_generator.py "anxiety relief" --platform instagram --count 30 --text`
 
-### Analytics Collector (`Publishing/Analytics-Collector/analytics_collector.py`)
+### Analytics Collector (`Businesses/DPB/Publishing/Analytics-Collector/analytics_collector.py`)
 Automated ingestion and query engine for publishing performance data.
 - Ingests from publishing-bridge JSONL logs, decision-gate logs, executor logs
 - Provides daily, weekly, and 30-day rollups per platform
 - Per-platform stats with success rates and last-activity tracking
 - CSV/JSON export for reporting
-- CLI: `python Publishing/Analytics-Collector/analytics_collector.py --summary`
-- CLI: `python Publishing/Analytics-Collector/analytics_collector.py --by-platform`
+- CLI: `python Businesses/DPB/Publishing/Analytics-Collector/analytics_collector.py --summary`
+- CLI: `python Businesses/DPB/Publishing/Analytics-Collector/analytics_collector.py --by-platform`
 
 ### Learning Loop (`Publishing/Learning-Loop/learning_loop.py`)
 Continuous improvement engine that turns post-performance data into recommendations.

@@ -1,0 +1,814 @@
+{
+  "product_id": "PROD-2026-07-21-8CEFA8A8",
+  "created_at": "2026-07-21T09:09:52Z",
+  "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+  "type": "checklist",
+  "type_label": "Checklist",
+  "topic": "Email List Building For Beginners",
+  "description": "You’ll get a clear, research‑backed roadmap that walks you through choosing a lead magnet, setting up a compliant sign‑up form, and configuring double opt‑in so your list starts clean and engaged.  \n\nEach step includes practical tips — like how to segment subscribers by interest, write subject lines that data shows improve open rates, and schedule welcome sequences that nurture trust without overwhelming new contacts.  \n\nThe checklist also covers list hygiene practices, GDPR and CAN‑SPAM reminders, and simple metrics to track so you can adjust your approach based on real performance, not guesswork.",
+  "price": 7.0,
+  "currency": "USD",
+  "format": "PDF",
+  "available_formats": [
+    "PDF",
+    "Canva"
+  ],
+  "page_range": "1-10 pages",
+  "estimated_production_hours": 4,
+  "tags": [
+    "digital product",
+    "email",
+    "checklist",
+    "building",
+    "list",
+    "email list building for beginners",
+    "printable"
+  ],
+  "outline": [
+    {
+      "section_number": 1,
+      "title": "Overview",
+      "description": "Content covering overview for email list building for beginners"
+    },
+    {
+      "section_number": 2,
+      "title": "Preparation Steps",
+      "description": "Content covering preparation steps for email list building for beginners"
+    },
+    {
+      "section_number": 3,
+      "title": "Main Checklist (10-25 items)",
+      "description": "Content covering main checklist (10-25 items) for email list building for beginners"
+    },
+    {
+      "section_number": 4,
+      "title": "Daily/Weekly Tracking",
+      "description": "Content covering daily/weekly tracking for email list building for beginners"
+    },
+    {
+      "section_number": 5,
+      "title": "Resources & References",
+      "description": "Content covering resources & references for email list building for beginners"
+    }
+  ],
+  "content_sections": [
+    {
+      "section_number": 1,
+      "title": "Overview",
+      "description": "Understand why an email list is your most valuable digital asset and how it drives sustainable growth for beginners.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Define your audience and value proposition before collecting any emails",
+        "Choose an email service provider (ESP) that fits your budget and technical comfort",
+        "Set up a simple opt-in form on your website or landing page",
+        "Plan your first welcome sequence to nurture new subscribers immediately"
+      ],
+      "brand_voice_applied": {
+        "tone": "Empathetic and validating",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A minimal desk scene with a laptop showing a simple signup form, a teal notebook, charcoal pen, warm amber coffee mug, soft natural light, calm and organized.",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Why Your Email List Matters"
+        },
+        {
+          "type": "body",
+          "text": "An email list gives you direct access to people who raised their hand for your content. Unlike social algorithms, you own the relationship. Start by clarifying who you serve and what unique value you’ll deliver in every inbox."
+        },
+        {
+          "type": "exercise",
+          "prompt": "Write one sentence that describes the specific problem your emails will solve for subscribers.",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "Pick an ESP with a free tier (like MailerLite or ConvertKit) so you can test workflows before paying."
+        }
+      ]
+    },
+    {
+      "section_number": 2,
+      "title": "Preparation Steps",
+      "description": "Lay the groundwork before launching your list so every subscriber feels valued from day one.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Create a lead magnet that solves a specific pain point for your ideal reader",
+        "Design a high-converting landing page with clear copy and a single call-to-action",
+        "Configure double opt-in and GDPR/CAN-SPAM compliance settings in your ESP",
+        "Test your signup flow across desktop, mobile, and tablet before going live"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A clean workspace with a sketchpad showing wireframes of a landing page, teal sticky notes, charcoal ruler, warm amber desk lamp, focused and inviting.",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Build Your Foundation"
+        },
+        {
+          "type": "body",
+          "text": "Preparation prevents costly fixes later. Craft a lead magnet — checklist, mini-course, or template — that delivers a quick win. Pair it with a distraction-free landing page and ensure legal compliance so trust starts at sign-up."
+        },
+        {
+          "type": "exercise",
+          "prompt": "List three formats your lead magnet could take (e.g., PDF checklist, 5-day email course, Notion template).",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "Use a tool like Canva (free) to design a professional-looking lead magnet without design skills."
+        }
+      ]
+    },
+    {
+      "section_number": 3,
+      "title": "Main Checklist (10-25 items)",
+      "description": "Follow this sequenced checklist to build, grow, and nurture your email list from zero to engaged community.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Publish your lead magnet and promote it on social channels with a direct link",
+        "Add signup forms to high-traffic pages, blog posts, and your site footer",
+        "Set up an automated welcome series of 3–5 emails that deliver value and set expectations",
+        "Segment subscribers by interest from the first click using tags or custom fields",
+        "Schedule weekly value-driven newsletters that educate, entertain, or inspire",
+        "Run a monthly list hygiene check: remove hard bounces and re-engage inactives",
+        "A/B test subject lines, preview text, and send times each campaign",
+        "Track open, click, and conversion rates weekly in a simple spreadsheet",
+        "Encourage referrals with a one-click share button and a small incentive",
+        "Refresh lead magnets quarterly to maintain relevance and conversion rates"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A checklist on a clipboard with teal checkmarks, charcoal text, warm amber highlight, placed on a wooden table with a plant, orderly and motivating.",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Your Step-by-Step Growth Plan"
+        },
+        {
+          "type": "body",
+          "text": "Tackle these items in order. Each builds on the last: attract, capture, nurture, analyze, optimize. Consistency beats perfection — send something valuable every week, even if it’s short."
+        },
+        {
+          "type": "exercise",
+          "prompt": "Choose the first three checklist items you’ll complete this week and write them down.",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "Set a recurring calendar reminder for 'List Health Check' on the first Monday of each month."
+        }
+      ]
+    },
+    {
+      "section_number": 4,
+      "title": "Daily/Weekly Tracking",
+      "description": "Monitor key metrics consistently to keep your list healthy and growing without overwhelm.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Log daily new subscribers and their source (organic, referral, paid, etc.)",
+        "Review weekly open and click rates to spot content trends",
+        "Note which topics or formats generate the most replies or forwards",
+        "Adjust send frequency or content mix based on engagement patterns"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A simple analytics dashboard on a tablet showing line charts in teal and amber, charcoal grid lines, a pen resting beside it, calm and data-informed.",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Track What Matters"
+        },
+        {
+          "type": "body",
+          "text": "You don’t need complex dashboards. A shared Google Sheet with columns for date, new subs, source, open rate, click rate, and top link clicked gives you actionable insight in five minutes a week."
+        },
+        {
+          "type": "exercise",
+          "prompt": "Create your tracking sheet now: list the column headers you’ll use.",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "Color-code sources in your sheet (teal for organic, amber for referral) for instant visual scanning."
+        }
+      ]
+    },
+    {
+      "section_number": 5,
+      "title": "Resources & References",
+      "description": "Curated tools, templates, and guides to accelerate your email list building journey.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Recommended ESP comparisons for beginners (MailerLite, ConvertKit, Beehiiv)",
+        "Free lead magnet templates and swipe files for quick customization",
+        "GDPR and CAN-SPAM compliance checklists tailored to small creators",
+        "Recommended books and courses on email marketing fundamentals"
+      ],
+      "brand_voice_applied": {
+        "tone": "Authoritative and evidence-based",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A bookshelf with a few marketing books, a teal binder labeled 'Templates', charcoal bookends, warm amber reading light, organized and accessible.",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Your Toolkit for Success"
+        },
+        {
+          "type": "body",
+          "text": "Bookmark these resources so you never hunt for links. Start with one ESP comparison article, download a lead magnet template, and keep a compliance checklist handy for every new campaign."
+        },
+        {
+          "type": "exercise",
+          "prompt": "Save three resource links to your browser bookmarks bar right now.",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "Join one email marketing community (like the Email Marketing subreddit or a Slack group) for peer feedback."
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "brand_name": "Calm Mind Blueprint",
+    "colors": {
+      "primary": {
+        "calm_teal": "#4A9E8E",
+        "soft_sage": "#8CBEB2"
+      },
+      "accent": {
+        "warm_amber": "#E8A87C",
+        "gentle_coral": "#D98A7A"
+      },
+      "neutral": {
+        "off_white": "#F7F5F0",
+        "warm_gray": "#8C8A86",
+        "deep_charcoal": "#2D2A26"
+      },
+      "functional": {
+        "success": "#5CB87A",
+        "info": "#6B9FD2",
+        "warning": "#E8A87C",
+        "error": "#C96B6B"
+      },
+      "rules": [
+        "Primary text MUST be Deep Charcoal #2D2A26 on light backgrounds",
+        "CTA buttons: Calm Teal #4A9E8E default, Warm Amber #E8A87C for high-emphasis",
+        "Never use pure black (#000) or pure white (#FFF)"
+      ]
+    },
+    "typography": {
+      "headings": {
+        "family": "Playfair Display",
+        "fallback": "Georgia, serif",
+        "weight": 700
+      },
+      "body": {
+        "family": "Inter",
+        "fallback": "-apple-system, BlinkMacSystemFont, sans-serif",
+        "weight": 400
+      },
+      "scale": {
+        "h1": "clamp(32px, 5vw, 52px)",
+        "body": "15-17px",
+        "caption": "11-12px"
+      }
+    },
+    "voice_guidelines": {
+      "personality": "Warm, science-literate, direct — like a friend who's a neuroscientist.",
+      "do": [
+        "Use second-person ('you') to create connection",
+        "Name the feeling first — anxiety, overthinking, sleeplessness",
+        "Lead with the problem, then offer the solution",
+        "Keep sentences short and scannable",
+        "Use concrete numbers",
+        "End with a specific, actionable takeaway",
+        "Cite credible sources when making scientific claims"
+      ],
+      "dont": [
+        "Use clinical jargon without explanation",
+        "Promise cures or guaranteed results",
+        "Shame or guilt the reader",
+        "Use toxic positivity",
+        "Make unsupported medical claims",
+        "Minimize the reader's experience"
+      ]
+    }
+  },
+  "quality_gate": {
+    "score": 8.8,
+    "status": "pass",
+    "passed": 15,
+    "total": 17,
+    "failures": [
+      "Interior PDF file exists",
+      "Interior PDF size < 10MB"
+    ],
+    "checks": [
+      {
+        "check": "Product type is valid",
+        "pass": true
+      },
+      {
+        "check": "Title is non-empty",
+        "pass": true
+      },
+      {
+        "check": "Description is non-empty",
+        "pass": true
+      },
+      {
+        "check": "Description uses second-person voice",
+        "pass": true
+      },
+      {
+        "check": "At least 3 content sections",
+        "pass": true
+      },
+      {
+        "check": "No medical claims detected",
+        "pass": true
+      },
+      {
+        "check": "Brand voice 'do' rules applied",
+        "pass": true
+      },
+      {
+        "check": "Brand voice 'dont' rules referenced",
+        "pass": true
+      },
+      {
+        "check": "Price set correctly",
+        "pass": true
+      },
+      {
+        "check": "Formats specified",
+        "pass": true
+      },
+      {
+        "check": "Tags generated",
+        "pass": true
+      },
+      {
+        "check": "Outline has at least 3 sections",
+        "pass": true
+      },
+      {
+        "check": "Cover image file exists",
+        "pass": true
+      },
+      {
+        "check": "Interior PDF file exists",
+        "pass": false
+      },
+      {
+        "check": "Export package has files",
+        "pass": true
+      },
+      {
+        "check": "Interior PDF size < 10MB",
+        "pass": false
+      },
+      {
+        "check": "Gumroad listing not yet published",
+        "pass": true
+      }
+    ]
+  },
+  "status": "rendered",
+  "gumroad_listing": {
+    "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+    "description": "You’ll get a clear, research‑backed roadmap that walks you through choosing a lead magnet, setting up a compliant sign‑up form, and configuring double opt‑in so your list starts clean and engaged.  \n\nEach step includes practical tips — like how to segment subscribers by interest, write subject lines that data shows improve open rates, and schedule welcome sequences that nurture trust without overwhelming new contacts.  \n\nThe checklist also covers list hygiene practices, GDPR and CAN‑SPAM reminders, and simple metrics to track so you can adjust your approach based on real performance, not guesswork.",
+    "price": 7.0,
+    "tags": [
+      "digital product",
+      "email",
+      "checklist",
+      "building",
+      "list",
+      "email list building for beginners",
+      "printable"
+    ],
+    "published": false,
+    "url": null
+  },
+  "metadata": {
+    "generator": "ProductFactory v1.0",
+    "generated_at": "2026-07-21T09:09:52Z",
+    "product_type_spec": {
+      "label": "Checklist",
+      "description": "Actionable step-by-step checklist for a specific process",
+      "est_production_hours": 4,
+      "suggested_price": 7.0,
+      "formats": [
+        "PDF",
+        "Canva"
+      ],
+      "page_range": "1-10 pages",
+      "sections": [
+        "Overview",
+        "Preparation Steps",
+        "Main Checklist (10-25 items)",
+        "Daily/Weekly Tracking",
+        "Resources & References"
+      ]
+    }
+  },
+  "interior_content": [
+    {
+      "type": "title_page",
+      "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist"
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Why Your Email List Matters"
+    },
+    {
+      "type": "body",
+      "text": "An email list gives you direct access to people who raised their hand for your content. Unlike social algorithms, you own the relationship. Start by clarifying who you serve and what unique value you’ll deliver in every inbox."
+    },
+    {
+      "type": "exercise",
+      "prompt": "Write one sentence that describes the specific problem your emails will solve for subscribers.",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "Pick an ESP with a free tier (like MailerLite or ConvertKit) so you can test workflows before paying."
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Build Your Foundation"
+    },
+    {
+      "type": "body",
+      "text": "Preparation prevents costly fixes later. Craft a lead magnet — checklist, mini-course, or template — that delivers a quick win. Pair it with a distraction-free landing page and ensure legal compliance so trust starts at sign-up."
+    },
+    {
+      "type": "exercise",
+      "prompt": "List three formats your lead magnet could take (e.g., PDF checklist, 5-day email course, Notion template).",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "Use a tool like Canva (free) to design a professional-looking lead magnet without design skills."
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Your Step-by-Step Growth Plan"
+    },
+    {
+      "type": "body",
+      "text": "Tackle these items in order. Each builds on the last: attract, capture, nurture, analyze, optimize. Consistency beats perfection — send something valuable every week, even if it’s short."
+    },
+    {
+      "type": "exercise",
+      "prompt": "Choose the first three checklist items you’ll complete this week and write them down.",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "Set a recurring calendar reminder for 'List Health Check' on the first Monday of each month."
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Track What Matters"
+    },
+    {
+      "type": "body",
+      "text": "You don’t need complex dashboards. A shared Google Sheet with columns for date, new subs, source, open rate, click rate, and top link clicked gives you actionable insight in five minutes a week."
+    },
+    {
+      "type": "exercise",
+      "prompt": "Create your tracking sheet now: list the column headers you’ll use.",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "Color-code sources in your sheet (teal for organic, amber for referral) for instant visual scanning."
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Your Toolkit for Success"
+    },
+    {
+      "type": "body",
+      "text": "Bookmark these resources so you never hunt for links. Start with one ESP comparison article, download a lead magnet template, and keep a compliance checklist handy for every new campaign."
+    },
+    {
+      "type": "exercise",
+      "prompt": "Save three resource links to your browser bookmarks bar right now.",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "Join one email marketing community (like the Email Marketing subreddit or a Slack group) for peer feedback."
+    },
+    {
+      "type": "page_break"
+    }
+  ],
+  "design_rendering": {
+    "status": "completed",
+    "engines": {
+      "cover": {
+        "status": "completed",
+        "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+        "subtitle": "",
+        "product_type": "checklist",
+        "generated_at": "2026-07-21T09:14:49Z",
+        "dimensions": "1080x1080px (1:1)",
+        "formats": {
+          "digital_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-cover.png",
+          "thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-thumbnail.png"
+        }
+      },
+      "interior": {
+        "status": "completed",
+        "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+        "product_type": "checklist",
+        "generated_at": "2026-07-21T09:14:50Z",
+        "formats": {
+          "pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\interiors\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-interior.pdf",
+          "docx": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\interiors\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-interior.docx",
+          "markdown": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\interiors\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-interior.md"
+        },
+        "page_count": 7
+      },
+      "template": {
+        "status": "completed",
+        "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+        "template_type": "checklist",
+        "generated_at": "2026-07-21T09:14:50Z",
+        "formats": {
+          "pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist.pdf",
+          "markdown": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist.md"
+        }
+      },
+      "export": {
+        "product_id": "PROD-2026-07-21-8CEFA8A8",
+        "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+        "product_type": "checklist",
+        "generated_at": "2026-07-21T09:14:50Z",
+        "formats": {
+          "pdf": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step.pdf",
+            "size_bytes": 3764
+          },
+          "epub": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step.epub",
+            "size_bytes": 3146
+          },
+          "docx": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step.docx",
+            "size_bytes": 35504
+          },
+          "html": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step.html",
+            "size_bytes": 2441
+          },
+          "zip": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step-package.zip",
+            "size_bytes": 847294
+          },
+          "print_pdf": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step-PRINT-READY.pdf",
+            "size_bytes": 3903
+          }
+        },
+        "status": "completed"
+      },
+      "mockup": {
+        "status": "completed",
+        "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+        "product_type": "checklist",
+        "generated_at": "2026-07-21T09:14:50Z",
+        "formats": {
+          "device_frame": {
+            "status": "completed",
+            "device_mockups_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-device-mockups.html",
+            "devices": [
+              "iPad Pro",
+              "iPhone 15 Pro",
+              "MacBook Pro 16"
+            ]
+          },
+          "social_preview": {
+            "status": "completed",
+            "social_preview_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-social-preview.png",
+            "dimensions": "1080x1080"
+          },
+          "display": {
+            "status": "completed",
+            "product_display_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-product-display.html"
+          },
+          "thumbnail_variants": {
+            "status": "completed",
+            "gumroad_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-gumroad_thumbnail.png",
+            "square_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-square_thumbnail.png",
+            "email_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-email_thumbnail.png"
+          }
+        }
+      }
+    },
+    "overall_result": {
+      "product_id": "PROD-2026-07-21-8CEFA8A8",
+      "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+      "type": "checklist",
+      "canonical_type": "checklist",
+      "started_at": "2026-07-21T09:14:45Z",
+      "engines": {
+        "cover": {
+          "status": "completed",
+          "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+          "subtitle": "",
+          "product_type": "checklist",
+          "generated_at": "2026-07-21T09:14:49Z",
+          "dimensions": "1080x1080px (1:1)",
+          "formats": {
+            "digital_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-cover.png",
+            "thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-thumbnail.png"
+          }
+        },
+        "interior": {
+          "status": "completed",
+          "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+          "product_type": "checklist",
+          "generated_at": "2026-07-21T09:14:50Z",
+          "formats": {
+            "pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\interiors\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-interior.pdf",
+            "docx": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\interiors\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-interior.docx",
+            "markdown": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\interiors\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-interior.md"
+          },
+          "page_count": 7
+        },
+        "template": {
+          "status": "completed",
+          "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+          "template_type": "checklist",
+          "generated_at": "2026-07-21T09:14:50Z",
+          "formats": {
+            "pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist.pdf",
+            "markdown": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist.md"
+          }
+        },
+        "export": {
+          "product_id": "PROD-2026-07-21-8CEFA8A8",
+          "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+          "product_type": "checklist",
+          "generated_at": "2026-07-21T09:14:50Z",
+          "formats": {
+            "pdf": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step.pdf",
+              "size_bytes": 3764
+            },
+            "epub": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step.epub",
+              "size_bytes": 3146
+            },
+            "docx": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step.docx",
+              "size_bytes": 35504
+            },
+            "html": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step.html",
+              "size_bytes": 2441
+            },
+            "zip": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step-package.zip",
+              "size_bytes": 847294
+            },
+            "print_pdf": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-8CEFA8A8\\email-list-building-for-beginners:-the-ultimate-step-by-step-PRINT-READY.pdf",
+              "size_bytes": 3903
+            }
+          },
+          "status": "completed"
+        },
+        "mockup": {
+          "status": "completed",
+          "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+          "product_type": "checklist",
+          "generated_at": "2026-07-21T09:14:50Z",
+          "formats": {
+            "device_frame": {
+              "status": "completed",
+              "device_mockups_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-device-mockups.html",
+              "devices": [
+                "iPad Pro",
+                "iPhone 15 Pro",
+                "MacBook Pro 16"
+              ]
+            },
+            "social_preview": {
+              "status": "completed",
+              "social_preview_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-social-preview.png",
+              "dimensions": "1080x1080"
+            },
+            "display": {
+              "status": "completed",
+              "product_display_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-product-display.html"
+            },
+            "thumbnail_variants": {
+              "status": "completed",
+              "gumroad_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-gumroad_thumbnail.png",
+              "square_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-square_thumbnail.png",
+              "email_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-email_thumbnail.png"
+            }
+          }
+        }
+      },
+      "quality_gate": {
+        "all_engines_ran": true,
+        "issues": [],
+        "total_engines": 5,
+        "failed_engines": 0,
+        "passed": true
+      },
+      "completed_at": "2026-07-21T09:14:50Z",
+      "status": "passed"
+    }
+  }
+}

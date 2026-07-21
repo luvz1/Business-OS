@@ -113,7 +113,7 @@ Check the monitor's import fallback:
 ```bash
 # The monitor tries to import AnalyticsCollector
 # If unavailable, it falls back to CSV (legacy)
-# Make sure Publishing/Analytics-Collector is accessible
+# Make sure Businesses/DPB/Publishing/Analytics-Collector is accessible
 ```
 
 ---

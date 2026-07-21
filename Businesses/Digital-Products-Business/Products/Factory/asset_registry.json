@@ -1,0 +1,132 @@
+{
+  "products": [
+    {
+      "product_id": "PROD-2026-07-21-A7E0F872",
+      "title": "Social Media Marketing Strategy: A Complete Workbook for Lasting Change",
+      "type": "workbook",
+      "slug": "social-media-marketing-strategy-a-complete-workbook-for-lasting-change",
+      "generated_at": "2026-07-21T08:55:25Z",
+      "quality_score": 8.8,
+      "cover_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-cover.png",
+      "cover_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change-thumbnail.png",
+      "template_md": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change.md",
+      "template_pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\social-media-marketing-strategy-a-complete-workbook-for-lasting-change.pdf",
+      "export_package": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872",
+      "mockups": [
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-operations-checklist-social-preview.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\evening-wind-down-the-ultimate-step-by-step-checklist-email_thumbnail.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\evening-wind-down-the-ultimate-step-by-step-checklist-gumroad_thumbnail.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\evening-wind-down-the-ultimate-step-by-step-checklist-social-preview.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\evening-wind-down-the-ultimate-step-by-step-checklist-square_thumbnail.png"
+      ],
+      "engines": {
+        "cover": {
+          "status": "completed",
+          "error": null
+        },
+        "interior": {
+          "status": "validation_error",
+          "error": null
+        },
+        "template": {
+          "status": "completed",
+          "error": null
+        },
+        "export": {
+          "status": "completed",
+          "error": null
+        },
+        "mockup": {
+          "status": "completed",
+          "error": null
+        }
+      }
+    },
+    {
+      "product_id": "PROD-2026-07-21-8CEFA8A8",
+      "title": "Email List Building For Beginners: The Ultimate Step-by-Step Checklist",
+      "type": "checklist",
+      "slug": "email-list-building-for-beginners-the-ultimate-step-by-step-checklist",
+      "generated_at": "2026-07-21T09:14:50Z",
+      "quality_score": 8.8,
+      "cover_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-cover.png",
+      "cover_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-thumbnail.png",
+      "template_md": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist.md",
+      "template_pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist.pdf",
+      "export_package": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872",
+      "mockups": [
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-operations-checklist-social-preview.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-email_thumbnail.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-gumroad_thumbnail.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-social-preview.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-square_thumbnail.png"
+      ],
+      "engines": {
+        "cover": {
+          "status": "completed",
+          "error": null
+        },
+        "interior": {
+          "status": "completed",
+          "error": null
+        },
+        "template": {
+          "status": "completed",
+          "error": null
+        },
+        "export": {
+          "status": "completed",
+          "error": null
+        },
+        "mockup": {
+          "status": "completed",
+          "error": null
+        }
+      }
+    },
+    {
+      "product_id": "PROD-2026-07-21-242C2E2C",
+      "title": "Time Management For Solopreneurs: A Complete Workbook for Lasting Change",
+      "type": "workbook",
+      "slug": "time-management-for-solopreneurs-a-complete-workbook-for-lasting-change",
+      "generated_at": "2026-07-21T09:29:03Z",
+      "quality_score": 10.0,
+      "cover_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\time-management-for-solopreneurs-a-complete-workbook-for-lasting-change-cover.png",
+      "cover_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\time-management-for-solopreneurs-a-complete-workbook-for-lasting-change-thumbnail.png",
+      "template_md": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\time-management-for-solopreneurs-a-complete-workbook-for-lasting-change.md",
+      "template_pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\time-management-for-solopreneurs-a-complete-workbook-for-lasting-change.pdf",
+      "export_package": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872",
+      "mockups": [
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-operations-checklist-social-preview.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-email_thumbnail.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-gumroad_thumbnail.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-social-preview.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-square_thumbnail.png"
+      ],
+      "engines": {
+        "cover": {
+          "status": "completed",
+          "error": null
+        },
+        "interior": {
+          "status": "completed",
+          "error": null
+        },
+        "template": {
+          "status": "completed",
+          "error": null
+        },
+        "export": {
+          "status": "completed",
+          "error": null
+        },
+        "mockup": {
+          "status": "completed",
+          "error": null
+        }
+      }
+    }
+  ],
+  "last_updated": "2026-07-21T09:29:03Z",
+  "product_count": 3
+}

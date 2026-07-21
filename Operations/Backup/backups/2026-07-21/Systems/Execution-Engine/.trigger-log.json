@@ -1,0 +1,28 @@
+[
+  {
+    "type": "event",
+    "event": "content_ready",
+    "time": "2026-06-19T02:13:41.756298",
+    "body": {
+      "event": "content_ready",
+      "source": "test"
+    }
+  },
+  {
+    "type": "event",
+    "event": "test_trigger",
+    "time": "2026-06-19T02:16:56.165620",
+    "body": {
+      "event": "test_trigger",
+      "source": "health_check"
+    }
+  },
+  {
+    "type": "event",
+    "event": "new_customer",
+    "time": "2026-06-19T02:40:19.631692",
+    "body": {
+      "event": "new_customer"
+    }
+  }
+]

@@ -1,19 +1,19 @@
 # Health Summary
 
-**Last check:** 2026-07-20 14:44:43
+**Last check:** 2026-07-21 05:03:29
 
 ## Content Engine
-- Queue items: 0
-- Content days: 6
+- Queue items: 570
+- Content days: 15
 
 ## Distribution
 - Posted today: 0
-- All-time: 0
+- All-time: 871
 
 ## Orchestrator
-- Total automated days: 26
-- Last run: 2026-07-20
-- Today: 8/9 phases completed
+- Total automated days: 27
+- Last run: 2026-07-21
+- Today: 7/9 phases completed
 
 ## MCP Servers
 - mcp_client: unavailable

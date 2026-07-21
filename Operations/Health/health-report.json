@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-07-21T04:35:36.507378",
+  "overall_status": "WARN",
+  "checks": {
+    "orchestrator_heartbeat": {
+      "status": "PASS",
+      "detail": "Heartbeat fresh (0s old)",
+      "data": {
+        "timestamp": "2026-07-21T04:35:27.646616",
+        "today": "2026-07-21",
+        "action": "oneshot_complete",
+        "status": "alive",
+        "phase": null,
+        "today_completed": 7,
+        "total_failures": 0,
+        "total_days_run": 7,
+        "last_full_run": "2026-07-21",
+        "pid": 29796
+      }
+    },
+    "daemon_status": {
+      "status": "PASS",
+      "detail": "Daemon PID 12424 alive"
+    },
+    "orchestrator_state": {
+      "status": "PASS",
+      "detail": "Days run: 7, Failures: 0, Recent failures: 0",
+      "data": {
+        "total_failures": 0,
+        "total_days_run": 7,
+        "recent_failures": 0
+      }
+    },
+    "queue_backlog": {
+      "status": "INFO",
+      "detail": "No Queue directory"
+    },
+    "disk_usage": {
+      "status": "WARN",
+      "detail": "Disk 81% used, only 37.1GB free"
+    },
+    "logs_activity": {
+      "status": "WARN",
+      "detail": "No recent log updates: Dashboard-Server.log last updated 496381s ago"
+    },
+    "mcp_connectivity": {
+      "status": "PASS",
+      "detail": "MCP: 0/0 services healthy"
+    }
+  },
+  "healthy": 4,
+  "warnings": 2,
+  "failures": 0,
+  "total": 7
+}

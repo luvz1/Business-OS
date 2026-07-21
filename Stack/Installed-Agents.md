@@ -37,6 +37,7 @@
 | Onboarding-Agent | Customer onboarding, welcome sequences, tutorial creation, progress tracking | 🟢 Active | `Agents/Onboarding-Agent/` |
 | Operations-Agent | Process audits, compliance, resource management | 🟢 Active | `Agents/Operations-Agent/` |
 | Automation-Agent | Workflow automation, integrations, system health | 🟢 Active | `Agents/Automation-Agent/` |
+| Orchestrator-Agent | Cross-agent orchestration, system coordination, SLA enforcement | 🟢 Active | `Agents/Orchestrator-Agent/` |
 | Launch-Agent | Product and campaign launch coordination | 🟢 Active | `Agents/Launch-Agent/` |
 | Loyalty-Agent | Retention programs, referral systems, win-back campaigns, NPS surveys | 🟢 Active | `Agents/Loyalty-Agent/` |
 | Sales-Agent | Sales pipeline, affiliate management, client acquisition | 🟢 Active | `Agents/Sales-Agent/` |
@@ -46,6 +47,7 @@
 | Finance-Agent | Cost analysis, revenue tracking, budget planning | 🟢 Active | `Agents/Finance-Agent/` |
 | Analytics-Agent | Performance tracking, dashboards, data intelligence | 🟢 Active | `Agents/Analytics-Agent/` |
 | Education-Agent | Course creation, curriculum design, lesson content | 🟢 Active | `Agents/Education-Agent/` |
+| Continuous-Learning-Agent | Cross-departmental learning, pattern detection, improvement generation | 🟢 Active | `Agents/Continuous-Learning-Agent/` |
 | Ecommerce-Agent | Product listings, promotions, store optimization | 🟢 Active | `Agents/Ecommerce-Agent/` |
 
 ## Business-Level Agents (Brand & Design)

@@ -1,0 +1,94 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_TOKEN": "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"
+      }
+    },
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@playwright/mcp"
+      ],
+      "env": {}
+    },
+    "firecrawl": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "firecrawl-mcp"
+      ],
+      "env": {
+        "FIRECRAWL_API_KEY": "fc-a2191323afe04ef1b45e394030162fe7"
+      }
+    },
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "chrome-devtools-mcp"
+      ],
+      "env": {}
+    },
+    "notebooklm": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "notebooklm-mcp"
+      ],
+      "env": {}
+    },
+    "muapi": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "muapi-cli",
+        "mcp",
+        "serve"
+      ],
+      "env": {
+        "MUAPI_API_KEY": "0c2fc3a7154c7b6a14eb538944ee4c543198d89bca1669964966a3b1f6338fa8"
+      }
+    },
+    "woopsocial": {
+      "type": "http",
+      "url": "https://api.woopsocial.com/mcp",
+      "headers": {
+        "x-api-key": "${WOOP_API_KEY}"
+      }
+    },
+    "gsc": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "suganthan-gsc-mcp"
+      ],
+      "env": {
+        "GSC_SITE_URL": "https://blueprintstudios.site/",
+        "GSC_AUTH_MODE": "oauth",
+        "GSC_OAUTH_SECRETS_FILE": "C:\\Users\\tnduk\\OneDrive\\Pictures\\Camera Roll\\client_secret_300128230368-2ogfhsuti4921fs2ukpdfk3o3k7rv47a.apps.googleusercontent.com.json"
+      }
+    },
+    "buffer": {
+      "type": "http",
+      "url": "https://mcp.buffer.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ZrtrFEtMA4BdVpchNaY6mlAVcqecUchHFBmsdN1uFGs"
+      }
+    },
+    "pollinations": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["@pollinations/mcp"],
+      "env": {
+        "POLLINATIONS_API_KEY": "${POLLINATIONS_API_KEY}"
+      }
+    }
+  }
+}

@@ -98,7 +98,7 @@ def load_queue(day: Optional[int] = None) -> Optional[dict]:
     """Load the queue manifest for a given day (or latest)."""
     day_dirs = sorted(
         [d for d in QUEUE_DIR.glob("DAY-*") if d.is_dir() and d.name.startswith("DAY-")],
-        key=lambda d: d.name,
+        key=lambda d: d.name.split("-", 2)[-1] or d.name,
         reverse=True,
     )
     if not day_dirs:
