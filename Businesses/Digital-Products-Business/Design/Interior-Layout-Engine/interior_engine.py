@@ -97,7 +97,7 @@ def _default_brand() -> dict:
 
 VALID_BLOCK_TYPES = {
     "title_page", "chapter", "heading1", "heading2", "heading3",
-    "body", "body_indent", "quote", "tip", "note", "warning",
+    "body", "body_indent", "quote", "tip", "tip_box", "note", "warning",
     "exercise", "worksheet", "reflection",
     "checklist", "tracker_table",
     "table", "bulleted_list", "numbered_list",
@@ -631,10 +631,11 @@ class InteriorLayoutEngine:
                     pdf.cell(pw - m["left"] - m["right"] - 10, 5, _san(f"-- {attribution}"), align="R", new_x="LMARGIN", new_y="NEXT")
                 pdf.ln(2)
 
-            elif bt in ("tip", "note", "warning"):
+            elif bt in ("tip", "tip_box", "note", "warning"):
                 pdf.ln(2)
-                label = bt.upper()
-                if bt == "tip":
+                raw_label = "tip" if bt == "tip_box" else bt
+                label = raw_label.upper()
+                if raw_label == "tip":
                     bg = [235, 245, 242]
                     label_color = teal
                 elif bt == "warning":
@@ -1094,7 +1095,7 @@ class InteriorLayoutEngine:
                 for row in rows:
                     lines.append("| " + " | ".join(str(c) for c in row) + " |")
                 lines.append("")
-            elif bt == "tip":
+            elif bt in ("tip", "tip_box"):
                 lines.extend(["> **TIP:** " + block.get("text", ""), ""])
             elif bt == "note":
                 lines.extend(["> **NOTE:** " + block.get("text", ""), ""])

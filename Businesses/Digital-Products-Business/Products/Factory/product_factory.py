@@ -1051,7 +1051,7 @@ class ProductFactory:
         cover_png_path = assets_dir / f"{slug}-cover.png"
         cover_exists = cover_png_path.exists() if assets_dir.exists() else False
 
-        interior_path = interiors_dir / f"{slug}.pdf"
+        interior_path = interiors_dir / f"{slug}-interior.pdf"
         interior_exists = interior_path.exists()
         exports_have_content = any(exports_dir.iterdir()) if exports_dir.exists() else False
         interior_under_10mb = (
