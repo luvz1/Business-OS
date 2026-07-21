@@ -29,12 +29,112 @@ Usage:
 """
 
 import json
+import logging
 import os
 import sys
 from collections import defaultdict
 from datetime import datetime, timezone
+from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from typing import Any
+
+# ── Logger Setup ───────────────────────────────────────────────────────────
+LOG_DIR = Path(__file__).resolve().parent / "logs"
+LOG_DIR.mkdir(parents=True, exist_ok=True)
+
+_logger_initialized = False
+
+
+def setup_logger(name: str = "cl-loop") -> logging.Logger:
+    """Configure structured logger with console + rotating file handlers."""
+    global _logger_initialized
+    log = logging.getLogger(name)
+    if _logger_initialized:
+        return log
+    log.setLevel(logging.DEBUG)
+
+    # Formatter
+    fmt = logging.Formatter(
+        "[%(levelname)-7s] %(asctime)s — %(message)s",
+        datefmt="%Y-%m-%d %H:%M:%S",
+    )
+
+    # Console handler — INFO+
+    console = logging.StreamHandler(sys.stdout)
+    console.setLevel(logging.INFO)
+    console.setFormatter(fmt)
+    log.addHandler(console)
+
+    # File handler — rotating, 5 MB per file, keep 5
+    file_handler = RotatingFileHandler(
+        LOG_DIR / "learning-loop.log",
+        maxBytes=5_242_880,
+        backupCount=5,
+        encoding="utf-8",
+    )
+    file_handler.setLevel(logging.DEBUG)
+    file_handler.setFormatter(fmt)
+    log.addHandler(file_handler)
+
+    _logger_initialized = True
+    return log
+
+
+logger = setup_logger()
+
+# ── Error Aggregation Store ─────────────────────────────────────────────────
+# Captures errors from signal collectors, dispatchers, and engine operations
+# for trend analysis and diagnostic visibility.
+
+ERROR_STORE_PATH = LOG_DIR / "error-aggregation.json"
+_error_buffer: list[dict] = []
+
+
+def _record_error(source: str, message: str, details: str = "") -> None:
+    """Record an error to the in-memory buffer and persistent store."""
+    entry = {
+        "timestamp": now_iso(),
+        "source": source,
+        "message": str(message),
+        "details": str(details) if details else "",
+    }
+    _error_buffer.append(entry)
+
+    # Persist to JSONL for cross-cycle retention
+    try:
+        errors = _read_json(ERROR_STORE_PATH)
+        if not isinstance(errors, list):
+            errors = []
+        errors.append(entry)
+        # Cap at 500 entries to bound file size
+        if len(errors) > 500:
+            errors = errors[-500:]
+        with open(ERROR_STORE_PATH, "w", encoding="utf-8") as f:
+            json.dump(errors, f, indent=2)
+    except Exception:
+        pass  # Don't let error logging fail the main operation
+
+
+def _get_error_summary() -> dict:
+    """Return aggregated error stats for measurement pipeline."""
+    errors = _read_json(ERROR_STORE_PATH)
+    if not isinstance(errors, list):
+        return {"total": 0, "by_source": {}, "recent_errors": []}
+
+    from collections import Counter
+    by_source = Counter(e.get("source", "unknown") for e in errors)
+    recent = errors[-10:]  # Last 10 errors
+
+    return {
+        "total": len(errors),
+        "by_source": dict(by_source),
+        "recent_errors": [
+            {"timestamp": e.get("timestamp", ""), "source": e.get("source", ""),
+             "message": e.get("message", "")}
+            for e in recent
+        ],
+    }
+
 
 # ── Paths ──────────────────────────────────────────────────────────────────
 BUSINESS_DIR = Path(__file__).resolve().parent.parent
@@ -249,15 +349,15 @@ def _sync_memory():
             capture_output=True, text=True, timeout=120
         )
         if result.returncode != 0:
-            print(f"   [WARN] Memory sync had issues: {result.stderr[:200]}")
+            logger.info(f"   [WARN] Memory sync had issues: {result.stderr[:200]}")
         else:
             # Print key summary lines from memory output
             for line in result.stdout.split("\n"):
                 if "[OK]" in line or "[WARN]" in line:
-                    print(f"     {line.strip()}")
-            print(f"   [OK] Memory sync complete")
+                    logger.info(f"     {line.strip()}")
+            logger.info(f"   [OK] Memory sync complete")
     else:
-        print(f"   [SKIP] Memory manager not found at {memory_script}")
+        logger.info(f"   [SKIP] Memory manager not found at {memory_script}")
 
 
 def _sync_knowledge_graph():
@@ -271,15 +371,15 @@ def _sync_knowledge_graph():
             capture_output=True, text=True, timeout=120
         )
         if result.returncode != 0:
-            print(f"   [WARN] Knowledge Graph sync had issues: {result.stderr[:200]}")
+            logger.info(f"   [WARN] Knowledge Graph sync had issues: {result.stderr[:200]}")
         else:
             # Print key summary from output
             for line in result.stdout.split("\n"):
                 if "[OK]" in line:
-                    print(f"     {line.strip()}")
-            print(f"   [OK] Knowledge graph synced")
+                    logger.info(f"     {line.strip()}")
+            logger.info(f"   [OK] Knowledge graph synced")
     else:
-        print(f"   [SKIP] Knowledge graph engine not found at {kg_script}")
+        logger.info(f"   [SKIP] Knowledge graph engine not found at {kg_script}")
 
 
 def _process_product_queue():
@@ -289,23 +389,23 @@ def _process_product_queue():
     factory_script = BUSINESS_DIR / "Factory" / "run_product_factory.py"
     queue_file = BUSINESS_DIR / "Factory" / "product-queue.json"
     if not factory_script.exists():
-        print(f"   [SKIP] Product factory not found at {factory_script}")
+        logger.info(f"   [SKIP] Product factory not found at {factory_script}")
         return
     if not queue_file.exists():
-        print(f"   - No product queue to process")
+        logger.info(f"   - No product queue to process")
         return
     result = subprocess.run(
         [sys.executable, str(factory_script), "--from-queue"],
         capture_output=True, text=True, timeout=120
     )
     if result.returncode != 0:
-        print(f"   [WARN] Product queue processing had issues: {result.stderr[:200]}")
+        logger.info(f"   [WARN] Product queue processing had issues: {result.stderr[:200]}")
     else:
         for line in result.stdout.split("\n"):
             stripped = line.strip()
             if stripped and ("[OK]" in stripped or "[WARN]" in stripped or "Created" in stripped):
-                print(f"     {stripped}")
-        print(f"   [OK] Product queue processed")
+                logger.info(f"     {stripped}")
+        logger.info(f"   [OK] Product queue processed")
 
 
 def _recall_memory() -> dict:
@@ -365,8 +465,204 @@ def _dispatch_improvements(improvements: list[dict]):
         dispatched += 1
 
     if dispatched > 0 or unchanged > 0:
-        print(f"   [OK] {dispatched} improvements dispatched to department inboxes"
+        logger.info(f"   [OK] {dispatched} improvements dispatched to department inboxes"
               f" ({unchanged} kept in queue)")
+
+
+def _check_improvement_feedback() -> dict:
+    """Check department inboxes for responses to dispatched improvements.
+
+    Departments can respond to dispatched improvement tickets by placing
+    response dispatches (acknowledgment, completion, rejection) in their
+    inbox. This function scans those responses to provide feedback on
+    whether improvement tickets are being acted upon.
+    """
+    dept_comm = BUSINESS_DIR / "Department-Communication"
+    feedback = {
+        "total_acknowledged": 0,
+        "total_completed": 0,
+        "total_rejected": 0,
+        "total_pending": 0,
+        "by_department": {},
+    }
+
+    # Scan each department inbox for response files
+    inbox_dir = dept_comm / "inbox"
+    if not inbox_dir.exists():
+        return feedback
+
+    for dept_inbox in sorted(inbox_dir.iterdir()):
+        if not dept_inbox.is_dir():
+            continue
+        dept_name = dept_inbox.name
+        dept_responses = {"acknowledged": 0, "completed": 0, "rejected": 0, "pending": 0}
+
+        # Count CI improvement dispatches sent to this department
+        cl_dispatches = list(dept_inbox.glob("cl-improvement-*.json"))
+        dept_responses["pending"] = len(cl_dispatches)
+
+        # Check for response dispatches from this department
+        for resp_file in dept_inbox.glob("response-*.json"):
+            resp_data = _read_json(resp_file)
+            if isinstance(resp_data, dict):
+                resp_type = resp_data.get("response_type", resp_data.get("type", ""))
+                if resp_type in ("acknowledgment", "acknowledged", "received"):
+                    dept_responses["acknowledged"] += 1
+                    dept_responses["pending"] = max(0, dept_responses["pending"] - 1)
+                elif resp_type in ("completed", "done", "resolved"):
+                    dept_responses["completed"] += 1
+                    dept_responses["pending"] = max(0, dept_responses["pending"] - 1)
+                elif resp_type in ("rejected", "declined", "not_applicable"):
+                    dept_responses["rejected"] += 1
+                    dept_responses["pending"] = max(0, dept_responses["pending"] - 1)
+
+        if dept_responses["pending"] > 0 or dept_responses["acknowledged"] > 0:
+            feedback["by_department"][dept_name] = dept_responses
+            feedback["total_acknowledged"] += dept_responses["acknowledged"]
+            feedback["total_completed"] += dept_responses["completed"]
+            feedback["total_rejected"] += dept_responses["rejected"]
+            feedback["total_pending"] += dept_responses["pending"]
+
+    return feedback
+
+
+# ── Real-Time File Watcher ──────────────────────────────────────────────────
+# Lightweight polling watcher that detects file changes in department
+# directories and triggers on-demand signal collection.
+#
+# Usage: python learning_loop.py --watch
+# The watcher runs in a background thread, checking mtimes every 30 seconds.
+
+import threading
+import time
+
+_WATCHER_RUNNING = False
+_FILE_CACHE: dict[str, float] = {}
+
+
+def _scan_directory_snapshot(base: Path, pattern: str = "*.json") -> dict[str, float]:
+    """Build a snapshot of {file_path: mtime} for all matching files."""
+    snap: dict[str, float] = {}
+    if not base.exists():
+        return snap
+    try:
+        for f in sorted(base.rglob(pattern)):
+            try:
+                snap[str(f.resolve())] = f.stat().st_mtime
+            except OSError:
+                continue
+    except Exception:
+        pass
+    return snap
+
+
+def _detect_changes(snap: dict[str, float]) -> list[str]:
+    """Compare a new snapshot against the global cache, return changed paths."""
+    global _FILE_CACHE
+    changes: list[str] = []
+    for path, mtime in snap.items():
+        prev = _FILE_CACHE.get(path)
+        if prev is None or abs(mtime - prev) > 0.5:
+            changes.append(path)
+    _FILE_CACHE = snap
+    return changes
+
+
+def _watch_loop(interval: int = 30):
+    """Poll department directories for file changes and log them.
+
+    Runs in a background thread. When file changes are detected, logs
+    the event and records it for the next cycle to pick up.
+    """
+    global _WATCHER_RUNNING
+    _WATCHER_RUNNING = True
+    logger.info(f"  [WATCH] File watcher started (poll interval: {interval}s)")
+
+    # Seed the initial snapshot
+    for dept_name, dept_config in DEPARTMENT_SIGNALS.items():
+        if not dept_config.get("enabled", False):
+            continue
+        for rel_path in dept_config["paths"]:
+            full_path = (BUSINESS_DIR / rel_path).resolve()
+            if full_path.exists():
+                for pattern in dept_config["file_patterns"]:
+                    snap = _scan_directory_snapshot(full_path, pattern)
+                    _FILE_CACHE.update(snap)
+
+    logger.info(f"  [WATCH] Initial snapshot: {len(_FILE_CACHE)} files tracked")
+
+    while _WATCHER_RUNNING:
+        time.sleep(interval)
+        try:
+            events: list[dict] = []
+            for dept_name, dept_config in DEPARTMENT_SIGNALS.items():
+                if not dept_config.get("enabled", False):
+                    continue
+                for rel_path in dept_config["paths"]:
+                    full_path = (BUSINESS_DIR / rel_path).resolve()
+                    if not full_path.exists():
+                        continue
+                    for pattern in dept_config["file_patterns"]:
+                        snap = _scan_directory_snapshot(full_path, pattern)
+                        changed = _detect_changes(snap)
+                        for c in changed:
+                            events.append({
+                                "timestamp": now_iso(),
+                                "department": dept_name,
+                                "file": c,
+                                "event": "modified",
+                            })
+
+            if events:
+                logger.info(f"  [WATCH] {len(events)} file change(s) detected")
+                # Persist events to a change queue for the next cycle
+                watcher_queue = LEARNING_REPORTS / "watcher-events.jsonl"
+                try:
+                    with open(watcher_queue, "a", encoding="utf-8") as f:
+                        for ev in events:
+                            f.write(json.dumps(ev) + "\n")
+                except Exception:
+                    pass
+
+                # Log each event at DEBUG level
+                for ev in events:
+                    logger.debug(f"  [WATCH] {ev['department']}: {Path(ev['file']).name}")
+        except Exception as e:
+            logger.warning(f"  [WATCH] Poll error: {e}")
+            _record_error("file_watcher", str(e), "Poll cycle exception")
+
+
+def start_watcher(interval: int = 30) -> threading.Thread:
+    """Start the file watcher in a daemon thread."""
+    t = threading.Thread(target=_watch_loop, args=(interval,), daemon=True)
+    t.start()
+    return t
+
+
+def stop_watcher():
+    """Signal the watcher thread to stop."""
+    global _WATCHER_RUNNING
+    _WATCHER_RUNNING = False
+    logger.info("  [WATCH] File watcher stopped")
+
+
+def _get_watcher_events() -> list[dict]:
+    """Read accumulated watcher events from the event queue."""
+    path = LEARNING_REPORTS / "watcher-events.jsonl"
+    events = []
+    if path.exists():
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                for line in f:
+                    line = line.strip()
+                    if line:
+                        try:
+                            events.append(json.loads(line))
+                        except json.JSONDecodeError:
+                            continue
+        except Exception:
+            pass
+    return events
 
 
 def _measure_impact(signals: dict[str, dict], prev_memory: dict) -> dict:
@@ -458,6 +754,21 @@ def _measure_impact(signals: dict[str, dict], prev_memory: dict) -> dict:
         else:
             measurement["department_trends"][dept_name] = "stable"
 
+    # Check improvement feedback — how many dispatches were acknowledged?
+    measurement["improvement_feedback"] = _check_improvement_feedback()
+
+    # Error aggregation summary
+    measurement["error_summary"] = _get_error_summary()
+
+    # File watcher event count
+    watcher_events = _get_watcher_events()
+    measurement["watcher_events_total"] = len(watcher_events)
+    if watcher_events:
+        recent_window = now_iso()[:10]  # Today's date
+        measurement["watcher_events_today"] = sum(
+            1 for ev in watcher_events if ev.get("timestamp", "").startswith(recent_window)
+        )
+
     return measurement
 
 
@@ -518,6 +829,79 @@ def _learn_again_meta(measurement: dict, prev_memory: dict) -> dict:
             f"Departments declining: {', '.join(declining_depts)} — recommend focused investigation."
         )
 
+    # Observation: Improvement feedback
+    feedback = measurement.get("improvement_feedback", {})
+    if feedback:
+        acked = feedback.get("total_acknowledged", 0)
+        completed = feedback.get("total_completed", 0)
+        rejected = feedback.get("total_rejected", 0)
+        pending = feedback.get("total_pending", 0)
+        total_feedback = acked + completed + rejected + pending
+        if total_feedback > 0:
+            adoption_rate = ((acked + completed) / total_feedback) * 100 if total_feedback > 0 else 0
+            meta["meta_observations"].append(
+                f"Improvement adoption rate: {adoption_rate:.0f}% "
+                f"({acked} acknowledged, {completed} completed, {rejected} rejected, "
+                f"{pending} pending across {total_feedback} total dispatches)."
+            )
+            if adoption_rate >= 75:
+                meta["meta_observations"].append(
+                    "Strong improvement adoption — departments are acting on dispatches."
+                )
+            elif adoption_rate >= 40:
+                meta["meta_observations"].append(
+                    "Moderate improvement adoption — some traction, room for better follow-through."
+                )
+            else:
+                meta["meta_observations"].append(
+                    "Low improvement adoption — consider escalation or simplifying dispatch format."
+                )
+            if feedback.get("by_department"):
+                slow_depts = [
+                    d for d, info in feedback["by_department"].items()
+                    if info.get("pending", 0) > 2
+                ]
+                if slow_depts:
+                    meta["focus_recommendations"].append(
+                        f"Follow up with departments with pending dispatches: {', '.join(slow_depts)}"
+                    )
+
+    # Observation: Error summary
+    error_summary = measurement.get("error_summary", {})
+    if error_summary:
+        total_errors = error_summary.get("total", 0)
+        if total_errors > 0:
+            by_source = error_summary.get("by_source", {})
+            top_errors = sorted(by_source.items(), key=lambda x: -x[1])[:3]
+            source_str = ", ".join(f"{s}({c})" for s, c in top_errors)
+            meta["meta_observations"].append(
+                f"Error aggregation: {total_errors} total errors recorded. "
+                f"Top sources: {source_str}."
+            )
+            if total_errors > 20:
+                meta["focus_recommendations"].append(
+                    f"High error count ({total_errors}) — review top error sources and "
+                    f"consider infrastructure repairs."
+                )
+            elif total_errors > 5:
+                meta["focus_recommendations"].append(
+                    f"Moderate error count ({total_errors}) — monitor and address recurring issues."
+                )
+
+    # Observation: File watcher activity
+    watcher_total = measurement.get("watcher_events_total", 0)
+    watcher_today = measurement.get("watcher_events_today", 0)
+    if watcher_total > 0:
+        meta["meta_observations"].append(
+            f"File watcher: {watcher_total} total events tracked ({watcher_today} today). "
+            f"{'Active change detection driving responsive learning.' if watcher_today > 0 else 'No recent changes detected.'}"
+        )
+        if watcher_today > 50:
+            meta["focus_recommendations"].append(
+                f"High file change volume today ({watcher_today} events) — consider "
+                f"narrowing watched patterns to reduce noise."
+            )
+
     # Learning velocity
     cycles = measurement.get("cycles_completed", 0)
     if cycles >= 5:
@@ -543,7 +927,7 @@ def _learn_again_meta(measurement: dict, prev_memory: dict) -> dict:
 
     # Save meta-learning to Lessons-Learned
     _write_json(LESSONS_LEARNED / f"meta-{today_str()}.json", meta)
-    print(f"   [OK] Meta-learning saved: {len(meta['meta_observations'])} observations, "
+    logger.info(f"   [OK] Meta-learning saved: {len(meta['meta_observations'])} observations, "
           f"velocity={meta['learning_velocity']}")
 
     return meta
@@ -711,7 +1095,8 @@ def collect_publishing_learning() -> dict | None:
             "collected_at": now_iso(),
         }
     except Exception as e:
-        print(f"    - Publishing Learning Loop: {e}")
+        logger.warning(f"    - Publishing Learning Loop: {e}")
+        _record_error("collect_publishing_learning", str(e), "Publishing module import or call failed")
         return None
 
 
@@ -734,13 +1119,14 @@ def collect_brand_learning() -> dict | None:
             "collected_at": now_iso(),
         }
     except Exception as e:
-        print(f"    - Brand Score Tracker: {e}")
+        logger.warning(f"    - Brand Score Tracker: {e}")
+        _record_error("collect_brand_learning", str(e), "Brand module import or call failed")
         return None
 
 
 def collect_all_signals() -> dict[str, dict]:
     """Collect signals from all available sources."""
-    print("  Collecting signals...")
+    logger.info("  Collecting signals...")
 
     signals: dict[str, dict] = {}
 
@@ -751,55 +1137,55 @@ def collect_all_signals() -> dict[str, dict]:
     bi = collect_bi_intelligence()
     if bi:
         signals["business_intelligence"] = bi
-        print(f"    [OK] Business Intelligence: collected")
+        logger.info(f"    [OK] Business Intelligence: collected")
     else:
         signals["business_intelligence"] = {"status": "unavailable"}
-        print(f"    - Business Intelligence: not available yet")
+        logger.info(f"    - Business Intelligence: not available yet")
 
     # 3. Analytics
     analytics = collect_analytics_data()
     if analytics:
         signals["analytics"] = analytics
-        print(f"    [OK] Analytics: collected")
+        logger.info(f"    [OK] Analytics: collected")
     else:
         signals["analytics"] = {"status": "unavailable"}
-        print(f"    - Analytics: not available yet")
+        logger.info(f"    - Analytics: not available yet")
 
     # 4. CEO Dashboard
     ceo = collect_ceo_briefing()
     if ceo:
         signals["ceo_dashboard"] = ceo
-        print(f"    [OK] CEO Dashboard: collected")
+        logger.info(f"    [OK] CEO Dashboard: collected")
     else:
         signals["ceo_dashboard"] = {"status": "unavailable"}
-        print(f"    - CEO Dashboard: not available yet")
+        logger.info(f"    - CEO Dashboard: not available yet")
 
     # 5. Decision Executive
     de = collect_decision_intelligence()
     if de:
         signals["decision_executive"] = de
-        print(f"    [OK] Decision Executive: collected")
+        logger.info(f"    [OK] Decision Executive: collected")
     else:
         signals["decision_executive"] = {"status": "unavailable"}
-        print(f"    - Decision Executive: not available yet")
+        logger.info(f"    - Decision Executive: not available yet")
 
     # 6. Publishing Learning Loop
     pub = collect_publishing_learning()
     if pub:
         signals["publishing_learning"] = pub
-        print(f"    [OK] Publishing Learning Loop: collected")
+        logger.info(f"    [OK] Publishing Learning Loop: collected")
     else:
         signals["publishing_learning"] = {"status": "unavailable"}
-        print(f"    - Publishing Learning Loop: not available yet")
+        logger.info(f"    - Publishing Learning Loop: not available yet")
 
     # 7. Brand Continuous Learning
     brand = collect_brand_learning()
     if brand:
         signals["brand_learning"] = brand
-        print(f"    [OK] Brand Continuous Learning: collected")
+        logger.info(f"    [OK] Brand Continuous Learning: collected")
     else:
         signals["brand_learning"] = {"status": "unavailable"}
-        print(f"    - Brand Continuous Learning: not available yet")
+        logger.info(f"    - Brand Continuous Learning: not available yet")
 
     return signals
 
@@ -1002,7 +1388,7 @@ def save_patterns(patterns: list[dict]):
         "last_updated": now_iso(),
     }
     _write_json(PATTERN_RECOGNITION / "patterns.json", registry)
-    print(f"    [OK] {added} new patterns saved to Pattern-Recognition/ ({len(all_patterns)} total)")
+    logger.info(f"    [OK] {added} new patterns saved to Pattern-Recognition/ ({len(all_patterns)} total)")
 
 
 # ── Improvement Generation ────────────────────────────────────────────────
@@ -1098,7 +1484,7 @@ def save_improvements(improvements: list[dict]):
             added += 1
 
     _write_json(IMPROVEMENT_QUEUE / "queue.json", queue)
-    print(f"    [OK] {added} improvements added to Improvement-Queue/ ({len(queue)} total)")
+    logger.info(f"    [OK] {added} improvements added to Improvement-Queue/ ({len(queue)} total)")
 
 
 # ── Memory & Knowledge ─────────────────────────────────────────────────────
@@ -1118,7 +1504,7 @@ def update_business_memory(signals: dict[str, dict], patterns: list[dict]):
     }
 
     _write_json(BUSINESS_MEMORY / f"memory-{today_str()}.json", memory_entry)
-    print(f"    [OK] Business memory updated")
+    logger.info(f"    [OK] Business memory updated")
 
 
 def update_knowledge_graph(signals: dict[str, dict]):
@@ -1301,7 +1687,7 @@ def update_knowledge_graph(signals: dict[str, dict]):
     }
 
     _write_json(KNOWLEDGE_GRAPH / f"graph-{today_str()}.json", graph)
-    print(f"    [OK] Knowledge graph updated ({len(entities)} entities, "
+    logger.info(f"    [OK] Knowledge graph updated ({len(entities)} entities, "
           f"{len(relationships)} relationships, "
           f"{len(graph['major_entity_types'])} entity types)")
 
@@ -1410,110 +1796,310 @@ def save_report(report: dict):
     }
     _write_json(EVOLUTION / f"status-{today_str()}.json", evo_status)
 
-    print(f"    [OK] {cycle.capitalize()} learning report saved: {filename}")
+    logger.info(f"    [OK] {cycle.capitalize()} learning report saved: {filename}")
+
+    # Also save Markdown version for human readability
+    try:
+        md_content = _generate_markdown_report(report)
+        md_filename = f"{cycle}-{today_str()}.md"
+        md_path = LEARNING_REPORTS / md_filename
+        md_path.write_text(md_content, encoding="utf-8")
+        logger.info(f"    [OK] Markdown report saved: {md_filename}")
+    except Exception as e:
+        logger.warning(f"    [WARN] Could not generate Markdown report: {e}")
+        _record_error("save_report", str(e), "Markdown report generation failed")
+
+
+def _generate_markdown_report(report: dict) -> str:
+    """Convert a JSON learning report dict into a human-readable Markdown string."""
+    lines: list[str] = []
+    rid = report.get("report_id", "CL-REPORT")
+    cycle = report.get("cycle", "daily")
+    gen_at = report.get("generated_at", "")
+    date = report.get("date", today_str())
+    summary = report.get("summary", {})
+    signal_overview = report.get("signal_overview", {})
+    patterns = report.get("patterns", [])
+    improvements = report.get("improvements", [])
+    evo_status = report.get("evolution_status", {})
+
+    # Header
+    lines.append(f"# CL Report: {cycle}-{date}")
+    lines.append("")
+    lines.append(f"> **Generated:** {gen_at}")
+    lines.append(f"> **Report ID:** {rid}")
+    lines.append(f"> **Cycle:** {cycle.capitalize()}")
+    lines.append("")
+
+    # Summary
+    lines.append("## 📊 Summary")
+    lines.append("")
+    lines.append(f"| Metric | Count |")
+    lines.append(f"|--------|-------|")
+    lines.append(f"| Signals Collected | {summary.get('signals_collected', 'N/A')} |")
+    lines.append(f"| Patterns Detected | {summary.get('patterns_detected', 'N/A')} |")
+    lines.append(f"| Improvements Generated | {summary.get('improvements_generated', 'N/A')} |")
+    lines.append("")
+
+    # Signal Overview
+    lines.append("## 📡 Signal Overview")
+    lines.append("")
+    dept_scan = signal_overview.get("department_scan", {})
+    depts = dept_scan.get("departments", {}) if isinstance(dept_scan, dict) else {}
+    if depts:
+        lines.append("| Department | Status |")
+        lines.append("|------------|--------|")
+        for dept_name, dept_val in sorted(depts.items()):
+            s = dept_val.get("status", "unknown") if isinstance(dept_val, dict) else "unknown"
+            icon = {"available": "✅", "not_found": "❌", "empty": "⚠️", "not_connected": "🔌"}.get(s, "❓")
+            lines.append(f"| {dept_name} | {icon} {s} |")
+    else:
+        lines.append("*No department scan data available.*")
+    lines.append("")
+
+    # Dedicated signal sources
+    dedicated = {k: v for k, v in signal_overview.items() if k != "department_scan"}
+    if dedicated:
+        lines.append("### Dedicated Sources")
+        lines.append("")
+        lines.append("| Source | Status |")
+        lines.append("|--------|--------|")
+        for src_name, src_val in sorted(dedicated.items()):
+            s = src_val.get("status", "unknown") if isinstance(src_val, dict) else "unknown"
+            icon = "✅" if s == "available" else "❌"
+            lines.append(f"| {src_name.replace('_', ' ').title()} | {icon} {s} |")
+        lines.append("")
+
+    # Patterns
+    lines.append("## 🧩 Patterns")
+    lines.append("")
+    if patterns:
+        for i, p in enumerate(patterns, 1):
+            ptype = p.get("type", "unknown")
+            desc = p.get("description", "No description")
+            severity = p.get("severity", p.get("priority", ""))
+            sev_badge = f" **[{severity.upper()}]**" if severity else ""
+            lines.append(f"### {i}. {ptype}{sev_badge}")
+            lines.append("")
+            lines.append(f"{desc}")
+            lines.append("")
+
+            # Pattern details
+            details = p.get("details", p.get("correlation_readiness", ""))
+            if details:
+                lines.append(f"- **Details:** {details}")
+            source = p.get("source", p.get("sources", ""))
+            if source:
+                src_str = ", ".join(source) if isinstance(source, list) else source
+                lines.append(f"- **Source(s):** {src_str}")
+            sig = p.get("signature", "")
+            if sig:
+                lines.append(f"- `{sig}`")
+            lines.append("")
+    else:
+        lines.append("*No patterns detected in this cycle.*")
+        lines.append("")
+
+    # Improvements
+    lines.append("## 💡 Improvements")
+    lines.append("")
+    if improvements:
+        lines.append("| # | Priority | Action | Department |")
+        lines.append("|---|----------|--------|------------|")
+        for i, imp in enumerate(improvements, 1):
+            priority = imp.get("priority", "low").upper()
+            action = imp.get("action", "No action")
+            dept = imp.get("department", "unassigned")
+            p_icon = {"HIGH": "🔴", "MEDIUM": "🟡", "LOW": "🟢"}.get(priority, "⚪")
+            lines.append(f"| {i} | {p_icon} {priority} | {action} | {dept} |")
+        lines.append("")
+    else:
+        lines.append("*No improvements generated.*")
+        lines.append("")
+
+    # Improvement Feedback
+    lines.append("## 📋 Improvement Feedback")
+    lines.append("")
+    try:
+        feedback = _check_improvement_feedback()
+        if feedback and feedback.get("total_pending", 0) + feedback.get("total_acknowledged", 0) + feedback.get("total_completed", 0) > 0:
+            acked = feedback.get("total_acknowledged", 0)
+            completed = feedback.get("total_completed", 0)
+            rejected = feedback.get("total_rejected", 0)
+            pending = feedback.get("total_pending", 0)
+            total = acked + completed + rejected + pending
+            adoption = ((acked + completed) / total * 100) if total > 0 else 0
+            lines.append(f"| Metric | Count |")
+            lines.append(f"|--------|-------|")
+            lines.append(f"| ✅ Acknowledged | {acked} |")
+            lines.append(f"| ✅ Completed | {completed} |")
+            lines.append(f"| ❌ Rejected | {rejected} |")
+            lines.append(f"| ⏳ Pending | {pending} |")
+            lines.append(f"| **Total Dispatches** | **{total}** |")
+            lines.append("")
+            lines.append(f"**Adoption rate:** {adoption:.0f}%")
+            lines.append("")
+
+            # By department
+            by_dept = feedback.get("by_department", {})
+            if by_dept:
+                lines.append("### By Department")
+                lines.append("")
+                lines.append("| Department | Acknowledged | Completed | Rejected | Pending |")
+                lines.append("|------------|:-----------:|:---------:|:--------:|:-------:|")
+                for dept_name, info in sorted(by_dept.items()):
+                    lines.append(
+                        f"| {dept_name} | {info.get('acknowledged', 0)} | "
+                        f"{info.get('completed', 0)} | {info.get('rejected', 0)} | "
+                        f"{info.get('pending', 0)} |"
+                    )
+                lines.append("")
+        else:
+            lines.append("*No improvement dispatches found or no feedback received yet.*")
+            lines.append("")
+    except Exception:
+        lines.append("*Improvement feedback data unavailable.*")
+        lines.append("")
+
+    # Evolution Status
+    lines.append("## 🔄 Evolution Loop")
+    lines.append("")
+    if evo_status:
+        lines.append("| Step | Status |")
+        lines.append("|------|--------|")
+        step_labels = {
+            "observe": "1. Observe",
+            "learn": "2. Learn",
+            "analyze": "3. Analyze",
+            "decide": "4. Decide",
+            "improve": "5. Improve",
+            "deploy": "6. Deploy",
+            "measure": "7. Measure",
+            "learn_again": "8. Learn Again",
+        }
+        for step_key, step_label in step_labels.items():
+            s = evo_status.get(step_key, "pending")
+            icon = "✅" if s == "completed" else "⏳"
+            lines.append(f"| {step_label} | {icon} {s} |")
+        lines.append("")
+
+        completed = sum(1 for s in evo_status.values() if s == "completed")
+        total = len(evo_status)
+        lines.append(f"**Evolution progress:** {completed}/{total} steps completed")
+        lines.append("")
+    else:
+        lines.append("*No evolution status data.*")
+        lines.append("")
+
+    # Footer
+    lines.append("---")
+    lines.append(f"*Generated by Continuous Learning Agent — {gen_at}*")
+    lines.append("")
+
+    return "\n".join(lines)
 
 
 # ── Cycle Orchestrators ────────────────────────────────────────────────────
 
 def run_daily_cycle() -> dict:
     """Execute the complete Daily Learning Cycle — full 8-step evolution loop."""
-    print(f"\n{'#'*60}")
-    print("# CONTINUOUS LEARNING — DAILY CYCLE")
-    print(f"# {now_iso()}")
-    print(f"{'#'*60}\n")
+    logger.info(f"\n{'#'*60}")
+    logger.info("# CONTINUOUS LEARNING — DAILY CYCLE")
+    logger.info(f"# {now_iso()}")
+    logger.info(f"{'#'*60}\n")
 
     # ── RECALL: Load previous memory before starting ─────────────────────
-    print("RECALL — Loading prior context...")
+    logger.info("RECALL — Loading prior context...")
     prev_memory = _recall_memory()
     prev_cycles = prev_memory.get("total_cycles_run", 0)
     if prev_cycles > 0:
-        print(f"   [OK] Recalled {prev_cycles} prior cycle(s) from Business Memory")
+        logger.info(f"   [OK] Recalled {prev_cycles} prior cycle(s) from Business Memory")
     else:
-        print(f"   - No prior cycles found (first run)")
-    print()
+        logger.info(f"   - No prior cycles found (first run)")
+    logger.info()
 
     # Step 1: Observe — collect signals
-    print("1. OBSERVE — Collecting signals from all departments...")
+    logger.info("1. OBSERVE — Collecting signals from all departments...")
     signals = collect_all_signals()
 
     # Step 2: Learn — detect patterns
-    print("\n2. LEARN — Detecting patterns...")
+    logger.info("\n2. LEARN — Detecting patterns...")
     patterns = detect_patterns(signals)
     if patterns:
-        print(f"   [OK] {len(patterns)} patterns detected")
+        logger.info(f"   [OK] {len(patterns)} patterns detected")
         for p in patterns:
-            print(f"     • [{p['type']}] {p['description']}")
+            logger.info(f"     • [{p['type']}] {p['description']}")
     else:
-        print(f"   - No patterns detected yet (insufficient data)")
+        logger.info(f"   - No patterns detected yet (insufficient data)")
     save_patterns(patterns)
 
     # Step 3: Analyze — generate improvements
-    print(f"\n3. ANALYZE — Generating improvements...")
+    logger.info(f"\n3. ANALYZE — Generating improvements...")
     improvements = generate_improvements(signals, patterns)
     if improvements:
-        print(f"   [OK] {len(improvements)} improvement tickets generated")
+        logger.info(f"   [OK] {len(improvements)} improvement tickets generated")
         for imp in improvements:
-            print(f"     • [{imp['priority'].upper()}] {imp['action']}")
+            logger.info(f"     • [{imp['priority'].upper()}] {imp['action']}")
     else:
-        print(f"   - No improvements generated")
+        logger.info(f"   - No improvements generated")
     save_improvements(improvements)
 
     # Step 4: Decide — update memory and knowledge graph
-    print(f"\n4. DECIDE — Updating business memory and knowledge graph...")
+    logger.info(f"\n4. DECIDE — Updating business memory and knowledge graph...")
     update_business_memory(signals, patterns)
     update_knowledge_graph(signals)
 
     # Step 5: Improve — dispatch improvements to departments + report
-    print(f"\n5. IMPROVE — Dispatching improvements and saving reports...")
+    logger.info(f"\n5. IMPROVE — Dispatching improvements and saving reports...")
     _dispatch_improvements(improvements)
     report = generate_learning_report(signals, patterns, improvements)
     save_report(report)
 
     # Step 6: Deploy — sync CL insights to Memory Manager + Knowledge Graph
-    print(f"\n6. DEPLOY — Syncing to Memory Manager...")
+    logger.info(f"\n6. DEPLOY — Syncing to Memory Manager...")
     _sync_memory()
-    print(f"\n6b. DEPLOY — Rebuilding comprehensive Knowledge Graph...")
+    logger.info(f"\n6b. DEPLOY — Rebuilding comprehensive Knowledge Graph...")
     _sync_knowledge_graph()
     _process_product_queue()
-    print(f"   [OK] Deploy complete (Memory, KG, Product Queue)")
+    logger.info(f"   [OK] Deploy complete (Memory, KG, Product Queue)")
 
     # Step 7: Measure — compare current vs baseline
-    print(f"\n7. MEASURE — Measuring impact vs previous cycle...")
+    logger.info(f"\n7. MEASURE — Measuring impact vs previous cycle...")
     measurement = _measure_impact(signals, prev_memory)
     sd = measurement.get("signal_delta", {})
-    print(f"   [OK] Signal coverage: {sd.get('available', 0)}/{sd.get('total_departments', 0)} "
+    logger.info(f"   [OK] Signal coverage: {sd.get('available', 0)}/{sd.get('total_departments', 0)} "
           f"({sd.get('coverage_pct', 0)}%)")
     if sd.get("signal_count_change") is not None:
         direction = "+" if sd["signal_count_change"] > 0 else ""
-        print(f"   [OK] Signal count change vs baseline: {direction}{sd['signal_count_change']}")
+        logger.info(f"   [OK] Signal count change vs baseline: {direction}{sd['signal_count_change']}")
     trends = measurement.get("department_trends", {})
     improving = [d for d, t in trends.items() if t == "improving"]
     declining = [d for d, t in trends.items() if t == "declining"]
     if improving:
-        print(f"   [OK] Improving departments: {', '.join(improving)}")
+        logger.info(f"   [OK] Improving departments: {', '.join(improving)}")
     if declining:
-        print(f"   [WARN] Declining departments: {', '.join(declining)}")
+        logger.info(f"   [WARN] Declining departments: {', '.join(declining)}")
     _write_json(EVOLUTION / f"measurement-{today_str()}.json", measurement)
 
     # Step 8: Learn Again — generate meta-learning about the process
-    print(f"\n8. LEARN AGAIN — Generating meta-learning...")
+    logger.info(f"\n8. LEARN AGAIN — Generating meta-learning...")
     meta = _learn_again_meta(measurement, prev_memory)
-    print(f"   [OK] Learning velocity: {meta['learning_velocity']}")
+    logger.info(f"   [OK] Learning velocity: {meta['learning_velocity']}")
     for obs in meta["meta_observations"]:
-        print(f"     • {obs}")
+        logger.info(f"     • {obs}")
     for rec in meta["focus_recommendations"]:
-        print(f"     → {rec}")
+        logger.info(f"     → {rec}")
 
     # Print summary
-    print(f"\n{'='*60}")
-    print("DAILY LEARNING CYCLE — COMPLETE (8/8 steps)")
-    print(f"{'='*60}")
-    print(f"Signals collected:    {len(signals)} sources")
-    print(f"Patterns detected:    {len(patterns)}")
-    print(f"Improvements:         {len(improvements)} tickets")
-    print(f"Report:               Learning-Reports/daily-{today_str()}.json")
-    print(f"Learning velocity:    {meta['learning_velocity']}")
-    print()
+    logger.info(f"\n{'='*60}")
+    logger.info("DAILY LEARNING CYCLE — COMPLETE (8/8 steps)")
+    logger.info(f"{'='*60}")
+    logger.info(f"Signals collected:    {len(signals)} sources")
+    logger.info(f"Patterns detected:    {len(patterns)}")
+    logger.info(f"Improvements:         {len(improvements)} tickets")
+    logger.info(f"Report:               Learning-Reports/daily-{today_str()}.json")
+    logger.info(f"Learning velocity:    {meta['learning_velocity']}")
+    logger.info()
 
     return {
         "status": "completed",
@@ -1538,16 +2124,16 @@ def run_daily_cycle() -> dict:
 
 def run_weekly_cycle() -> dict:
     """Execute the Weekly Intelligence Cycle."""
-    print(f"\n{'#'*60}")
-    print("# CONTINUOUS LEARNING — WEEKLY CYCLE")
-    print(f"# {now_iso()}")
-    print(f"{'#'*60}\n")
+    logger.info(f"\n{'#'*60}")
+    logger.info("# CONTINUOUS LEARNING — WEEKLY CYCLE")
+    logger.info(f"# {now_iso()}")
+    logger.info(f"{'#'*60}\n")
 
     # Start with daily cycle
     daily_result = run_daily_cycle()
 
     # Additional weekly analysis
-    print("\n--- WEEKLY CROSS-DEPARTMENTAL ANALYSIS ---\n")
+    logger.info("\n--- WEEKLY CROSS-DEPARTMENTAL ANALYSIS ---\n")
 
     # Aggregate weekly reports
     reports_dir = LEARNING_REPORTS
@@ -1555,7 +2141,7 @@ def run_weekly_cycle() -> dict:
     weekly_reports = [r for r in weekly_reports if r.name >= f"daily-{today_str()[:8]}"]  # This week
 
     # Knowledge graph consolidation
-    print("Consolidating knowledge graph...")
+    logger.info("Consolidating knowledge graph...")
     update_knowledge_graph({
         "weekly_consolidation": {
             "status": "completed",
@@ -1576,16 +2162,16 @@ def run_weekly_cycle() -> dict:
 
 def run_monthly_cycle() -> dict:
     """Execute the Monthly Evolution Cycle — full loop."""
-    print(f"\n{'#'*60}")
-    print("# CONTINUOUS LEARNING — MONTHLY EVOLUTION CYCLE")
-    print(f"# {now_iso()}")
-    print(f"{'#'*60}\n")
+    logger.info(f"\n{'#'*60}")
+    logger.info("# CONTINUOUS LEARNING — MONTHLY EVOLUTION CYCLE")
+    logger.info(f"# {now_iso()}")
+    logger.info(f"{'#'*60}\n")
 
     result = run_daily_cycle()
     result["cycle"] = "monthly"
 
     # Extended monthly analysis
-    print("\n--- MONTHLY EVOLUTION LOOP ---\n")
+    logger.info("\n--- MONTHLY EVOLUTION LOOP ---\n")
 
     # Self-assessment
     assessment = {
@@ -1598,7 +2184,7 @@ def run_monthly_cycle() -> dict:
         "next_month_focus": "Enable department signal connections and establish baselines",
     }
     _write_json(EVOLUTION / f"self-assessment-{month_str()}.json", assessment)
-    print("   [OK] Monthly self-assessment saved")
+    logger.info("   [OK] Monthly self-assessment saved")
 
     return result
 
@@ -1607,10 +2193,10 @@ def run_monthly_cycle() -> dict:
 
 def check_signal_availability():
     """Check which departments have signals available (dry run)."""
-    print(f"\n{'#'*60}")
-    print("# CONTINUOUS LEARNING — SIGNAL AVAILABILITY CHECK")
-    print(f"# {now_iso()}")
-    print(f"{'#'*60}\n")
+    logger.info(f"\n{'#'*60}")
+    logger.info("# CONTINUOUS LEARNING — SIGNAL AVAILABILITY CHECK")
+    logger.info(f"# {now_iso()}")
+    logger.info(f"{'#'*60}\n")
 
     for dept_name, dept_config in DEPARTMENT_SIGNALS.items():
         paths_found = []
@@ -1624,22 +2210,22 @@ def check_signal_availability():
 
         status_icon = "[OK]" if paths_found else "✗"
         file_info = f"({total_files} files)" if total_files > 0 else "(no signal files)"
-        print(f"  {status_icon} {dept_name:25s} {file_info}")
+        logger.info(f"  {status_icon} {dept_name:25s} {file_info}")
 
         if paths_found:
             for kf in dept_config.get("key_files", []):
                 key_path = BUSINESS_DIR / dept_config["paths"][0] / kf
                 kf_status = "OK" if key_path.exists() else "  "
                 kf_type = "[F]" if key_path.exists() else "   "
-                print(f"     {kf_type} [{kf_status}] {kf}")
+                logger.info(f"     {kf_type} [{kf_status}] {kf}")
 
-    print(f"\n  Total departments: {len(DEPARTMENT_SIGNALS)}")
+    logger.info(f"\n  Total departments: {len(DEPARTMENT_SIGNALS)}")
     total_available = sum(
         1 for p in [BUSINESS_DIR / d["paths"][0] for d in DEPARTMENT_SIGNALS.values()]
         if p.exists()
     )
-    print(f"  With directory:    {total_available}")
-    print(f"  Currently enabled: {sum(1 for d in DEPARTMENT_SIGNALS.values() if d.get('enabled'))}")
+    logger.info(f"  With directory:    {total_available}")
+    logger.info(f"  Currently enabled: {sum(1 for d in DEPARTMENT_SIGNALS.values() if d.get('enabled'))}")
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -1663,8 +2249,24 @@ if __name__ == "__main__":
                         help="Output as JSON")
     parser.add_argument("--check-signals", action="store_true",
                         help="Check signal availability across departments (dry run)")
+    parser.add_argument("--watch", action="store_true",
+                        help="Start real-time file watcher (background polling)")
+    parser.add_argument("--watch-interval", type=int, default=30,
+                        help="File watcher poll interval in seconds (default: 30)")
 
     args = parser.parse_args()
+
+    if args.watch:
+        print(f"Starting real-time file watcher (interval: {args.watch_interval}s)...")
+        print("Press Ctrl+C to stop.")
+        try:
+            watcher = start_watcher(interval=args.watch_interval)
+            while True:
+                time.sleep(1)
+        except KeyboardInterrupt:
+            stop_watcher()
+            print("\nFile watcher stopped.")
+        sys.exit(0)
 
     if args.check_signals:
         check_signal_availability()
@@ -1677,13 +2279,13 @@ if __name__ == "__main__":
         report = generate_learning_report(signals, patterns, improvements)
 
         if args.json:
-            print(json.dumps(report, indent=2, default=str))
+            logger.info(json.dumps(report, indent=2, default=str))
         else:
-            print(f"\nREPORT: {report['report_id']}")
-            print(f"Cycle: {report['cycle']}")
-            print(f"Signals: {report['summary']['signals_collected']}")
-            print(f"Patterns: {report['summary']['patterns_detected']}")
-            print(f"Improvements: {report['summary']['improvements_generated']}")
+            logger.info(f"\nREPORT: {report['report_id']}")
+            logger.info(f"Cycle: {report['cycle']}")
+            logger.info(f"Signals: {report['summary']['signals_collected']}")
+            logger.info(f"Patterns: {report['summary']['patterns_detected']}")
+            logger.info(f"Improvements: {report['summary']['improvements_generated']}")
         sys.exit(0)
 
     # Determine cycle
@@ -1702,4 +2304,4 @@ if __name__ == "__main__":
         result = run_daily_cycle()
 
     if args.json:
-        print(json.dumps(result, indent=2, default=str))
+        logger.info(json.dumps(result, indent=2, default=str))

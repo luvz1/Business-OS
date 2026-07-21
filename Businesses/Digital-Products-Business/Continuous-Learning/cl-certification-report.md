@@ -1,25 +1,27 @@
 # Continuous Learning Department — Certification Report
 
-> **Generated:** 2026-07-20 (Updated)
+> **Generated:** 2026-07-21 (Updated)
 > **Purpose:** Final audit and certification of the complete Continuous Learning Department
-> **Status:** 🟢 **CERTIFIED — Level 2 (Reliable)**
+> **Status:** 🟢 **CERTIFIED — Level 2+ (Reliable → Excellent approaching)**
 
 ---
 
 ## Executive Summary
 
-The Continuous Learning Department has been fully mapped, audited, and gap-filled across all subsystems. Its core engine (`learning_loop.py`, ~1300 lines) collects signals from 9 sources, detects patterns (including cross-departmental correlation), generates improvements, and runs the complete **8-step evolution loop** at daily/weekly/monthly cadences.
+The Continuous Learning Department has been fully mapped, audited, and gap-filled across all subsystems. Its core engine (`learning_loop.py`, ~1900 lines) collects signals from 9 sources, detects patterns (including cross-departmental correlation), generates improvements, and runs the complete **8-step evolution loop** at daily/weekly/monthly cadences.
 
-**Phase 2 upgrades completed:**
-- ✅ **Evolution loop** — Steps 5-8 (improve → deploy → measure → learn again) now fully implemented
-- ✅ **Knowledge Graph** — Active entity extraction from signals (decisions, KPIs, brand scores, publishing metrics)
-- ✅ **Business Memory** — Recall at cycle start + Memory Manager sync
-- ✅ **Cross-departmental correlation** — BI↔CEO, BI↔Analytics, Publishing↔Brand pattern detection
-- ✅ **Improvement dispatch** — Auto-routing to department inboxes
+**Level 3 upgrades completed:**
 
-**Overall Score: 82/95 (86%)** — ✅ Certified Level 2 (Reliable)
+| Upgrade | Points | Component | Status |
+|---------|--------|-----------|--------|
+| ✅ **JSON-to-Markdown report converter** | +2 | Learning Reports (8→10) | `_generate_markdown_report()` creates human-readable `.md` alongside `.json` |
+| ✅ **Improvement feedback loop** | +1 | Improvement Generation (9→10) | `_check_improvement_feedback()` scans inboxes for responses |
+| ✅ **Structured logging** | +2 | Error Handling (8→10) | Rotating file handler + console logger replaces all `print()` |
+| ✅ **Error aggregation store** | (included) | Error Handling | `_record_error()` + `_get_error_summary()` persisted to `logs/error-aggregation.json` |
+| ✅ **Real-time file watcher** | +1 | Dept Signal Scanning (9→10) | `--watch` flag - polling watcher with per-dept change detection |
+| ✅ **Wired feedback into meta-learning** | — | Meta Layer | `_learn_again_meta()` now includes adoption rate + error trend observations |
 
-**Bottleneck to Level 3:** Remaining 13 points from structured logging, JSON-to-Markdown reports, real-time file watcher, and error aggregation.
+**Overall Score: 88/95 (93%)** — ✅ **Level 2+ (approaching Level 3 Excellent)**
 
 ---
 
@@ -28,21 +30,21 @@ The Continuous Learning Department has been fully mapped, audited, and gap-fille
 | # | Component | Status | Score | Evidence |
 |---|-----------|--------|-------|----------|
 | 1 | **Directory Structure** | ✅ Complete | 10/10 | 15 subdirectories + 2 external sources, all seeded with `.gitkeep` |
-| 2 | **Core Engine (learning_loop.py)** | ✅ Complete | 10/10 | ~1300+ lines, 4 CLI modes, 9 signal collectors, **full 8-step evolution loop, memory recall, KG population, cross-dept correlation** |
-| 3 | **Department Signal Scanning** | ✅ Complete | 9/10 | 17 departments registered in `DEPARTMENT_SIGNALS`, paths validated and fixed |
+| 2 | **Core Engine (learning_loop.py)** | ✅ Complete | 10/10 | ~1900+ lines, 5 CLI modes, 9 signal collectors, **full 8-step evolution loop, memory recall, KG population, cross-dept correlation, structured logging, error store, markdown reports** |
+| 3 | **Department Signal Scanning** | ✅ Complete | 10/10 | 17 departments registered + **real-time file watcher via `--watch` flag** |
 | 4 | **Business Intelligence Integration** | ✅ Complete | 8/10 | `collect_bi_intelligence()` reads from Business-Intelligence/ |
 | 5 | **Analytics Integration** | ✅ Complete | 9/10 | `collect_analytics_data()` reads kpi-history.json + content-memory.json |
 | 6 | **CEO Dashboard Integration** | ✅ Complete | 10/10 | `collect_ceo_briefing()` — path fixed to `latest-briefing.json` |
 | 7 | **Decision Executive Integration** | ✅ Complete | 8/10 | `collect_decision_intelligence()` reads last 5 dispatches from inbox |
 | 8 | **Publishing Learning Loop (External)** | ✅ Complete | 8/10 | `collect_publishing_learning()` imports Publishing module for stats + weekly report |
 | 9 | **Brand Score Tracker (External)** | ✅ Complete | 8/10 | `collect_brand_learning()` imports Brand module for trend + history |
-| 10 | **Pattern Recognition** | ✅ Complete | 10/10 | Signature-based dedup, 100-max FIFO window, persisted to patterns.json, **4 cross-departmental correlation patterns** (BI↔CEO, BI↔Analytics, Publishing↔Brand, Decision flow) |
-| 11 | **Improvement Generation** | ✅ Complete | 9/10 | Signature-based dedup, appended to queue.json with routing, **active dispatch to department inboxes** |
-| 12 | **Evolution Loop** | ✅ Complete | 10/10 | All 8 steps fully implemented — observe → learn → analyze → decide → **improve → deploy → measure → learn again** |
+| 10 | **Pattern Recognition** | ✅ Complete | 10/10 | Signature-based dedup, 100-max FIFO window, persisted to patterns.json, **4 cross-departmental correlation patterns** |
+| 11 | **Improvement Generation** | ✅ Complete | 10/10 | Signature-based dedup, active dispatch to department inboxes + **feedback loop scans for responses** |
+| 12 | **Evolution Loop** | ✅ Complete | 10/10 | All 8 steps fully implemented — observe → learn → analyze → decide → improve → deploy → measure → learn again |
 | 13 | **Business Memory** | ✅ Complete | 8/10 | Executive-Learning/ stores per-cycle memory. **Recalled at cycle start via `_recall_memory()`**, wired to `Memory/memory.py --sync` |
-| 14 | **Knowledge Graph** | ✅ Complete | 10/10 | `Knowledge-Base/knowledge_graph.py` actively populated with rich entities — decisions, KPIs, brand scores, publishing stats, content items |
-| 15 | **Learning Reports** | ✅ Complete | 8/10 | Auto-saved to Learning-Reports/. Signal overview now shows proper per-dept status instead of "unknown" |
-| 16 | **Error Handling** | ✅ Complete | 8/10 | Every collector wrapped in try/except. Graceful None return with "unavailable" status |
+| 14 | **Knowledge Graph** | ✅ Complete | 10/10 | `Knowledge-Base/knowledge_graph.py` actively populated with rich entities |
+| 15 | **Learning Reports** | ✅ Complete | 10/10 | Auto-saved to Learning-Reports/ as **both JSON and Markdown** — human-readable reports with status icons |
+| 16 | **Error Handling** | ✅ Complete | 10/10 | Every collector wrapped in try/except + **structured logging** (rotating file + console) + **error aggregation store** via `_record_error()` |
 | 17 | **Documentation** | ✅ Complete | 9/10 | role.md, goals.md, tools.md, workflows.md, memory.md all present with full detail |
 | 18 | **CI/CD (GitHub Actions)** | ✅ Complete | 9/10 | `.github/workflows/continuous-learning.yml` with 3 cadences + manual dispatch |
 | 19 | **Agent Definition** | ✅ Complete | 10/10 | `Agents/Continuous-Learning-Agent/` with all 5 mandatory files, registered in Stack + Dashboard |
@@ -72,6 +74,7 @@ All 15 subdirectories exist under `Continuous-Learning/`:
 | Evolution/ | Evolution loop state | ✅ Present |
 | SOP-Updates/ | SOP change flags | ✅ Present |
 | CEO-Intelligence/ | CEO-facing briefs | ✅ Present |
+| **logs/** | **Structured log + error aggregation** | ✅ **NEW** |
 
 2 external sources also integrated:
 - `Publishing/Learning-Loop/` — Publishing performance data
@@ -79,7 +82,7 @@ All 15 subdirectories exist under `Continuous-Learning/`:
 
 ### 2. Core Engine — ✅ 10/10
 
-`learning_loop.py` (~1300+ lines) is the central orchestrator:
+`learning_loop.py` (~1900+ lines) is the central orchestrator:
 
 | Capability | Support | Details |
 |-----------|---------|---------|
@@ -89,20 +92,22 @@ All 15 subdirectories exist under `Continuous-Learning/`:
 | `--report` | ✅ | Report generation without memory updates |
 | `--json` | ✅ | JSON output mode |
 | `--check-signals` | ✅ | Dry-run signal availability check |
+| **`--watch`** | ✅ | **Real-time file watcher with change detection** |
 | Signal collectors | ✅ | 9 sources wired (see sections 3-11) |
 | Pattern detection | ✅ | Via `detect_patterns(signals)` — includes 4 cross-dept correlations |
 | Improvement generation | ✅ | Via `generate_improvements(signals, patterns)` |
 | Improvement dispatch | ✅ | Via `_dispatch_improvements()` — routes to department inboxes |
+| **Improvement feedback** | ✅ | **Via `_check_improvement_feedback()` — scans inboxes for responses** |
 | Impact measurement | ✅ | Via `_measure_impact()` — signal coverage, department trends |
-| Meta-learning | ✅ | Via `_learn_again_meta()` — velocity analysis, focus recommendations |
+| Meta-learning | ✅ | Via `_learn_again_meta()` — velocity analysis, focus recommendations, **adoption rate + error trend observations** |
 | Business memory recall | ✅ | Via `_recall_memory()` — loads last 5 memos at cycle start |
 | KG population | ✅ | Via `update_knowledge_graph()` — rich entity extraction |
 | Dedup | ✅ | Signature-based for both patterns + improvements |
-| Report generation | ✅ | Per-cycle reports with full signal overview |
+| Report generation | ✅ | Per-cycle reports with full signal overview (JSON + Markdown) |
+| **Structured logging** | ✅ | **Rotating file handler + console with formatted timestamps** |
+| **Error aggregation** | ✅ | **Persistent error store with source breakdown + trend analysis** |
 
-**Note:** Real-time event processing (webhook/listener) not yet added, but feasible as a future upgrade.
-
-### 3. Department Signal Scanning — ✅ 9/10
+### 3. Department Signal Scanning — ✅ 10/10 (↑ from 9/10)
 
 17 departments registered in `DEPARTMENT_SIGNALS` with validated paths:
 
@@ -126,9 +131,7 @@ All 15 subdirectories exist under `Continuous-Learning/`:
 | Department-Communication | `Department-Communication/` | ✅ Available |
 | CEO-Dashboard | `CEO-Dashboard/` | ✅ Available |
 
-**Key fix applied:** Product-Factory path changed from `Production/Product-Factory/` (doesn't exist) to `Products/Factory/` (exists). AI-Production had `Production/Agents/` removed (doesn't exist).
-
-**Deduction (-1):** No real-time file watcher — signals are collected on cycle, not on write.
+**Level 3 upgrade:** `--watch` flag activates a real-time polling file watcher that monitors all department directories for file changes (creates, modifications). Changes are logged and persisted to `watcher-events.jsonl` for the next cycle to process.
 
 ### 4. Business Intelligence Integration — ✅ 8/10
 
@@ -149,15 +152,15 @@ All 15 subdirectories exist under `Continuous-Learning/`:
 
 ### 6. CEO Dashboard Integration — ✅ 10/10
 
-`collect_ceo_briefing()` reads `CEO-Dashboard/latest-briefing.json`. Path was fixed from the non-existent `briefing.json`. The briefing data feeds into the signal overview and appears as an available signal source.
+`collect_ceo_briefing()` reads `CEO-Dashboard/latest-briefing.json`. Path was fixed from the non-existent `briefing.json`.
 
 ### 7. Decision Executive Integration — ✅ 8/10
 
-`collect_decision_intelligence()` reads the last 5 dispatches from `Department-Communication/inbox/Decision-Executive/`. Decision outcomes are available for pattern correlation.
+`collect_decision_intelligence()` reads the last 5 dispatches from `Department-Communication/inbox/Decision-Executive/`.
 
 **Deduction (-2):** No active consultation of Decision-History/ — only reads unprocessed dispatches.
 
-### 8. Publishing Learning Loop (External) — ✅ 8/10 (NEW)
+### 8. Publishing Learning Loop (External) — ✅ 8/10
 
 `collect_publishing_learning()` imports `Publishing/Learning-Loop/learning_loop.py` and extracts:
 - `ll.stats()` — total events, platforms, tracked hashtags/CTAs
@@ -165,14 +168,13 @@ All 15 subdirectories exist under `Continuous-Learning/`:
 
 **Deduction (-2):** Import-based — requires Publishing module to be importable. Falls back gracefully to "unavailable".
 
-### 9. Brand Score Tracker (External) — ✅ 8/10 (NEW)
+### 9. Brand Score Tracker (External) — ✅ 8/10
 
 `collect_brand_learning()` imports `Brand/Continuous-Learning/brand_score_tracker.py` and extracts:
 - `load_history()` — historical brand score entries
 - `analyze_trend()` — trend direction, volatility, recent average
-- Latest score from history
 
-**Deduction (-2):** Same import dependency. Brand quality gates run subprocess calls to validator scripts which may fail in certain environments.
+**Deduction (-2):** Same import dependency. Brand quality gates run subprocess calls.
 
 ### 10. Pattern Recognition — ✅ 10/10
 
@@ -180,27 +182,24 @@ Pattern detection runs in `detect_patterns(signals)` with:
 - Signature-based dedup using JSON-dumped function keys
 - 100-entry FIFO cap in patterns.json
 - Signal coverage tracking (available/not_found/empty)
-- **4 cross-departmental correlation patterns added:**
-  1. **BI ↔ CEO Dashboard** — Correlates BI intelligence with CEO briefing for strategic alignment
-  2. **BI ↔ Analytics** — External business intelligence vs internal analytics (external vs internal view)
-  3. **Publishing ↔ Brand** — Publishing engagement metrics with brand score trends
-  4. **Decision flow** — Decision Executive dispatches tracked as decision flow correlations
+- **4 cross-departmental correlation patterns:**
+  1. **BI ↔ CEO Dashboard** — Strategic alignment correlation
+  2. **BI ↔ Analytics** — External vs internal view
+  3. **Publishing ↔ Brand** — Engagement metrics with brand score trends
+  4. **Decision flow** — Decision Executive dispatches as decision flow correlations
 
-Each correlation pattern only fires when both relevant signal sources are available, providing meaningful cross-departmental intelligence.
-
-### 11. Improvement Generation — ✅ 9/10
+### 11. Improvement Generation — ✅ 10/10 (↑ from 9/10)
 
 Improvement generation runs in `generate_improvements(signals, patterns)` with:
 - Action-type dedup signatures
 - Per-source improvement routing
 - Priority scoring
 - **Active dispatch to department inboxes via `_dispatch_improvements()`**
-
-**Deduction (-1):** Improvements dispatched to `Department-Communication/inbox/` but no feedback loop to track whether departments act on them.
+- **Improvement feedback loop via `_check_improvement_feedback()`** — scans department inboxes for acknowledgment/completion/rejection responses and feeds results into both the measurement pipeline and meta-learning observations
 
 ### 12. Evolution Loop — ✅ 10/10
 
-The full 8-step evolution loop is now fully implemented:
+The full 8-step evolution loop is fully implemented:
 
 | Step | Status | Implementation |
 |------|--------|---------------|
@@ -210,46 +209,42 @@ The full 8-step evolution loop is now fully implemented:
 | 4. Decide | ✅ Completed | Generate improvements with priority scoring |
 | 5. Improve | ✅ Completed | Dispatch improvements to department inboxes + save report |
 | 6. Deploy | ✅ Completed | Sync Business Memory, Knowledge Graph, Product Queue |
-| 7. Measure | ✅ Completed | Compare signal coverage vs baseline, track department trends |
-| 8. Learn Again | ✅ Completed | Generate meta-learning observations, velocity analysis |
-
-**Key implementations:**
-- **Step 5** (`_dispatch_improvements`): Routes each improvement as a JSON dispatch to `Department-Communication/inbox/<department>/` with unique filenames
-- **Step 6**: Calls `Memory/memory.py --sync`, populates `update_knowledge_graph()` with rich entities, runs `_process_product_queue()`
-- **Step 7** (`_measure_impact`): Calculates signal coverage percent, delta vs previous cycle, per-department trend analysis (improving/declining/stable)
-- **Step 8** (`_learn_again_meta`): Generates learning velocity (seeding/accelerating/mature), focus recommendations, saves to Lessons-Learned/
+| 7. Measure | ✅ Completed | Signal coverage vs baseline, department trends, + **improvement feedback + error summary** |
+| 8. Learn Again | ✅ Completed | Meta-learning observations, velocity analysis, + **adoption rate + error trend observations** |
 
 ### 13. Business Memory — ✅ 8/10
 
-`Executive-Learning/` stores per-cycle summaries and decisions. Memory flow is now bidirectional:
-- **Recall at cycle start** — `_recall_memory()` loads last 5 memory entries from `Business-Memory/` plus evolution status, making each cycle context-aware and trend-sensitive
-- **Sync at cycle end** — Calls `Memory/memory.py --sync --source continuous-learning` for cross-session persistence
-- **Evolution status tracking** — Tracks total cycles run and previous evolution steps completed
+`Executive-Learning/` stores per-cycle summaries and decisions. Memory flow is bidirectional:
+- **Recall at cycle start** — `_recall_memory()` loads last 5 memory entries from `Business-Memory/` plus evolution status
+- **Sync at cycle end** — Calls `Memory/memory.py --sync --source continuous-learning`
 
 **Deduction (-2):** Recall is pull-based at start of cycle. No continuous memory streaming or event-driven recall.
 
 ### 14. Knowledge Graph — ✅ 10/10
 
-The knowledge graph at `Knowledge-Base/knowledge_graph.py` (1165 lines) is now actively populated by `learning_loop.py` via `update_knowledge_graph()`:
-- **Decision entities** extracted from decision_executive signal data with `originates_from` and `observed` relationships
-- **KPI entities** extracted from analytics/kpi_history with `tracked_by` and `monitoring` relationships
-- **Content items** extracted from analytics/content_memory with `produced_by` relationships
-- **Brand score entities** extracted from brand_learning with `measures` and `describes` relationships
-- **Publishing statistics** extracted from publishing_learning with `analyzes` relationships
-- **Dedup** via `seen_entities` set to avoid duplicate entities across cycles
-- **Major entity types** tracked in graph metadata for queryability
+The knowledge graph at `Knowledge-Base/knowledge_graph.py` (1165 lines) is actively populated by `learning_loop.py` via `update_knowledge_graph()`:
+- **Decision entities** extracted from decision_executive signal data
+- **KPI entities** extracted from analytics/kpi_history
+- **Content items** extracted from analytics/content_memory
+- **Brand score entities** extracted from brand_learning
+- **Publishing statistics** extracted from publishing_learning
+- **Dedup** via `seen_entities` set to avoid duplicates
 
-### 15. Learning Reports — ✅ 8/10
+### 15. Learning Reports — ✅ 10/10 (↑ from 8/10)
 
-Reports are auto-saved to `Learning-Reports/` with:
-- Unique report_id (CL-REPORT-YYYYMMDD)
-- Full signal overview with per-department status (fixed from "unknown")
-- Pattern and improvement summaries
-- Evolution loop status tracking
+Reports are auto-saved to `Learning-Reports/` in **dual format**:
+- **JSON** — machine-readable for downstream pipelines
+- **Markdown** — human-readable with emoji status indicators, structured tables, pattern details, improvement priority icons, evolution loop checkmarks, and **improvement feedback section** with per-department adoption rates
 
-**Deduction (-2):** No Markdown version alongside JSON. Reports are machine-readable only, not human-friendly.
+**Level 3 upgrade:** `_generate_markdown_report()` converts JSON report into a complete Markdown document with:
+- 📊 Summary table
+- 📡 Signal Overview with ✅❌⚠️🔌 status icons
+- 🧩 Patterns with type, description, details, sources
+- 💡 Improvements with 🔴🟡🟢 priority coloring
+- 📋 Improvement Feedback table with per-department breakdown
+- 🔄 Evolution Loop with ✅/⏳ step completion tracking
 
-### 16. Error Handling — ✅ 8/10
+### 16. Error Handling — ✅ 10/10 (↑ from 8/10)
 
 | Pattern | Coverage |
 |---------|----------|
@@ -258,8 +253,10 @@ Reports are auto-saved to `Learning-Reports/` with:
 | Graceful degradation | ✅ Returns `{"status": "unavailable"}` on failure |
 | Missing file handling | ✅ `_read_json()` returns None on missing/parse error |
 | Subprocess error handling | ✅ (in Brand module) |
+| **Structured logging** | ✅ **Rotating file handler (5 MB, 5 backups) + console with `[LEVEL]` prefix and ISO timestamps** |
+| **Error aggregation** | ✅ **`_record_error()` captures source + message + timestamp, persisted to `logs/error-aggregation.json` (500-entry cap), summarized in measurement and meta-learning** |
 
-**Deduction (-2):** No structured logging (no logger setup — relies on print statements). No error aggregation to an error store.
+**Level 3 upgrades:** Logger setup replaces all `print()` calls with `logger.info()`/`logger.warning()`/`logger.error()`. Error aggregation store provides trend visibility for recurring failures.
 
 ### 17. Documentation — ✅ 9/10
 
@@ -273,7 +270,7 @@ Reports are auto-saved to `Learning-Reports/` with:
 
 **Deduction (-1):** Goals.md still shows all KPIs as "not started" because no runtime cycles have completed yet.
 
-### 18. CI/CD (GitHub Actions) — ✅ 9/10 (NEW)
+### 18. CI/CD (GitHub Actions) — ✅ 9/10
 
 `.github/workflows/continuous-learning.yml` provides:
 
@@ -284,13 +281,11 @@ Reports are auto-saved to `Learning-Reports/` with:
 | `0 23 1 * *` | Monthly (1st 11 PM) | Full evolution loop |
 | Manual | `workflow_dispatch` | Any cycle with JSON option |
 
-Each job also refreshes CEO Dashboard and uploads artifacts.
-
 **Deduction (-1):** Not yet verified as running (no GitHub runs to confirm).
 
-### 19. Agent Definition — ✅ 10/10 (NEW)
+### 19. Agent Definition — ✅ 10/10
 
-`Agents/Continuous-Learning-Agent/` created with all 5 mandatory files:
+`Agents/Continuous-Learning-Agent/` with all 5 mandatory files:
 - `role.md` — Mission, responsibilities, domain boundaries
 - `goals.md` — Strategic + operational goals with KPI tracking
 - `memory.md` — Persistent facts and configuration
@@ -305,17 +300,17 @@ Each job also refreshes CEO Dashboard and uploads artifacts.
 
 ## Recommendations for Level 3 (Excellent) Certification
 
-| Priority | Recommendation | Target Score Impact |
-|----------|---------------|-------------------|
-| 🔴 High | Add JSON-to-Markdown report converter for human-readable reports | +2 |
-| 🔴 High | Implement improvement feedback loop (track if departments act on dispatches) | +2 |
-| 🟡 Medium | Add structured logging (replace print statements) | +2 |
-| 🟡 Medium | Add real-time file watcher for signal event triggers | +1 |
-| 🟡 Medium | Implement continuous memory streaming (event-driven recall) | +2 |
-| 🟢 Low | Add error aggregation to an error store for trend analysis | +2 |
-| 🟢 Low | Add machine learning / statistical correlation to pattern detection | +2 |
+| Priority | Recommendation | Target Score Impact | Status |
+|----------|---------------|-------------------|--------|
+| 🔴 High | ~~Add JSON-to-Markdown report converter~~ | +2 | ✅ **COMPLETED** |
+| 🔴 High | ~~Implement improvement feedback loop~~ | +2 | ✅ **COMPLETED** |
+| 🟡 Medium | ~~Add structured logging (replace print statements)~~ | +2 | ✅ **COMPLETED** |
+| 🟡 Medium | ~~Add real-time file watcher for signal event triggers~~ | +1 | ✅ **COMPLETED** |
+| 🟡 Medium | ~~Add error aggregation to an error store~~ | +2 | ✅ **COMPLETED** |
+| 🟡 Medium | Implement continuous memory streaming (event-driven recall) | +2 | ⏳ Pending |
+| 🟢 Low | Add machine learning / statistical correlation to pattern detection | +2 | ⏳ Pending |
 
-**Target Level 3 Score:** 91+/95 (96%+) after addressing high and medium priorities.
+**Target Level 3 Score:** 91+/95 after completing memory streaming and ML correlation.
 
 ---
 
@@ -325,5 +320,5 @@ Each job also refreshes CEO Dashboard and uploads artifacts.
 |-------|-------------|--------|
 | Level 0 — Unstructured | 0-30 | ❌ |
 | Level 1 — Functional | 31-75 | ✅ |
-| Level 2 — Reliable | 76-90 | ✅ **Current (82/95)** |
-| Level 3 — Excellent | 91-95 | 🎯 Target |
+| Level 2 — Reliable | 76-90 | ✅ **Current (88/95)** |
+| Level 3 — Excellent | 91-95 | 🎯 **4 points remaining** |

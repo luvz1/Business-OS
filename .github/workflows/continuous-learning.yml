@@ -1,0 +1,148 @@
+name: Continuous Learning Pipeline
+
+on:
+  schedule:
+    # Daily at 11:30 PM UTC — end-of-day learning cycle
+    - cron: '30 23 * * *'
+    # Weekly on Saturday at 11:00 PM UTC — cross-departmental intelligence
+    - cron: '0 23 * * 6'
+    # Monthly on the 1st at 11:00 PM UTC — full evolution loop
+    - cron: '0 23 1 * *'
+  workflow_dispatch:
+    inputs:
+      cycle:
+        description: 'Learning cycle to run'
+        required: true
+        type: choice
+        default: 'daily'
+        options:
+          - daily
+          - weekly
+          - monthly
+      json_output:
+        description: 'Output as JSON'
+        required: false
+        type: boolean
+        default: false
+
+jobs:
+  daily:
+    name: Daily Learning Cycle
+    if: ${{ github.event_name == 'schedule' && github.event.schedule == '30 23 * * *' || (github.event_name == 'workflow_dispatch' && inputs.cycle == 'daily') }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: Run Continuous Learning — Daily Cycle
+        run: |
+          python "Businesses/Digital-Products-Business/Continuous-Learning/learning_loop.py" --daily ${{ inputs.json_output && '--json' || '' }}
+
+      - name: Run CEO Dashboard refresh (prep for next cycle)
+        run: |
+          python "Businesses/Digital-Products-Business/CEO-Dashboard/ceo_dashboard.py" --briefing-only
+
+      - name: Upload learning reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cl-daily-reports
+          path: |
+            Businesses/Digital-Products-Business/Continuous-Learning/Learning-Reports/
+            Businesses/Digital-Products-Business/Continuous-Learning/Evolution/
+            Businesses/Digital-Products-Business/Continuous-Learning/Pattern-Recognition/
+          retention-days: 7
+
+  weekly:
+    name: Weekly Intelligence Cycle
+    if: ${{ github.event_name == 'schedule' && github.event.schedule == '0 23 * * 6' || (github.event_name == 'workflow_dispatch' && inputs.cycle == 'weekly') }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: Run Continuous Learning — Weekly Intelligence
+        run: |
+          python "Businesses/Digital-Products-Business/Continuous-Learning/learning_loop.py" --weekly ${{ inputs.json_output && '--json' || '' }}
+
+      - name: Run CEO Dashboard refresh
+        run: |
+          python "Businesses/Digital-Products-Business/CEO-Dashboard/ceo_dashboard.py" --briefing-only
+
+      - name: Run Business Intelligence refresh
+        run: |
+          python "Businesses/Digital-Products-Business/Business-Intelligence/business_intelligence.py" --publish
+
+      - name: Upload weekly intelligence reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cl-weekly-reports
+          path: |
+            Businesses/Digital-Products-Business/Continuous-Learning/Learning-Reports/
+            Businesses/Digital-Products-Business/Continuous-Learning/Evolution/
+            Businesses/Digital-Products-Business/Continuous-Learning/Knowledge-Graph/
+            Businesses/Digital-Products-Business/Continuous-Learning/Pattern-Recognition/
+          retention-days: 14
+
+  monthly:
+    name: Monthly Evolution Loop
+    if: ${{ github.event_name == 'schedule' && github.event.schedule == '0 23 1 * *' || (github.event_name == 'workflow_dispatch' && inputs.cycle == 'monthly') }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: Run Continuous Learning — Monthly Evolution Loop
+        run: |
+          python "Businesses/Digital-Products-Business/Continuous-Learning/learning_loop.py" --monthly ${{ inputs.json_output && '--json' || '' }}
+
+      - name: Refresh all intelligence sources
+        run: |
+          python "Businesses/Digital-Products-Business/CEO-Dashboard/ceo_dashboard.py" --briefing-only
+          python "Businesses/Digital-Products-Business/Business-Intelligence/business_intelligence.py" --publish
+
+      - name: Upload monthly evolution reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cl-monthly-reports
+          path: |
+            Businesses/Digital-Products-Business/Continuous-Learning/
+          retention-days: 30
