@@ -17,10 +17,10 @@
       "last_updated": "2026-07-21T14:07:51Z"
     },
     "ceo-intelligence": {
-      "health": "failed",
-      "last_error": "ceo-intelligence: no dispatch handler (department is PARTIAL -- manual)",
+      "health": "healthy",
       "last_phase_status": "completed",
-      "last_updated": "2026-07-21T14:07:51Z"
+      "last_updated": "2026-07-21T14:07:51Z",
+      "last_error": null
     },
     "decision-executive": {
       "last_phase_status": "completed",
