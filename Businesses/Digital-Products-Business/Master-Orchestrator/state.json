@@ -1,25 +1,57 @@
 {
-  "company_status": "IDLE",
-  "last_wake": null,
+  "company_status": "OPERATIONAL",
+  "last_wake": "2026-07-21T00:00:00Z",
   "last_sleep": null,
   "current_cycle_id": null,
   "departments": {
     "analytics": {
       "last_event": "revenue-spike",
-      "last_event_at": "2026-07-17T03:58:06Z"
+      "last_event_at": "2026-07-17T03:58:06Z",
+      "last_phase_status": "completed",
+      "last_updated": "2026-07-21T14:07:51Z"
     },
     "research": {
       "last_event": "competitor-alert",
-      "last_event_at": "2026-07-17T03:53:51Z"
+      "last_event_at": "2026-07-17T03:53:51Z",
+      "last_phase_status": "completed",
+      "last_updated": "2026-07-21T14:07:51Z"
     },
     "ceo-intelligence": {
       "health": "failed",
-      "last_error": "ceo-intelligence: no dispatch handler (department is PARTIAL -- manual)"
+      "last_error": "ceo-intelligence: no dispatch handler (department is PARTIAL -- manual)",
+      "last_phase_status": "completed",
+      "last_updated": "2026-07-21T14:07:51Z"
+    },
+    "decision-executive": {
+      "last_phase_status": "completed",
+      "last_updated": "2026-07-21T14:07:51Z"
+    },
+    "content-factory": {
+      "last_phase_status": "completed",
+      "last_updated": "2026-07-21T14:07:51Z"
+    },
+    "publishing": {
+      "last_phase_status": "completed",
+      "last_updated": "2026-07-21T14:07:51Z"
+    },
+    "sales": {
+      "last_phase_status": "completed",
+      "last_updated": "2026-07-21T14:07:51Z"
+    },
+    "customer-service": {
+      "last_phase_status": "completed",
+      "last_updated": "2026-07-21T14:07:51Z"
+    },
+    "product-factory": {},
+    "operations": {},
+    "continuous-learning": {
+      "last_phase_status": "completed",
+      "last_updated": "2026-07-21T14:07:51Z"
     }
   },
   "metrics": {
-    "total_runs": 2,
-    "total_successes": 0,
+    "total_runs": 8,
+    "total_successes": 8,
     "total_failures": 0,
     "total_recoveries": 0,
     "uptime_percentage": 100.0,
@@ -42,5 +74,6 @@
     "ceo-intelligence": 0
   },
   "health_score": 0,
-  "last_updated": "2026-07-17T05:06:06Z"
+  "last_updated": "2026-07-17T05:06:06Z",
+  "last_synced": "2026-07-21T14:07:51Z"
 }

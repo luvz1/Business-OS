@@ -2,8 +2,8 @@ name: Daily Business Intelligence Report
 
 on:
   schedule:
-    # Run daily at 6:00 AM UTC (before research at 06:00, after daily reset)
-    - cron: '0 6 * * *'
+    # Run daily at 5:30 AM UTC (before research at 06:00, after daily reset)
+    - cron: '30 5 * * *'
   workflow_dispatch:
     # Allow manual trigger for testing
 

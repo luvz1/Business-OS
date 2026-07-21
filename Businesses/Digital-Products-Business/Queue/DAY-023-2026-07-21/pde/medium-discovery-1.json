@@ -1,0 +1,27 @@
+{
+  "_source": "engine.py-day-23",
+  "decision_id": "ddc-023-medium-4f7801ba",
+  "platform": "medium",
+  "topic": "Social Anxiety",
+  "format": "medium_article",
+  "content_type": "discovery",
+  "cta": "Drop a \ud83e\uddd8 if this resonates with you",
+  "target_audience": "People managing anxiety looking for practical, science-backed relief techniques",
+  "tone": "educational, inspirational",
+  "brand_voice": "Practical, confident, research-backed. Speaks to people who want systems, not hacks.",
+  "core_angle": "Social Anxiety: a fresh, curiosity-driven perspective for anxiety relief.",
+  "key_points": [
+    "The surprising truth about Social Anxiety most people don't know",
+    "Why Social Anxiety matters for anxiety right now",
+    "The core insight that changes how you see Social Anxiety",
+    "A practical first step for exploring Social Anxiety",
+    "How Social Anxiety connects to bigger anxiety relief trends"
+  ],
+  "hook_direction": "curiosity",
+  "visual_notes": "Standard format production",
+  "references": [],
+  "constraints": {
+    "character_limit": 15000,
+    "media_type": "text"
+  }
+}

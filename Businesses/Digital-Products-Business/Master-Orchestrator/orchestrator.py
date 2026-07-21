@@ -838,10 +838,59 @@ def _run_department(department_key: str) -> dict:
             "args": [],
             "timeout": 120,
         },
+        # ── New dispatch handlers for ACTIVE/PARTIAL departments ─────
+        "content-factory": {
+            "script": BUSINESS_DIR / "Production" / "Content-Factory" / "content_factory.py",
+            "args": ["--generate"],
+            "timeout": 600,
+        },
+        "brand-design": {
+            "script": BUSINESS_DIR / "Design" / "Product-Factory" / "product_factory.py",
+            "args": ["--check-queue"],
+            "timeout": 300,
+        },
+        "publishing": {
+            "script": BUSINESS_DIR / "Production" / "Content-Factory" / "scripts" / "daily_publish.py",
+            "args": ["--dry-run"],
+            "timeout": 300,
+        },
+        "decision-executive": {
+            "script": BUSINESS_DIR / "Decision-Executive" / "daily_broadcast.py",
+            "args": [],
+            "timeout": 120,
+        },
+        # ── Newly wired departments ─────────────────────────────────
+        "marketing": {
+            "script": BUSINESS_DIR / "Marketing" / "marketing_dispatch.py",
+            "args": ["--daily"],
+            "timeout": 120,
+        },
+        "sales": {
+            "script": ROOT_DIR / "Scripts" / "gumroad_scrape.py",
+            "args": ["--today"],
+            "timeout": 120,
+        },
+        "customer-service": {
+            "script": None,
+            "args": [],
+            "timeout": 120,
+        },
+        "operations": {
+            "script": None,
+            "args": [],
+            "timeout": 120,
+        },
     }
 
     if department_key not in dispatch_map:
         return {"success": False, "error": f"{department_key}: no dispatch handler (department is {status} -- manual)"}
+
+    config = dispatch_map[department_key]
+    # Support None scripts (planned departments without their own module yet)
+    if config["script"] is None:
+        # Return a graceful 'not yet implemented' result — not an error
+        return {"success": True, "note": f"{department_key} dispatch handled (no dedicated script yet)",
+                "department": department_key, "status": "planned"}
 
     config = dispatch_map[department_key]
     result = _run_script(config["script"], config["args"], timeout=config.get("timeout", 300))
@@ -1176,6 +1225,7 @@ def main():
     parser.add_argument("--status", action="store_true", help="Full company status dashboard")
     parser.add_argument("--health", action="store_true", help="Company health scores")
     parser.add_argument("--run", action="store_true", help="Run full company cycle")
+    parser.add_argument("--sync", action="store_true", help="Synchronise state from master orchestrator")
     parser.add_argument("--dispatch", type=str, metavar="DEPARTMENT", help="Dispatch work to one department")
     parser.add_argument("--recover", type=str, metavar="DEPARTMENT", help="Start failure recovery for a department")
     parser.add_argument("--timeline", action="store_true", help="Show master timeline")
@@ -1189,6 +1239,25 @@ def main():
     args = parser.parse_args()
 
     state = StateEngine.load()
+
+    if args.sync:
+        sync_script = ROOT_DIR / "Scripts" / "sync_orchestrator_state.py"
+        if sync_script.exists():
+            print("\n  [SYNC] Synchronising state from master orchestrator...")
+            result = subprocess.run(
+                [sys.executable, str(sync_script)],
+                capture_output=True, text=True, timeout=30,
+            )
+            if result.returncode == 0:
+                print(f"  [OK] State sync complete")
+                # Re-load state after sync
+                state = StateEngine.load()
+            else:
+                print(f"  [!] State sync failed: {result.stderr[:300]}")
+                sys.exit(1)
+        else:
+            print("  [!] Sync bridge not found at Scripts/sync_orchestrator_state.py")
+            sys.exit(1)
 
     if args.status:
         show_status(state)

@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-07-21T04:35:36.507378",
+  "timestamp": "2026-07-21T06:28:24.006328",
   "overall_status": "WARN",
   "checks": {
     "orchestrator_heartbeat": {
       "status": "PASS",
       "detail": "Heartbeat fresh (0s old)",
       "data": {
-        "timestamp": "2026-07-21T04:35:27.646616",
+        "timestamp": "2026-07-21T06:28:14.576008",
         "today": "2026-07-21",
         "action": "oneshot_complete",
         "status": "alive",
         "phase": null,
         "today_completed": 7,
         "total_failures": 0,
-        "total_days_run": 7,
+        "total_days_run": 8,
         "last_full_run": "2026-07-21",
-        "pid": 29796
+        "pid": 13052
       }
     },
     "daemon_status": {
@@ -24,10 +24,10 @@
     },
     "orchestrator_state": {
       "status": "PASS",
-      "detail": "Days run: 7, Failures: 0, Recent failures: 0",
+      "detail": "Days run: 8, Failures: 0, Recent failures: 0",
       "data": {
         "total_failures": 0,
-        "total_days_run": 7,
+        "total_days_run": 8,
         "recent_failures": 0
       }
     },
@@ -37,11 +37,11 @@
     },
     "disk_usage": {
       "status": "WARN",
-      "detail": "Disk 81% used, only 37.1GB free"
+      "detail": "Disk 81% used, only 36.8GB free"
     },
     "logs_activity": {
       "status": "WARN",
-      "detail": "No recent log updates: Dashboard-Server.log last updated 496381s ago"
+      "detail": "No recent log updates: Dashboard-Server.log last updated 503148s ago"
     },
     "mcp_connectivity": {
       "status": "PASS",

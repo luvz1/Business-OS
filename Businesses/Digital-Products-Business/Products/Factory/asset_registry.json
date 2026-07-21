@@ -125,8 +125,50 @@
           "error": null
         }
       }
+    },
+    {
+      "product_id": "PROD-2026-07-21-3F64E13C",
+      "title": "Daily Operations Checklist",
+      "type": "checklist",
+      "slug": "daily-operations-checklist",
+      "generated_at": "2026-07-21T12:25:09Z",
+      "quality_score": 8.8,
+      "cover_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\daily-operations-checklist-cover.png",
+      "cover_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\daily-operations-checklist-thumbnail.png",
+      "template_md": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\daily-operations-checklist.md",
+      "template_pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\daily-operations-checklist.pdf",
+      "export_package": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A7E0F872",
+      "mockups": [
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-operations-checklist-email_thumbnail.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-operations-checklist-gumroad_thumbnail.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-operations-checklist-social-preview.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-operations-checklist-square_thumbnail.png",
+        "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\email-list-building-for-beginners-the-ultimate-step-by-step-checklist-email_thumbnail.png"
+      ],
+      "engines": {
+        "cover": {
+          "status": "completed",
+          "error": null
+        },
+        "interior": {
+          "status": "failed",
+          "error": "Character \"‑\" at index 350 in text is outside the range of characters supported by the font used: \"helvetica\". Please consider using a Unicode font."
+        },
+        "template": {
+          "status": "completed",
+          "error": null
+        },
+        "export": {
+          "status": "completed",
+          "error": null
+        },
+        "mockup": {
+          "status": "completed",
+          "error": null
+        }
+      }
     }
   ],
-  "last_updated": "2026-07-21T09:29:03Z",
-  "product_count": 3
+  "last_updated": "2026-07-21T12:25:09Z",
+  "product_count": 4
 }

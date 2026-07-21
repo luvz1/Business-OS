@@ -1,0 +1,12 @@
+{"timestamp": "2026-07-21T13:30:51.832324Z", "platform": "medium", "status": "success", "detail": "The Truth About Support Systems: What Nobody Tells You"}
+{"timestamp": "2026-07-21T13:31:04.810225Z", "platform": "reddit", "status": "failed", "detail": "Login required \u2014 session expired"}
+{"timestamp": "2026-07-21T13:31:18.187486Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Support Systems: What Nobody Tells"}
+{"timestamp": "2026-07-21T14:00:09.208951Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}
+{"timestamp": "2026-07-21T14:00:14.964781Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}
+{"timestamp": "2026-07-21T14:00:20.176531Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}
+{"timestamp": "2026-07-21T14:00:22.869557Z", "platform": "Instagram Story", "postId": "153139166618583040", "status": "success", "error": ""}
+{"timestamp": "2026-07-21T14:00:24.925633Z", "platform": "Instagram Story", "postId": "153139175254654976", "status": "success", "error": ""}
+{"timestamp": "2026-07-21T14:00:27.570652Z", "platform": "Instagram Story", "postId": "153139186264702976", "status": "success", "error": ""}
+{"timestamp": "2026-07-21T14:00:30.727322Z", "platform": "Instagram Story", "postId": "153139199405457408", "status": "success", "error": ""}
+{"timestamp": "2026-07-21T14:00:33.103616Z", "platform": "Instagram Story", "postId": "153139210038018048", "status": "success", "error": ""}
+{"timestamp": "2026-07-21T14:00:35.288584Z", "platform": "Instagram Story", "postId": "153139218732810240", "status": "success", "error": ""}

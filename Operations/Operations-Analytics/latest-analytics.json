@@ -1,21 +1,21 @@
 {
   "date": "2026-07-21",
-  "generated_at": "2026-07-21T04:35:36.731855",
+  "generated_at": "2026-07-21T06:28:24.239563",
   "kpis": {
     "operations_health_score": 57.1,
     "operations_reliability": 100.0,
     "phases_completed_today": 0,
     "total_failures": 0,
-    "automated_days": 7,
+    "automated_days": 8,
     "active_alerts": 0,
     "healing_actions": 0
   },
   "sources": {
     "orchestrator_state": {
-      "total_days_run": 7,
+      "total_days_run": 8,
       "total_failures": 0,
       "last_full_run": "2026-07-21",
-      "phase_history_count": 7,
+      "phase_history_count": 8,
       "recent_phases": {
         "1": "completed",
         "2": "completed",
@@ -30,7 +30,7 @@
       "last_action": "oneshot_complete",
       "last_status": "alive",
       "today_completed": 7,
-      "pid": 29796
+      "pid": 13052
     },
     "health": {
       "overall": "WARN",

@@ -2,17 +2,17 @@
   "date": "2026-07-21",
   "generated_at": "2026-07-21T04:00:02.013468",
   "queue": {
-    "total": 570,
+    "total": 608,
     "by_platform": {
-      "bluesky": 90,
-      "instagram": 90,
-      "medium": 45,
-      "pinterest": 90,
-      "quora": 75,
-      "reddit": 90,
-      "tiktok": 90
+      "bluesky": 96,
+      "instagram": 96,
+      "medium": 48,
+      "pinterest": 96,
+      "quora": 80,
+      "reddit": 96,
+      "tiktok": 96
     },
-    "days": 15
+    "days": 16
   },
   "posts": {
     "today": 0,
@@ -38,5 +38,5 @@
     "today_completed": 8
   },
   "notes": "Auto-collected by monitor.py",
-  "last_update": "2026-07-21 05:03:29"
+  "last_update": "2026-07-21 07:03:33"
 }

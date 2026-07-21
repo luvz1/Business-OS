@@ -3,15 +3,15 @@
     {
       "check": "disk_usage",
       "severity": "WARN",
-      "detail": "Disk 81% used, only 37.1GB free",
-      "first_seen": "2026-07-21T04:35:36.507395"
+      "detail": "Disk 81% used, only 36.8GB free",
+      "first_seen": "2026-07-21T06:28:24.006345"
     },
     {
       "check": "logs_activity",
       "severity": "WARN",
-      "detail": "No recent log updates: Dashboard-Server.log last updated 496381s ago",
-      "first_seen": "2026-07-21T04:35:36.507399"
+      "detail": "No recent log updates: Dashboard-Server.log last updated 503148s ago",
+      "first_seen": "2026-07-21T06:28:24.006348"
     }
   ],
-  "updated_at": "2026-07-21T04:35:36.507389"
+  "updated_at": "2026-07-21T06:28:24.006339"
 }

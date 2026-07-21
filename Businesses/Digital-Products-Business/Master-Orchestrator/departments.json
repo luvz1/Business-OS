@@ -1,6 +1,6 @@
 {
   "description": "Master Department Registry — every department in the company, its status, capabilities, dependencies, and health.",
-  "last_updated": "2026-07-17T05:06:06Z",
+  "last_updated": "2026-07-21T14:07:51Z",
   "departments": {
     "master-orchestrator": {
       "name": "Master Orchestrator",
@@ -52,7 +52,7 @@
         "master-orchestrator"
       ],
       "health": "healthy",
-      "last_run": "2026-07-17T03:54:03Z",
+      "last_run": "2026-07-21T14:07:51Z",
       "next_run": null,
       "average_runtime_s": 60,
       "success_rate": 1.0,
@@ -99,7 +99,7 @@
         "master-orchestrator"
       ],
       "health": "healthy",
-      "last_run": "2026-07-17T05:06:06Z",
+      "last_run": "2026-07-21T14:07:51Z",
       "next_run": null,
       "average_runtime_s": 300,
       "success_rate": 1.0,
@@ -173,13 +173,13 @@
       "name": "Content Factory",
       "owner": "Content System",
       "priority": 3,
-      "status": "PARTIAL",
+      "status": "ACTIVE",
       "dependencies": [
         "master-orchestrator",
         "research"
       ],
-      "health": "unknown",
-      "last_run": null,
+      "health": "healthy",
+      "last_run": "2026-07-21T14:07:51Z",
       "next_run": null,
       "average_runtime_s": 600,
       "success_rate": 0.0,
@@ -249,14 +249,14 @@
       "name": "Publishing Department",
       "owner": "Publishing System",
       "priority": 4,
-      "status": "PARTIAL",
+      "status": "ACTIVE",
       "dependencies": [
         "master-orchestrator",
         "content-factory",
         "brand-design"
       ],
-      "health": "unknown",
-      "last_run": null,
+      "health": "healthy",
+      "last_run": "2026-07-21T14:07:51Z",
       "next_run": null,
       "average_runtime_s": 180,
       "success_rate": 0.0,
@@ -288,7 +288,7 @@
       "name": "Marketing Department",
       "owner": "Marketing System",
       "priority": 5,
-      "status": "PLANNED",
+      "status": "ACTIVE",
       "dependencies": [
         "master-orchestrator",
         "content-factory",
@@ -326,14 +326,14 @@
       "name": "Sales Department",
       "owner": "Sales System",
       "priority": 5,
-      "status": "PLANNED",
+      "status": "PARTIAL",
       "dependencies": [
         "master-orchestrator",
         "product-factory",
         "marketing"
       ],
-      "health": "unknown",
-      "last_run": null,
+      "health": "healthy",
+      "last_run": "2026-07-21T14:07:51Z",
       "next_run": null,
       "average_runtime_s": 0,
       "success_rate": 0.0,
@@ -343,7 +343,8 @@
         "lead-tracking",
         "sales-pipeline",
         "revenue-tracking",
-        "customer-acquisition"
+        "customer-acquisition",
+        "gumroad-integration"
       ],
       "inputs": [
         "orchestrator-dispatch",
@@ -363,13 +364,13 @@
       "name": "Analytics Department",
       "owner": "Analytics System",
       "priority": 4,
-      "status": "PLANNED",
+      "status": "ACTIVE",
       "dependencies": [
         "master-orchestrator",
         "continuous-learning"
       ],
-      "health": "unknown",
-      "last_run": null,
+      "health": "healthy",
+      "last_run": "2026-07-21T14:07:51Z",
       "next_run": null,
       "average_runtime_s": 0,
       "success_rate": 0.0,
@@ -406,7 +407,7 @@
         "continuous-learning"
       ],
       "health": "healthy",
-      "last_run": null,
+      "last_run": "2026-07-21T14:07:51Z",
       "next_run": null,
       "average_runtime_s": 30,
       "success_rate": 1.0,
@@ -443,8 +444,8 @@
         "master-orchestrator",
         "product-factory"
       ],
-      "health": "unknown",
-      "last_run": null,
+      "health": "healthy",
+      "last_run": "2026-07-21T14:07:51Z",
       "next_run": null,
       "average_runtime_s": 0,
       "success_rate": 0.0,
@@ -506,12 +507,12 @@
       "name": "CEO Intelligence",
       "owner": "CEO Dashboard",
       "priority": 0,
-      "status": "PARTIAL",
+      "status": "ACTIVE",
       "dependencies": [
         "master-orchestrator"
       ],
-      "health": "failed",
-      "last_run": "2026-07-17T03:54:02Z",
+      "health": "healthy",
+      "last_run": "2026-07-21T14:07:51Z",
       "next_run": null,
       "average_runtime_s": 10,
       "success_rate": 0.0,

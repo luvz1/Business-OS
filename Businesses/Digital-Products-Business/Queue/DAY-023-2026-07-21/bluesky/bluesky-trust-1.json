@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-c55cf2cb",
+  "brief_id": "c55cf2cb-b9ef-4299-992c-8134587b7588",
+  "source_brief": "c55cf2cb-b9ef-4299-992c-8134587b7588",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "I learned this about Social Anxiety the hard way.\n\nSocial Anxiety is one of the most effective tools for calming an overactive nervous system\n\nFollow @thecalmmindz for daily anxiety relief tips",
+  "hook": "I learned this about Social Anxiety the hard way.",
+  "cta": "Follow @thecalmmindz for daily anxiety relief tips",
+  "references": [],
+  "content_type": "trust",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "I learned this about Social Anxiety the hard way."
+    },
+    {
+      "type": "body",
+      "text": "Social Anxiety is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Follow @thecalmmindz for daily anxiety relief tips"
+    }
+  ],
+  "character_count": 193,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-21T14:00:03.753993+00:00"
+}

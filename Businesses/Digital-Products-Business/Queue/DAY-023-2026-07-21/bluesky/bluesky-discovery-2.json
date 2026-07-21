@@ -1,0 +1,30 @@
+{
+  "script_id": "soc-93318f79",
+  "brief_id": "93318f79-5adc-48d5-b0d3-4893adf4d9b3",
+  "source_brief": "93318f79-5adc-48d5-b0d3-4893adf4d9b3",
+  "platform": "bluesky",
+  "format": "bluesky_text",
+  "script_body": "The truth about Social Anxiety that nobody talks about.\n\nSocial Anxiety is one of the most effective tools for calming an overactive nervous system\n\nShare this with someone who needs to hear it",
+  "hook": "The truth about Social Anxiety that nobody talks about.",
+  "cta": "Share this with someone who needs to hear it",
+  "references": [],
+  "content_type": "discovery",
+  "sections": [
+    {
+      "type": "hook",
+      "text": "The truth about Social Anxiety that nobody talks about."
+    },
+    {
+      "type": "body",
+      "text": "Social Anxiety is one of the most effective tools for calming an overactive nervous system"
+    },
+    {
+      "type": "cta",
+      "text": "Share this with someone who needs to hear it"
+    }
+  ],
+  "character_count": 193,
+  "formatting_notes": "Clean formatting. Link at end. No hashtag spam.",
+  "status": "completed",
+  "created_at": "2026-07-21T14:00:03.482147+00:00"
+}
