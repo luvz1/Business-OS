@@ -35,11 +35,13 @@
       "last_updated": "2026-07-21T14:07:51Z"
     },
     "sales": {
+      "health": "healthy",
       "last_phase_status": "completed",
       "last_updated": "2026-07-21T14:07:51Z"
     },
     "customer-service": {
-      "last_phase_status": "completed",
+      "health": "partial",
+      "last_phase_status": "not_started",
       "last_updated": "2026-07-21T14:07:51Z"
     },
     "marketing": {
@@ -71,7 +73,7 @@
     "publishing": 4,
     "analytics": 4,
     "marketing": 5,
-    "sales": 2,
+    "sales": 5,
     "customer-service": 6,
     "operations": 6,
     "decision-executive": 2,

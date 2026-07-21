@@ -326,7 +326,7 @@
       "name": "Sales Department",
       "owner": "Sales System",
       "priority": 5,
-      "status": "PARTIAL",
+      "status": "ACTIVE",
       "dependencies": [
         "master-orchestrator",
         "product-factory",
@@ -344,7 +344,10 @@
         "sales-pipeline",
         "revenue-tracking",
         "customer-acquisition",
-        "gumroad-integration"
+        "gumroad-integration",
+        "gumroad-sync",
+        "catalog-management",
+        "daily-revenue-reporting"
       ],
       "inputs": [
         "orchestrator-dispatch",

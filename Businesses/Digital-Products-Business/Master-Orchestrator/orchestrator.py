@@ -866,8 +866,8 @@ def _run_department(department_key: str) -> dict:
             "timeout": 120,
         },
         "sales": {
-            "script": ROOT_DIR / "Scripts" / "gumroad_scrape.py",
-            "args": ["--today"],
+            "script": BUSINESS_DIR / "Sales" / "sales_dispatch.py",
+            "args": ["--daily"],
             "timeout": 120,
         },
         "customer-service": {

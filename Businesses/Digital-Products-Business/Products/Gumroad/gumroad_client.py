@@ -27,6 +27,7 @@ import requests
 
 BUSINESS_DIR = Path(__file__).resolve().parent.parent.parent
 ENV_PATH = BUSINESS_DIR.parent.parent / ".env"
+DPB_ENV_PATH = BUSINESS_DIR / ".env"
 
 
 # ── Helpers ────────────────────────────────────────────────────────────────────
@@ -36,17 +37,20 @@ def _load_api_key() -> str:
     key = os.getenv("GUMROAD_API_KEY")
     if key:
         return key.strip()
-    # Fallback: read .env directly
-    if ENV_PATH.exists():
-        for line in ENV_PATH.read_text(encoding="utf-8").splitlines():
-            line = line.strip()
-            if line.startswith("GUMROAD_API_KEY="):
-                val = line.split("=", 1)[1].strip()
-                if val:
-                    return val
+
+    # Check multiple .env locations in order
+    for env_path in [ENV_PATH, DPB_ENV_PATH]:
+        if env_path.exists():
+            for line in env_path.read_text(encoding="utf-8").splitlines():
+                line = line.strip()
+                if line.startswith("GUMROAD_API_KEY="):
+                    val = line.split("=", 1)[1].strip()
+                    if val:
+                        return val
+
     raise RuntimeError(
         "GUMROAD_API_KEY not found in environment or .env file. "
-        "Ensure it is set in the root .env file."
+        "Ensure it is set in the root .env or Businesses/Digital-Products-Business/.env file."
     )
 
 
