@@ -856,7 +856,7 @@ class ProductFactory:
                         sections[i]["image_prompt"] = enriched_s["image_prompt"]
                     blocks = enriched_s.get("interior_blocks")
                     if blocks:
-                        sections[i]["_interior_blocks"] = blocks
+                        sections[i]["_interior_blocks"] = ProductFactory._sanitize_blocks(blocks)
                         has_blocks = True
 
                 product["content_sections"] = sections
@@ -872,6 +872,33 @@ class ProductFactory:
         return product
 
     @staticmethod
+    def _sanitize_text(text: str) -> str:
+        """Strip problematic Unicode chars from text before it reaches renderers."""
+        replacements = {
+            "‑": "-",   # non-breaking hyphen
+            " ": " ",   # narrow no-break space
+            " ": " ",   # regular non-breaking space
+        }
+        for char, rep in replacements.items():
+            text = text.replace(char, rep)
+        return text
+
+    @staticmethod
+    def _sanitize_blocks(blocks: list[dict]) -> list[dict]:
+        """Sanitize all text fields in content blocks."""
+        TEXT_FIELDS = {"text", "title", "body", "prompt", "attribution", "description", "instructions"}
+        out = []
+        for block in blocks:
+            b = dict(block)
+            for key in TEXT_FIELDS:
+                if key in b and isinstance(b[key], str):
+                    b[key] = ProductFactory._sanitize_text(b[key])
+            if "items" in b and isinstance(b["items"], list):
+                b["items"] = [ProductFactory._sanitize_text(str(i)) for i in b["items"]]
+            out.append(b)
+        return out
+
+    @staticmethod
     def _build_interior_content(
         title: str, product_type: str, sections: list[dict]
     ) -> list[dict]:
@@ -884,7 +911,7 @@ class ProductFactory:
             # Use LLM-generated blocks if available
             interior_blocks = section.get("_interior_blocks")
             if interior_blocks:
-                blocks.extend(interior_blocks)
+                blocks.extend(ProductFactory._sanitize_blocks(interior_blocks))
             else:
                 # Fallback: build basic blocks from key_points
                 blocks.append({

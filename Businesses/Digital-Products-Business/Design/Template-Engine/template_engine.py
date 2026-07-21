@@ -53,8 +53,10 @@ def _sanitize(text: str | None) -> str:
     if text is None:
         return ""
     replacements = {
-        "—": "---", "–": "-", "‘": "'", "’": "'",
-        "“": '"', "”": '"', "•": "-", "…": "..."
+        "—": "---", "–": "-", "‑": "-",
+        "‘": "'", "’": "'",
+        "“": '"', "”": '"', "•": "-", "…": "...",
+        " ": " ",
     }
     for char, rep in replacements.items():
         text = text.replace(char, rep)

@@ -1143,12 +1143,14 @@ class InteriorLayoutEngine:
         replacements = {
             "—": "---",  # em dash
             "–": "-",    # en dash
+            "‑": "-",    # non-breaking hyphen (U+2011)
             "‘": "'",    # left single quote
             "’": "'",    # right single quote
             "“": '"',    # left double quote
             "”": '"',    # right double quote
             "•": "-",    # bullet
-            "…": "..."   # ellipsis
+            "…": "...",  # ellipsis
+            " ": " ",    # narrow no-break space (U+202F)
         }
         for char, replacement in replacements.items():
             text = text.replace(char, replacement)
