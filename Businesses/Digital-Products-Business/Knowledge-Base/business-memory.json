@@ -4,16 +4,16 @@
   "learnings": [
     {
       "category": "pipeline",
-      "insight": "Research pipeline ran at 2026-07-17T04:58:29Z",
+      "insight": "Research pipeline ran at 2026-07-21T21:55:11Z",
       "source": "",
-      "timestamp": "2026-07-17T04:58:29Z"
+      "timestamp": "2026-07-21T21:55:11Z"
     }
   ],
   "key_metrics": {
     "observations": 22,
-    "competitors": 7,
-    "last_pipeline_run": "2026-07-17T04:58:29Z",
+    "competitors": 5,
+    "last_pipeline_run": "2026-07-21T21:55:11Z",
     "sources_consulted": 0
   },
-  "last_updated": "2026-07-17T04:58:30Z"
+  "last_updated": "2026-07-21T21:55:12Z"
 }

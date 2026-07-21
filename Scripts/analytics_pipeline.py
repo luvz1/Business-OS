@@ -156,13 +156,16 @@ def stage_anomaly_scan() -> dict:
     if total:
         log(f"  Found {total} anomaly(ies)")
         for a in result.get("anomalies", []):
-            icon = {"info": "ℹ️", "warn": "⚠️", "critical": "🔴"}.get(a["severity"], "ℹ️")
-            log(f"  {icon} [{a['severity']}] {a['type']} — {a['detail'][:80]}")
+            sev = a.get("severity", "unknown")
+            typ = a.get("type", "unknown")
+            det = a.get("detail", "---")
+            icon = {"info": "[i]", "warn": "[!]", "critical": "[!!]"}.get(sev, "[?]")
+            log(f"  {icon} [{sev}] {typ} — {det[:80]}")
         alerter = Alerter()
         created = alerter.process_anomalies(result)
         log(f"  Created {len(created)} alerts")
     else:
-        log("  ✅ No anomalies detected.")
+        log("  [OK] No anomalies detected.")
 
     return result
 

@@ -1,6 +1,6 @@
 {
   "date": "2026-07-21",
-  "generated_at": "2026-07-21T04:00:02.013468",
+  "generated_at": "2026-07-21T14:49:08.255202",
   "queue": {
     "total": 608,
     "by_platform": {
@@ -15,28 +15,30 @@
     "days": 16
   },
   "posts": {
-    "today": 0,
-    "all_time": 871,
+    "today": 55,
+    "all_time": 926,
     "by_platform": {
-      "Pinterest": 171,
-      "TikTok": 274,
-      "Instagram Story": 188,
+      "Pinterest": 174,
+      "TikTok": 280,
+      "Instagram Story": 206,
       "Instagram": 25,
-      "Medium": 33,
-      "Reddit": 130,
-      "Quora": 42,
+      "Medium": 41,
+      "Reddit": 136,
+      "Quora": 48,
       "Bluesky": 2,
       "System": 4,
       "YouTube": 1,
-      "X": 1
+      "X": 1,
+      "TikTok (PHOTO)": 6,
+      "Instagram (POST)": 2
     }
   },
   "orchestrator": {
-    "days_run": 26,
-    "last_run": "2026-07-20",
-    "today_status": "8/9 phases completed",
-    "today_completed": 8
+    "days_run": 27,
+    "last_run": "2026-07-21",
+    "today_status": "7/9 phases completed",
+    "today_completed": 7
   },
-  "notes": "Auto-collected by monitor.py",
-  "last_update": "2026-07-21 08:03:35"
+  "notes": "Auto-collected by analytics_pipeline.py",
+  "last_update": "2026-07-21 15:07:59"
 }

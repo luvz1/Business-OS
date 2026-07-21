@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Landing-Page-Intelligence",
+    "step_index": 9,
+    "status": "dispatched",
+    "timestamp": "2026-07-21T20:58:19Z",
+    "directive_id": "DIR-DSP-2026-07-21-9031AB35-LANDING-",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Landing-Page-Intelligence\\DIR-DSP-2026-07-21-9031AB35-LANDING-.json"
+  },
+  "directive": {
+    "department": "Landing-Page-Intelligence",
+    "directive_id": "DIR-DSP-2026-07-21-9031AB35-LANDING-",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Landing-Page-Intelligence\\DIR-DSP-2026-07-21-9031AB35-LANDING-.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-21-9031AB35-LANDING-.json",
+    "dispatched_at": "2026-07-21T20:58:19Z"
+  }
+}

@@ -1,6 +1,8 @@
 name: Weekly Brand & Design Audit
 
 on:
+  push:
+    branches: [feature/*]
   schedule:
     # Every Monday at 9:07 AM UTC — off-minute to avoid stampeding herd
     - cron: '7 9 * * 1'

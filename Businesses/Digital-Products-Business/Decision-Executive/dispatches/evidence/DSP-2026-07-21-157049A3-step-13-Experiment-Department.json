@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Experiment-Department",
+    "step_index": 13,
+    "status": "dispatched",
+    "timestamp": "2026-07-21T17:46:46Z",
+    "directive_id": "DIR-DSP-2026-07-21-157049A3-EXPERIME",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Experiment-Department\\DIR-DSP-2026-07-21-157049A3-EXPERIME.json"
+  },
+  "directive": {
+    "department": "Experiment-Department",
+    "directive_id": "DIR-DSP-2026-07-21-157049A3-EXPERIME",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Experiment-Department\\DIR-DSP-2026-07-21-157049A3-EXPERIME.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-21-157049A3-EXPERIME.json",
+    "dispatched_at": "2026-07-21T17:46:46Z"
+  }
+}

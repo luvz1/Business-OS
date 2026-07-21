@@ -141,6 +141,16 @@ BUSINESS_DIR = Path(__file__).resolve().parent.parent
 ROOT_DIR = BUSINESS_DIR.parent.parent
 CL_DIR = Path(__file__).resolve().parent
 
+# ── Environment ─────────────────────────────────────────────────────────────
+# Load DPB .env so subprocesses and signal collectors have API keys
+DPB_ENV = BUSINESS_DIR / ".env"
+try:
+    from dotenv import load_dotenv
+    if DPB_ENV.exists():
+        load_dotenv(DPB_ENV, override=False)
+except ImportError:
+    pass
+
 # Subdirectories
 EXECUTIVE_LEARNING = CL_DIR / "Executive-Learning"
 DEPARTMENT_LEARNING = CL_DIR / "Department-Learning"
@@ -346,7 +356,7 @@ def _sync_memory():
     if memory_script.exists():
         result = subprocess.run(
             [sys.executable, str(memory_script), "--sync", "--source", "continuous-learning"],
-            capture_output=True, text=True, timeout=120
+            capture_output=True, text=True, timeout=30
         )
         if result.returncode != 0:
             logger.info(f"   [WARN] Memory sync had issues: {result.stderr[:200]}")
@@ -368,7 +378,7 @@ def _sync_knowledge_graph():
     if kg_script.exists():
         result = subprocess.run(
             [sys.executable, str(kg_script), "--build", "--clean", "--quiet"],
-            capture_output=True, text=True, timeout=120
+            capture_output=True, text=True, timeout=30
         )
         if result.returncode != 0:
             logger.info(f"   [WARN] Knowledge Graph sync had issues: {result.stderr[:200]}")
@@ -2016,7 +2026,7 @@ def run_daily_cycle() -> dict:
         logger.info(f"   [OK] Recalled {prev_cycles} prior cycle(s) from Business Memory")
     else:
         logger.info(f"   - No prior cycles found (first run)")
-    logger.info()
+    logger.info("   ---")
 
     # Step 1: Observe — collect signals
     logger.info("1. OBSERVE — Collecting signals from all departments...")
@@ -2099,7 +2109,7 @@ def run_daily_cycle() -> dict:
     logger.info(f"Improvements:         {len(improvements)} tickets")
     logger.info(f"Report:               Learning-Reports/daily-{today_str()}.json")
     logger.info(f"Learning velocity:    {meta['learning_velocity']}")
-    logger.info()
+    logger.info("   ---")
 
     return {
         "status": "completed",

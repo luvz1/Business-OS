@@ -1,6 +1,8 @@
 name: Continuous Learning Pipeline
 
 on:
+  push:
+    branches: [feature/*]
   schedule:
     # Daily at 11:30 PM UTC — end-of-day learning cycle
     - cron: '30 23 * * *'

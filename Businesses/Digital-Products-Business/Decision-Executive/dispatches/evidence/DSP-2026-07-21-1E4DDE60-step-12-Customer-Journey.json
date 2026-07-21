@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Customer-Journey",
+    "step_index": 12,
+    "status": "dispatched",
+    "timestamp": "2026-07-21T16:59:05Z",
+    "directive_id": "DIR-DSP-2026-07-21-1E4DDE60-CUSTOMER",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Customer-Journey\\DIR-DSP-2026-07-21-1E4DDE60-CUSTOMER.json"
+  },
+  "directive": {
+    "department": "Customer-Journey",
+    "directive_id": "DIR-DSP-2026-07-21-1E4DDE60-CUSTOMER",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Customer-Journey\\DIR-DSP-2026-07-21-1E4DDE60-CUSTOMER.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-21-1E4DDE60-CUSTOMER.json",
+    "dispatched_at": "2026-07-21T16:59:05Z"
+  }
+}

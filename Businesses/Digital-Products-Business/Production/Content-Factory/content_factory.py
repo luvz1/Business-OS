@@ -21,6 +21,16 @@ from pathlib import Path
 
 FACTORY_DIR = Path(__file__).resolve().parent
 
+# Load DPB .env for API keys
+BUSINESS_DIR = FACTORY_DIR.parent.parent.parent
+try:
+    from dotenv import load_dotenv
+except ImportError:
+    load_dotenv = None
+DPB_ENV = BUSINESS_DIR / ".env"
+if DPB_ENV.exists() and load_dotenv:
+    load_dotenv(DPB_ENV, override=False)
+
 
 def dispatch_generate(topic: str = "") -> dict:
     """Generate content through the full pipeline."""

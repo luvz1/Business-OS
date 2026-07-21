@@ -1,6 +1,8 @@
 name: Daily Business Intelligence Report
 
 on:
+  push:
+    branches: [feature/*]
   schedule:
     # Run daily at 5:30 AM UTC (before research at 06:00, after daily reset)
     - cron: '30 5 * * *'

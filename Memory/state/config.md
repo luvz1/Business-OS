@@ -1,7 +1,7 @@
 # Runtime Configuration — Memory System
 
 > **Purpose:** Memory Manager configuration and runtime settings.
-> **Last Updated:** 2026-07-17
+> **Last Updated:** 2026-07-21
 > **Owner:** Memory Manager
 
 ---

@@ -10,3 +10,20 @@
 {"timestamp": "2026-07-21T14:00:30.727322Z", "platform": "Instagram Story", "postId": "153139199405457408", "status": "success", "error": ""}
 {"timestamp": "2026-07-21T14:00:33.103616Z", "platform": "Instagram Story", "postId": "153139210038018048", "status": "success", "error": ""}
 {"timestamp": "2026-07-21T14:00:35.288584Z", "platform": "Instagram Story", "postId": "153139218732810240", "status": "success", "error": ""}
+{"timestamp": "2026-07-21T16:00:51.187465Z", "platform": "medium", "status": "success", "detail": "The Complete Guide to Support Systems"}
+{"timestamp": "2026-07-21T16:01:06.429400Z", "platform": "reddit", "status": "failed", "detail": "Login required \u2014 session expired"}
+{"timestamp": "2026-07-21T16:01:21.125684Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Support Systems: What Nobody Tells"}
+{"timestamp": "2026-07-21T16:01:25.486769Z", "platform": "Pinterest", "postId": "153169627378089984", "status": "success", "error": ""}
+{"timestamp": "2026-07-21T18:00:50.448545Z", "platform": "medium", "status": "success", "detail": "Why Support Systems Matters More Than Ever"}
+{"timestamp": "2026-07-21T18:01:08.583333Z", "platform": "reddit", "status": "failed", "detail": "Login required \u2014 session expired"}
+{"timestamp": "2026-07-21T18:01:23.085322Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Support Systems: What Nobody Tells"}
+{"timestamp": "2026-07-21T19:00:08.994624Z", "platform": "Instagram (POST)", "postId": "153214605051559936", "status": "success", "error": ""}
+{"timestamp": "2026-07-21T19:00:15.575897Z", "platform": "Instagram (POST)", "postId": "153214632696217600", "status": "success", "error": ""}
+{"timestamp": "2026-07-21T19:30:09.668790Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}
+{"timestamp": "2026-07-21T19:30:16.154400Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}
+{"timestamp": "2026-07-21T19:30:23.379614Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}
+{"timestamp": "2026-07-21T20:30:21.950603Z", "platform": "reddit", "status": "failed", "detail": "Login required \u2014 session expired"}
+{"timestamp": "2026-07-21T20:30:36.725523Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Support Systems: What Nobody Tells"}
+{"timestamp": "2026-07-21T20:30:43.273925Z", "platform": "Pinterest", "postId": "153237397306343424", "status": "success", "error": ""}
+{"timestamp": "2026-07-21T22:00:15.651059Z", "platform": "reddit", "status": "failed", "detail": "Login required \u2014 session expired"}
+{"timestamp": "2026-07-21T22:00:32.554190Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Support Systems: What Nobody Tells"}

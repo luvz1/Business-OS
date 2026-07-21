@@ -38,5 +38,653 @@
     "department": "research",
     "description": "Manual dispatch completed",
     "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0004",
+    "timestamp": "2026-07-21T15:14:11Z",
+    "type": "success",
+    "department": "ceo-intelligence",
+    "description": "Orchestrated run completed in 0.3s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0005",
+    "timestamp": "2026-07-21T16:26:46Z",
+    "type": "success",
+    "department": "ceo-intelligence",
+    "description": "Orchestrated run completed in 0.27s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0006",
+    "timestamp": "2026-07-21T16:37:40Z",
+    "type": "success",
+    "department": "ceo-intelligence",
+    "description": "Orchestrated run completed in 0.27s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0007",
+    "timestamp": "2026-07-21T16:45:00Z",
+    "type": "success",
+    "department": "ceo-intelligence",
+    "description": "Orchestrated run completed in 0.31s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0008",
+    "timestamp": "2026-07-21T16:46:56Z",
+    "type": "success",
+    "department": "product-factory",
+    "description": "Orchestrated run completed in 115.84s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0009",
+    "timestamp": "2026-07-21T16:46:56Z",
+    "type": "milestone",
+    "department": "master-orchestrator",
+    "description": "Full company cycle completed: CYCLE-2026-07-21-60300",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0010",
+    "timestamp": "2026-07-21T16:59:05Z",
+    "type": "success",
+    "department": "decision-executive",
+    "description": "Orchestrated run completed in 0.44s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0011",
+    "timestamp": "2026-07-21T16:59:05Z",
+    "type": "success",
+    "department": "ceo-intelligence",
+    "description": "Orchestrated run completed in 0.63s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0012",
+    "timestamp": "2026-07-21T16:59:05Z",
+    "type": "success",
+    "department": "marketing",
+    "description": "Orchestrated run completed in 0.16s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0013",
+    "timestamp": "2026-07-21T16:59:08Z",
+    "type": "success",
+    "department": "sales",
+    "description": "Orchestrated run completed in 4.19s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0014",
+    "timestamp": "2026-07-21T16:59:48Z",
+    "type": "success",
+    "department": "content-factory",
+    "description": "Orchestrated run completed in 43.56s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0015",
+    "timestamp": "2026-07-21T17:01:07Z",
+    "type": "success",
+    "department": "product-factory",
+    "description": "Orchestrated run completed in 122.87s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0016",
+    "timestamp": "2026-07-21T17:09:32Z",
+    "type": "success",
+    "department": "research",
+    "description": "Orchestrated run completed in 627.92s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0017",
+    "timestamp": "2026-07-21T17:09:32Z",
+    "type": "milestone",
+    "department": "master-orchestrator",
+    "description": "Full company cycle completed: CYCLE-2026-07-21-61144",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0018",
+    "timestamp": "2026-07-21T17:46:46Z",
+    "type": "failure",
+    "department": "continuous-learning",
+    "description": "Orchestrated run failed",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0019",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "failure",
+    "department": "continuous-learning",
+    "description": "Recovery failed after 8 steps: Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Bu",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0020",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "learning-feed",
+    "department": "continuous-learning",
+    "description": "Failure analysis from continuous-learning sent to CL",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0021",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "success",
+    "department": "brand-design",
+    "description": "Orchestrated run completed in 0.28s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0022",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "success",
+    "department": "decision-executive",
+    "description": "Orchestrated run completed in 0.37s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0023",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "success",
+    "department": "ceo-intelligence",
+    "description": "Orchestrated run completed in 0.57s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0024",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "success",
+    "department": "sales",
+    "description": "Orchestrated run completed in 3.73s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0025",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "success",
+    "department": "content-factory",
+    "description": "Orchestrated run completed in 44.76s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0026",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "success",
+    "department": "marketing",
+    "description": "Orchestrated run completed in 0.09s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0027",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "failure",
+    "department": "publishing",
+    "description": "Orchestrated run failed",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0028",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "failure",
+    "department": "publishing",
+    "description": "Recovery failed after 3 steps: Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Bu",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0029",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "blocked",
+    "department": "marketing",
+    "description": "Paused due to failure in publishing",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0030",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "learning-feed",
+    "department": "continuous-learning",
+    "description": "Failure analysis from publishing sent to CL",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0031",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "failure",
+    "department": "analytics",
+    "description": "Orchestrated run failed",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0032",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "failure",
+    "department": "analytics",
+    "description": "Recovery failed after 3 steps: Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\"",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0033",
+    "timestamp": "2026-07-21T17:47:37Z",
+    "type": "learning-feed",
+    "department": "continuous-learning",
+    "description": "Failure analysis from analytics sent to CL",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0034",
+    "timestamp": "2026-07-21T17:49:32Z",
+    "type": "success",
+    "department": "product-factory",
+    "description": "Orchestrated run completed in 165.69s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0035",
+    "timestamp": "2026-07-21T17:56:57Z",
+    "type": "success",
+    "department": "research",
+    "description": "Orchestrated run completed in 610.84s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0036",
+    "timestamp": "2026-07-21T17:56:57Z",
+    "type": "milestone",
+    "department": "master-orchestrator",
+    "description": "Full company cycle completed: CYCLE-2026-07-21-64006",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0037",
+    "timestamp": "2026-07-21T20:58:19Z",
+    "type": "success",
+    "department": "brand-design",
+    "description": "Orchestrated run completed in 0.3s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0038",
+    "timestamp": "2026-07-21T20:58:19Z",
+    "type": "failure",
+    "department": "continuous-learning",
+    "description": "Orchestrated run failed",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0039",
+    "timestamp": "2026-07-21T20:59:10Z",
+    "type": "failure",
+    "department": "continuous-learning",
+    "description": "Recovery failed after 8 steps: Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Bu",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0040",
+    "timestamp": "2026-07-21T20:59:10Z",
+    "type": "learning-feed",
+    "department": "continuous-learning",
+    "description": "Failure analysis from continuous-learning sent to CL",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0041",
+    "timestamp": "2026-07-21T20:59:10Z",
+    "type": "success",
+    "department": "decision-executive",
+    "description": "Orchestrated run completed in 0.43s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0042",
+    "timestamp": "2026-07-21T20:59:10Z",
+    "type": "success",
+    "department": "ceo-intelligence",
+    "description": "Orchestrated run completed in 0.67s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0043",
+    "timestamp": "2026-07-21T20:59:10Z",
+    "type": "success",
+    "department": "sales",
+    "description": "Orchestrated run completed in 3.28s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0044",
+    "timestamp": "2026-07-21T20:59:10Z",
+    "type": "success",
+    "department": "content-factory",
+    "description": "Orchestrated run completed in 24.7s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0045",
+    "timestamp": "2026-07-21T20:59:10Z",
+    "type": "success",
+    "department": "marketing",
+    "description": "Orchestrated run completed in 0.1s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0046",
+    "timestamp": "2026-07-21T20:59:10Z",
+    "type": "failure",
+    "department": "analytics",
+    "description": "Orchestrated run failed",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0047",
+    "timestamp": "2026-07-21T20:59:10Z",
+    "type": "failure",
+    "department": "analytics",
+    "description": "Recovery failed after 3 steps: Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\"",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0048",
+    "timestamp": "2026-07-21T20:59:11Z",
+    "type": "learning-feed",
+    "department": "continuous-learning",
+    "description": "Failure analysis from analytics sent to CL",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0049",
+    "timestamp": "2026-07-21T20:59:15Z",
+    "type": "success",
+    "department": "product-factory",
+    "description": "Orchestrated run completed in 56.17s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0050",
+    "timestamp": "2026-07-21T21:02:20Z",
+    "type": "success",
+    "department": "publishing",
+    "description": "Orchestrated run completed in 240.68s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0051",
+    "timestamp": "2026-07-21T21:08:25Z",
+    "type": "success",
+    "department": "research",
+    "description": "Orchestrated run completed in 605.42s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0052",
+    "timestamp": "2026-07-21T21:08:25Z",
+    "type": "milestone",
+    "department": "master-orchestrator",
+    "description": "Full company cycle completed: CYCLE-2026-07-21-75499",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0053",
+    "timestamp": "2026-07-21T21:32:58Z",
+    "type": "success",
+    "department": "brand-design",
+    "description": "Orchestrated run completed in 0.31s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0054",
+    "timestamp": "2026-07-21T21:32:58Z",
+    "type": "failure",
+    "department": "continuous-learning",
+    "description": "Orchestrated run failed",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0055",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "failure",
+    "department": "continuous-learning",
+    "description": "Recovery failed after 8 steps: Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Bu",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0056",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "learning-feed",
+    "department": "continuous-learning",
+    "description": "Failure analysis from continuous-learning sent to CL",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0057",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "success",
+    "department": "decision-executive",
+    "description": "Orchestrated run completed in 0.4s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0058",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "success",
+    "department": "ceo-intelligence",
+    "description": "Orchestrated run completed in 0.54s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0059",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "success",
+    "department": "sales",
+    "description": "Orchestrated run completed in 3.37s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0060",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "success",
+    "department": "content-factory",
+    "description": "Orchestrated run completed in 19.98s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0061",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "success",
+    "department": "publishing",
+    "description": "Orchestrated run completed in 47.86s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0062",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "success",
+    "department": "product-factory",
+    "description": "Orchestrated run completed in 49.57s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0063",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "success",
+    "department": "marketing",
+    "description": "Orchestrated run completed in 0.12s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0064",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "success",
+    "department": "customer-service",
+    "description": "Orchestrated run completed in 0.2s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0065",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "failure",
+    "department": "analytics",
+    "description": "Orchestrated run failed",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0066",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "failure",
+    "department": "analytics",
+    "description": "Recovery failed after 3 steps: Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\"",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0067",
+    "timestamp": "2026-07-21T21:33:49Z",
+    "type": "learning-feed",
+    "department": "continuous-learning",
+    "description": "Failure analysis from analytics sent to CL",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0068",
+    "timestamp": "2026-07-21T21:33:55Z",
+    "type": "success",
+    "department": "operations",
+    "description": "Orchestrated run completed in 6.51s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0069",
+    "timestamp": "2026-07-21T21:43:05Z",
+    "type": "success",
+    "department": "research",
+    "description": "Orchestrated run completed in 607.55s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0070",
+    "timestamp": "2026-07-21T21:43:05Z",
+    "type": "milestone",
+    "department": "master-orchestrator",
+    "description": "Full company cycle completed: CYCLE-2026-07-21-77578",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0071",
+    "timestamp": "2026-07-21T21:49:07Z",
+    "type": "success",
+    "department": "brand-design",
+    "description": "Orchestrated run completed in 0.29s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0072",
+    "timestamp": "2026-07-21T21:49:07Z",
+    "type": "success",
+    "department": "decision-executive",
+    "description": "Orchestrated run completed in 0.4s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0073",
+    "timestamp": "2026-07-21T21:49:07Z",
+    "type": "success",
+    "department": "ceo-intelligence",
+    "description": "Orchestrated run completed in 0.56s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0074",
+    "timestamp": "2026-07-21T21:49:07Z",
+    "type": "success",
+    "department": "marketing",
+    "description": "Orchestrated run completed in 0.1s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0075",
+    "timestamp": "2026-07-21T21:49:07Z",
+    "type": "success",
+    "department": "customer-service",
+    "description": "Orchestrated run completed in 0.23s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0076",
+    "timestamp": "2026-07-21T21:49:08Z",
+    "type": "success",
+    "department": "analytics",
+    "description": "Orchestrated run completed in 0.84s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0077",
+    "timestamp": "2026-07-21T21:49:09Z",
+    "type": "success",
+    "department": "continuous-learning",
+    "description": "Orchestrated run completed in 2.93s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0078",
+    "timestamp": "2026-07-21T21:49:10Z",
+    "type": "success",
+    "department": "sales",
+    "description": "Orchestrated run completed in 3.12s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0079",
+    "timestamp": "2026-07-21T21:49:13Z",
+    "type": "success",
+    "department": "operations",
+    "description": "Orchestrated run completed in 5.96s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0080",
+    "timestamp": "2026-07-21T21:49:28Z",
+    "type": "success",
+    "department": "content-factory",
+    "description": "Orchestrated run completed in 21.04s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0081",
+    "timestamp": "2026-07-21T21:49:43Z",
+    "type": "success",
+    "department": "publishing",
+    "description": "Orchestrated run completed in 36.26s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0082",
+    "timestamp": "2026-07-21T21:51:23Z",
+    "type": "success",
+    "department": "product-factory",
+    "description": "Orchestrated run completed in 136.14s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0083",
+    "timestamp": "2026-07-21T21:55:13Z",
+    "type": "success",
+    "department": "research",
+    "description": "Orchestrated run completed in 366.23s",
+    "metadata": {}
+  },
+  {
+    "id": "TL-2026-07-21-0084",
+    "timestamp": "2026-07-21T21:55:13Z",
+    "type": "milestone",
+    "department": "master-orchestrator",
+    "description": "Full company cycle completed: CYCLE-2026-07-21-78547",
+    "metadata": {}
   }
 ]

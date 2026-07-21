@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Department-Communication",
+    "step_index": 17,
+    "status": "dispatched",
+    "timestamp": "2026-07-21T16:59:05Z",
+    "directive_id": "DIR-DSP-2026-07-21-1E4DDE60-DEPARTME",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Department-Communication\\DIR-DSP-2026-07-21-1E4DDE60-DEPARTME.json"
+  },
+  "directive": {
+    "department": "Department-Communication",
+    "directive_id": "DIR-DSP-2026-07-21-1E4DDE60-DEPARTME",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Department-Communication\\DIR-DSP-2026-07-21-1E4DDE60-DEPARTME.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-21-1E4DDE60-DEPARTME.json",
+    "dispatched_at": "2026-07-21T16:59:05Z"
+  }
+}

@@ -26,6 +26,8 @@ import os
 import subprocess
 import sys
 import time
+import threading
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import Any
@@ -52,10 +54,20 @@ EVENTS_PROCESSED = ORCHESTRATOR_DIR / "events-processed"
 # Subsystem scripts
 CL_SCRIPT = BUSINESS_DIR / "Continuous-Learning" / "learning_loop.py"
 KG_SCRIPT = BUSINESS_DIR / "Knowledge-Base" / "knowledge_graph.py"
-PRODUCT_FACTORY = BUSINESS_DIR / "Factory" / "run_product_factory.py"
+PRODUCT_FACTORY = BUSINESS_DIR / "Products" / "Factory" / "product_factory.py"
 MEMORY_SCRIPT = ROOT_DIR / "Memory" / "memory.py"
 
 EVENTS_PROCESSED.mkdir(parents=True, exist_ok=True)
+
+# -- Environment -----------------------------------------------------------
+# Load DPB .env so all subprocesses inherit API keys
+DPB_ENV = BUSINESS_DIR / ".env"
+try:
+    from dotenv import load_dotenv
+    if DPB_ENV.exists():
+        load_dotenv(DPB_ENV, override=False)
+except ImportError:
+    pass
 
 
 # -- Helpers ----------------------------------------------------------------
@@ -187,6 +199,8 @@ class StateEngine:
 class DepartmentRegistry:
     """Load and query department definitions."""
 
+    _lock = threading.Lock()
+
     @staticmethod
     def load() -> dict:
         data = _read_json(DEPARTMENTS_FILE)
@@ -223,12 +237,13 @@ class DepartmentRegistry:
 
     @staticmethod
     def update_health(department_key: str, health_status: str):
-        data = _read_json(DEPARTMENTS_FILE)
-        if data and department_key in data.get("departments", {}):
-            data["departments"][department_key]["health"] = health_status
-            data["departments"][department_key]["last_run"] = now_iso()
-            data["last_updated"] = now_iso()
-            _write_json(DEPARTMENTS_FILE, data)
+        with DepartmentRegistry._lock:
+            data = _read_json(DEPARTMENTS_FILE)
+            if data and department_key in data.get("departments", {}):
+                data["departments"][department_key]["health"] = health_status
+                data["departments"][department_key]["last_run"] = now_iso()
+                data["last_updated"] = now_iso()
+                _write_json(DEPARTMENTS_FILE, data)
 
 
 # -- Priority Engine --------------------------------------------------------
@@ -316,7 +331,10 @@ class PriorityEngine:
 # -- Task Engine ------------------------------------------------------------
 
 class TaskEngine:
-    """Central task queue -- create, dispatch, track, and archive tasks."""
+    """Central task queue -- create, dispatch, track, and archive tasks.
+
+    Thread-safe: uses a module-level lock for all queue reads/writes.
+    """
 
     STATUS_PENDING = "PENDING"
     STATUS_RUNNING = "RUNNING"
@@ -324,44 +342,50 @@ class TaskEngine:
     STATUS_FAILED = "FAILED"
     STATUS_CANCELLED = "CANCELLED"
 
+    _lock = threading.Lock()
+
     @staticmethod
     def load_queue() -> list[dict]:
-        return _load_json_with_default(TASK_QUEUE_FILE, [])
+        with TaskEngine._lock:
+            return _load_json_with_default(TASK_QUEUE_FILE, [])
 
     @staticmethod
     def save_queue(queue: list[dict]):
-        _write_json(TASK_QUEUE_FILE, queue)
+        with TaskEngine._lock:
+            _write_json(TASK_QUEUE_FILE, queue)
 
     @staticmethod
     def add_task(department: str, action: str, description: str = "",
                  priority: int = 5, deadline: str = None) -> dict:
         """Create a new task and append to queue."""
-        queue = TaskEngine.load_queue()
-        task = {
-            "id": f"TASK-{today_str()}-{len(queue) + 1:04d}",
-            "department": department,
-            "action": action,
-            "description": description or f"{action} for {department}",
-            "priority": priority,
-            "status": TaskEngine.STATUS_PENDING,
-            "created_at": now_iso(),
-            "deadline": deadline,
-            "started_at": None,
-            "completed_at": None,
-            "retry_count": 0,
-            "max_retries": 3,
-            "result": None,
-            "failure_reason": None,
-            "recovery_ticket": None,
-        }
-        queue.append(task)
-        TaskEngine.save_queue(queue)
+        with TaskEngine._lock:
+            queue = _load_json_with_default(TASK_QUEUE_FILE, [])
+            task = {
+                "id": f"TASK-{today_str()}-{len(queue) + 1:04d}",
+                "department": department,
+                "action": action,
+                "description": description or f"{action} for {department}",
+                "priority": priority,
+                "status": TaskEngine.STATUS_PENDING,
+                "created_at": now_iso(),
+                "deadline": deadline,
+                "started_at": None,
+                "completed_at": None,
+                "retry_count": 0,
+                "max_retries": 3,
+                "result": None,
+                "failure_reason": None,
+                "recovery_ticket": None,
+            }
+            queue.append(task)
+            _write_json(TASK_QUEUE_FILE, queue)
         return task
 
     @staticmethod
     def get_next_task() -> dict | None:
         """Get the highest-priority pending task."""
-        queue = TaskEngine.load_queue()
+        with TaskEngine._lock:
+            queue = _load_json_with_default(TASK_QUEUE_FILE, [])
         pending = [t for t in queue if t["status"] == TaskEngine.STATUS_PENDING]
         if not pending:
             return None
@@ -370,13 +394,14 @@ class TaskEngine:
 
     @staticmethod
     def update_task(task_id: str, updates: dict) -> bool:
-        queue = TaskEngine.load_queue()
-        for task in queue:
-            if task["id"] == task_id:
-                task.update(updates)
-                TaskEngine.save_queue(queue)
-                return True
-        return False
+        with TaskEngine._lock:
+            queue = _load_json_with_default(TASK_QUEUE_FILE, [])
+            for task in queue:
+                if task["id"] == task_id:
+                    task.update(updates)
+                    _write_json(TASK_QUEUE_FILE, queue)
+                    return True
+            return False
 
     @staticmethod
     def get_department_tasks(department: str, status: str = None) -> list[dict]:
@@ -516,33 +541,42 @@ class HealthEngine:
 # -- Timeline Engine --------------------------------------------------------
 
 class Timeline:
-    """Master company timeline -- every important event recorded."""
+    """Master company timeline -- every important event recorded.
+
+    Thread-safe: uses a module-level lock for all reads/writes so
+    concurrent dispatches don't race on the file.
+    """
+
+    _lock = threading.Lock()
 
     @staticmethod
     def load() -> list[dict]:
-        return _load_json_with_default(TIMELINE_FILE, [])
+        with Timeline._lock:
+            return _load_json_with_default(TIMELINE_FILE, [])
 
     @staticmethod
     def save(timeline: list[dict]):
-        _write_json(TIMELINE_FILE, timeline)
+        with Timeline._lock:
+            _write_json(TIMELINE_FILE, timeline)
 
     @staticmethod
     def record(event_type: str, department: str, description: str,
                metadata: dict = None):
-        """Record an event on the company timeline."""
-        timeline = Timeline.load()
-        entry = {
-            "id": f"TL-{today_str()}-{len(timeline) + 1:04d}",
-            "timestamp": now_iso(),
-            "type": event_type,
-            "department": department,
-            "description": description,
-            "metadata": metadata or {},
-        }
-        timeline.append(entry)
-        # Keep last 1000 entries
-        timeline = timeline[-1000:]
-        Timeline.save(timeline)
+        """Record an event on the company timeline (thread-safe)."""
+        with Timeline._lock:
+            timeline = _load_json_with_default(TIMELINE_FILE, [])
+            entry = {
+                "id": f"TL-{today_str()}-{len(timeline) + 1:04d}",
+                "timestamp": now_iso(),
+                "type": event_type,
+                "department": department,
+                "description": description,
+                "metadata": metadata or {},
+            }
+            timeline.append(entry)
+            # Keep last 1000 entries
+            timeline = timeline[-1000:]
+            _write_json(TIMELINE_FILE, timeline)
 
         # Also sync to business memory for every important event
         if event_type in ("milestone", "failure", "recovery", "decision", "sale"):
@@ -697,7 +731,14 @@ class RecoveryEngine:
             "failures": [],
         }
 
+        recovery_deadline = time.time() + 300  # Absolute cap: 5 min max for any recovery
+
         for step in steps:
+            if time.time() > recovery_deadline:
+                print(f"      [FAIL] Recovery deadline exceeded (5 min)")
+                result["failures"].append("recovery_deadline_exceeded")
+                break
+
             step_num = step.get("step", 0)
             action = step.get("action", "unknown")
             delay = step.get("delay_s", 0)
@@ -706,10 +747,10 @@ class RecoveryEngine:
             print(f"    Step {step_num}: {action} -- {description}")
 
             if delay > 0:
-                time.sleep(delay)
+                time.sleep(min(delay, 30))  # Cap individual delays at 30s
 
             if action == "retry":
-                retry_result = _run_department(department_key)
+                retry_result = _run_department(department_key, recovery=True)
                 if retry_result.get("success"):
                     print(f"      [OK] Retry succeeded")
                     result["recovered"] = True
@@ -804,8 +845,14 @@ class RecoveryEngine:
 
 # -- Department Dispatch ---------------------------------------------------
 
-def _run_department(department_key: str) -> dict:
-    """Dispatch work to a specific department and return result."""
+def _run_department(department_key: str, recovery: bool = False) -> dict:
+    """Dispatch work to a specific department and return result.
+
+    Args:
+        department_key: Department to dispatch.
+        recovery: If True, uses a short (30s) timeout so recovery retries
+                  never cascade-hang the state lock for the full script timeout.
+    """
     dept = DepartmentRegistry.get(department_key)
     if not dept:
         return {"success": False, "error": f"Unknown department: {department_key}"}
@@ -819,10 +866,12 @@ def _run_department(department_key: str) -> dict:
         "continuous-learning": {
             "script": CL_SCRIPT,
             "args": ["--daily"],
+            "timeout": 300,
         },
         "product-factory": {
             "script": PRODUCT_FACTORY,
-            "args": ["--from-queue"],
+            "args": ["--manufacture", "--product-type", "checklist", "--topic", "Daily Anxiety Relief Routine", "--json"],
+            "timeout": 300,
         },
         "research": {
             "script": BUSINESS_DIR / "Research" / "daily_research_scheduler.py",
@@ -845,13 +894,13 @@ def _run_department(department_key: str) -> dict:
             "timeout": 600,
         },
         "brand-design": {
-            "script": BUSINESS_DIR / "Design" / "Product-Factory" / "product_factory.py",
-            "args": ["--check-queue"],
-            "timeout": 300,
+            "script": PRODUCT_FACTORY,
+            "args": ["--stats"],
+            "timeout": 60,
         },
         "publishing": {
             "script": BUSINESS_DIR / "Production" / "Content-Factory" / "scripts" / "daily_publish.py",
-            "args": ["--dry-run"],
+            "args": ["--auto"],
             "timeout": 300,
         },
         "decision-executive": {
@@ -871,12 +920,12 @@ def _run_department(department_key: str) -> dict:
             "timeout": 120,
         },
         "customer-service": {
-            "script": None,
+            "script": BUSINESS_DIR / "Customer-Service" / "customer_service_dispatch.py",
             "args": [],
             "timeout": 120,
         },
         "operations": {
-            "script": None,
+            "script": BUSINESS_DIR / "Operations" / "operations_dispatch.py",
             "args": [],
             "timeout": 120,
         },
@@ -893,50 +942,57 @@ def _run_department(department_key: str) -> dict:
                 "department": department_key, "status": "planned"}
 
     config = dispatch_map[department_key]
-    result = _run_script(config["script"], config["args"], timeout=config.get("timeout", 300))
+    timeout = min(config.get("timeout", 300), 30) if recovery else config.get("timeout", 300)
+    result = _run_script(config["script"], config["args"], timeout=timeout)
 
     # Update registry
     DepartmentRegistry.update_health(department_key, "healthy" if result["success"] else "failed")
     return result
 
 
+_bm_lock = threading.Lock()
+
 def _write_business_memory_entry(event_type: str, department: str, description: str, metadata: dict = None):
-    """Write important events to business memory."""
-    cl_memory = BUSINESS_DIR / "Continuous-Learning" / "Business-Memory"
-    cl_memory.mkdir(parents=True, exist_ok=True)
+    """Write important events to business memory (thread-safe)."""
+    with _bm_lock:
+        cl_memory = BUSINESS_DIR / "Continuous-Learning" / "Business-Memory"
+        cl_memory.mkdir(parents=True, exist_ok=True)
 
-    entry = {
-        "id": f"BM-{today_str()}-{int(time.time())}",
-        "timestamp": now_iso(),
-        "source": "master-orchestrator",
-        "event_type": event_type,
-        "department": department,
-        "description": description,
-        "metadata": metadata or {},
-    }
-    _write_json(cl_memory / f"orchestrator-{today_str()}.json", entry)
+        entry = {
+            "id": f"BM-{today_str()}-{int(time.time())}",
+            "timestamp": now_iso(),
+            "source": "master-orchestrator",
+            "event_type": event_type,
+            "department": department,
+            "description": description,
+            "metadata": metadata or {},
+        }
+        _write_json(cl_memory / f"orchestrator-{today_str()}.json", entry)
 
+
+_imp_ticket_lock = threading.Lock()
 
 def _write_improvement_ticket(department: str, error_info: str, recovery_ticket: str):
-    """Write a recovery ticket to the CL improvement queue."""
-    imp_queue = BUSINESS_DIR / "Continuous-Learning" / "Improvement-Queue"
-    imp_queue.mkdir(parents=True, exist_ok=True)
+    """Write a recovery ticket to the CL improvement queue (thread-safe)."""
+    with _imp_ticket_lock:
+        imp_queue = BUSINESS_DIR / "Continuous-Learning" / "Improvement-Queue"
+        imp_queue.mkdir(parents=True, exist_ok=True)
 
-    ticket = {
-        "id": recovery_ticket,
-        "type": "recovery",
-        "priority": "high",
-        "status": "open",
-        "department": department,
-        "action": f"Investigate and resolve failure in {department}",
-        "detail": error_info[:500],
-        "generated_by": "master-orchestrator",
-        "generated_at": now_iso(),
-    }
+        ticket = {
+            "id": recovery_ticket,
+            "type": "recovery",
+            "priority": "high",
+            "status": "open",
+            "department": department,
+            "action": f"Investigate and resolve failure in {department}",
+            "detail": error_info[:500],
+            "generated_by": "master-orchestrator",
+            "generated_at": now_iso(),
+        }
 
-    queue = _read_json(imp_queue / "queue.json") or []
-    queue.append(ticket)
-    _write_json(imp_queue / "queue.json", queue)
+        queue = _read_json(imp_queue / "queue.json") or []
+        queue.append(ticket)
+        _write_json(imp_queue / "queue.json", queue)
 
 
 # -- Master Run -------------------------------------------------------------
@@ -977,55 +1033,92 @@ def run_full_cycle(state: dict) -> dict:
     if len(dept_list) > 8:
         print(f"       ... and {len(dept_list) - 8} more")
 
-    # Step 3: Dispatch departments in priority order
-    print(f"\n  3. DISPATCHING DEPARTMENTS...")
+    # Step 3: Dispatch departments CONCURRENTLY (each in its own thread)
+    # Departments run in parallel with individual timeouts so no single
+    # blocked department can hold up the entire company.
+    print(f"\n  3. DISPATCHING DEPARTMENTS (CONCURRENT)...")
+
     results = {}
-    for dept_key, pri in dept_list:
+    state_lock = threading.Lock()
+    results_lock = threading.Lock()
+
+    def _dispatch_dept(dept_key: str, pri: int) -> tuple[str, dict]:
+        """Run a single department and return (key, result)."""
         dept = DepartmentRegistry.get(dept_key)
         status = dept.get("status", "UNKNOWN") if dept else "UNKNOWN"
 
-        # Skip non-active and orchestrator itself
         if dept_key == "master-orchestrator":
-            continue
+            return dept_key, {"success": True, "note": "self-skip"}
         if status not in ("ACTIVE", "PARTIAL"):
             print(f"     SKIP  {dept_key:<25s} ({status})")
-            continue
+            return dept_key, {"success": True, "note": f"skipped ({status})"}
 
         print(f"     RUN   {dept_key:<25s} (priority {pri})")
         task = TaskEngine.add_task(dept_key, "orchestrated-run",
                                    f"Orchestrated run for {dept_key}", priority=pri)
         TaskEngine.update_task(task["id"], {"status": TaskEngine.STATUS_RUNNING, "started_at": now_iso()})
 
-        result = _run_department(dept_key)
-        results[dept_key] = result
+        # Wrap execution in try/except so task status ALWAYS gets a terminal update
+        try:
+            result = _run_department(dept_key)
+        except Exception as exc:
+            result = {"success": False, "error": f"dispatch exception: {exc}"}
+            print(f"  [{dept_key}] [EXCEPTION] {exc}")
 
-        if result["success"]:
-            TaskEngine.update_task(task["id"], {
-                "status": TaskEngine.STATUS_SUCCESS,
-                "completed_at": now_iso(),
-                "result": f"Completed in {result.get('duration_s', 0)}s",
-            })
-            state["metrics"]["total_successes"] = state["metrics"].get("total_successes", 0) + 1
-            print(f"            [OK] Completed ({result.get('duration_s', 0)}s)")
-            Timeline.record("success", dept_key, f"Orchestrated run completed in {result.get('duration_s', 0)}s")
-        else:
-            TaskEngine.update_task(task["id"], {
-                "status": TaskEngine.STATUS_FAILED,
-                "completed_at": now_iso(),
-                "failure_reason": result.get("error", result.get("stderr", "unknown"))[:200],
-            })
-            state["metrics"]["total_failures"] = state["metrics"].get("total_failures", 0) + 1
-            error_msg = result.get("error") or result.get("stderr", "Unknown error")
-            print(f"            [FAIL] Failed: {error_msg[:80]}...")
-            Timeline.record("failure", dept_key, f"Orchestrated run failed")
-            # Try recovery
-            print(f"            -> Initiating recovery...")
-            recovery = RecoveryEngine.execute(dept_key, str(error_msg)[:500], state)
-            if recovery.get("recovered"):
-                print(f"            [OK] Recovered")
+        with state_lock:
+            if result["success"]:
+                TaskEngine.update_task(task["id"], {
+                    "status": TaskEngine.STATUS_SUCCESS,
+                    "completed_at": now_iso(),
+                    "result": f"Completed in {result.get('duration_s', 0)}s",
+                })
                 state["metrics"]["total_successes"] = state["metrics"].get("total_successes", 0) + 1
+                print(f"  [{dept_key}] [OK] Completed ({result.get('duration_s', 0)}s)")
+                Timeline.record("success", dept_key,
+                                f"Orchestrated run completed in {result.get('duration_s', 0)}s")
             else:
-                print(f"            [FAIL] Recovery incomplete -- ticket: {recovery.get('recovery_ticket', 'N/A')}")
+                # Set task to FAILED immediately so status is always current
+                error_msg = result.get("error") or result.get("stderr", result.get("note", "Unknown error"))
+                TaskEngine.update_task(task["id"], {
+                    "status": TaskEngine.STATUS_FAILED,
+                    "completed_at": now_iso(),
+                    "failure_reason": str(error_msg)[:200],
+                })
+                state["metrics"]["total_failures"] = state["metrics"].get("total_failures", 0) + 1
+                print(f"  [{dept_key}] [FAIL] {str(error_msg)[:80]}...")
+                Timeline.record("failure", dept_key, "Orchestrated run failed")
+                # Try recovery
+                print(f"  [{dept_key}] -> Initiating recovery...")
+                recovery = RecoveryEngine.execute(dept_key, str(error_msg)[:500], state)
+                if recovery.get("recovered"):
+                    # Recovery succeeded — flip task back to SUCCESS
+                    TaskEngine.update_task(task["id"], {
+                        "status": TaskEngine.STATUS_SUCCESS,
+                        "completed_at": now_iso(),
+                        "result": "Recovered",
+                        "failure_reason": None,
+                    })
+                    print(f"  [{dept_key}] [OK] Recovered")
+                    state["metrics"]["total_successes"] = state["metrics"].get("total_successes", 0) + 1
+                    state["metrics"]["total_recoveries"] = state["metrics"].get("total_recoveries", 0) + 1
+                else:
+                    print(f"  [{dept_key}] [FAIL] Recovery incomplete -- ticket: {recovery.get('recovery_ticket', 'N/A')}")
+
+        with results_lock:
+            results[dept_key] = result
+        return dept_key, result
+
+    # Build dispatch list (skip orchestrator itself)
+    dispatch_items = [(k, p) for k, p in dept_list if k != "master-orchestrator"]
+    num_workers = min(8, len(dispatch_items))
+
+    with ThreadPoolExecutor(max_workers=num_workers) as executor:
+        futures = {executor.submit(_dispatch_dept, k, p): k for k, p in dispatch_items}
+        for future in as_completed(futures):
+            try:
+                future.result(timeout=600)  # Safety cap — each dept has own timeout
+            except Exception as exc:
+                print(f"     [ERROR] Department dispatch raised exception: {exc}")
 
     # Step 4: Recalculate health
     print(f"\n  4. COMPANY HEALTH...")

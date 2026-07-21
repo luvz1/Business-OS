@@ -1,0 +1,44 @@
+{
+  "response_id": "RSP-2026-07-21-D512",
+  "directive_id": "DIR-DSP-2026-07-21-1E4DDE60-CONTENT-",
+  "dispatch_id": "DSP-2026-07-21-1E4DDE60",
+  "department": "Content-Factory",
+  "status": "completed",
+  "output": {
+    "output_file": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\product-content\\dec-2026-07-21-daily-4fc33b4ee7b1.json",
+    "product_content": {
+      "title": "DEC-2026-07-21-DAILY",
+      "description_short": "A comprehensive digital_product to help you manage anxiety.",
+      "description_long": "# DEC-2026-07-21-DAILY\n\nA practical, science-backed resource.",
+      "bullet_features": [
+        "Evidence-based techniques",
+        "Practical exercises",
+        "Instant download"
+      ],
+      "seo_keywords": [
+        "dec-2026-07-21-daily",
+        "anxiety relief",
+        "mental wellness"
+      ]
+    },
+    "social_results": [],
+    "has_gumroad_listing": true
+  },
+  "message": "Content-Factory processed directive DIR-DSP-2026-07-21-1E4DDE60-CONTENT- for DEC-2026-07-21-DAILY. Product content generated, Gumroad listing created, 0 social content pieces generated.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-21-3AF8",
+    "directive_id": "DIR-DSP-2026-07-21-1E4DDE60-CONTENT-",
+    "department": "Content-Factory",
+    "status": "acknowledged",
+    "received_at": "2026-07-21T16:59:05Z",
+    "message": "Content-Factory has received directive DIR-DSP-2026-07-21-1E4DDE60-CONTENT-"
+  },
+  "processing_started_at": "2026-07-21T16:59:05Z",
+  "processing_completed_at": "2026-07-21T16:59:48Z",
+  "department_status": {
+    "department": "Content-Factory",
+    "status": "operational",
+    "last_activity": "2026-07-21T16:59:48Z"
+  }
+}

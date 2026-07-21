@@ -1,6 +1,8 @@
 name: Daily Priority Broadcast
 
 on:
+  push:
+    branches: [feature/*]
   schedule:
     # Run daily at 7:00 AM UTC (~8:00 AM local / start of business day)
     - cron: '7 7 * * *'

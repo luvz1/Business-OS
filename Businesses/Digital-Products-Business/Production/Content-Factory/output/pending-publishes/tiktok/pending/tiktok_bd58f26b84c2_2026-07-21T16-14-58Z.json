@@ -1,0 +1,18 @@
+{
+  "platform": "tiktok",
+  "timestamp": "2026-07-21T16-14-58Z",
+  "bridger_id": "bd58f26b84c2",
+  "content": {
+    "caption": "",
+    "hook": "",
+    "hashtags": [],
+    "title": "",
+    "link": ""
+  },
+  "file_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\videos\\final-1.mp4",
+  "dry_run": false,
+  "decision_gate": {
+    "status": "pending",
+    "decision_id": null
+  }
+}

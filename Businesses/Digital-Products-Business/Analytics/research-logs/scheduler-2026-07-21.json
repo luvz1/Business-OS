@@ -1,0 +1,147 @@
+[
+  {
+    "timestamp": "2026-07-21T10:09:32Z",
+    "date": "2026-07-21",
+    "topic": "nervous system regulation anxiety relief",
+    "total_elapsed_seconds": 627.7,
+    "observations_before": 22,
+    "observations_after": 22,
+    "new_observations": 0,
+    "errors": 1,
+    "error_details": [
+      "pipeline: timeout"
+    ],
+    "results": {
+      "pipeline": {
+        "status": "timeout",
+        "elapsed": 600.037207365036
+      },
+      "agents": null,
+      "stores": {
+        "status": "ok",
+        "action": "backup"
+      },
+      "web_context": {
+        "status": "ok",
+        "chars": 5389
+      }
+    },
+    "status": "partial"
+  },
+  {
+    "timestamp": "2026-07-21T10:56:57Z",
+    "date": "2026-07-21",
+    "topic": "nervous system regulation anxiety relief",
+    "total_elapsed_seconds": 610.6,
+    "observations_before": 22,
+    "observations_after": 22,
+    "new_observations": 0,
+    "errors": 1,
+    "error_details": [
+      "pipeline: timeout"
+    ],
+    "results": {
+      "pipeline": {
+        "status": "timeout",
+        "elapsed": 600.030460357666
+      },
+      "agents": null,
+      "stores": {
+        "status": "ok",
+        "action": "backup"
+      },
+      "web_context": {
+        "status": "ok",
+        "chars": 5389
+      }
+    },
+    "status": "partial"
+  },
+  {
+    "timestamp": "2026-07-21T14:08:24Z",
+    "date": "2026-07-21",
+    "topic": "nervous system regulation anxiety relief",
+    "total_elapsed_seconds": 605.2,
+    "observations_before": 22,
+    "observations_after": 22,
+    "new_observations": 0,
+    "errors": 0,
+    "error_details": [],
+    "results": {
+      "pipeline": {
+        "status": "ok",
+        "elapsed": 598.1630771160126,
+        "returncode": 0,
+        "output_snippet": ", 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"}\n  Extracted 0 keywords\n\n  +- [12/19] Question Extraction\n  +-----------------------------\n  [Qwen 3.5 122B] Error: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"}\n  Extracted 0 questions\n\n  +- [13/19] Pain Point Extraction\n  +-------------------------------\n  [Qwen 3.5 122B] Error: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"}\n  Extracted 0 pain points\n\n  +- [14/19] Content Ideas\n  +-----------------------\n  [Qwen 3.5 122B] Error: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"}\n  Generated 0 content ideas\n\n  +- [15/19] Product Ideas\n  +-----------------------\n  [Qwen 3.5 122B] Error: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"}\n  Generated 0 product ideas\n\n  +- [16/19] Decision Engine\n  +-------------------------\n  Decision engine: 22 observations, 5 competitors\n\n  +- [17/19] Knowledge Graph\n  +-------------------------\n  Graph: 8 nodes, 7 edges\n\n  +- [18/19] Business Memory\n  +-------------------------\n  Updated business memory with 1 learnings\n\n  +- [19/19] Reports\n  +-----------------\n  Generated 17 reports\n\n============================================================\n  Pipeline Complete \u2014 2026-07-21T21:08:24Z\n  Stages executed: 14/19\n============================================================\n"
+      },
+      "agents": null,
+      "stores": {
+        "status": "ok",
+        "action": "backup"
+      },
+      "web_context": {
+        "status": "ok",
+        "chars": 5389
+      }
+    },
+    "status": "ok"
+  },
+  {
+    "timestamp": "2026-07-21T14:43:05Z",
+    "date": "2026-07-21",
+    "topic": "nervous system regulation anxiety relief",
+    "total_elapsed_seconds": 607.3,
+    "observations_before": 22,
+    "observations_after": 22,
+    "new_observations": 0,
+    "errors": 1,
+    "error_details": [
+      "pipeline: timeout"
+    ],
+    "results": {
+      "pipeline": {
+        "status": "timeout",
+        "elapsed": 600.0257177352905
+      },
+      "agents": null,
+      "stores": {
+        "status": "ok",
+        "action": "backup"
+      },
+      "web_context": {
+        "status": "ok",
+        "chars": 5389
+      }
+    },
+    "status": "partial"
+  },
+  {
+    "timestamp": "2026-07-21T14:55:13Z",
+    "date": "2026-07-21",
+    "topic": "nervous system regulation anxiety relief",
+    "total_elapsed_seconds": 366.0,
+    "observations_before": 22,
+    "observations_after": 22,
+    "new_observations": 0,
+    "errors": 0,
+    "error_details": [],
+    "results": {
+      "pipeline": {
+        "status": "ok",
+        "elapsed": 359.29104828834534,
+        "returncode": 0,
+        "output_snippet": ", 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"}\n  Extracted 0 keywords\n\n  +- [12/19] Question Extraction\n  +-----------------------------\n  [Qwen 3.5 122B] Error: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"}\n  Extracted 0 questions\n\n  +- [13/19] Pain Point Extraction\n  +-------------------------------\n  [Qwen 3.5 122B] Error: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"}\n  Extracted 0 pain points\n\n  +- [14/19] Content Ideas\n  +-----------------------\n  [Qwen 3.5 122B] Error: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"}\n  Generated 0 content ideas\n\n  +- [15/19] Product Ideas\n  +-----------------------\n  [Qwen 3.5 122B] Error: Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"}\n  Generated 0 product ideas\n\n  +- [16/19] Decision Engine\n  +-------------------------\n  Decision engine: 22 observations, 5 competitors\n\n  +- [17/19] Knowledge Graph\n  +-------------------------\n  Graph: 8 nodes, 7 edges\n\n  +- [18/19] Business Memory\n  +-------------------------\n  Updated business memory with 1 learnings\n\n  +- [19/19] Reports\n  +-----------------\n  Generated 17 reports\n\n============================================================\n  Pipeline Complete \u2014 2026-07-21T21:55:12Z\n  Stages executed: 14/19\n============================================================\n"
+      },
+      "agents": null,
+      "stores": {
+        "status": "ok",
+        "action": "backup"
+      },
+      "web_context": {
+        "status": "ok",
+        "chars": 5389
+      }
+    },
+    "status": "ok"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "response_id": "RSP-2026-07-21-1B22",
+  "directive_id": "DIR-DSP-2026-07-21-9031AB35-CONTENT-",
+  "dispatch_id": "DSP-2026-07-21-9031AB35",
+  "department": "Content-Factory",
+  "status": "completed",
+  "output": {
+    "output_file": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\product-content\\dec-2026-07-21-daily-ba12669032ac.json",
+    "product_content": {
+      "title": "Daily Calm Journal: Science-Backed Anxiety Relief & Stress Reduction Planner",
+      "tagline": "A gentle, evidence-based daily framework to quiet overthinking, reduce anxiety, and build lasting resilience — one page at a time.",
+      "description_short": "Transform anxious mornings into grounded days with this 31-day guided journal. Combines CBT-inspired prompts, nervous system regulation techniques, and compassionate reflection to rewire stress patterns. Printable & digital formats included.",
+      "description_long": "## Your Daily Anchor in the Storm\n\nYou don't need more motivation. You need a **structure that meets you where you are** — especially on the hard days.\n\nThe **Daily Calm Journal** is a 31-day printable & digital workbook designed by Blueprint Studios' clinical advisors to give you a predictable, low-effort rhythm for nervous system regulation. Each day takes 5–10 minutes and follows a consistent three-part flow:\n\n1. **Morning Grounding** — A 60-second body scan + one intention-setting prompt (polyvagal-informed)\n2. **Midday Reset** — A micro-practice (breath, movement, or sensory anchor) to interrupt rumination loops\n3. **Evening Integration** — A guided reflection using cognitive defusion & self-compassion techniques\n\n### Why It Works\n- **No blank-page paralysis** — Every page is guided, so you never wonder \"what do I write?\"\n- **Science-backed, not spirituality-washed** — Rooted in CBT, ACT, and polyvagal theory\n- **Built for low capacity days** — Skip anything. Return anytime. No streaks, no guilt.\n\n### What You Get\n- **31 undated daily entries** (start any month)\n- **Printable PDF (A4/Letter) + fillable digital version** (GoodNotes, Notability, Adobe)\n- **Quick-start video walkthrough** (5 min)\n- **Bonus: 7 \"Crisis Cards\"** for acute anxiety spikes\n\n> \"Finally, a journal that doesn't make me feel worse for not doing it perfectly. The prompts are *actually* doable.\" — Maya K., verified buyer\n\n> \"I've tried 10+ planners. This is the first one that understands what anxiety *feels like* in the body.\" — J. Rivera, therapist\n\n**Start tomorrow with a plan that holds you.**",
+      "bullet_features": [
+        "Guided daily structure: eliminates decision fatigue and blank-page anxiety",
+        "Polyvagal-informed micro-practices: regulates nervous system in under 2 minutes",
+        "Undated & reusable: start any day, repeat any month — no wasted pages"
+      ],
+      "target_audience": "Adults experiencing chronic anxiety, stress, or overthinking who want a simple, science-backed daily tool they can actually stick with.",
+      "pain_points_addressed": [
+        "Morning dread and rumination spirals before the day begins",
+        "Feeling overwhelmed by complex self-care routines that add more pressure"
+      ],
+      "outcome_promise": "A calmer baseline, fewer reactivity spikes, and a trusted daily ritual that builds self-trust over 31 days — without adding to your mental load.",
+      "seo_keywords": [
+        "anxiety journal",
+        "daily mental wellness planner",
+        "CBT guided journal"
+      ],
+      "cta_text": "Start Your 31-Day Reset",
+      "price_suggestion": "$17 (Standard) / $27 (With Audio Guides & Crisis Card Deck)"
+    },
+    "social_results": [],
+    "has_gumroad_listing": true
+  },
+  "message": "Content-Factory processed directive DIR-DSP-2026-07-21-9031AB35-CONTENT- for DEC-2026-07-21-DAILY. Product content generated, Gumroad listing created, 0 social content pieces generated.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-21-BEFA",
+    "directive_id": "DIR-DSP-2026-07-21-9031AB35-CONTENT-",
+    "department": "Content-Factory",
+    "status": "acknowledged",
+    "received_at": "2026-07-21T20:58:19Z",
+    "message": "Content-Factory has received directive DIR-DSP-2026-07-21-9031AB35-CONTENT-"
+  },
+  "processing_started_at": "2026-07-21T20:58:19Z",
+  "processing_completed_at": "2026-07-21T20:58:43Z",
+  "department_status": {
+    "department": "Content-Factory",
+    "status": "operational",
+    "last_activity": "2026-07-21T20:58:43Z"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "research-780b1973",
+  "type": "research_dispatch",
+  "report_type": "tiktok-trend",
+  "title": "Tiktok Trend for 2026-07-21",
+  "summary": "Tiktok Trend for 2026-07-21 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"tiktok-trend\",\n  \"topic\": \"nervous system regulation anxiety relief\",\n  \"generated_at\": \"2026-07-21T21:55:12Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 5,\n  \"summary\": \"Tiktok Trend for 2026-07-21\",\n  \"data_sources\": [],\n  \"findings\": []\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Content-Factory",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-21T21:55:12Z",
+  "processed_at": null
+}

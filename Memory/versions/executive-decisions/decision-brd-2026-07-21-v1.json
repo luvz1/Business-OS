@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "entity_type": "executive_decisions",
+  "entity_id": "decision:brd-2026-07-21",
+  "snapshot": {
+    "id": "decision:brd-2026-07-21",
+    "title": "daily_goal: Daily priorities for 2026-07-21: Execute content production pipeline \u2014 produce p",
+    "decision_type": "daily_goal",
+    "decision_text": "Daily priorities for 2026-07-21: Execute content production pipeline \u2014 produce platform-nativ; Publish and distribute content across social platforms; Monitor today's business metrics and alert on anomalies",
+    "status": "completed",
+    "date": "2026-07-21",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-21T21:49:08.056893+00:00"
+  },
+  "timestamp": "2026-07-21T21:49:08.139124+00:00"
+}

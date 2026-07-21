@@ -1,0 +1,17 @@
+{
+  "id": "research-615c89dd",
+  "type": "research_dispatch",
+  "report_type": "market-report",
+  "title": "Market Report for 2026-07-21",
+  "summary": "Market Report for 2026-07-21 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"market-report\",\n  \"topic\": \"nervous system regulation anxiety relief\",\n  \"generated_at\": \"2026-07-21T21:55:12Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 5,\n  \"summary\": \"Market Report for 2026-07-21\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"name\": \"Calm\",\n      \"price\": \"$14.99/month or $69.99/year\",\n      \"offer\": \"Meditation library, Sleep Stories, breathing exercises, masterclasses, and nature sounds focused on general stress reduction and sleep improvement.\",\n      \"audience\": \"General population seeking better sleep, stress relief, and mindfulness; broad appeal from beginners to experienced meditators.\",\n      \"positioning\": \"The leading app for mental fitness and sleep, emphasizing relaxation and 'calm' as a lifestyle state rather than clinical treatment.\",\n      \"url\": \"https://www.calm.com\",\n      \"confidence\": \"MEDIUM\",\n      \"source\": \"pipeline_orchestrator\",\n      \"last_verified\": \"2026-07-17\",\n      \"status\": \"HYPOTHESIS\"\n    },\n    {\n      \"name\": \"Headspace\",\n      \"price\": \"$12.99/month or $69.99/year\",\n      \"offer\": \"Structured meditation courses, sleepcasts, focus music, and 'SOS' sessions for immediate anxiety management, with specific tracks for stress and anxiety.\",\n      \"audience\": \"Professionals, students, and individuals looking for structured, educational approaches to mindfulness and anxiety management.\",\n      \"positioning\": \"Friendly, accessible, and educational mindfulness training that demystifies meditation for everyday stress and anxiety.\",\n      \"url\": \"https://www.headspace.com\",\n      \"confidence\": \"MEDIUM\",\n      \"source\": \"pipeline_orchestrator\",\n      \"last_verified\": \"2026-07-17\",\n      \"status\": \"HYPOTHESIS\"\n    },\n    {\n      \"name\": \"Apollo Neuro\",\n      \"price\": \"$349 (One-time hardware purchase) + optional subscription for app features\",\n      \"offer\": \"Wearable device using gentle haptic vibrations to stimulate the vagus nerve and shift the nervous system from 'fight or flight' t",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Strategy",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-21T21:55:12Z",
+  "processed_at": null
+}

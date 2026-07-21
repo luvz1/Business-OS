@@ -63,8 +63,58 @@
       "has_content_memory": true,
       "confidence": "high",
       "detected_at": "2026-07-17T03:54:02Z"
+    },
+    {
+      "type": "signal_coverage",
+      "description": "17 departments have available signals (0 not found)",
+      "total_enabled": 17,
+      "total_available": 17,
+      "total_not_found": 0,
+      "confidence": "high",
+      "detected_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "type": "cross_dept_correlation",
+      "description": "BI data and CEO Dashboard both available — ready for executive-level intelligence correlation",
+      "sources": [
+        "business_intelligence",
+        "ceo_dashboard"
+      ],
+      "correlation_readiness": "ready",
+      "confidence": "medium",
+      "detected_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "type": "cross_dept_correlation",
+      "description": "BI (external market) and Analytics (internal performance) both available — can correlate external factors with outcomes",
+      "sources": [
+        "business_intelligence",
+        "analytics"
+      ],
+      "correlation_readiness": "ready",
+      "confidence": "medium",
+      "detected_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "type": "cross_dept_correlation",
+      "description": "Publishing + Brand data both available — brand trend: no_data, can correlate content performance with brand health",
+      "sources": [
+        "publishing_learning",
+        "brand_learning"
+      ],
+      "correlation_readiness": "ready",
+      "brand_trend_direction": "no_data",
+      "confidence": "medium",
+      "detected_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "type": "decision_flow",
+      "description": "1 recent decisions detected — can track decision-to-outcome chains",
+      "decision_count": 1,
+      "confidence": "high",
+      "detected_at": "2026-07-21T21:49:07Z"
     }
   ],
-  "pattern_count": 8,
-  "last_updated": "2026-07-17T03:54:02Z"
+  "pattern_count": 13,
+  "last_updated": "2026-07-21T21:49:07Z"
 }

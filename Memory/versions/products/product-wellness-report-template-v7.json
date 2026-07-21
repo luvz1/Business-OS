@@ -1,0 +1,17 @@
+{
+  "version": 7,
+  "entity_type": "products",
+  "entity_id": "product:wellness-report-template",
+  "snapshot": {
+    "id": "product:wellness-report-template",
+    "name": "Professional Wellness Report Canva Template",
+    "price": 10.0,
+    "status": "published",
+    "permalink": "wellness-report-template",
+    "sales_count": 0,
+    "platform": "gumroad",
+    "source": "Business-Intelligence",
+    "collected_at": "2026-07-16T14:35:20Z"
+  },
+  "timestamp": "2026-07-21T21:49:08.081991+00:00"
+}

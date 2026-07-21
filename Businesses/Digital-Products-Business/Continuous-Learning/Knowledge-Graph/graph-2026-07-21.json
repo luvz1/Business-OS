@@ -1,0 +1,227 @@
+{
+  "entities": [
+    {
+      "id": "entity:department:research",
+      "type": "department",
+      "name": "Research",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:product-factory",
+      "type": "department",
+      "name": "Product Factory",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:content-factory",
+      "type": "department",
+      "name": "Content Factory",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:ai-production",
+      "type": "department",
+      "name": "AI Production",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:brand-design",
+      "type": "department",
+      "name": "Brand Design",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:marketing",
+      "type": "department",
+      "name": "Marketing",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:publishing",
+      "type": "department",
+      "name": "Publishing",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:sales",
+      "type": "department",
+      "name": "Sales",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:customer-service",
+      "type": "department",
+      "name": "Customer Service",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:analytics",
+      "type": "department",
+      "name": "Analytics",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:business-intelligence",
+      "type": "department",
+      "name": "Business Intelligence",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:finance",
+      "type": "department",
+      "name": "Finance",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:operations",
+      "type": "department",
+      "name": "Operations",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:maintenance",
+      "type": "department",
+      "name": "Maintenance",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:decision-executive",
+      "type": "department",
+      "name": "Decision Executive",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:department-communication",
+      "type": "department",
+      "name": "Department Communication",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:ceo-dashboard",
+      "type": "department",
+      "name": "CEO Dashboard",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:department:continuous-learning",
+      "type": "department",
+      "name": "Continuous Learning",
+      "description": "The company's brain — cross-departmental intelligence system",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:decision:BI-INTEL-2026-07-16-75C6B8DF",
+      "type": "decision",
+      "name": "BI-INTEL-2026-07-16-75C6B8DF",
+      "source_file": "BI-INTEL-2026-07-16-75C6B8DF.json",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:signal:department_scan",
+      "type": "signal_source",
+      "name": "Department Scan",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:signal:business_intelligence",
+      "type": "signal_source",
+      "name": "Business Intelligence",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:signal:analytics",
+      "type": "signal_source",
+      "name": "Analytics",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:signal:ceo_dashboard",
+      "type": "signal_source",
+      "name": "Ceo Dashboard",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:signal:decision_executive",
+      "type": "signal_source",
+      "name": "Decision Executive",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:signal:publishing_learning",
+      "type": "signal_source",
+      "name": "Publishing Learning",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "entity:signal:brand_learning",
+      "type": "signal_source",
+      "name": "Brand Learning",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "entity:decision:BI-INTEL-2026-07-16-75C6B8DF",
+      "target": "entity:department:decision-executive",
+      "type": "originates_from",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "source": "entity:department:continuous-learning",
+      "target": "entity:decision:BI-INTEL-2026-07-16-75C6B8DF",
+      "type": "observed",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "source": "entity:signal:department_scan",
+      "target": "entity:department:continuous-learning",
+      "type": "collected_by",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "source": "entity:signal:business_intelligence",
+      "target": "entity:department:continuous-learning",
+      "type": "collected_by",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "source": "entity:signal:analytics",
+      "target": "entity:department:continuous-learning",
+      "type": "collected_by",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "source": "entity:signal:ceo_dashboard",
+      "target": "entity:department:continuous-learning",
+      "type": "collected_by",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "source": "entity:signal:decision_executive",
+      "target": "entity:department:continuous-learning",
+      "type": "collected_by",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "source": "entity:signal:publishing_learning",
+      "target": "entity:department:continuous-learning",
+      "type": "collected_by",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "source": "entity:signal:brand_learning",
+      "target": "entity:department:continuous-learning",
+      "type": "collected_by",
+      "discovered_at": "2026-07-21T21:49:07Z"
+    }
+  ],
+  "entity_count": 26,
+  "relationship_count": 9,
+  "last_updated": "2026-07-21T21:49:07Z",
+  "graph_version": 3,
+  "major_entity_types": [
+    "decision",
+    "signal_source",
+    "department"
+  ]
+}

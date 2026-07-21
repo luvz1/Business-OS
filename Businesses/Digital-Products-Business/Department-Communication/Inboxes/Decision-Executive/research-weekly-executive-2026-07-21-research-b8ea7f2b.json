@@ -1,0 +1,17 @@
+{
+  "id": "research-b8ea7f2b",
+  "type": "research_dispatch",
+  "report_type": "weekly-executive",
+  "title": "Weekly Executive for 2026-07-21",
+  "summary": "Weekly Executive for 2026-07-21 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"weekly-executive\",\n  \"topic\": \"nervous system regulation anxiety relief\",\n  \"generated_at\": \"2026-07-21T21:55:12Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 5,\n  \"summary\": \"Weekly Executive for 2026-07-21\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"observations_count\": 22,\n      \"competitors_count\": 5,\n      \"report_date\": \"2026-07-21\"\n    }\n  ]\n}",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Decision-Executive",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-21T21:55:12Z",
+  "processed_at": null
+}

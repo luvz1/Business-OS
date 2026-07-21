@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Profit-Optimizer",
+    "step_index": 14,
+    "status": "dispatched",
+    "timestamp": "2026-07-21T21:32:58Z",
+    "directive_id": "DIR-DSP-2026-07-21-682C82B8-PROFIT-O",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Profit-Optimizer\\DIR-DSP-2026-07-21-682C82B8-PROFIT-O.json"
+  },
+  "directive": {
+    "department": "Profit-Optimizer",
+    "directive_id": "DIR-DSP-2026-07-21-682C82B8-PROFIT-O",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Profit-Optimizer\\DIR-DSP-2026-07-21-682C82B8-PROFIT-O.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-21-682C82B8-PROFIT-O.json",
+    "dispatched_at": "2026-07-21T21:32:58Z"
+  }
+}

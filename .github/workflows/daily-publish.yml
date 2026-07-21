@@ -1,6 +1,8 @@
 name: Daily Publishing Pipeline
 
 on:
+  push:
+    branches: [feature/*]
   schedule:
     # Run at 6:30 AM UTC = 2:30 AM ET (before first slot at 7 AM ET)
     # Second run at 11:30 AM UTC = 7:30 AM ET (morning slot)

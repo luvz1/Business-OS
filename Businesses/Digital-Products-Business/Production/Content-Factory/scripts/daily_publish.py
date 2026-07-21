@@ -42,6 +42,11 @@ except ImportError:
 FACTORY_DIR = Path(__file__).resolve().parent.parent
 BUSINESS_DIR = FACTORY_DIR.parent.parent.parent
 REPO_DIR = FACTORY_DIR.parent.parent.parent.parent.parent  # Business-OS root
+
+# Load DPB .env for API keys (WOOP_API_KEY, etc.)
+DPB_ENV = BUSINESS_DIR / ".env"
+if DPB_ENV.exists() and load_dotenv:
+    load_dotenv(DPB_ENV, override=False)
 OUTPUT_DIR = FACTORY_DIR / "output"
 PUBLISHING_LOG = BUSINESS_DIR / "Publishing" / "Logs" / "publishing-log.md"
 ANALYTICS_DIR = BUSINESS_DIR / "Analytics" / "posting-logs"
@@ -126,7 +131,7 @@ def run_script(script_path: Path, args: list[str], label: str) -> dict:
         stderr = result.stderr.strip()
 
         if result.returncode == 0:
-            print(f"  [{label}] ✓ Completed successfully")
+            print(f"  [{label}] [OK] Completed successfully")
             if stdout:
                 for line in stdout.split("\n")[-10:]:
                     print(f"    {line}")
@@ -137,7 +142,7 @@ def run_script(script_path: Path, args: list[str], label: str) -> dict:
                 "returncode": result.returncode,
             }
         else:
-            print(f"  [{label}] ✗ Failed (exit code {result.returncode})")
+            print(f"  [{label}] [FAIL] Failed (exit code {result.returncode})")
             if stderr:
                 for line in stderr.split("\n")[-5:]:
                     print(f"    ERR: {line}")
@@ -148,13 +153,13 @@ def run_script(script_path: Path, args: list[str], label: str) -> dict:
                 "returncode": result.returncode,
             }
     except subprocess.TimeoutExpired:
-        print(f"  [{label}] ✗ Timed out after 600s")
+        print(f"  [{label}] [FAIL] Timed out after 600s")
         return {"status": "timeout", "error": "Script timed out after 600s"}
     except FileNotFoundError:
-        print(f"  [{label}] ✗ Script not found: {script_path}")
+        print(f"  [{label}] [FAIL] Script not found: {script_path}")
         return {"status": "error", "error": f"Script not found: {script_path}"}
     except Exception as e:
-        print(f"  [{label}] ✗ Unexpected error: {e}")
+        print(f"  [{label}] [FAIL] Unexpected error: {e}")
         return {"status": "error", "error": str(e)}
 
 
@@ -616,7 +621,7 @@ def print_daily_summary(stats: dict) -> None:
     print(f"  Failed:           {fail}")
     print(f"  Platforms:")
     for plat, pstats in stats.get("platforms", {}).items():
-        icon = "✓" if pstats["failed"] == 0 else "✗"
+        icon = "[OK]" if pstats["failed"] == 0 else "[FAIL]"
         print(f"    {icon} {plat}: {pstats['published']} published, "
               f"{pstats['failed']} failed, {pstats['skipped']} skipped")
     print(f"{'='*60}\n")

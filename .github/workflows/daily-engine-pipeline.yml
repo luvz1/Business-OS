@@ -1,6 +1,8 @@
 name: Daily Business Pipeline
 
 on:
+  push:
+    branches: [feature/*]
   schedule:
     # Run after research completes (research runs at 6:00 AM UTC)
     - cron: '30 7 * * 1-5'   # Weekdays: 7:30 AM UTC

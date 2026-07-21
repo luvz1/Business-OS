@@ -1,0 +1,17 @@
+{
+  "id": "research-2aac7d4b",
+  "type": "research_dispatch",
+  "report_type": "daily-customer-pain-points",
+  "title": "Daily Customer Pain Points for 2026-07-21",
+  "summary": "Daily Customer Pain Points for 2026-07-21 \u2014 22 observations",
+  "body": "{\n  \"report_type\": \"daily-customer-pain-points\",\n  \"topic\": \"nervous system regulation anxiety relief\",\n  \"generated_at\": \"2026-07-21T21:55:12Z\",\n  \"observations_count\": 22,\n  \"competitors_count\": 5,\n  \"summary\": \"Daily Customer Pain Points for 2026-07-21\",\n  \"data_sources\": [],\n  \"findings\": [\n    {\n      \"raw_quote\": \"Acute Panic and Overwhelm During Daily Tasks\",\n      \"theme\": \"pain_point\",\n      \"frequency\": \"Daily\",\n      \"source\": \"pipeline_analysis\",\n      \"source_url\": \"\",\n      \"confidence\": \"HIGH\",\n      \"evidence_snippet\": \"Immediate somatic intervention to downregulate the sympathetic nervous system and prevent panic spirals.\",\n      \"date_collected\": \"2026-07-17\",\n      \"status\": \"HYPOTHESIS\"\n    },\n    {\n      \"raw_quote\": \"Chronic Insomnia and Hyperarousal at Night\",\n      \"theme\": \"pain_point\",\n      \"frequency\": \"Nightly\",\n      \"source\": \"pipeline_analysis\",\n      \"source_url\": \"\",\n      \"confidence\": \"HIGH\",\n      \"evidence_snippet\": \"Physiological shift from alertness to rest to break the cycle of sleeplessness and overthinking.\",\n      \"date_collected\": \"2026-07-17\",\n      \"status\": \"HYPOTHESIS\"\n    },\n    {\n      \"raw_quote\": \"Sensory Overload and Burnout from Constant Connectivity\",\n      \"theme\": \"pain_point\",\n      \"frequency\": \"Weekly\",\n      \"source\": \"pipeline_analysis\",\n      \"source_url\": \"\",\n      \"confidence\": \"HIGH\",\n      \"evidence_snippet\": \"Tools to create boundaries, process sensory input, and recover from the exhaustion of high-stimulus environments.\",\n      \"date_collected\": \"2026-07-17\",\n      \"status\": \"HYPOTHESIS\"\n    },\n    {\n      \"raw_quote\": \"Rumination and Health Anxiety Loops\",\n      \"theme\": \"pain_point\",\n      \"frequency\": \"Daily\",\n      \"source\": \"pipeline_analysis\",\n      \"source_url\": \"\",\n      \"confidence\": \"MEDIUM\",\n      \"evidence_snippet\": \"Cognitive reframing combined with somatic awareness to interrupt repetitive negative thought patterns.\",\n      \"date_collected\": \"2026-07-17\",\n      \"status\": \"HYPOTHESIS\"",
+  "priority": "NORMAL",
+  "source_department": "Research",
+  "target_department": "Sales",
+  "source_agents": [],
+  "attachments": [],
+  "status": "sent",
+  "acknowledged": false,
+  "sent_at": "2026-07-21T21:55:12Z",
+  "processed_at": null
+}

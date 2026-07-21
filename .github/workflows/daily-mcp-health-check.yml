@@ -1,6 +1,8 @@
 name: Daily MCP Health Check
 
 on:
+  push:
+    branches: [feature/*]
   schedule:
     # Run daily at 7:00 AM UTC (2:00 AM EST / 3:00 AM EDT)
     - cron: '0 7 * * *'

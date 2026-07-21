@@ -1,0 +1,20 @@
+{
+  "directive_id": "DIR-DSP-2026-07-21-682C82B8-GUMROAD-",
+  "issued_at": "2026-07-21T21:32:58Z",
+  "priority": "high",
+  "action": "Standard operating day for Digital-Products-Business. Focus on consistent content production and publishing. All products are in draft — continue pipeline execution.",
+  "recipient_department": "Gumroad-Intelligence",
+  "department_label": "Gumroad-Intelligence",
+  "reasoning": "Scheduled daily morning priorities broadcast",
+  "evidence_sources": [
+    {
+      "source": "DailyBroadcast automation",
+      "finding": "Scheduled daily priorities workflow"
+    }
+  ],
+  "source_decision_id": "DEC-2026-07-21-DAILY",
+  "dispatch_id": "DSP-2026-07-21-682C82B8",
+  "due_by": "",
+  "step_index": 8,
+  "outbox_timestamp": "2026-07-21T21:32:58Z"
+}

@@ -1,0 +1,27 @@
+{
+  "platform": "youtube",
+  "original_platform": "youtube",
+  "timestamp": "2026-07-21T16-14-58Z",
+  "bridger_id": "bd58f26b84c2",
+  "dry_run": false,
+  "content": {
+    "text": "",
+    "hashtags": [],
+    "title": "",
+    "privacy": "public",
+    "category": "22",
+    "tags": [
+      "mindfulness",
+      "anxiety relief",
+      "nervous system"
+    ],
+    "description": ""
+  },
+  "media": {
+    "video_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\videos\\final-1.mp4",
+    "local_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\videos\\final-1.mp4",
+    "public_url": "https://res.cloudinary.com/gt37ukat/video/upload/v1784650502/youtube-shorts/wcclhoowbcj4lmry7l5z.mp4",
+    "needs_upload": false
+  },
+  "reason": "buffer_mcp_unreachable_fallback"
+}

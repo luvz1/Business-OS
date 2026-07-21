@@ -98,8 +98,8 @@ class Alerter:
         )
 
         # Console log
-        icon = {"info": "ℹ️", "warn": "⚠️", "critical": "🔴"}.get(severity, "ℹ️")
-        print(f"  {icon} ALERT [{severity.upper()}] {alert_type} — {detail}")
+        icon = {"info": "[i]", "warn": "[!]", "critical": "[!!]"}.get(severity, "[i]")
+        print(f"  {icon} ALERT [{severity.upper()}] {alert_type} - {detail}")
 
         return alert
 

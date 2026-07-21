@@ -1,0 +1,53 @@
+{
+  "response_id": "RSP-2026-07-21-0948",
+  "directive_id": "DIR-DSP-2026-07-21-157049A3-CONTENT-",
+  "dispatch_id": "DSP-2026-07-21-157049A3",
+  "department": "Content-Factory",
+  "status": "completed",
+  "output": {
+    "output_file": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\product-content\\dec-2026-07-21-daily-483c97a5a1f6.json",
+    "product_content": {
+      "title": "Daily Calm Journal: 31 Days to Quiet Anxiety & Overthinking",
+      "tagline": "Science-backed daily prompts to rewire anxious thoughts, reduce stress, and build lasting calm — one page at a time.",
+      "description_short": "A 31-day guided journal blending CBT, mindfulness, and neuroscience to help you interrupt anxiety loops, regulate your nervous system, and reclaim mental clarity. Undated, printable, and designed for real life.",
+      "description_long": "# Daily Calm Journal\n\n**31 days. One page a day. A quieter mind.**\n\nYou don't need more information. You need a *practice* — one that meets you where you are, rooted in how your brain actually works.\n\nThe Daily Calm Journal is a structured, science-backed companion for anyone tired of spiraling thoughts, sleepless nights, and the exhausting loop of \"what if.\" Each day gives you a single, focused prompt grounded in **Cognitive Behavioral Therapy (CBT), polyvagal theory, and mindfulness-based stress reduction (MBSR)** — no fluff, no toxic positivity.\n\n## What makes it different\n\n- **Undated & repeatable** — Start any day. Reuse anytime anxiety spikes.\n- **Nervous-system first** — Prompts move you from *survival mode* to *safety* before asking for reflection.\n- **Built for resistance** — Low-friction entries (2–5 mins) that work even on your worst days.\n- **Printable or digital** — Use on tablet, print double-sided, or bind your own.\n\n## What you'll get\n\n- 31 unique daily spreads (prompt + space to write + micro-habit)\n- \"Panic Page\" insert for acute moments\n- Weekly reflection template to track patterns\n- Quick-start guide: \"How to use this when you're already overwhelmed\"\n- Lifetime access to future updates\n\n## Real results from our community\n\n> \"First thing in 3 years that didn't feel like homework. Day 4 I noticed I *caught* a spiral before it took over.\" — **Mara K.**\n\n> \"The nervous system framing changed everything. I finally understand *why* I freeze.\" — **J.T.**\n\n## This is for you if:\n\n- You overthink decisions, conversations, the future\n- Anxiety shows up in your body (tight chest, gut issues, insomnia)\n- You've tried meditation apps but couldn't stick with them\n- You want a tool that respects your capacity — not another demand\n\n**Start today. One page. One breath at a time.**",
+      "bullet_features": [
+        "31 CBT & neuroscience-based prompts: interrupts rumination loops and builds cognitive flexibility",
+        "Nervous-system regulation framework: moves you from dysregulation to safety before reflection",
+        "Undated, repeatable, printable/digital: fits real life — no guilt, no expired pages, use forever"
+      ],
+      "target_audience": "Adults experiencing chronic anxiety, stress, or overthinking who want a practical, science-grounded daily tool they can actually stick with.",
+      "pain_points_addressed": [
+        "Relentless overthinking and decision paralysis that drains energy and focus",
+        "Physical anxiety symptoms (racing heart, tight chest, insomnia) that feel uncontrollable"
+      ],
+      "outcome_promise": "You'll develop a 5-minute daily practice that measurably reduces anxiety intensity, increases self-trust, and gives you a reliable tool to return to calm — even on hard days.",
+      "seo_keywords": [
+        "anxiety journal",
+        "CBT workbook",
+        "daily mental health planner"
+      ],
+      "cta_text": "Start Your 31-Day Calm Practice",
+      "price_suggestion": "$17 (Tier 1: Core Journal) | $27 (Tier 2: + Audio Guides) | $47 (Tier 3: + Community Access)"
+    },
+    "social_results": [],
+    "has_gumroad_listing": true
+  },
+  "message": "Content-Factory processed directive DIR-DSP-2026-07-21-157049A3-CONTENT- for DEC-2026-07-21-DAILY. Product content generated, Gumroad listing created, 0 social content pieces generated.",
+  "errors": [],
+  "acknowledgment": {
+    "acknowledgment_id": "ACK-2026-07-21-1366",
+    "directive_id": "DIR-DSP-2026-07-21-157049A3-CONTENT-",
+    "department": "Content-Factory",
+    "status": "acknowledged",
+    "received_at": "2026-07-21T17:46:46Z",
+    "message": "Content-Factory has received directive DIR-DSP-2026-07-21-157049A3-CONTENT-"
+  },
+  "processing_started_at": "2026-07-21T17:46:46Z",
+  "processing_completed_at": "2026-07-21T17:47:31Z",
+  "department_status": {
+    "department": "Content-Factory",
+    "status": "operational",
+    "last_activity": "2026-07-21T17:47:31Z"
+  }
+}

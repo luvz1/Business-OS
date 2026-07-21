@@ -1,0 +1,20 @@
+{
+  "directive_id": "DIR-DSP-2026-07-21-475C554B-LANDING-",
+  "issued_at": "2026-07-21T21:49:07Z",
+  "priority": "high",
+  "action": "Standard operating day for Digital-Products-Business. Focus on consistent content production and publishing. All products are in draft — continue pipeline execution.",
+  "recipient_department": "Landing-Page-Intelligence",
+  "department_label": "Landing-Page-Intelligence",
+  "reasoning": "Scheduled daily morning priorities broadcast",
+  "evidence_sources": [
+    {
+      "source": "DailyBroadcast automation",
+      "finding": "Scheduled daily priorities workflow"
+    }
+  ],
+  "source_decision_id": "DEC-2026-07-21-DAILY",
+  "dispatch_id": "DSP-2026-07-21-475C554B",
+  "due_by": "",
+  "step_index": 9,
+  "outbox_timestamp": "2026-07-21T21:49:07Z"
+}

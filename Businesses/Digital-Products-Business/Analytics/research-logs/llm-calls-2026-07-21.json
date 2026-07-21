@@ -1,0 +1,602 @@
+[
+  {
+    "timestamp": "2026-07-21T20:58:30Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.54,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:00:10Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 99.98,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:00:10Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:00:11Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.05,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:01:07Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 55.78,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:01:07Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:01:12Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 4.09,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:02:06Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 54.64,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:02:06Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:02:08Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.1,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:03:22Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 74.0,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:03:22Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:03:24Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.07,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:04:33Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 69.01,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:04:33Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:04:34Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.06,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:05:04Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 29.71,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:05:04Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:05:05Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.07,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:05:52Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 46.46,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:33:09Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.63,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:34:08Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 59.32,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:34:08Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:34:10Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.06,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:36:00Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 110.75,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:36:00Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:36:02Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.09,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:36:28Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 25.47,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:36:28Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:36:29Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0.96,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:37:15Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 46.0,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:37:15Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:37:16Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0.97,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:38:49Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 92.39,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:38:49Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:38:51Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.28,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:39:25Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 34.14,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:39:25Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:39:26Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.06,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:39:57Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 30.29,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:49:17Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.66,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:50:07Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 49.95,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:50:07Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:50:09Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.4,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:51:00Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 51.12,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:51:00Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:51:02Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.08,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:51:33Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 31.63,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:51:33Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:51:35Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.06,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:52:37Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 61.75,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:52:37Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:52:38Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0.98,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:53:09Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 30.95,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:53:09Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:53:11Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 1.06,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:53:42Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 30.92,
+    "error": "",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:53:42Z",
+    "provider": "parse",
+    "model": "json",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0,
+    "error": "JSON decode failed",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:53:43Z",
+    "provider": "Qwen 3.5 122B",
+    "model": "qwen/qwen3.5-122b-a10b",
+    "task": "research",
+    "status": "error",
+    "latency_seconds": 0.94,
+    "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'qwen/qwen3.5-122b-a10b' has reached its end of life on 2026-07-20T00:00:00Z and is no longer available.\"",
+    "date": "2026-07-21"
+  },
+  {
+    "timestamp": "2026-07-21T21:54:09Z",
+    "provider": "NVIDIA Llama 3.3 70B",
+    "model": "meta/llama-3.3-70b-instruct",
+    "task": "research",
+    "status": "success",
+    "latency_seconds": 26.24,
+    "error": "",
+    "date": "2026-07-21"
+  }
+]

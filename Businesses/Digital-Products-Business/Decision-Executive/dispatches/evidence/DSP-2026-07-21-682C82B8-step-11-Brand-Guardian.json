@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Brand-Guardian",
+    "step_index": 11,
+    "status": "dispatched",
+    "timestamp": "2026-07-21T21:32:58Z",
+    "directive_id": "DIR-DSP-2026-07-21-682C82B8-BRAND-GU",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Brand-Guardian\\DIR-DSP-2026-07-21-682C82B8-BRAND-GU.json"
+  },
+  "directive": {
+    "department": "Brand-Guardian",
+    "directive_id": "DIR-DSP-2026-07-21-682C82B8-BRAND-GU",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Brand-Guardian\\DIR-DSP-2026-07-21-682C82B8-BRAND-GU.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-21-682C82B8-BRAND-GU.json",
+    "dispatched_at": "2026-07-21T21:32:58Z"
+  }
+}

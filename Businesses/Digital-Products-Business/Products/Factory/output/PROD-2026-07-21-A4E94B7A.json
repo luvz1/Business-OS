@@ -1,0 +1,805 @@
+{
+  "product_id": "PROD-2026-07-21-A4E94B7A",
+  "created_at": "2026-07-21T21:49:07Z",
+  "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+  "type": "checklist",
+  "type_label": "Checklist",
+  "topic": "Daily Anxiety Relief Routine",
+  "description": "You'll move through a simple sequence — grounding breath, a two-minute body scan, and a quick worry-dump on paper — each step timed so it fits into a morning coffee break or the space between meetings. The checklist draws on CBT-inspired micro-practices and polyvagal-informed pacing, giving you a clear order so you're not deciding what to do next when your mind is already racing.\n\nPrint it, pin it, or keep it on your phone; the boxes are there to tick off without perfectionism, and the optional evening add-on (a three-sentence reflection and a screen-free wind-down cue) helps close the loop on the day. No app required, no 30-minute commitment — just a reliable structure you can return to whenever anxiety shows up.",
+  "price": 7.0,
+  "currency": "USD",
+  "format": "PDF",
+  "available_formats": [
+    "PDF",
+    "Canva"
+  ],
+  "page_range": "1-10 pages",
+  "estimated_production_hours": 4,
+  "tags": [
+    "daily anxiety relief routine",
+    "checklist",
+    "digital product",
+    "daily",
+    "relief",
+    "anxiety",
+    "printable"
+  ],
+  "outline": [
+    {
+      "section_number": 1,
+      "title": "Overview",
+      "description": "Content covering overview for daily anxiety relief routine"
+    },
+    {
+      "section_number": 2,
+      "title": "Preparation Steps",
+      "description": "Content covering preparation steps for daily anxiety relief routine"
+    },
+    {
+      "section_number": 3,
+      "title": "Main Checklist (10-25 items)",
+      "description": "Content covering main checklist (10-25 items) for daily anxiety relief routine"
+    },
+    {
+      "section_number": 4,
+      "title": "Daily/Weekly Tracking",
+      "description": "Content covering daily/weekly tracking for daily anxiety relief routine"
+    },
+    {
+      "section_number": 5,
+      "title": "Resources & References",
+      "description": "Content covering resources & references for daily anxiety relief routine"
+    }
+  ],
+  "content_sections": [
+    {
+      "section_number": 1,
+      "title": "Overview",
+      "description": "This section introduces the Daily Anxiety Relief Routine, a gentle, evidence-informed framework designed to help you cultivate calm through consistent, manageable practices rooted in nervous system regulation.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Anchor your day with three non-negotiable micro-habits that signal safety to your brain",
+        "Use breath, movement, and sensory grounding as primary tools — no special equipment needed",
+        "Track patterns, not perfection, to build self-trust over time",
+        "Adapt the routine to your energy level; consistency matters more than intensity"
+      ],
+      "brand_voice_applied": {
+        "tone": "Empathetic and validating",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A minimal, warm scene: a single teal ceramic mug steaming beside an open journal on a light wood table, soft morning light casting gentle shadows. Charcoal-textured linen napkin folded nearby. Amber glow from a small candle. Calm, uncluttered, inviting presence.",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Your Daily Anchor for Calm"
+        },
+        {
+          "type": "body",
+          "text": "Anxiety often pulls us into future worries or past loops. This routine brings you back — gently, repeatedly — to the present moment using practices backed by polyvagal theory and behavioral science. It’s not about eliminating anxiety; it’s about building a reliable container so you can meet each day with more steadiness. Each step takes under five minutes. You don’t need to do it all perfectly. You just need to begin."
+        },
+        {
+          "type": "exercise",
+          "prompt": "What time of day feels most natural for you to pause — even for two minutes — and check in with yourself?",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "Start with just one step tomorrow morning. Mastery comes from repetition, not complexity."
+        }
+      ]
+    },
+    {
+      "section_number": 2,
+      "title": "Preparation Steps",
+      "description": "Set up your environment and mindset the night before or first thing in the morning to reduce friction and increase follow-through on your anxiety relief routine.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Place your journal, pen, and a glass of water on your nightstand or kitchen counter",
+        "Choose one calming scent (lavender, cedar, citrus) and keep it accessible",
+        "Set a single gentle alarm labeled 'Pause' — no snooze, no pressure",
+        "Wear comfortable clothes that don’t restrict breathing or movement"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A minimal nightstand scene: charcoal-gray woven basket holding a teal journal, amber glass roller bottle, and a folded soft cotton robe. Warm amber light from a low lamp. No clutter. Quiet readiness.",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Prepare the Night Before"
+        },
+        {
+          "type": "body",
+          "text": "Decision fatigue fuels anxiety. By preparing your tools and cues ahead of time, you remove the 'should I?' debate in the moment. This isn’t about adding chores — it’s about designing a path of least resistance. A visible journal, a ready scent, a named alarm: these become environmental nudges that bypass willpower. Your future self will thank you."
+        },
+        {
+          "type": "checklist",
+          "prompt": "Evening prep checklist:",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "If mornings are chaotic, prep your 'Pause' kit in a small pouch you can carry — bathroom, kitchen, car."
+        }
+      ]
+    },
+    {
+      "section_number": 3,
+      "title": "Main Checklist (10-25 items)",
+      "description": "The core daily sequence: 15 science-supported micro-practices organized by nervous system state — regulate, ground, expand — so you can choose what fits your moment.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Regulate: 4-7-8 breath (4 cycles), cold splash on wrists, humming exhale (3x)",
+        "Ground: 5-4-3-2-1 sensory scan, feet-on-floor press, name 3 things you see",
+        "Expand: 2-minute sunlight exposure, gratitude text to someone, stretch arms overhead",
+        "Close: One-sentence journal entry — 'Today I noticed…' — then close the book"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A flowing sequence illustrated minimally: teal line icons for breath, feet, sun, journal — connected by a soft amber curve on charcoal background. Each icon simple, spaced, balanced. Warm, rhythmic, calming visual rhythm.",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Your 15-Step Daily Sequence"
+        },
+        {
+          "type": "body",
+          "text": "This checklist isn’t a test — it’s a menu. On high-anxiety days, do only the Regulate column. On calmer days, move through all three. The order matters: regulate first (calm the body), then ground (anchor in now), then expand (widen perspective). Each item takes 30–90 seconds. Check off what you do. Celebrate the checkmarks."
+        },
+        {
+          "type": "checklist",
+          "prompt": "Regulate → Ground → Expand → Close",
+          "lines": 4
+        },
+        {
+          "type": "reflection",
+          "prompt": "Which column felt most accessible today? Which felt hardest? No judgment — just data.",
+          "lines": 4
+        }
+      ]
+    },
+    {
+      "section_number": 4,
+      "title": "Daily/Weekly Tracking",
+      "description": "Simple, sustainable tracking to reveal patterns in your anxiety and routine adherence — without adding pressure or perfectionism.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Daily: Mark ✓ for each completed column (Regulate, Ground, Expand, Close) — 10 seconds max",
+        "Weekly: Rate overall anxiety 1–10 each Sunday; note one win and one adjustment",
+        "Monthly: Review trends — time of day, triggers, what helped most — in 5 minutes",
+        "Use a paper tracker or notes app; avoid complex habit apps that gamify calm"
+      ],
+      "brand_voice_applied": {
+        "tone": "Instructive but warm",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "An open weekly tracker on a teal clipboard: simple grid with charcoal lines, amber checkmarks in boxes. A single pencil rests beside it. Warm side lighting. Minimal, tactile, progress-focused.",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Track Patterns, Not Perfection"
+        },
+        {
+          "type": "body",
+          "text": "Tracking isn’t accountability — it’s curiosity. A weekly 1–10 anxiety rating plus one sentence ('What helped? What didn’t?') builds self-knowledge faster than any app streak. Paper works best: the physical act of marking ✓ reinforces agency. At month’s end, you’ll see rhythms — maybe anxiety spikes Tuesday mornings, or sunlight on Day 3 made a difference. That’s gold."
+        },
+        {
+          "type": "exercise",
+          "prompt": "Design your tracker right now: What 4 columns will you use? (e.g., Regulate, Ground, Expand, Close)",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "Missed three days? That’s not failure — it’s data. Ask: 'What got in the way?' Then adjust prep."
+        }
+      ]
+    },
+    {
+      "section_number": 5,
+      "title": "Resources & References",
+      "description": "Curated, accessible resources to deepen your understanding and practice — all free or low-cost, science-informed, and chosen for real-life usability.",
+      "estimated_pages": "2-4",
+      "key_points": [
+        "Book: 'The Body Keeps the Score' (Ch. 16 on breath) — library accessible",
+        "App: Insight Timer (free) — search 'polyvagal' or '4-7-8 breath' for guided tracks",
+        "Article: NIH 'Relaxation Techniques for Health' — printable 2-page summary",
+        "Community: Local library or clinic may offer free mindfulness drop-ins — call to ask"
+      ],
+      "brand_voice_applied": {
+        "tone": "Authoritative and evidence-based",
+        "do_list": [
+          "Use second-person ('you') to create connection",
+          "Name the feeling first — anxiety, overthinking, sleeplessness",
+          "Lead with the problem, then offer the solution"
+        ],
+        "avoid_list": [
+          "Use clinical jargon without explanation",
+          "Promise cures or guaranteed results",
+          "Shame or guilt the reader"
+        ]
+      },
+      "image_prompt": "A warm wooden shelf: teal-spined book, charcoal notebook, amber ceramic mug with 'breathe' etched faintly. A small potted succulent. Soft focus. Quiet invitation to learn, not perform.",
+      "_interior_blocks": [
+        {
+          "type": "heading1",
+          "text": "Deepen at Your Own Pace"
+        },
+        {
+          "type": "body",
+          "text": "You don’t need more information — you need the right information at the right time. These resources are selected for clarity, credibility, and zero cost. Start with one. The 4-7-8 breath track on Insight Timer takes 3 minutes. The NIH handout prints in black and white. Knowledge reduces shame. Shame feeds anxiety. Break the cycle gently."
+        },
+        {
+          "type": "quote",
+          "prompt": "\"You don’t have to control your thoughts. You just have to stop letting them control you.\" — Dan Millman",
+          "lines": 4
+        },
+        {
+          "type": "tip_box",
+          "text": "Bookmark one resource today. When anxiety spikes, open it instead of scrolling."
+        }
+      ]
+    }
+  ],
+  "brand": {
+    "brand_name": "Calm Mind Blueprint",
+    "colors": {
+      "primary": {
+        "calm_teal": "#4A9E8E",
+        "soft_sage": "#8CBEB2"
+      },
+      "accent": {
+        "warm_amber": "#E8A87C",
+        "gentle_coral": "#D98A7A"
+      },
+      "neutral": {
+        "off_white": "#F7F5F0",
+        "warm_gray": "#8C8A86",
+        "deep_charcoal": "#2D2A26"
+      },
+      "functional": {
+        "success": "#5CB87A",
+        "info": "#6B9FD2",
+        "warning": "#E8A87C",
+        "error": "#C96B6B"
+      },
+      "rules": [
+        "Primary text MUST be Deep Charcoal #2D2A26 on light backgrounds",
+        "CTA buttons: Calm Teal #4A9E8E default, Warm Amber #E8A87C for high-emphasis",
+        "Never use pure black (#000) or pure white (#FFF)"
+      ]
+    },
+    "typography": {
+      "headings": {
+        "family": "Playfair Display",
+        "fallback": "Georgia, serif",
+        "weight": 700
+      },
+      "body": {
+        "family": "Inter",
+        "fallback": "-apple-system, BlinkMacSystemFont, sans-serif",
+        "weight": 400
+      },
+      "scale": {
+        "h1": "clamp(32px, 5vw, 52px)",
+        "body": "15-17px",
+        "caption": "11-12px"
+      }
+    },
+    "voice_guidelines": {
+      "personality": "Warm, science-literate, direct — like a friend who's a neuroscientist.",
+      "do": [
+        "Use second-person ('you') to create connection",
+        "Name the feeling first — anxiety, overthinking, sleeplessness",
+        "Lead with the problem, then offer the solution",
+        "Keep sentences short and scannable",
+        "Use concrete numbers",
+        "End with a specific, actionable takeaway",
+        "Cite credible sources when making scientific claims"
+      ],
+      "dont": [
+        "Use clinical jargon without explanation",
+        "Promise cures or guaranteed results",
+        "Shame or guilt the reader",
+        "Use toxic positivity",
+        "Make unsupported medical claims",
+        "Minimize the reader's experience"
+      ]
+    }
+  },
+  "quality_gate": {
+    "score": 10.0,
+    "status": "pass",
+    "passed": 17,
+    "total": 17,
+    "failures": [],
+    "checks": [
+      {
+        "check": "Product type is valid",
+        "pass": true
+      },
+      {
+        "check": "Title is non-empty",
+        "pass": true
+      },
+      {
+        "check": "Description is non-empty",
+        "pass": true
+      },
+      {
+        "check": "Description uses second-person voice",
+        "pass": true
+      },
+      {
+        "check": "At least 3 content sections",
+        "pass": true
+      },
+      {
+        "check": "No medical claims detected",
+        "pass": true
+      },
+      {
+        "check": "Brand voice 'do' rules applied",
+        "pass": true
+      },
+      {
+        "check": "Brand voice 'dont' rules referenced",
+        "pass": true
+      },
+      {
+        "check": "Price set correctly",
+        "pass": true
+      },
+      {
+        "check": "Formats specified",
+        "pass": true
+      },
+      {
+        "check": "Tags generated",
+        "pass": true
+      },
+      {
+        "check": "Outline has at least 3 sections",
+        "pass": true
+      },
+      {
+        "check": "Cover image file exists",
+        "pass": true
+      },
+      {
+        "check": "Interior PDF file exists",
+        "pass": true
+      },
+      {
+        "check": "Export package has files",
+        "pass": true
+      },
+      {
+        "check": "Interior PDF size < 10MB",
+        "pass": true
+      },
+      {
+        "check": "Gumroad listing not yet published",
+        "pass": true
+      }
+    ]
+  },
+  "status": "rendered",
+  "gumroad_listing": {
+    "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+    "description": "You'll move through a simple sequence — grounding breath, a two-minute body scan, and a quick worry-dump on paper — each step timed so it fits into a morning coffee break or the space between meetings. The checklist draws on CBT-inspired micro-practices and polyvagal-informed pacing, giving you a clear order so you're not deciding what to do next when your mind is already racing.\n\nPrint it, pin it, or keep it on your phone; the boxes are there to tick off without perfectionism, and the optional evening add-on (a three-sentence reflection and a screen-free wind-down cue) helps close the loop on the day. No app required, no 30-minute commitment — just a reliable structure you can return to whenever anxiety shows up.",
+    "price": 7.0,
+    "tags": [
+      "daily anxiety relief routine",
+      "checklist",
+      "digital product",
+      "daily",
+      "relief",
+      "anxiety",
+      "printable"
+    ],
+    "published": false,
+    "url": null
+  },
+  "metadata": {
+    "generator": "ProductFactory v1.0",
+    "generated_at": "2026-07-21T21:49:07Z",
+    "product_type_spec": {
+      "label": "Checklist",
+      "description": "Actionable step-by-step checklist for a specific process",
+      "est_production_hours": 4,
+      "suggested_price": 7.0,
+      "formats": [
+        "PDF",
+        "Canva"
+      ],
+      "page_range": "1-10 pages",
+      "sections": [
+        "Overview",
+        "Preparation Steps",
+        "Main Checklist (10-25 items)",
+        "Daily/Weekly Tracking",
+        "Resources & References"
+      ]
+    }
+  },
+  "interior_content": [
+    {
+      "type": "title_page",
+      "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist"
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Your Daily Anchor for Calm"
+    },
+    {
+      "type": "body",
+      "text": "Anxiety often pulls us into future worries or past loops. This routine brings you back — gently, repeatedly — to the present moment using practices backed by polyvagal theory and behavioral science. It’s not about eliminating anxiety; it’s about building a reliable container so you can meet each day with more steadiness. Each step takes under five minutes. You don’t need to do it all perfectly. You just need to begin."
+    },
+    {
+      "type": "exercise",
+      "prompt": "What time of day feels most natural for you to pause — even for two minutes — and check in with yourself?",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "Start with just one step tomorrow morning. Mastery comes from repetition, not complexity."
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Prepare the Night Before"
+    },
+    {
+      "type": "body",
+      "text": "Decision fatigue fuels anxiety. By preparing your tools and cues ahead of time, you remove the 'should I?' debate in the moment. This isn’t about adding chores — it’s about designing a path of least resistance. A visible journal, a ready scent, a named alarm: these become environmental nudges that bypass willpower. Your future self will thank you."
+    },
+    {
+      "type": "checklist",
+      "prompt": "Evening prep checklist:",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "If mornings are chaotic, prep your 'Pause' kit in a small pouch you can carry — bathroom, kitchen, car."
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Your 15-Step Daily Sequence"
+    },
+    {
+      "type": "body",
+      "text": "This checklist isn’t a test — it’s a menu. On high-anxiety days, do only the Regulate column. On calmer days, move through all three. The order matters: regulate first (calm the body), then ground (anchor in now), then expand (widen perspective). Each item takes 30–90 seconds. Check off what you do. Celebrate the checkmarks."
+    },
+    {
+      "type": "checklist",
+      "prompt": "Regulate → Ground → Expand → Close",
+      "lines": 4
+    },
+    {
+      "type": "reflection",
+      "prompt": "Which column felt most accessible today? Which felt hardest? No judgment — just data.",
+      "lines": 4
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Track Patterns, Not Perfection"
+    },
+    {
+      "type": "body",
+      "text": "Tracking isn’t accountability — it’s curiosity. A weekly 1–10 anxiety rating plus one sentence ('What helped? What didn’t?') builds self-knowledge faster than any app streak. Paper works best: the physical act of marking ✓ reinforces agency. At month’s end, you’ll see rhythms — maybe anxiety spikes Tuesday mornings, or sunlight on Day 3 made a difference. That’s gold."
+    },
+    {
+      "type": "exercise",
+      "prompt": "Design your tracker right now: What 4 columns will you use? (e.g., Regulate, Ground, Expand, Close)",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "Missed three days? That’s not failure — it’s data. Ask: 'What got in the way?' Then adjust prep."
+    },
+    {
+      "type": "page_break"
+    },
+    {
+      "type": "heading1",
+      "text": "Deepen at Your Own Pace"
+    },
+    {
+      "type": "body",
+      "text": "You don’t need more information — you need the right information at the right time. These resources are selected for clarity, credibility, and zero cost. Start with one. The 4-7-8 breath track on Insight Timer takes 3 minutes. The NIH handout prints in black and white. Knowledge reduces shame. Shame feeds anxiety. Break the cycle gently."
+    },
+    {
+      "type": "quote",
+      "prompt": "\"You don’t have to control your thoughts. You just have to stop letting them control you.\" — Dan Millman",
+      "lines": 4
+    },
+    {
+      "type": "tip_box",
+      "text": "Bookmark one resource today. When anxiety spikes, open it instead of scrolling."
+    },
+    {
+      "type": "page_break"
+    }
+  ],
+  "design_rendering": {
+    "status": "completed",
+    "engines": {
+      "cover": {
+        "status": "completed",
+        "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+        "subtitle": "",
+        "product_type": "checklist",
+        "generated_at": "2026-07-21T21:51:21Z",
+        "dimensions": "1080x1080px (1:1)",
+        "formats": {
+          "digital_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-cover.png",
+          "thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-thumbnail.png"
+        }
+      },
+      "interior": {
+        "status": "validation_error",
+        "errors": [
+          "Block 9 (checklist): missing required field 'items'",
+          "Block 14 (checklist): missing required field 'items'",
+          "Block 24 (quote): missing required field 'text'",
+          "Block 24 (quote): missing required field 'attribution'"
+        ],
+        "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+        "product_type": "checklist"
+      },
+      "template": {
+        "status": "completed",
+        "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+        "template_type": "checklist",
+        "generated_at": "2026-07-21T21:51:22Z",
+        "formats": {
+          "pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist.pdf",
+          "markdown": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist.md"
+        }
+      },
+      "export": {
+        "product_id": "PROD-2026-07-21-A4E94B7A",
+        "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+        "product_type": "checklist",
+        "generated_at": "2026-07-21T21:51:22Z",
+        "formats": {
+          "pdf": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec.pdf",
+            "size_bytes": 3749
+          },
+          "epub": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec.epub",
+            "size_bytes": 3128
+          },
+          "docx": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec.docx",
+            "size_bytes": 35504
+          },
+          "html": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec.html",
+            "size_bytes": 2406
+          },
+          "zip": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec-package.zip",
+            "size_bytes": 788423
+          },
+          "print_pdf": {
+            "status": "completed",
+            "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec-PRINT-READY.pdf",
+            "size_bytes": 3878
+          }
+        },
+        "status": "completed"
+      },
+      "mockup": {
+        "status": "completed",
+        "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+        "product_type": "checklist",
+        "generated_at": "2026-07-21T21:51:22Z",
+        "formats": {
+          "device_frame": {
+            "status": "completed",
+            "device_mockups_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-device-mockups.html",
+            "devices": [
+              "iPad Pro",
+              "iPhone 15 Pro",
+              "MacBook Pro 16"
+            ]
+          },
+          "social_preview": {
+            "status": "completed",
+            "social_preview_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-social-preview.png",
+            "dimensions": "1080x1080"
+          },
+          "display": {
+            "status": "completed",
+            "product_display_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-product-display.html"
+          },
+          "thumbnail_variants": {
+            "status": "completed",
+            "gumroad_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-gumroad_thumbnail.png",
+            "square_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-square_thumbnail.png",
+            "email_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-email_thumbnail.png"
+          }
+        }
+      }
+    },
+    "overall_result": {
+      "product_id": "PROD-2026-07-21-A4E94B7A",
+      "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+      "type": "checklist",
+      "canonical_type": "checklist",
+      "started_at": "2026-07-21T21:51:19Z",
+      "engines": {
+        "cover": {
+          "status": "completed",
+          "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+          "subtitle": "",
+          "product_type": "checklist",
+          "generated_at": "2026-07-21T21:51:21Z",
+          "dimensions": "1080x1080px (1:1)",
+          "formats": {
+            "digital_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-cover.png",
+            "thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Products\\Assets\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-thumbnail.png"
+          }
+        },
+        "interior": {
+          "status": "validation_error",
+          "errors": [
+            "Block 9 (checklist): missing required field 'items'",
+            "Block 14 (checklist): missing required field 'items'",
+            "Block 24 (quote): missing required field 'text'",
+            "Block 24 (quote): missing required field 'attribution'"
+          ],
+          "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+          "product_type": "checklist"
+        },
+        "template": {
+          "status": "completed",
+          "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+          "template_type": "checklist",
+          "generated_at": "2026-07-21T21:51:22Z",
+          "formats": {
+            "pdf": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist.pdf",
+            "markdown": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\templates\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist.md"
+          }
+        },
+        "export": {
+          "product_id": "PROD-2026-07-21-A4E94B7A",
+          "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+          "product_type": "checklist",
+          "generated_at": "2026-07-21T21:51:22Z",
+          "formats": {
+            "pdf": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec.pdf",
+              "size_bytes": 3749
+            },
+            "epub": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec.epub",
+              "size_bytes": 3128
+            },
+            "docx": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec.docx",
+              "size_bytes": 35504
+            },
+            "html": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec.html",
+              "size_bytes": 2406
+            },
+            "zip": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec-package.zip",
+              "size_bytes": 788423
+            },
+            "print_pdf": {
+              "status": "completed",
+              "path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\exports\\PROD-2026-07-21-A4E94B7A\\daily-anxiety-relief-routine:-the-ultimate-step-by-step-chec-PRINT-READY.pdf",
+              "size_bytes": 3878
+            }
+          },
+          "status": "completed"
+        },
+        "mockup": {
+          "status": "completed",
+          "title": "Daily Anxiety Relief Routine: The Ultimate Step-by-Step Checklist",
+          "product_type": "checklist",
+          "generated_at": "2026-07-21T21:51:22Z",
+          "formats": {
+            "device_frame": {
+              "status": "completed",
+              "device_mockups_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-device-mockups.html",
+              "devices": [
+                "iPad Pro",
+                "iPhone 15 Pro",
+                "MacBook Pro 16"
+              ]
+            },
+            "social_preview": {
+              "status": "completed",
+              "social_preview_png": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-social-preview.png",
+              "dimensions": "1080x1080"
+            },
+            "display": {
+              "status": "completed",
+              "product_display_html": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-product-display.html"
+            },
+            "thumbnail_variants": {
+              "status": "completed",
+              "gumroad_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-gumroad_thumbnail.png",
+              "square_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-square_thumbnail.png",
+              "email_thumbnail": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Design\\output\\mockups\\daily-anxiety-relief-routine-the-ultimate-step-by-step-checklist-email_thumbnail.png"
+            }
+          }
+        }
+      },
+      "quality_gate": {
+        "all_engines_ran": true,
+        "issues": [],
+        "total_engines": 5,
+        "failed_engines": 0,
+        "passed": true
+      },
+      "completed_at": "2026-07-21T21:51:22Z",
+      "status": "partial_failure"
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "dispatch_id": "DSP-2026-07-16-98F97F12",
+  "dispatch_id": "DSP-2026-07-21-475C554B",
   "status": "completed",
   "decision_type": "daily_goal",
   "decision": "Standard operating day for Digital-Products-Business. Focus on consistent content production and publishing. All products are in draft \u2014 continue pipeline execution.",
@@ -26,7 +26,7 @@
     "Reports"
   ],
   "failed_at": null,
-  "started_at": "2026-07-16T12:45:08Z",
-  "completed_at": "2026-07-16T12:45:08Z",
+  "started_at": "2026-07-21T21:49:07Z",
+  "completed_at": "2026-07-21T21:49:07Z",
   "n_evidence": 20
 }

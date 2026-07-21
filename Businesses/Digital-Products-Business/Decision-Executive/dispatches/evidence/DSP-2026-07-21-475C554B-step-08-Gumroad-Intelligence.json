@@ -1,0 +1,18 @@
+{
+  "evidence": {
+    "step": "Gumroad-Intelligence",
+    "step_index": 8,
+    "status": "dispatched",
+    "timestamp": "2026-07-21T21:49:07Z",
+    "directive_id": "DIR-DSP-2026-07-21-475C554B-GUMROAD-",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Gumroad-Intelligence\\DIR-DSP-2026-07-21-475C554B-GUMROAD-.json"
+  },
+  "directive": {
+    "department": "Gumroad-Intelligence",
+    "directive_id": "DIR-DSP-2026-07-21-475C554B-GUMROAD-",
+    "status": "dispatched",
+    "inbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\inbox\\Gumroad-Intelligence\\DIR-DSP-2026-07-21-475C554B-GUMROAD-.json",
+    "outbox_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Department-Communication\\outbox\\DIR-DSP-2026-07-21-475C554B-GUMROAD-.json",
+    "dispatched_at": "2026-07-21T21:49:07Z"
+  }
+}

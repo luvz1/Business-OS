@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-07-21T21:49:08Z",
+  "date": "2026-07-21",
+  "overview": {
+    "total_posts": 926,
+    "successes": 480,
+    "failures": 349,
+    "attempts": 97,
+    "success_rate": 51.8,
+    "unique_platforms": 13,
+    "platforms": [
+      "Bluesky",
+      "Instagram",
+      "Instagram (POST)",
+      "Instagram Story",
+      "Medium",
+      "Pinterest",
+      "Quora",
+      "Reddit",
+      "System",
+      "TikTok",
+      "TikTok (PHOTO)",
+      "X",
+      "YouTube"
+    ]
+  },
+  "today": {
+    "posts": 55,
+    "successes": 31,
+    "failures": 24
+  },
+  "platforms": {
+    "TikTok": {
+      "total": 280,
+      "success": 114,
+      "fail": 166,
+      "rate": 40.7
+    },
+    "Instagram Story": {
+      "total": 206,
+      "success": 162,
+      "fail": 44,
+      "rate": 78.6
+    },
+    "Pinterest": {
+      "total": 174,
+      "success": 143,
+      "fail": 31,
+      "rate": 82.2
+    },
+    "Reddit": {
+      "total": 136,
+      "success": 0,
+      "fail": 46,
+      "rate": 0.0
+    },
+    "Quora": {
+      "total": 48,
+      "success": 0,
+      "fail": 46,
+      "rate": 0.0
+    },
+    "Medium": {
+      "total": 41,
+      "success": 32,
+      "fail": 9,
+      "rate": 78.0
+    },
+    "Instagram": {
+      "total": 25,
+      "success": 24,
+      "fail": 1,
+      "rate": 96.0
+    },
+    "TikTok (PHOTO)": {
+      "total": 6,
+      "success": 0,
+      "fail": 6,
+      "rate": 0.0
+    },
+    "System": {
+      "total": 4,
+      "success": 0,
+      "fail": 0,
+      "rate": 0.0
+    },
+    "Bluesky": {
+      "total": 2,
+      "success": 2,
+      "fail": 0,
+      "rate": 100.0
+    },
+    "Instagram (POST)": {
+      "total": 2,
+      "success": 2,
+      "fail": 0,
+      "rate": 100.0
+    },
+    "YouTube": {
+      "total": 1,
+      "success": 1,
+      "fail": 0,
+      "rate": 100.0
+    },
+    "X": {
+      "total": 1,
+      "success": 0,
+      "fail": 0,
+      "rate": 0.0
+    }
+  },
+  "trend": {
+    "days_tracked": 2,
+    "first_day": "2026-07-20",
+    "last_day": "2026-07-21",
+    "posts_today": 31,
+    "posts_all_time": 926,
+    "days_automated": 27
+  },
+  "alerts": {
+    "open_total": 17,
+    "critical": 11,
+    "warnings": 6
+  },
+  "revenue": {
+    "total": 0,
+    "today": 0,
+    "source": "revenue/latest-revenue.json"
+  },
+  "store_updated": "2026-07-21T21:49:07Z"
+}

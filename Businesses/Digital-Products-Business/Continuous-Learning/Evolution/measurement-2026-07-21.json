@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-07-21T21:49:09Z",
+  "date": "2026-07-21",
+  "signal_delta": {
+    "available": 17,
+    "not_found": 0,
+    "total_departments": 17,
+    "coverage_pct": 100,
+    "previous_signal_count": 5,
+    "current_signal_count": 7,
+    "signal_count_change": 2
+  },
+  "new_patterns_this_cycle": 0,
+  "total_patterns_all_time": 13,
+  "total_improvements_all_time": 16,
+  "cycles_completed": 2,
+  "department_trends": {
+    "Research": "insufficient_data",
+    "Product-Factory": "insufficient_data",
+    "Content-Factory": "insufficient_data",
+    "AI-Production": "insufficient_data",
+    "Brand-Design": "insufficient_data",
+    "Marketing": "insufficient_data",
+    "Publishing": "insufficient_data",
+    "Sales": "insufficient_data",
+    "Customer-Service": "insufficient_data",
+    "Analytics": "insufficient_data",
+    "Business-Intelligence": "insufficient_data",
+    "Finance": "insufficient_data",
+    "Operations": "insufficient_data",
+    "Maintenance": "insufficient_data",
+    "Decision-Executive": "insufficient_data",
+    "Department-Communication": "insufficient_data",
+    "CEO-Dashboard": "insufficient_data"
+  },
+  "improvement_feedback": {
+    "total_acknowledged": 0,
+    "total_completed": 0,
+    "total_rejected": 0,
+    "total_pending": 0,
+    "by_department": {}
+  },
+  "error_summary": {
+    "total": 0,
+    "by_source": {},
+    "recent_errors": []
+  },
+  "watcher_events_total": 0
+}

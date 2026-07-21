@@ -1,14 +1,16 @@
 {
-  "company_status": "OPERATIONAL",
+  "company_status": "IDLE",
   "last_wake": "2026-07-21T00:00:00Z",
   "last_sleep": null,
-  "current_cycle_id": null,
+  "current_cycle_id": "CYCLE-2026-07-21-78547",
   "departments": {
     "analytics": {
       "last_event": "revenue-spike",
       "last_event_at": "2026-07-17T03:58:06Z",
       "last_phase_status": "completed",
-      "last_updated": "2026-07-21T14:07:51Z"
+      "last_updated": "2026-07-21T14:07:51Z",
+      "health": "failed",
+      "last_error": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 342, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 322, in main\n    result[\"anomaly_scan\"] = stage_anomaly_scan()\n                             ~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 165, in stage_anomaly_scan\n    created = alerter.process_anomalies(result)\n  File \"C:\\Users\\tnduk"
     },
     "research": {
       "last_event": "competitor-alert",
@@ -32,7 +34,9 @@
     },
     "publishing": {
       "last_phase_status": "completed",
-      "last_updated": "2026-07-21T14:07:51Z"
+      "last_updated": "2026-07-21T14:07:51Z",
+      "health": "failed",
+      "last_error": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\scripts\\daily_publish.py\", line 134, in run_script\n    print(f\"  [{label}] \\u2713 Completed successfully\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnico"
     },
     "sales": {
       "health": "healthy",
@@ -46,20 +50,26 @@
     },
     "marketing": {
       "last_phase_status": "completed",
-      "last_updated": "2026-07-21T14:07:51Z"
+      "last_updated": "2026-07-21T14:07:51Z",
+      "health": "degraded",
+      "dependency_failure": "publishing",
+      "status": "BLOCKED",
+      "blocked_by": "publishing"
     },
     "product-factory": {},
     "operations": {},
     "continuous-learning": {
       "last_phase_status": "completed",
-      "last_updated": "2026-07-21T14:07:51Z"
+      "last_updated": "2026-07-21T14:07:51Z",
+      "health": "failed",
+      "last_error": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Continuous-Learning\\learning_loop.py\", line 2314, in <module>\n    result = run_daily_cycle()\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Continuous-Learning\\learning_loop.py\", line 2029, in run_daily_cycle\n    logger.info()\n    ~~~~~~~~~~~^^\nTypeError: Logger.info() missing 1 required positional argument: 'msg'\n"
     }
   },
   "metrics": {
-    "total_runs": 8,
-    "total_successes": 8,
-    "total_failures": 0,
-    "total_recoveries": 0,
+    "total_runs": 14,
+    "total_successes": 58,
+    "total_failures": 7,
+    "total_recoveries": 7,
     "uptime_percentage": 100.0,
     "last_updated": null
   },
@@ -73,13 +83,13 @@
     "publishing": 4,
     "analytics": 4,
     "marketing": 5,
-    "sales": 5,
+    "sales": 2,
     "customer-service": 6,
     "operations": 6,
     "decision-executive": 2,
     "ceo-intelligence": 0
   },
-  "health_score": 0,
-  "last_updated": "2026-07-17T05:06:06Z",
+  "health_score": 146,
+  "last_updated": "2026-07-21T21:55:13Z",
   "last_synced": "2026-07-21T14:07:51Z"
 }

@@ -89,5 +89,82 @@
     "action": "Expand learning system — connect more departments",
     "detail": "System is bootstrapping. Each new department connection increases intelligence depth.",
     "generated_at": "2026-07-17T03:54:02Z"
+  },
+  {
+    "id": "RECOVERY-continuous-learning-2026-07-21",
+    "type": "recovery",
+    "priority": "high",
+    "status": "open",
+    "department": "continuous-learning",
+    "action": "Investigate and resolve failure in continuous-learning",
+    "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Continuous-Learning\\learning_loop.py\", line 141, in <module>\n    DPB_ENV = BUSINESS_DIR / \".env\"\n              ^^^^^^^^^^^^\nNameError: name 'BUSINESS_DIR' is not defined\n",
+    "generated_by": "master-orchestrator",
+    "generated_at": "2026-07-21T17:47:37Z"
+  },
+  {
+    "id": "RECOVERY-publishing-2026-07-21",
+    "type": "recovery",
+    "priority": "high",
+    "status": "open",
+    "department": "publishing",
+    "action": "Investigate and resolve failure in publishing",
+    "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\scripts\\daily_publish.py\", line 134, in run_script\n    print(f\"  [{label}] \\u2713 Completed successfully\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnico",
+    "generated_by": "master-orchestrator",
+    "generated_at": "2026-07-21T17:47:37Z"
+  },
+  {
+    "id": "RECOVERY-analytics-2026-07-21",
+    "type": "recovery",
+    "priority": "high",
+    "status": "open",
+    "department": "analytics",
+    "action": "Investigate and resolve failure in analytics",
+    "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 339, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 319, in main\n    result[\"anomaly_scan\"] = stage_anomaly_scan()\n                             ~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 160, in stage_anomaly_scan\n    log(f\"  {icon} [{a['severity']}] {a['type']} — {a['detail'][:80]}\"",
+    "generated_by": "master-orchestrator",
+    "generated_at": "2026-07-21T17:47:37Z"
+  },
+  {
+    "id": "RECOVERY-continuous-learning-2026-07-21",
+    "type": "recovery",
+    "priority": "high",
+    "status": "open",
+    "department": "continuous-learning",
+    "action": "Investigate and resolve failure in continuous-learning",
+    "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Continuous-Learning\\learning_loop.py\", line 2314, in <module>\n    result = run_daily_cycle()\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Continuous-Learning\\learning_loop.py\", line 2029, in run_daily_cycle\n    logger.info()\n    ~~~~~~~~~~~^^\nTypeError: Logger.info() missing 1 required positional argument: 'msg'\n",
+    "generated_by": "master-orchestrator",
+    "generated_at": "2026-07-21T20:59:10Z"
+  },
+  {
+    "id": "RECOVERY-analytics-2026-07-21",
+    "type": "recovery",
+    "priority": "high",
+    "status": "open",
+    "department": "analytics",
+    "action": "Investigate and resolve failure in analytics",
+    "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 342, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 322, in main\n    result[\"anomaly_scan\"] = stage_anomaly_scan()\n                             ~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 165, in stage_anomaly_scan\n    created = alerter.process_anomalies(result)\n  File \"C:\\Users\\tnduk",
+    "generated_by": "master-orchestrator",
+    "generated_at": "2026-07-21T20:59:10Z"
+  },
+  {
+    "id": "RECOVERY-continuous-learning-2026-07-21",
+    "type": "recovery",
+    "priority": "high",
+    "status": "open",
+    "department": "continuous-learning",
+    "action": "Investigate and resolve failure in continuous-learning",
+    "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Continuous-Learning\\learning_loop.py\", line 2314, in <module>\n    result = run_daily_cycle()\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Continuous-Learning\\learning_loop.py\", line 2029, in run_daily_cycle\n    logger.info()\n    ~~~~~~~~~~~^^\nTypeError: Logger.info() missing 1 required positional argument: 'msg'\n",
+    "generated_by": "master-orchestrator",
+    "generated_at": "2026-07-21T21:33:49Z"
+  },
+  {
+    "id": "RECOVERY-analytics-2026-07-21",
+    "type": "recovery",
+    "priority": "high",
+    "status": "open",
+    "department": "analytics",
+    "action": "Investigate and resolve failure in analytics",
+    "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 342, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 322, in main\n    result[\"anomaly_scan\"] = stage_anomaly_scan()\n                             ~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 165, in stage_anomaly_scan\n    created = alerter.process_anomalies(result)\n  File \"C:\\Users\\tnduk",
+    "generated_by": "master-orchestrator",
+    "generated_at": "2026-07-21T21:33:49Z"
   }
 ]

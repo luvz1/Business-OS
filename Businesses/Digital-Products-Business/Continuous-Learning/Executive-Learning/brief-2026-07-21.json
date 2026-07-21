@@ -1,0 +1,186 @@
+{
+  "brief_id": "EXEC-BRIEF-2026-07-21",
+  "generated_at": "2026-07-21T21:49:07Z",
+  "signals": {
+    "department_scan": {
+      "departments": {
+        "Research": {
+          "status": "available"
+        },
+        "Product-Factory": {
+          "status": "available"
+        },
+        "Content-Factory": {
+          "status": "available"
+        },
+        "AI-Production": {
+          "status": "available"
+        },
+        "Brand-Design": {
+          "status": "available"
+        },
+        "Marketing": {
+          "status": "available"
+        },
+        "Publishing": {
+          "status": "available"
+        },
+        "Sales": {
+          "status": "available"
+        },
+        "Customer-Service": {
+          "status": "available"
+        },
+        "Analytics": {
+          "status": "available"
+        },
+        "Business-Intelligence": {
+          "status": "available"
+        },
+        "Finance": {
+          "status": "available"
+        },
+        "Operations": {
+          "status": "available"
+        },
+        "Maintenance": {
+          "status": "available"
+        },
+        "Decision-Executive": {
+          "status": "available"
+        },
+        "Department-Communication": {
+          "status": "available"
+        },
+        "CEO-Dashboard": {
+          "status": "available"
+        }
+      },
+      "status_summary": {
+        "available": 17,
+        "not_found": 0,
+        "empty": 0,
+        "not_connected": 0
+      }
+    },
+    "business_intelligence": {
+      "status": "available",
+      "data_keys": [
+        "date",
+        "generated_at",
+        "report_id",
+        "data_sources",
+        "revenue",
+        "traffic",
+        "engagement",
+        "anomalies",
+        "opportunities",
+        "source_health",
+        "summary",
+        "extended"
+      ]
+    },
+    "analytics": {
+      "status": "available",
+      "data_keys": [
+        "kpi_history",
+        "content_memory"
+      ]
+    },
+    "ceo_dashboard": {
+      "status": "available",
+      "data_keys": [
+        "dashboard",
+        "products",
+        "queue",
+        "dispatches",
+        "inboxes",
+        "publishing",
+        "kpis",
+        "department_health",
+        "memory_freshness",
+        "production",
+        "research",
+        "system_overview",
+        "summary"
+      ]
+    },
+    "decision_executive": {
+      "status": "available",
+      "data_keys": [
+        "BI-INTEL-2026-07-16-75C6B8DF.json"
+      ]
+    },
+    "publishing_learning": {
+      "status": "available",
+      "data_keys": [
+        "stats",
+        "weekly_report"
+      ]
+    },
+    "brand_learning": {
+      "status": "available",
+      "data_keys": [
+        "trend",
+        "history_count",
+        "latest_score"
+      ]
+    }
+  },
+  "patterns_count": 6,
+  "improvements_count": 2,
+  "top_patterns": [
+    {
+      "type": "cross_dept_correlation",
+      "description": "BI (external market) and Analytics (internal performance) both available — can correlate external factors with outcomes",
+      "sources": [
+        "business_intelligence",
+        "analytics"
+      ],
+      "correlation_readiness": "ready",
+      "confidence": "medium",
+      "detected_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "type": "cross_dept_correlation",
+      "description": "Publishing + Brand data both available — brand trend: no_data, can correlate content performance with brand health",
+      "sources": [
+        "publishing_learning",
+        "brand_learning"
+      ],
+      "correlation_readiness": "ready",
+      "brand_trend_direction": "no_data",
+      "confidence": "medium",
+      "detected_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "type": "decision_flow",
+      "description": "1 recent decisions detected — can track decision-to-outcome chains",
+      "decision_count": 1,
+      "confidence": "high",
+      "detected_at": "2026-07-21T21:49:07Z"
+    }
+  ],
+  "top_improvements": [
+    {
+      "id": "CL-IMP-1-2026-07-21",
+      "type": "analysis",
+      "priority": "low",
+      "status": "open",
+      "department": "Continuous-Learning",
+      "action": "Begin cross-departmental correlation analysis",
+      "detail": "Both BI and Analytics signals available. Ready for combined analysis.",
+      "generated_at": "2026-07-21T21:49:07Z"
+    },
+    {
+      "id": "CL-IMP-2-2026-07-21",
+      "type": "system",
+      "priority": "info",
+      "status": "open",
+      "department": "Continuous-Learning",
+      "action": "Expand learning system — connect more departments",
+      "detail": "System is bootstrapping. Each new department connection increases intelligence depth.",
+      "generated_at": "2026-07-21T21:49:07Z"
+    }
+  ]
+}
