@@ -88,35 +88,47 @@ MAX_SCHEDULE = 200
 # The scheduler converts to UTC for internal storage automatically.
 LOCAL_TIMEZONE = ZoneInfo("America/New_York")
 
+# ── Platform → Publisher Routing (Phase 5a) ──────────────────────────────────
+PLATFORM_PUBLISHER = {
+    "instagram": "woopsocial",
+    "tiktok": "woopsocial",
+    "pinterest": "woopsocial",
+    "youtube": "buffer",
+    "bluesky": "buffer",
+    "medium": "playwright",
+    "quora": "playwright",
+    "reddit": "playwright",
+}
+
 # ── 12-Slot Daily Publishing Schedule (USA Eastern Time) ─────────────────────────
 #
-# Slot | Time ET  | Platforms                          | Content Focus
-# ------|----------|-------------------------------------|-----------------------------
-#   1   | 6:30 AM  | Quora, Reddit, Medium, Bluesky     | Early text engagement
-#   2   | 7:00 AM  | Instagram, TikTok                   | Morning visuals
-#   3   | 9:00 AM  | YouTube                             | Long-form morning
-#   4   | 11:00 AM | Quora, Medium, Reddit, Bluesky      | Pre-lunch text
-#   5   | 12:00 PM | Instagram, TikTok                   | Midday visuals
-#   6   | 2:00 PM  | Quora, Reddit, Medium, Bluesky      | Afternoon text
-#   7   | 4:00 PM  | Quora, Reddit, Medium, Bluesky      | Late afternoon text
-#   8   | 5:00 PM  | Instagram, TikTok                   | Peak engagement visuals
-#   9   | 6:00 PM  | YouTube                             | Evening long-form
-#  10   | 7:00 PM  | Quora, Reddit, Medium, Bluesky      | Evening text
-#  11   | 8:00 PM  | Instagram, TikTok                   | Night visuals
-#  12   | 10:00 PM | Quora, Reddit, Medium, Bluesky      | Late text
+# Slot | Time ET  | Platforms                                   | Publisher        | Content Focus
+# ------|----------|---------------------------------------------|------------------|-----------------------------
+#   1   | 6:30 AM  | Quora, Reddit, Medium, Bluesky              | Playwright/Buffer| Early text engagement
+#   2   | 7:00 AM  | Instagram, TikTok, Pinterest                | WoopSocial       | Morning visuals
+#   3   | 9:00 AM  | YouTube                                    | Buffer           | Long-form morning
+#   4   | 11:00 AM | Quora, Medium, Reddit, Bluesky              | Playwright/Buffer| Pre-lunch text
+#   5   | 12:00 PM | Instagram, TikTok, Pinterest                | WoopSocial       | Midday visuals
+#   6   | 2:00 PM  | Quora, Reddit, Medium, Bluesky              | Playwright/Buffer| Afternoon text
+#   7   | 4:00 PM  | Quora, Reddit, Medium, Bluesky              | Playwright/Buffer| Late afternoon text
+#   8   | 5:00 PM  | Instagram, TikTok, Pinterest                | WoopSocial       | Peak engagement visuals
+#   9   | 6:00 PM  | YouTube                                    | Buffer           | Evening long-form
+#  10   | 7:00 PM  | Quora, Reddit, Medium, Bluesky              | Playwright/Buffer| Evening text
+#  11   | 8:00 PM  | Instagram, TikTok, Pinterest                | WoopSocial       | Night visuals
+#  12   | 10:00 PM | Quora, Reddit, Medium, Bluesky              | Playwright/Buffer| Late text
 #
 DAILY_SCHEDULE = [
     {"slot": 1,  "time": "06:30", "name": "Early Text",       "platforms": ["quora", "reddit", "medium", "bluesky"]},
-    {"slot": 2,  "time": "07:00", "name": "Morning Visuals",  "platforms": ["instagram", "tiktok"]},
+    {"slot": 2,  "time": "07:00", "name": "Morning Visuals",  "platforms": ["instagram", "tiktok", "pinterest"]},
     {"slot": 3,  "time": "09:00", "name": "Morning Longform", "platforms": ["youtube"]},
     {"slot": 4,  "time": "11:00", "name": "Pre-Lunch Text",   "platforms": ["quora", "medium", "reddit", "bluesky"]},
-    {"slot": 5,  "time": "12:00", "name": "Midday Visuals",   "platforms": ["instagram", "tiktok"]},
+    {"slot": 5,  "time": "12:00", "name": "Midday Visuals",   "platforms": ["instagram", "tiktok", "pinterest"]},
     {"slot": 6,  "time": "14:00", "name": "Afternoon Text",   "platforms": ["quora", "reddit", "medium", "bluesky"]},
     {"slot": 7,  "time": "16:00", "name": "Late Afternoon",   "platforms": ["quora", "reddit", "medium", "bluesky"]},
-    {"slot": 8,  "time": "17:00", "name": "Peak Visuals",     "platforms": ["instagram", "tiktok"]},
+    {"slot": 8,  "time": "17:00", "name": "Peak Visuals",     "platforms": ["instagram", "tiktok", "pinterest"]},
     {"slot": 9,  "time": "18:00", "name": "Evening Longform", "platforms": ["youtube"]},
     {"slot": 10, "time": "19:00", "name": "Evening Text",     "platforms": ["quora", "reddit", "medium", "bluesky"]},
-    {"slot": 11, "time": "20:00", "name": "Night Visuals",    "platforms": ["instagram", "tiktok"]},
+    {"slot": 11, "time": "20:00", "name": "Night Visuals",    "platforms": ["instagram", "tiktok", "pinterest"]},
     {"slot": 12, "time": "22:00", "name": "Late Text",        "platforms": ["quora", "reddit", "medium", "bluesky"]},
 ]
 
@@ -201,6 +213,7 @@ class PublishingScheduler:
             "image_path": image_path,
             "content": content or {},
             "platform": platform,
+            "publisher": PLATFORM_PUBLISHER.get(platform, "unknown"),
             "status": ScheduleStatus.SCHEDULED.value if target_time else ScheduleStatus.READY.value,
             "target_time": target_time,
             "label": label,

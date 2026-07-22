@@ -1,0 +1,208 @@
+{
+  "description": "24-Hour Company Operating Timetable — drives daily cadence via ScheduleEngine.",
+  "version": "1.0.0",
+  "last_updated": null,
+  "timezone": "UTC",
+  "slots": [
+    {
+      "hour": 0,
+      "mode": "heavy_ai",
+      "departments": ["research", "product-factory", "continuous-learning", "operations"],
+      "action": "heavy-processing",
+      "description": "Heavy AI processing — research, trend analysis, competitor intel, SEO discovery, keyword discovery, product generation, large PDF creation, Knowledge Graph rebuild, embedding generation, vector DB optimization, backups, system optimization, renderer queues. NO publishing.",
+      "report_required": false
+    },
+    {
+      "hour": 1,
+      "mode": "heavy_ai",
+      "departments": ["research", "product-factory", "continuous-learning", "operations"],
+      "action": "heavy-processing",
+      "description": "Heavy AI processing continues — deep research sweeps, content generation prep, system optimization.",
+      "report_required": false
+    },
+    {
+      "hour": 2,
+      "mode": "heavy_ai",
+      "departments": ["research", "product-factory", "operations"],
+      "action": "heavy-processing",
+      "description": "Heavy AI processing continues — Knowledge Graph sync, embedding generation, backup verification.",
+      "report_required": false
+    },
+    {
+      "hour": 3,
+      "mode": "heavy_ai",
+      "departments": ["research", "operations"],
+      "action": "heavy-processing",
+      "description": "Heavy AI processing final hour — finalize renders, queue optimization, system health prep.",
+      "report_required": false
+    },
+    {
+      "hour": 4,
+      "mode": "hourly",
+      "departments": ["operations"],
+      "action": "morning-health-check",
+      "description": "Operations Morning Health Check — Verify: MagicHour, MoneyPrinter, KiE, Pollinations, Buffer, WoopSocial, Playwright, Reddit, Quora, Medium, Gumroad, Resend, Gemini, OpenRouter, NVIDIA, DB, Disk, RAM, Logs, Queues, Scheduler, Cron, Tasks, API quotas, Credits. Auto-repair anything broken.",
+      "report_required": true,
+      "report_type": "morning_health"
+    },
+    {
+      "hour": 5,
+      "mode": "hourly",
+      "departments": ["decision-executive", "continuous-learning", "ceo-intelligence"],
+      "action": "executive-decisions",
+      "description": "Executive Layer decisions at 05:00 — New product? Improve existing? New landing page? Pricing changes? Bundle changes? New lead magnet? New campaign? New niche? New experiment? Decide today's objectives. Continuous Learning analyzes yesterday at 04:30 (runs into this slot). CEO briefing prep.",
+      "report_required": true,
+      "report_type": "executive_decisions"
+    },
+    {
+      "hour": 6,
+      "mode": "hourly",
+      "departments": ["ceo-intelligence", "research", "publishing"],
+      "action": "ceo-briefing-research-start",
+      "description": "06:00 — CEO Daily Briefing (MANDATORY, 30+ metrics). 06:15 — Research begins (Google, Reddit, Quora, YouTube, TikTok, Pinterest, Amazon, Etsy, Gumroad, competitors, forums, communities, search trends, seasonality, keywords, emerging products, customer complaints, pain points, opportunities). 06:30 — Slot 1 (Quora + Reddit + Medium + Bluesky).",
+      "report_required": true,
+      "report_type": "ceo_daily_briefing"
+    },
+    {
+      "hour": 7,
+      "mode": "hourly",
+      "departments": ["decision-executive", "publishing"],
+      "action": "video-batch-1",
+      "description": "07:00 — Publishing: Slot 2 (Instagram + TikTok + Pinterest via WoopSocial). Executive Decision runs concurrently — chooses today's products/content/experiments/marketing/offers/promotions/pricing.",
+      "report_required": false
+    },
+    {
+      "hour": 8,
+      "mode": "hourly",
+      "departments": ["product-factory"],
+      "action": "product-generation",
+      "description": "Product Factory generates products for selected campaigns from Research IDs. 3+ products.",
+      "report_required": false
+    },
+    {
+      "hour": 9,
+      "mode": "hourly",
+      "departments": ["content-factory", "publishing"],
+      "action": "articles-youtube",
+      "description": "Content Factory generates articles. Slot 3 (09:00) — YouTube (MagicHour, cinematic, 10s) via Buffer.",
+      "report_required": false
+    },
+    {
+      "hour": 10,
+      "mode": "hourly",
+      "departments": ["brand-design"],
+      "action": "design-assets",
+      "description": "Brand & Design generates today's design assets — 15+ via Pollinations with brand enforcement. Carousels, single images, Pinterest pins, feature images.",
+      "report_required": false
+    },
+    {
+      "hour": 11,
+      "mode": "hourly",
+      "departments": ["publishing"],
+      "action": "social-batch-2",
+      "description": "Slot 4 (11:00) — Quora, Medium, Reddit, Bluesky. Pre-lunch text engagement.",
+      "report_required": false
+    },
+    {
+      "hour": 12,
+      "mode": "hourly",
+      "departments": ["publishing"],
+      "action": "video-batch-2",
+      "description": "Slot 5 (12:00) — Instagram, TikTok, Pinterest via WoopSocial. Midday visuals batch.",
+      "report_required": false
+    },
+    {
+      "hour": 13,
+      "mode": "hourly",
+      "departments": ["analytics"],
+      "action": "midday-analytics",
+      "description": "Midday analytics check — KPI snapshot, trend detection, anomaly flags.",
+      "report_required": true,
+      "report_type": "midday_analytics"
+    },
+    {
+      "hour": 14,
+      "mode": "hourly",
+      "departments": ["publishing"],
+      "action": "social-batch-3",
+      "description": "Slot 6 (14:00) — Quora, Reddit, Medium, Bluesky. Afternoon text engagement.",
+      "report_required": false
+    },
+    {
+      "hour": 15,
+      "mode": "hourly",
+      "departments": ["continuous-learning"],
+      "action": "signal-processing",
+      "description": "Continuous Learning signal processing — process department signals, detect patterns, generate improvements.",
+      "report_required": true,
+      "report_type": "signal_processing"
+    },
+    {
+      "hour": 16,
+      "mode": "hourly",
+      "departments": ["publishing"],
+      "action": "social-batch-4",
+      "description": "Slot 7 (16:00) — Quora, Reddit, Medium, Bluesky. Late afternoon text engagement.",
+      "report_required": false
+    },
+    {
+      "hour": 17,
+      "mode": "hourly",
+      "departments": ["publishing"],
+      "action": "video-batch-3",
+      "description": "Slot 8 (17:00) — Instagram, TikTok, Pinterest via WoopSocial. Peak engagement visuals.",
+      "report_required": false
+    },
+    {
+      "hour": 18,
+      "mode": "hourly",
+      "departments": ["publishing"],
+      "action": "youtube-video-2",
+      "description": "Slot 9 (18:00) — YouTube Video 2 (MoneyPrinter Turbo, 20s educational) via Buffer.",
+      "report_required": false
+    },
+    {
+      "hour": 19,
+      "mode": "hourly",
+      "departments": ["publishing"],
+      "action": "social-batch-5",
+      "description": "Slot 10 (19:00) — Quora, Reddit, Medium, Bluesky. Evening text engagement.",
+      "report_required": false
+    },
+    {
+      "hour": 20,
+      "mode": "hourly",
+      "departments": ["publishing"],
+      "action": "video-batch-4",
+      "description": "Slot 11 (20:00) — Instagram, TikTok, Pinterest via WoopSocial. Night visuals batch.",
+      "report_required": false
+    },
+    {
+      "hour": 21,
+      "mode": "hourly",
+      "departments": ["continuous-learning"],
+      "action": "final-learning-cycle",
+      "description": "Final learning cycle — end-of-day pattern detection, business memory sync, Knowledge Graph sync.",
+      "report_required": true,
+      "report_type": "final_learning"
+    },
+    {
+      "hour": 22,
+      "mode": "hourly",
+      "departments": ["publishing", "analytics"],
+      "action": "social-batch-6-end-of-day-analytics",
+      "description": "22:00 — Slot 12 (Quora, Reddit, Medium, Bluesky). 22:30 — End-of-day analytics (final KPIs, trends, anomalies).",
+      "report_required": true,
+      "report_type": "end_of_day_analytics"
+    },
+    {
+      "hour": 23,
+      "mode": "hourly",
+      "departments": ["ceo-intelligence", "master-orchestrator"],
+      "action": "evening-briefing-day-finalization",
+      "description": "23:00 — CEO Evening Briefing (end-of-day summary). 23:30 — Orchestrator day finalization (save state, prepare for heavy AI processing window).",
+      "report_required": true,
+      "report_type": "evening_briefing"
+    }
+  ]
+}

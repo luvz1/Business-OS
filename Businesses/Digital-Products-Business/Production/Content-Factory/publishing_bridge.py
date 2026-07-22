@@ -45,7 +45,7 @@ CLOUDINARY_UPLOAD_DIR = Path(__file__).resolve().parent.parent.parent / "Scripts
 sys.path.insert(0, str(CLOUDINARY_UPLOAD_DIR))
 
 # Pollinations.ai image generation for Pinterest pins
-POLLINATIONS_DIR = Path(__file__).resolve().parent.parent / "Image-Generation"
+POLLINATIONS_DIR = Path(__file__).resolve().parent.parent.parent / "Image-Generation"
 sys.path.insert(0, str(POLLINATIONS_DIR))
 try:
     from pollinations_client import PollinationsClient
@@ -371,8 +371,8 @@ class PublishingBridge:
     def _generate_pinterest_image(self, content: dict) -> Optional[str]:
         """Generate a Pinterest pin image via Pollinations.ai.
 
-        Creates a 1000×1500 portrait image matching the Calm Mind brand
-        aesthetic. Derives the prompt from content topic/hook.
+        Creates a 1000×1500 portrait image using brand style from
+        Design/brand_style.json. Derives the prompt from content topic/hook.
 
         Returns:
             Path to the generated image, or None on failure.
@@ -383,16 +383,26 @@ class PublishingBridge:
             return None
 
         try:
-            # Derive prompt from content
-            topic = (
-                content.get("topic", "")
-                or content.get("hook", "")
-                or "nervous system regulation"
-            )
+            # Derive prompt from content topic
+            topic = content.get("topic", "") or content.get("hook", "") or "educational content"
+            # Load brand style for default aesthetic guidance
+            brand_file = Path(__file__).resolve().parent.parent.parent / "Design" / "brand_style.json"
+            brand_palette = "modern, clean, professional"
+            if brand_file.exists():
+                try:
+                    brand_data = json.loads(brand_file.read_text(encoding="utf-8"))
+                    palette = brand_data.get("colors", {})
+                    if palette:
+                        colors = [v for v in palette.values() if isinstance(v, str)]
+                        if colors:
+                            brand_palette = ", ".join(colors[:3])
+                except (json.JSONDecodeError, OSError):
+                    pass
+
             prompt = (
-                f"Calming visual for nervous system regulation, "
-                f"{topic}, soft natural lighting, peaceful composition, "
-                f"serene atmosphere, pastel colors, minimalist zen aesthetic"
+                f"{topic}, clean professional aesthetic, "
+                f"brand colors: {brand_palette}, "
+                f"high contrast text area, subtle gradient background, minimalist design"
             )
 
             client = PollinationsClient(

@@ -1,17 +1,33 @@
 """Daily Publishing Pipeline — automated content distribution.
 
-Runs once per day (or per slot) to:
-  1. Run Decision Gate — approve pending content via LLM
-  2. Process WoopSocial platforms — publish TikTok/Instagram/Pinterest
-  3. Process Buffer platforms — publish YouTube/Bluesky
-  4. Run Playwright poster scripts — publish Reddit/Quora/Medium
-  5. Schedule tomorrow's slots
-  6. Log everything to publishing-log.md and analytics
+BOS Publishing Schedule (USA Eastern Time):
+  Slot  1 (06:30) — Quora + Reddit + Medium + Bluesky
+  Slot  2 (07:00) — Video batch 1 (Instagram + TikTok) + Pinterest
+  Slot  3 (09:00) — YouTube V1 (MagicHour 10s cinematic) + Articles
+  Slot  4 (11:00) — Quora + Reddit + Medium + Bluesky
+  Slot  5 (12:00) — Video batch 2 (Instagram + TikTok) + Pinterest
+  Slot  6 (14:00) — Quora + Reddit + Medium + Bluesky
+  Slot  7 (16:00) — Quora + Reddit + Medium + Bluesky
+  Slot  8 (17:00) — Video batch 3 (Instagram + TikTok) + Pinterest
+  Slot  9 (18:00) — YouTube V2 (MoneyPrinter 20s educational)
+  Slot 10 (19:00) — Quora + Reddit + Medium + Bluesky
+  Slot 11 (20:00) — Video batch 4 (Instagram + TikTok) + Pinterest
+  Slot 12 (22:00) — Quora + Reddit + Medium + Bluesky
 
-Hierarchy Gate: Content MUST flow through Decision-Executive approval
-before any post goes live. The decision gate enforces this:
-  Research → Decision-Executive → Content Factory → Decision Gate
-  → Approved → Published
+Platform Routing (per BOS):
+  Instagram → WoopSocial     YouTube (MagicHour 10s) → Buffer
+  TikTok    → WoopSocial     YouTube (MoneyPrinter 20s) → Buffer
+  Pinterest → WoopSocial     Bluesky → Buffer
+  Reddit    → Playwright     Medium → Playwright
+  Quora     → Playwright
+
+Pipeline:
+  0. Intake Pipeline — process research intel into publish-ready content
+  1. Decision Gate — approve pending content via LLM
+  2. Playwright Posters — post approved Reddit/Quora/Medium
+  3. Publishing Bridge — WoopSocial (TikTok/IG/Pinterest) + Buffer (YouTube/Bluesky)
+  4. Scheduler — process ready jobs
+  5. Analytics — collect and report
 
 Usage:
     python scripts/daily_publish.py                    # Full pipeline
@@ -19,6 +35,7 @@ Usage:
     python scripts/daily_publish.py --skip-decision     # Skip decision gate
     python scripts/daily_publish.py --slot 3            # Run for specific slot
     python scripts/daily_publish.py --platform tiktok   # Single platform
+    python scripts/daily_publish.py --youtube-type magichour  # YouTube video type
 """
 
 from __future__ import annotations
@@ -62,8 +79,30 @@ MEDIUM_POSTER = SCRIPTS_DIR / "medium_poster.py"
 
 # ── Platform groupings ───────────────────────────────────────────────────────
 WOOP_PLATFORMS = ["tiktok", "instagram", "pinterest"]
-BUFFER_PLATFORMS = ["youtube", "bluesky"]
+BUFFER_PLATFORMS = ["youtube-magichour", "youtube-moneyprinter", "bluesky"]
 PLAYWRIGHT_PLATFORMS = ["reddit", "quora", "medium"]
+
+# YouTube video type mapping
+YOUTUBE_VIDEO_TYPES = {
+    "youtube-magichour": "magichour",     # Slot 3 (09:00) — 10s cinematic
+    "youtube-moneyprinter": "moneyprinter",  # Slot 9 (18:00) — 20s educational
+}
+
+# Platform routing table (maps each platform to its BOS publisher)
+PLATFORM_ROUTING = {
+    # WoopSocial
+    "tiktok": {"publisher": "woopsocial", "slots": ["07:00", "12:00", "17:00", "20:00"]},
+    "instagram": {"publisher": "woopsocial", "slots": ["07:00", "12:00", "17:00", "20:00"]},
+    "pinterest": {"publisher": "woopsocial", "slots": ["07:00", "12:00", "17:00", "20:00"]},
+    # Buffer
+    "youtube-magichour": {"publisher": "buffer", "slots": ["09:00"]},
+    "youtube-moneyprinter": {"publisher": "buffer", "slots": ["18:00"]},
+    "bluesky": {"publisher": "buffer", "slots": ["06:30", "11:00", "14:00", "16:00", "19:00", "22:00"]},
+    # Playwright
+    "reddit": {"publisher": "playwright", "slots": ["06:30", "11:00", "14:00", "16:00", "19:00", "22:00"]},
+    "quora": {"publisher": "playwright", "slots": ["06:30", "11:00", "14:00", "16:00", "19:00", "22:00"]},
+    "medium": {"publisher": "playwright", "slots": ["06:30", "11:00", "14:00", "16:00", "19:00", "22:00"]},
+}
 
 logger = logging.getLogger(__name__)
 
@@ -109,6 +148,153 @@ def log_publish(platform: str, status: str, details: str = "") -> None:
             f.write(json.dumps(log_entry) + "\n")
     except OSError:
         pass
+
+
+# ── Content Augmentation (BOS YouTube Split + Bluesky Insights) ──────────────
+
+
+def resolve_youtube_video(
+    video_type: str,
+    content: dict,
+) -> tuple[Optional[str], dict]:
+    """Resolve the correct video path for YouTube based on video type.
+
+    BOS YouTube spec:
+      - MagicHour: 10s cinematic video → Slot 3 (09:00)
+      - MoneyPrinter: 20s educational video → Slot 9 (18:00)
+
+    Looks for type-specific video first, then falls back to generic video.
+
+    Args:
+        video_type: "magichour" or "moneyprinter".
+        content: Content dict — may contain video_type-specific paths.
+
+    Returns:
+        Tuple of (video_path, updated_content).
+    """
+    video_path: Optional[str] = None
+
+    # Check for type-specific video path in content
+    type_key = f"video_path_{video_type}"
+    if type_key in content and content[type_key]:
+        video_path = str(content[type_key])
+        print(f"  [YOUTUBE-{video_type.upper()}] Using type-specific video: {Path(video_path).name}")
+        return video_path, content
+
+    # Check for a generic video path
+    if content.get("video_path"):
+        video_path = str(content["video_path"])
+        print(f"  [YOUTUBE-{video_type.upper()}] Using generic video: {Path(video_path).name}")
+        return video_path, content
+
+    # Look in type-specific output directories
+    video_dirs = {
+        "magichour": [
+            OUTPUT_DIR / "videos" / "magichour",
+            FACTORY_DIR.parent / "MagicHour-Production-Manager" / "output",
+            OUTPUT_DIR / "videos",
+        ],
+        "moneyprinter": [
+            OUTPUT_DIR / "videos" / "moneyprinter",
+            OUTPUT_DIR / "videos",
+        ],
+    }
+
+    for video_dir in video_dirs.get(video_type, []):
+        if video_dir.exists():
+            videos = sorted(video_dir.glob("*.mp4"))
+            if videos:
+                video_path = str(videos[-1])
+                print(f"  [YOUTUBE-{video_type.upper()}] Found video: {Path(video_path).name}")
+                return video_path, content
+
+    print(f"  [YOUTUBE-{video_type.upper()}] No video found — posting text only")
+    return None, content
+
+
+def extract_bluesky_insight(content: dict) -> str:
+    """Extract or generate a short Bluesky insight from the content.
+
+    BOS Bluesky spec: Short insight + optional image.
+    Uses LLM to condense the hook/body into a punchy, shareable insight
+    suitable for Bluesky's format (300 char target, max 2000).
+
+    Args:
+        content: Content dict with hook, body, etc.
+
+    Returns:
+        Short insight text for Bluesky.
+    """
+    hook = (content.get("hook", "") or "")[:300]
+    body = (content.get("body", "") or content.get("formatted_caption", "") or "")[:800]
+    topic = (content.get("topic", "") or "")[:100]
+    keywords = content.get("keywords", [])
+    kw_str = ", ".join(str(k) for k in keywords[:3]) if keywords else ""
+
+    # If content is short enough already, use it directly
+    candidate = hook or body[:300]
+    if len(candidate) <= 300:
+        return candidate
+
+    # Use LLM to extract a sharp insight
+    prompt = f"""Distill this content into a short, punchy Bluesky insight
+(aim for 200-300 characters, max 2000).
+
+Topic: {topic}
+Key idea: {hook}
+Keywords: {kw_str}
+
+Format: One or two sentences that make people stop scrolling.
+Start with a bold claim or question.
+No hashtags, no social handles.
+Make it feel like a smart friend sharing a discovery.
+
+Output JSON:
+{{"insight": "The distilled insight text."}}
+
+Return ONLY valid JSON, no markdown."""
+
+    try:
+        sys.path.insert(0, str(FACTORY_DIR))
+        from config import call_llm_json
+        result = call_llm_json(prompt, task="content", temperature=0.4, max_tokens=512)
+        if result and "insight" in result:
+            insight = result["insight"].strip()
+            print(f"  [BLUESKY] Generated insight ({len(insight)} chars)")
+            return insight
+    except Exception as e:
+        print(f"  [BLUESKY] LLM insight generation failed: {e}")
+
+    # Fallback: take first 250 chars of hook
+    fallback = candidate[:250]
+    print(f"  [BLUESKY] Using raw hook ({len(fallback)} chars)")
+    return fallback
+
+
+def generate_bluesky_image(content: dict) -> Optional[str]:
+    """Optionally generate a simple image for Bluesky posts via Pollinations.
+
+    Currently a stub — image generation for Bluesky is optional per BOS spec.
+
+    Args:
+        content: Content dict.
+
+    Returns:
+        Path to generated image, or None.
+    """
+    # Bluesky image is optional per BOS spec
+    # If content already has an image path, use it
+    if content.get("image_path"):
+        return str(content["image_path"])
+
+    # Check if there's a generic image available
+    image_dir = OUTPUT_DIR / "upscaled"
+    if image_dir.exists():
+        images = sorted(image_dir.glob("*.png")) + sorted(image_dir.glob("*.jpg"))
+        if images:
+            return str(images[-1])
+
+    return None
 
 
 def run_script(script_path: Path, args: list[str], label: str) -> dict:
@@ -311,6 +497,12 @@ def publish_via_bridge(
 ) -> list[dict]:
     """Publish content via the Publishing Bridge for WoopSocial and Buffer.
 
+    BOS-compliant platform handling:
+      - TikTok/Instagram/Pinterest → WoopSocial
+      - YouTube MagicHour (Slot 3) → Buffer — 10s cinematic video
+      - YouTube MoneyPrinter (Slot 9) → Buffer — 20s educational video
+      - Bluesky → Buffer — short insight + optional image
+
     Reads content from merged output or generates ad-hoc content, then
     publishes to each platform through PublishingBridge.publish().
 
@@ -395,6 +587,30 @@ def publish_via_bridge(
             "title": title,
             "link": link,
         }
+
+        # Handle YouTube video type split
+        if platform in YOUTUBE_VIDEO_TYPES:
+            video_type = YOUTUBE_VIDEO_TYPES[platform]
+            video_path, content = resolve_youtube_video(video_type, content)
+            # Add video type hint for bridge logging
+            content["video_type"] = video_type
+            # Use the right duration for the caption
+            if video_type == "magichour":
+                title = title or f"Short | {hook[:80]}" if hook else "Brand Moment"
+            else:
+                title = title or f"{hook[:80]}" if hook else "Quick Tip"
+
+        # Handle Bluesky insight extraction
+        if platform == "bluesky":
+            # Generate short insight from content
+            insight_text = extract_bluesky_insight(content)
+            caption = insight_text
+            # Optionally generate an image
+            bsky_image = generate_bluesky_image(content)
+            if bsky_image and not image_path:
+                image_path = bsky_image
+            print(f"  [BLUESKY] Using insight ({len(insight_text)} chars) + "
+                  f"{'image' if image_path else 'text-only'}")
 
         # Resolve video/image paths (check output/videos/ and output/scenes/)
         if not video_path:
@@ -758,6 +974,8 @@ def run_pipeline(
 def main():
     import argparse
 
+    all_platforms = list(set(WOOP_PLATFORMS + BUFFER_PLATFORMS + PLAYWRIGHT_PLATFORMS))
+
     parser = argparse.ArgumentParser(
         description="Daily Publishing Pipeline — automated content distribution"
     )
@@ -773,9 +991,11 @@ def main():
                         help="Skip scheduler processing")
     parser.add_argument("--auto", action="store_true",
                         help="Auto-approve all pending (skip LLM evaluation)")
-    parser.add_argument("--platform", type=str, choices=list(
-        set(WOOP_PLATFORMS + BUFFER_PLATFORMS + PLAYWRIGHT_PLATFORMS)),
-        help="Limit to a single platform")
+    parser.add_argument("--platform", type=str, choices=all_platforms,
+                        help="Limit to a single platform")
+    parser.add_argument("--youtube-type", type=str,
+                        choices=["magichour", "moneyprinter"],
+                        help="YouTube video type (magichour=cinematic, moneyprinter=educational)")
     parser.add_argument("--slot", type=int, choices=range(1, 13),
                         help="Run scheduler for a specific slot")
 
