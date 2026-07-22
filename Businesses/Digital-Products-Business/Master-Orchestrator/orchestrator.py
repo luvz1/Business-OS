@@ -6,17 +6,21 @@ receives work from it, and sends results back through it. It schedules,
 monitors, recovers, and learns from every operation.
 
 Usage:
-    orchestrator.py --status                    # Full company status dashboard
-    orchestrator.py --health                    # Company health scores
-    orchestrator.py --run                       # Run all departments in priority order
-    orchestrator.py --dispatch <department>     # Dispatch work to one department
-    orchestrator.py --recover <department>      # Start failure recovery
-    orchestrator.py --task add <dept> <action>  # Add a task to the queue
-    orchestrator.py --task list                 # Show pending tasks
-    orchestrator.py --event <type> [data]       # Fire an event
-    orchestrator.py --timeline                  # Show master timeline
-    orchestrator.py --schedule                  # Show today's schedule
-    orchestrator.py --report                    # Generate CEO report
+    orchestrator.py --status                                               # Full company status dashboard
+    orchestrator.py --health                                               # Company health scores
+    orchestrator.py --run                                                  # Run departments for current hour
+    orchestrator.py --run --mode all                                       # Run ALL departments (full sweep)
+    orchestrator.py --run --mode heavy_ai                                  # Run heavy AI overnight processing
+    orchestrator.py --run --mode catchup                                   # Run missed slots
+    orchestrator.py --schedule-engine                                      # Show ScheduleEngine timetable
+    orchestrator.py --dispatch <department>                                # Dispatch work to one department
+    orchestrator.py --recover <department>                                 # Start failure recovery
+    orchestrator.py --task add <dept> <action>                             # Add a task to the queue
+    orchestrator.py --task list                                            # Show pending tasks
+    orchestrator.py --event <type> [data]                                  # Fire an event
+    orchestrator.py --timeline                                             # Show master timeline
+    orchestrator.py --schedule                                             # Show today's schedule
+    orchestrator.py --report                                               # Generate CEO report
 """
 
 import argparse
@@ -43,6 +47,10 @@ SCHEDULE_FILE = ORCHESTRATOR_DIR / "schedule.json"
 PRIORITY_RULES_FILE = ORCHESTRATOR_DIR / "priority-rules.json"
 RECOVERY_STRATEGIES_FILE = ORCHESTRATOR_DIR / "recovery-strategies.json"
 
+# Timetable
+TIMETABLE_FILE = BUSINESS_DIR / "Operations" / "timetable.json"
+TIMETABLE_TRACKER = ORCHESTRATOR_DIR / "timetable-tracker.json"
+
 # State files
 STATE_FILE = ORCHESTRATOR_DIR / "state.json"
 TASK_QUEUE_FILE = ORCHESTRATOR_DIR / "task-queue.json"
@@ -56,6 +64,7 @@ CL_SCRIPT = BUSINESS_DIR / "Continuous-Learning" / "learning_loop.py"
 KG_SCRIPT = BUSINESS_DIR / "Knowledge-Base" / "knowledge_graph.py"
 PRODUCT_FACTORY = BUSINESS_DIR / "Products" / "Factory" / "product_factory.py"
 MEMORY_SCRIPT = ROOT_DIR / "Memory" / "memory.py"
+HEAVY_AI_PROCESSING_SCRIPT = ORCHESTRATOR_DIR / "heavy_ai_processing.py"
 
 EVENTS_PROCESSED.mkdir(parents=True, exist_ok=True)
 
@@ -479,14 +488,41 @@ class HealthEngine:
         # Revenue health (based on available data)
         metrics = state.get("metrics", {})
         revenue = metrics.get("last_known_revenue", 0)
+
+        # Try to get actual revenue from analytics store if available
+        analytics_store = BUSINESS_DIR / "Analytics" / "analytics_store.json"
+        if analytics_store.exists():
+            try:
+                analytics_data = _read_json(analytics_store)
+                if analytics_data:
+                    # Prefer today's actual revenue from Gumroad pipeline
+                    today_rev = analytics_data.get("metrics", {}).get("daily_revenue", {})
+                    current_date = today_str()
+                    if current_date in today_rev:
+                        actual_revenue = today_rev[current_date].get("revenue", 0) or today_rev[current_date].get("amount", 0)
+                        if actual_revenue > 0:
+                            revenue = actual_revenue
+            except Exception:
+                pass  # Fall through to whatever was in state
+
         revenue_target = 1000  # configurable
         revenue_health = min(100, round((revenue / max(revenue_target, 1)) * 100))
 
-        # Success rate health
-        total_runs = metrics.get("total_runs", 0)
+        # Success rate health — USE PER-CYCLE METRICS when available
+        # (Cumulative counters inflate across cycles, e.g. 14 successes / 1 run = 1400%)
+        cycle_successes = metrics.get("cycle_successes", 0)
+        cycle_failures = metrics.get("cycle_failures", 0)
+        cycle_total = cycle_successes + cycle_failures
         total_successes = metrics.get("total_successes", 0)
-        success_rate = (total_successes / max(total_runs, 1)) * 100
-        success_health = round(success_rate)
+        total_runs = metrics.get("total_runs", 0)
+
+        # Use per-cycle rate if a cycle has run, fall back to cumulative
+        if cycle_total > 0:
+            success_rate = (cycle_successes / cycle_total) * 100
+            success_health = round(success_rate)
+        else:
+            success_rate = (total_successes / max(total_runs, 1)) * 100
+            success_health = min(100, round(success_rate))
 
         # Queue health -- fewer pending = healthier
         queue = TaskEngine.load_queue()
@@ -520,7 +556,9 @@ class HealthEngine:
             "dimensions": {
                 "department_health": {"score": dept_health_pct, "healthy": dept_healthy, "total": dept_total},
                 "revenue_health": {"score": revenue_health, "current": revenue, "target": revenue_target},
-                "success_rate_health": {"score": success_health, "successes": total_successes, "total": total_runs},
+                "success_rate_health": {"score": success_health, "cycle_successes": cycle_successes,
+                                        "cycle_failures": cycle_failures, "cumulative_successes": total_successes,
+                                        "cumulative_runs": total_runs},
                 "queue_health": {"score": queue_health, "pending_tasks": pending_count},
                 "task_health": {"score": task_health, "completed": completed, "failed": failed},
             },
@@ -536,6 +574,297 @@ class HealthEngine:
 
         _write_json(HEALTH_FILE, health_data)
         return health_data
+
+
+# -- Profit Engine (Phase 8 -- Daily Profit Target) ------------------------
+
+PROFIT_TARGET_FILE = ORCHESTRATOR_DIR / "profit_target.json"
+DEFAULT_DAILY_REVENUE_TARGET = 1000
+
+
+class ProfitEngine:
+    """Calculate daily revenue targets, current revenue, and gap closure.
+
+    At 05:00 the Executive Layer reads today's revenue target, finds the
+    gap between current and target, and assigns work to close that gap.
+    """
+
+    @staticmethod
+    def load() -> dict:
+        """Load current profit target state from disk."""
+        return _load_json_with_default(PROFIT_TARGET_FILE, {
+            "date": today_str(),
+            "daily_revenue_target": DEFAULT_DAILY_REVENUE_TARGET,
+            "current_revenue": 0,
+            "revenue_gap": DEFAULT_DAILY_REVENUE_TARGET,
+            "gap_closure_strategy": "default",
+            "recommendations": [],
+            "last_updated": None,
+        })
+
+    @staticmethod
+    def save(data: dict):
+        """Save profit target state to disk."""
+        data["last_updated"] = now_iso()
+        _write_json(PROFIT_TARGET_FILE, data)
+
+    @staticmethod
+    def calculate(state: dict) -> dict:
+        """Calculate daily revenue target, current revenue, and gap.
+
+        Reads actual revenue from analytics_store.json (same path as
+        HealthEngine uses), compares against daily target, and generates
+        gap-closure recommendations.
+        """
+        metrics = state.get("metrics", {})
+        current_revenue = metrics.get("last_known_revenue", 0)
+
+        # Try to get actual revenue from analytics store
+        analytics_store = BUSINESS_DIR / "Analytics" / "analytics_store.json"
+        if analytics_store.exists():
+            try:
+                analytics_data = _read_json(analytics_store)
+                if analytics_data:
+                    today_rev = analytics_data.get("metrics", {}).get("daily_revenue", {})
+                    current_date = today_str()
+                    if current_date in today_rev:
+                        actual = today_rev[current_date].get("revenue", 0) or today_rev[current_date].get("amount", 0)
+                        if actual > 0:
+                            current_revenue = actual
+            except Exception:
+                pass
+
+        target = DEFAULT_DAILY_REVENUE_TARGET
+        gap = max(0, target - current_revenue)
+        gap_pct = round((current_revenue / max(target, 1)) * 100)
+
+        recommendations = ProfitEngine._generate_recommendations(current_revenue, gap, gap_pct)
+
+        if gap <= 0:
+            strategy = "on_target"
+        elif gap_pct >= 75:
+            strategy = "minor_gap"
+        elif gap_pct >= 50:
+            strategy = "moderate_gap"
+        elif gap_pct >= 25:
+            strategy = "significant_gap"
+        else:
+            strategy = "critical_gap"
+
+        profit_data = {
+            "date": today_str(),
+            "daily_revenue_target": target,
+            "current_revenue": current_revenue,
+            "revenue_gap": gap,
+            "gap_pct": gap_pct,
+            "gap_closure_strategy": strategy,
+            "recommendations": recommendations,
+            "last_updated": now_iso(),
+        }
+
+        ProfitEngine.save(profit_data)
+        return profit_data
+
+    @staticmethod
+    def _generate_recommendations(current_revenue: float, gap: float, gap_pct: int) -> list[dict]:
+        """Generate actionable recommendations to close the revenue gap."""
+        recommendations = []
+
+        if gap <= 0:
+            recommendations.append({
+                "action": "maintain",
+                "priority": "info",
+                "message": "On track to meet daily revenue target.",
+            })
+            return recommendations
+
+        if gap_pct < 25:
+            gap_label = "critical"
+        elif gap_pct < 50:
+            gap_label = "significant"
+        elif gap_pct < 75:
+            gap_label = "moderate"
+        else:
+            gap_label = "minor"
+
+        recommendations.append({
+            "action": "close_gap",
+            "priority": "high" if gap_label in ("critical", "significant") else "medium",
+            "message": f"{gap_label.title()} revenue gap (${gap:.0f} / {gap_pct}% attainment). "
+                       f"Need ${gap:.0f} more to hit ${DEFAULT_DAILY_REVENUE_TARGET:.0f} target.",
+        })
+
+        if gap_label in ("critical", "significant"):
+            recommendations.append({
+                "action": "boost_publishing",
+                "priority": "high",
+                "message": "Increase publishing frequency with promotional content and direct CTAs.",
+            })
+            recommendations.append({
+                "action": "promote_best_sellers",
+                "priority": "high",
+                "message": "Promote best-selling products across all platforms.",
+            })
+            recommendations.append({
+                "action": "limited_offers",
+                "priority": "medium",
+                "message": "Consider limited-time bundle offers or discount campaigns.",
+            })
+        elif gap_label == "moderate":
+            recommendations.append({
+                "action": "optimize_pipeline",
+                "priority": "medium",
+                "message": "Optimize existing publishing pipeline for better conversion rates.",
+            })
+            recommendations.append({
+                "action": "review_funnel",
+                "priority": "low",
+                "message": "Review conversion funnel for bottlenecks and optimize CTAs.",
+            })
+        else:
+            recommendations.append({
+                "action": "monitor",
+                "priority": "info",
+                "message": "Continue normal operations with slight optimization focus.",
+            })
+
+        return recommendations
+
+    @staticmethod
+    def get_summary() -> str:
+        """Return a human-readable profit target summary."""
+        data = ProfitEngine.load()
+        lines = [
+            "=== Profit Target Summary ===",
+            f"Date:          {data['date']}",
+            f"Target:        ${data['daily_revenue_target']:.2f}",
+            f"Current:       ${data['current_revenue']:.2f}",
+            f"Gap:           ${data['revenue_gap']:.2f}",
+            f"Attainment:    {data['gap_pct']}%",
+            f"Strategy:      {data['gap_closure_strategy'].replace('_', ' ').title()}",
+        ]
+        if data["recommendations"]:
+            lines.append("\nRecommendations:")
+            for rec in data["recommendations"]:
+                lines.append(f"  [{rec['priority'].upper()}] {rec['message']}")
+        return "\n".join(lines)
+
+
+# -- Research ID Engine (Phase 10 -- Research Traceability) -----------------
+
+RECH_COUNTER_FILE = ORCHESTRATOR_DIR / "rech_counter.json"
+
+
+class ResearchIdEngine:
+    """Generate and validate RECH-YYYYMMDD-NNN research traceability IDs.
+
+    Every product, article, social post, and video MUST reference a
+    Research ID to maintain traceability from Research Department through
+    to final publication.
+    """
+
+    @staticmethod
+    def load_counter() -> dict:
+        """Load the RECH ID counter state."""
+        return _load_json_with_default(RECH_COUNTER_FILE, {
+            "date": today_str(),
+            "counter": 0,
+        })
+
+    @staticmethod
+    def save_counter(data: dict):
+        """Save the RECH ID counter state."""
+        _write_json(RECH_COUNTER_FILE, data)
+
+    @staticmethod
+    def generate(department: str = "research") -> str:
+        """Generate a new RECH-YYYYMMDD-NNN research traceability ID.
+
+        Args:
+            department: Originating department (default: research).
+
+        Returns:
+            RECH ID string, e.g. RECH-20260716-001.
+        """
+        counter_data = ResearchIdEngine.load_counter()
+
+        if counter_data["date"] != today_str():
+            counter_data["date"] = today_str()
+            counter_data["counter"] = 0
+
+        counter_data["counter"] += 1
+        rech_id = f"RECH-{today_str()}-{counter_data['counter']:03d}"
+        ResearchIdEngine.save_counter(counter_data)
+        return rech_id
+
+    @staticmethod
+    def validate_research_ids(campaigns: list[dict] = None) -> dict:
+        """Validate that all active campaigns reference valid Research IDs.
+
+        Scans active campaigns from product_registry and checks each for a
+        valid RECH-YYYYMMDD-NNN ID.
+
+        Args:
+            campaigns: Optional list of campaign dicts. If None, loads
+                       from product_registry.json.
+
+        Returns:
+            Dict with passed, failed, unchecked counts and details.
+        """
+        if campaigns is None:
+            products_file = BUSINESS_DIR / "Products" / "product_registry.json"
+            if products_file.exists():
+                products = _read_json(products_file) or []
+                campaigns = [{"id": p.get("id"), "name": p.get("name"),
+                              "research_id": p.get("research_id")} for p in products]
+            else:
+                campaigns = []
+
+        import re
+        rech_pattern = re.compile(r"^RECH-\d{8}-\d{3}$")
+
+        passed = []
+        failed = []
+        unchecked = []
+
+        for campaign in campaigns:
+            research_id = campaign.get("research_id") or campaign.get("rech_id") or ""
+            name = campaign.get("name", campaign.get("id", "unknown"))
+
+            if not research_id:
+                unchecked.append({
+                    "id": campaign.get("id", "?"),
+                    "name": name,
+                    "reason": "No research_id field",
+                })
+                continue
+
+            if rech_pattern.match(str(research_id)):
+                passed.append({
+                    "id": campaign.get("id", "?"),
+                    "name": name,
+                    "research_id": research_id,
+                })
+            else:
+                failed.append({
+                    "id": campaign.get("id", "?"),
+                    "name": name,
+                    "research_id": research_id,
+                    "reason": f"Invalid format: {research_id}",
+                })
+
+        return {
+            "passed": len(passed),
+            "failed": len(failed),
+            "unchecked": len(unchecked),
+            "total": len(campaigns),
+            "details": {
+                "passed_campaigns": passed,
+                "failed_campaigns": failed,
+                "unchecked_campaigns": unchecked,
+            },
+            "valid": len(failed) == 0,
+        }
 
 
 # -- Timeline Engine --------------------------------------------------------
@@ -843,6 +1172,401 @@ class RecoveryEngine:
         return result
 
 
+# -- Schedule Engine ----------------------------------------------------------
+
+class ScheduleEngine:
+    """24-hour company timetable — determines which departments run each hour.
+
+    Loads the master timetable from Operations/timetable.json and tracks
+    execution state per slot via timetable-tracker.json. Supports four
+    dispatch modes:
+      - hourly  (default) — run departments scheduled for the current hour
+      - all     — run every ACTIVE department (full sweep)
+      - catchup — run departments that missed their scheduled window
+      - heavy_ai — overnight processing mode (00:00-04:00)
+    """
+
+    @staticmethod
+    def load_timetable() -> dict:
+        """Load the 24-hour timetable from Operations/timetable.json."""
+        data = _load_json_with_default(TIMETABLE_FILE, {"slots": []})
+        return data.get("slots", [])
+
+    @staticmethod
+    def load_tracker() -> dict:
+        """Load the timetable execution tracker."""
+        return _load_json_with_default(TIMETABLE_TRACKER, {
+            "date": today_str(),
+            "completed_slots": [],
+            "missed_slots": [],
+            "last_updated": None,
+        })
+
+    @staticmethod
+    def save_tracker(tracker: dict):
+        """Save the timetable execution tracker."""
+        tracker["last_updated"] = now_iso()
+        _write_json(TIMETABLE_TRACKER, tracker)
+
+    @staticmethod
+    def get_current_hour() -> int:
+        """Return the current UTC hour (0-23)."""
+        return datetime.now(timezone.utc).hour
+
+    @staticmethod
+    def get_current_mode() -> str:
+        """Determine the current schedule mode based on the hour."""
+        hour = ScheduleEngine.get_current_hour()
+        if 0 <= hour < 4:
+            return "heavy_ai"
+        if 4 <= hour <= 23:
+            return "hourly"
+        return "off"
+
+    @staticmethod
+    def get_slot_for_hour(hour: int) -> dict | None:
+        """Return the timetable slot dict for a given hour (0-23)."""
+        slots = ScheduleEngine.load_timetable()
+        for slot in slots:
+            if slot.get("hour") == hour:
+                return slot
+        return None
+
+    @staticmethod
+    def departments_for_hour(hour: int = None) -> list[dict]:
+        """Return department dispatch configs for the given hour.
+
+        Each entry: {"department": str, "action": str, "description": str}
+        Returns an empty list if no departments are scheduled for that hour.
+        """
+        if hour is None:
+            hour = ScheduleEngine.get_current_hour()
+        slot = ScheduleEngine.get_slot_for_hour(hour)
+        if not slot:
+            return []
+        departments = slot.get("departments", [])
+        action = slot.get("action", "run")
+        desc = slot.get("description", "")
+        return [
+            {"department": d, "action": action, "description": desc}
+            for d in departments
+        ]
+
+    @staticmethod
+    def next_scheduled_slot() -> tuple[int, str, dict | None]:
+        """Find the nearest upcoming slot with departments to run.
+
+        Returns: (minutes_until, slot_label, slot_dict) or (None, "none", None)
+        if no future slots exist today.
+        """
+        now_hour = ScheduleEngine.get_current_hour()
+        slots = ScheduleEngine.load_timetable()
+        tracker = ScheduleEngine.load_tracker()
+        completed = set(tracker.get("completed_slots", []))
+
+        for slot in slots:
+            h = slot.get("hour", -1)
+            if h <= now_hour:
+                continue
+            if str(h) in completed:
+                continue
+            if not slot.get("departments"):
+                continue
+            minutes_until = (h - now_hour) * 60
+            return (minutes_until, f"H{h:02d}: {slot.get('action', 'run')}", slot)
+
+        return (None, "none", None)
+
+    @staticmethod
+    def is_active_hours() -> bool:
+        """Return True if we are within the active operating window (04:00-23:59)."""
+        hour = ScheduleEngine.get_current_hour()
+        return 4 <= hour <= 23
+
+    @staticmethod
+    def is_heavy_ai_window() -> bool:
+        """Return True during the heavy AI processing window (00:00-04:00)."""
+        hour = ScheduleEngine.get_current_hour()
+        return 0 <= hour < 4
+
+    @staticmethod
+    def hourly_report_required(hour: int = None) -> bool:
+        """Check if the current or given hour requires a report generation."""
+        if hour is None:
+            hour = ScheduleEngine.get_current_hour()
+        slot = ScheduleEngine.get_slot_for_hour(hour)
+        if slot:
+            return slot.get("report_required", False)
+        return False
+
+    @staticmethod
+    def get_report_type(hour: int = None) -> str | None:
+        """Return the report type string for the given hour, if any."""
+        if hour is None:
+            hour = ScheduleEngine.get_current_hour()
+        slot = ScheduleEngine.get_slot_for_hour(hour)
+        if slot and slot.get("report_required"):
+            return slot.get("report_type")
+        return None
+
+    @staticmethod
+    def mark_slot_completed(hour: int):
+        """Mark a timetable slot as completed for today."""
+        tracker = ScheduleEngine.load_tracker()
+        if tracker.get("date") != today_str():
+            tracker = {"date": today_str(), "completed_slots": [], "missed_slots": []}
+        completed = set(tracker.get("completed_slots", []))
+        completed.add(str(hour))
+        tracker["completed_slots"] = sorted(completed, key=int)
+        ScheduleEngine.save_tracker(tracker)
+
+    @staticmethod
+    def get_missed_slots() -> list[int]:
+        """Return hours whose slots have not been completed yet today."""
+        tracker = ScheduleEngine.load_tracker()
+        if tracker.get("date") != today_str():
+            return []
+        completed = set(tracker.get("completed_slots", []))
+        now_hour = ScheduleEngine.get_current_hour()
+        missed = []
+        for h in range(4, now_hour + 1):
+            if str(h) not in completed:
+                slot = ScheduleEngine.get_slot_for_hour(h)
+                if slot and slot.get("departments"):
+                    missed.append(h)
+        return missed
+
+    @staticmethod
+    def get_schedule_summary() -> str:
+        """Return a human-readable summary of today's schedule and progress."""
+        slots = ScheduleEngine.load_timetable()
+        tracker = ScheduleEngine.load_tracker()
+        now_hour = ScheduleEngine.get_current_hour()
+        mode = ScheduleEngine.get_current_mode()
+        completed = set(tracker.get("completed_slots", []))
+
+        lines = [
+            f"Schedule Mode: {mode.upper()}",
+            f"Current Hour:  H{now_hour:02d}",
+            f"Active Hours:  {'YES' if ScheduleEngine.is_active_hours() else 'NO (heavy AI window)'}",
+            f"",
+            f"Today's Timetable:",
+        ]
+
+        for slot in slots:
+            h = slot.get("hour", -1)
+            action = slot.get("action", "run")
+            depts = ", ".join(slot.get("departments", []))
+            status = "[OK]" if str(h) in completed else "    " if h > now_hour else "[..]"
+            if h < 4:
+                status = "[AI]"
+            lines.append(f"  H{h:02d} {status} {action:<35s} {depts}")
+
+        missed = ScheduleEngine.get_missed_slots()
+        if missed:
+            lines.append(f"\nMissed slots: {', '.join(f'H{h:02d}' for h in missed)}")
+
+        return "\n".join(lines)
+
+    @staticmethod
+    def departments_for_run_mode(state: dict, schedule_mode: str = "hourly") -> list[str]:
+        """Return the list of departments to dispatch based on schedule mode.
+
+        Args:
+            state: Current company state dict.
+            schedule_mode: One of "hourly", "all", "catchup", "heavy_ai".
+
+        Returns:
+            List of department keys to dispatch in priority order.
+        """
+        departments = DepartmentRegistry.get_all()
+        priorities = PriorityEngine.calculate(state)
+        sorted_depts = PriorityEngine.get_sorted_departments(priorities)
+
+        if schedule_mode == "all":
+            # Every ACTIVE/PARTIAL department
+            return [d for d in sorted_depts if d in departments
+                    and departments[d].get("status") in ("ACTIVE", "PARTIAL")
+                    and d != "master-orchestrator"]
+
+        if schedule_mode == "heavy_ai":
+            # Heavy processing window (00:00-04:00) — all AI processing, NO publishing
+            # Includes the heavy-ai-processing "virtual" department that runs the
+            # comprehensive heavy_ai_processing.py script with all 11 activities.
+            heavy_ai_depts = {
+                "research", "product-factory", "continuous-learning", "operations",
+                "heavy-ai-processing", "analytics",
+            }
+            return [d for d in sorted_depts if d in heavy_ai_depts
+                    and d in departments
+                    and departments[d].get("status") in ("ACTIVE", "PARTIAL")]
+
+        if schedule_mode == "catchup":
+            # Departments that missed their scheduled window
+            missed_hours = ScheduleEngine.get_missed_slots()
+            catchup_depts = set()
+            for h in missed_hours:
+                for entry in ScheduleEngine.departments_for_hour(h):
+                    catchup_depts.add(entry["department"])
+            return [d for d in sorted_depts if d in catchup_depts
+                    and d in departments
+                    and departments[d].get("status") in ("ACTIVE", "PARTIAL")]
+
+        # Default: hourly mode — departments for the current hour
+        current_depts = set()
+        for entry in ScheduleEngine.departments_for_hour():
+            current_depts.add(entry["department"])
+        return [d for d in sorted_depts if d in current_depts
+                and d in departments
+                and departments[d].get("status") in ("ACTIVE", "PARTIAL")]
+
+
+# -- Department Communication Sync --------------------------------------------
+
+class DepartmentSync:
+    """Structured communication sync chain at 05:30 daily.
+
+    Each department reads its inputs from upstream departments and
+    acknowledges today's work orders. The chain flows through all
+    14 departments in dependency order.
+    """
+
+    # Canonical communication chain per the BOS
+    COMMUNICATION_CHAIN = [
+        "research",
+        "decision-executive",
+        "product-factory",
+        "brand-design",
+        "content-factory",
+        "master-orchestrator",
+        "publishing",
+        "marketing",
+        "sales",
+        "analytics",
+        "continuous-learning",
+        "ceo-intelligence",
+        "customer-service",
+        "operations",
+    ]
+
+    @staticmethod
+    def run_communication_sync(state: dict) -> dict:
+        """Execute the 05:30 inter-department communication sync.
+
+        Each department in the chain passes structured messages to the next,
+        ensuring every department has today's work orders and upstream inputs.
+
+        Returns:
+            Dict with chain results per department.
+        """
+        print(f"\n  {'='*60}")
+        print(f"  DEPARTMENT COMMUNICATION SYNC — 05:30 Chain")
+        print(f"  {'='*60}")
+
+        chain_results = {}
+        sync_id = f"SYNC-{today_str()}-{int(time.time())}"
+
+        # Collect today's schedule context
+        current_schedule = ScheduleEngine.get_slot_for_hour(
+            ScheduleEngine.get_current_hour()
+        )
+        daily_context = {
+            "sync_id": sync_id,
+            "timestamp": now_iso(),
+            "date": today_str(),
+            "schedule_mode": ScheduleEngine.get_current_mode(),
+            "company_state": state.get("company_status", "IDLE"),
+        }
+
+        # Build work orders for each department based on today's timetable
+        work_orders = {}
+        slots = ScheduleEngine.load_timetable()
+        for slot in slots:
+            h = slot.get("hour", -1)
+            if h < 4:
+                continue  # Skip heavy AI window
+            for dept in slot.get("departments", []):
+                if dept not in work_orders:
+                    work_orders[dept] = []
+                work_orders[dept].append({
+                    "hour": h,
+                    "action": slot.get("action", "run"),
+                    "description": slot.get("description", "")[:100],
+                })
+
+        # Process the chain
+        previous_output = {}
+        for i, dept_key in enumerate(DepartmentSync.COMMUNICATION_CHAIN):
+            dept = DepartmentRegistry.get(dept_key)
+            if not dept:
+                chain_results[dept_key] = {"status": "unknown", "message": "Department not found in registry"}
+                continue
+
+            status = dept.get("status", "UNKNOWN")
+            upstream = ", ".join(dept.get("dependencies", [])) or "none"
+            today_orders = work_orders.get(dept_key, [])
+            today_actions = [o["action"] for o in today_orders] if today_orders else ["idle"]
+
+            # Build the message for this department
+            message = {
+                "department": dept_key,
+                "chain_position": i + 1,
+                "chain_total": len(DepartmentSync.COMMUNICATION_CHAIN),
+                "status": status,
+                "upstream_dependencies": upstream,
+                "today_work_orders": today_actions,
+                "upstream_inputs": {
+                    k: v.get("outcome", "no data") for k, v in previous_output.items()
+                    if k in dept.get("dependencies", [])
+                },
+                "sync_timestamp": now_iso(),
+            }
+
+            # Record the sync
+            chain_results[dept_key] = {
+                "status": "synced" if status in ("ACTIVE", "PARTIAL") else "skipped",
+                "message": message,
+            }
+
+            # Prepare output for downstream
+            previous_output[dept_key] = {
+                "outcome": "acknowledged" if status in ("ACTIVE", "PARTIAL") else "skipped",
+                "health": dept.get("health", "unknown"),
+                "work_orders": today_actions,
+            }
+
+            status_icon = "[OK]" if status in ("ACTIVE", "PARTIAL") else "[--]"
+            print(f"\n  {status_icon} {dept_key:<28s} ({status})")
+            print(f"      Dependencies: {upstream}")
+            print(f"      Work orders:  {', '.join(today_actions)}")
+
+        # Final chain summary
+        synced = sum(1 for v in chain_results.values() if v.get("status") == "synced")
+        skipped = sum(1 for v in chain_results.values() if v.get("status") == "skipped")
+        print(f"\n  Chain complete: {synced} synced, {skipped} skipped")
+
+        # Save sync record
+        sync_dir = BUSINESS_DIR / "Operations" / "Reports" / "communication-sync"
+        sync_dir.mkdir(parents=True, exist_ok=True)
+        _write_json(sync_dir / f"sync-{today_str()}.json", {
+            "sync_id": sync_id,
+            "timestamp": now_iso(),
+            "date": today_str(),
+            "chain": chain_results,
+        })
+
+        Timeline.record("milestone", "master-orchestrator",
+                        f"Department communication sync completed: {synced} depts synced")
+
+        return {
+            "sync_id": sync_id,
+            "timestamp": now_iso(),
+            "synced_departments": synced,
+            "skipped_departments": skipped,
+            "chain_results": chain_results,
+        }
+
+
 # -- Department Dispatch ---------------------------------------------------
 
 def _run_department(department_key: str, recovery: bool = False) -> dict:
@@ -929,6 +1653,12 @@ def _run_department(department_key: str, recovery: bool = False) -> dict:
             "args": [],
             "timeout": 120,
         },
+        # ── Heavy AI Processing (Phase 11 — 00:00-04:00 window) ──────────
+        "heavy-ai-processing": {
+            "script": HEAVY_AI_PROCESSING_SCRIPT,
+            "args": [],
+            "timeout": 900,
+        },
     }
 
     if department_key not in dispatch_map:
@@ -943,7 +1673,24 @@ def _run_department(department_key: str, recovery: bool = False) -> dict:
 
     config = dispatch_map[department_key]
     timeout = min(config.get("timeout", 300), 30) if recovery else config.get("timeout", 300)
+
+    # Phase 10: Generate RECH research traceability ID for research dispatch
+    rech_id = None
+    if department_key == "research":
+        rech_id = ResearchIdEngine.generate()
+        print(f"     [RECH] Research traceability ID: {rech_id}")
+
     result = _run_script(config["script"], config["args"], timeout=timeout)
+
+    # Record RECH ID in timeline metadata on success
+    if rech_id and result["success"]:
+        Timeline.record("milestone", "research",
+                        f"Research dispatch completed: {rech_id}",
+                        metadata={"rech_id": rech_id, "department": department_key})
+    elif rech_id:
+        Timeline.record("failure", "research",
+                        f"Research dispatch failed for {rech_id}",
+                        metadata={"rech_id": rech_id, "error": result.get("error", "unknown")})
 
     # Update registry
     DepartmentRegistry.update_health(department_key, "healthy" if result["success"] else "failed")
@@ -997,18 +1744,33 @@ def _write_improvement_ticket(department: str, error_info: str, recovery_ticket:
 
 # -- Master Run -------------------------------------------------------------
 
-def run_full_cycle(state: dict) -> dict:
-    """Execute the full company orchestration cycle."""
+def run_full_cycle(state: dict, schedule_mode: str = "hourly") -> dict:
+    """Execute a company orchestration cycle for the given schedule mode.
+
+    Args:
+        state: Current company state dict.
+        schedule_mode: One of "hourly", "all", "catchup", "heavy_ai".
+                       "hourly" only runs departments scheduled for the current hour.
+    """
     cycle_id = StateEngine.generate_cycle_id()
     state["current_cycle_id"] = cycle_id
     state["company_status"] = "RUNNING"
     StateEngine.save(state)
 
+    mode_label = schedule_mode.upper()
+    current_hour = ScheduleEngine.get_current_hour()
+
     print(f"\n{'='*60}")
-    print(f"  MASTER ORCHESTRATOR -- Full Company Cycle")
+    print(f"  MASTER ORCHESTRATOR -- Company Cycle [{mode_label}]")
     print(f"  Cycle: {cycle_id}")
+    print(f"  Hour:  H{current_hour:02d}")
     print(f"  Time:  {now_iso()}")
     print(f"{'='*60}")
+
+    # Reset per-cycle metrics for accurate health calculation
+    # (Prevents success_rate from accumulating across cycles, e.g. 14/1 = 1400%)
+    state["metrics"]["cycle_successes"] = 0
+    state["metrics"]["cycle_failures"] = 0
 
     # Step 1: Process pending events
     print(f"\n  1. PROCESSING EVENTS...")
@@ -1023,20 +1785,71 @@ def run_full_cycle(state: dict) -> dict:
     print(f"\n  2. CALCULATING PRIORITIES...")
     priorities = PriorityEngine.calculate(state)
     state["priorities"] = priorities
-    sorted_depts = PriorityEngine.get_sorted_departments(priorities)
-    dept_list = [(d, priorities.get(d, 99)) for d in sorted_depts if d in DepartmentRegistry.get_all()]
-    print(f"     Priority order:")
-    for dept_key, pri in dept_list[:8]:
+
+    # Step 2.5: Daily Profit Target (Phase 8 -- Revenue Gap Closure)
+    # Calculate current revenue vs target and generate gap-closure work orders.
+    if current_hour >= 5:  # Only during daytime hours (after 04:00 heavy AI window)
+        print(f"\n  2.5 DAILY PROFIT TARGET...")
+        profit = ProfitEngine.calculate(state)
+        gap = profit["revenue_gap"]
+        pct = profit["gap_pct"]
+        print(f"     Target: ${profit['daily_revenue_target']:.0f}  "
+              f"Current: ${profit['current_revenue']:.0f}  "
+              f"Gap: ${gap:.0f}  ({pct}%)")
+        strategy = profit["gap_closure_strategy"]
+        print(f"     Strategy: {strategy.replace('_', ' ').title()}")
+        state["profit_target"] = profit
+        if gap > 0 and pct < 50:
+            print(f"     [ALERT] Revenue gap critical -- prioritize revenue-generating work")
+        Timeline.record("decision", "master-orchestrator",
+                        f"Profit target: ${profit['current_revenue']:.0f}/${profit['daily_revenue_target']:.0f} "
+                        f"attained ({profit['gap_pct']}%)",
+                        metadata={"revenue_gap": gap, "gap_pct": pct, "strategy": strategy})
+    else:
+        print(f"\n  2.5 PROFIT TARGET — skipped (heavy AI window, hour {current_hour})")
+
+    # Determine which departments to run based on schedule_mode
+    if schedule_mode == "hourly":
+        dept_list = ScheduleEngine.departments_for_run_mode(state, schedule_mode)
+        slot_info = ScheduleEngine.get_slot_for_hour(current_hour)
+        if slot_info:
+            print(f"     Schedule: H{current_hour:02d} — {slot_info.get('action', 'run')}")
+            print(f"     Description: {slot_info.get('description', '')[:120]}")
+    else:
+        all_depts = PriorityEngine.get_sorted_departments(priorities)
+        dept_list = ScheduleEngine.departments_for_run_mode(state, schedule_mode)
+        if schedule_mode == "heavy_ai":
+            print(f"     Heavy AI Window — research, product, learning, operations only")
+        elif schedule_mode == "catchup":
+            missed = ScheduleEngine.get_missed_slots()
+            print(f"     Catchup mode — running departments from missed slots: {[f'H{h:02d}' for h in missed]}")
+        elif schedule_mode == "all":
+            print(f"     Full sweep — every ACTIVE department")
+
+    dept_priorities = [(d, priorities.get(d, 99)) for d in dept_list]
+    print(f"     Departments to dispatch: {len(dept_priorities)}")
+    for dept_key, pri in dept_priorities:
         dept = DepartmentRegistry.get(dept_key)
         status = dept.get("status", "UNKNOWN") if dept else "UNKNOWN"
         print(f"       [{pri}] {dept_key:<25s} {status}")
-    if len(dept_list) > 8:
-        print(f"       ... and {len(dept_list) - 8} more")
 
-    # Step 3: Dispatch departments CONCURRENTLY (each in its own thread)
+    # Step 3: Department Communication Sync (05:30 chain)
+    # Runs when schedule includes communication-relevant departments
+    # or explicitly triggered via "all" or "catchup" mode.
+    run_sync = (schedule_mode == "all"
+                or schedule_mode == "catchup"
+                or (schedule_mode == "hourly" and current_hour == 5))
+    if run_sync:
+        print(f"\n  3. DEPARTMENT COMMUNICATION SYNC...")
+        sync_result = DepartmentSync.run_communication_sync(state)
+        state["last_communication_sync"] = sync_result
+    else:
+        print(f"\n  3. DEPARTMENT COMMUNICATION SYNC — skipped (hour {current_hour})")
+
+    # Step 4: Dispatch departments CONCURRENTLY (each in its own thread)
     # Departments run in parallel with individual timeouts so no single
     # blocked department can hold up the entire company.
-    print(f"\n  3. DISPATCHING DEPARTMENTS (CONCURRENT)...")
+    print(f"\n  4. DISPATCHING DEPARTMENTS (CONCURRENT)...")
 
     results = {}
     state_lock = threading.Lock()
@@ -1052,6 +1865,11 @@ def run_full_cycle(state: dict) -> dict:
         if status not in ("ACTIVE", "PARTIAL"):
             print(f"     SKIP  {dept_key:<25s} ({status})")
             return dept_key, {"success": True, "note": f"skipped ({status})"}
+
+        # Phase 11 enforcement: NO publishing during heavy AI window (00:00-04:00)
+        if dept_key == "publishing" and ScheduleEngine.is_heavy_ai_window():
+            print(f"     SKIP  {dept_key:<25s} (heavy AI window — no publishing allowed)")
+            return dept_key, {"success": True, "note": "blocked by heavy AI window"}
 
         print(f"     RUN   {dept_key:<25s} (priority {pri})")
         task = TaskEngine.add_task(dept_key, "orchestrated-run",
@@ -1073,6 +1891,7 @@ def run_full_cycle(state: dict) -> dict:
                     "result": f"Completed in {result.get('duration_s', 0)}s",
                 })
                 state["metrics"]["total_successes"] = state["metrics"].get("total_successes", 0) + 1
+                state["metrics"]["cycle_successes"] = state["metrics"].get("cycle_successes", 0) + 1
                 print(f"  [{dept_key}] [OK] Completed ({result.get('duration_s', 0)}s)")
                 Timeline.record("success", dept_key,
                                 f"Orchestrated run completed in {result.get('duration_s', 0)}s")
@@ -1085,6 +1904,7 @@ def run_full_cycle(state: dict) -> dict:
                     "failure_reason": str(error_msg)[:200],
                 })
                 state["metrics"]["total_failures"] = state["metrics"].get("total_failures", 0) + 1
+                state["metrics"]["cycle_failures"] = state["metrics"].get("cycle_failures", 0) + 1
                 print(f"  [{dept_key}] [FAIL] {str(error_msg)[:80]}...")
                 Timeline.record("failure", dept_key, "Orchestrated run failed")
                 # Try recovery
@@ -1100,6 +1920,7 @@ def run_full_cycle(state: dict) -> dict:
                     })
                     print(f"  [{dept_key}] [OK] Recovered")
                     state["metrics"]["total_successes"] = state["metrics"].get("total_successes", 0) + 1
+                    state["metrics"]["cycle_successes"] = state["metrics"].get("cycle_successes", 0) + 1
                     state["metrics"]["total_recoveries"] = state["metrics"].get("total_recoveries", 0) + 1
                 else:
                     print(f"  [{dept_key}] [FAIL] Recovery incomplete -- ticket: {recovery.get('recovery_ticket', 'N/A')}")
@@ -1109,7 +1930,7 @@ def run_full_cycle(state: dict) -> dict:
         return dept_key, result
 
     # Build dispatch list (skip orchestrator itself)
-    dispatch_items = [(k, p) for k, p in dept_list if k != "master-orchestrator"]
+    dispatch_items = [(k, p) for k, p in dept_priorities if k != "master-orchestrator"]
     num_workers = min(8, len(dispatch_items))
 
     with ThreadPoolExecutor(max_workers=num_workers) as executor:
@@ -1120,8 +1941,8 @@ def run_full_cycle(state: dict) -> dict:
             except Exception as exc:
                 print(f"     [ERROR] Department dispatch raised exception: {exc}")
 
-    # Step 4: Recalculate health
-    print(f"\n  4. COMPANY HEALTH...")
+    # Step 5: Recalculate health
+    print(f"\n  5. COMPANY HEALTH...")
     departments = DepartmentRegistry.get_all()
     health = HealthEngine.calculate(state, departments)
     state["health_score"] = health["overall"]
@@ -1140,16 +1961,32 @@ def run_full_cycle(state: dict) -> dict:
         dim_score = dim_data.get("score", 0)
         print(f"       {dim_name:<25s} {dim_score}/100")
 
-    # Step 5: Update state metrics
-    print(f"\n  5. FINALIZING...")
+    # Step 6: Update state metrics + track timetable
+    print(f"\n  6. FINALIZING...")
+
+    # Mark the current hour slot as completed in hourly mode
+    if schedule_mode == "hourly":
+        ScheduleEngine.mark_slot_completed(current_hour)
+        print(f"     Slot H{current_hour:02d} marked completed")
+        report_type = ScheduleEngine.get_report_type(current_hour)
+        if report_type:
+            print(f"     Report required: {report_type}")
+
+    elif schedule_mode == "catchup":
+        # Mark every missed slot as completed
+        for h in ScheduleEngine.get_missed_slots():
+            ScheduleEngine.mark_slot_completed(h)
+            print(f"     Caught up slot H{h:02d}")
+
     state["metrics"]["total_runs"] = state["metrics"].get("total_runs", 0) + 1
     state["company_status"] = "IDLE"
     StateEngine.save(state)
-    Timeline.record("milestone", "master-orchestrator", f"Full company cycle completed: {cycle_id}")
+    Timeline.record("milestone", "master-orchestrator",
+                    f"Company cycle [{mode_label}] completed: {cycle_id}")
     print(f"     Cycle complete: {cycle_id}")
 
     print(f"\n{'='*60}")
-    print(f"  CYCLE COMPLETE")
+    print(f"  CYCLE COMPLETE [{mode_label}]")
     print(f"{'='*60}")
 
     return {
@@ -1317,13 +2154,21 @@ def main():
     )
     parser.add_argument("--status", action="store_true", help="Full company status dashboard")
     parser.add_argument("--health", action="store_true", help="Company health scores")
-    parser.add_argument("--run", action="store_true", help="Run full company cycle")
+    parser.add_argument("--run", action="store_true", help="Run company cycle (use --mode to set dispatch mode)")
+    parser.add_argument("--mode", type=str, default="hourly", choices=["hourly", "all", "catchup", "heavy_ai"],
+                        help="Schedule mode for --run (default: hourly)")
+    parser.add_argument("--schedule-engine", action="store_true",
+                        help="Show ScheduleEngine timetable summary and progress")
     parser.add_argument("--sync", action="store_true", help="Synchronise state from master orchestrator")
     parser.add_argument("--dispatch", type=str, metavar="DEPARTMENT", help="Dispatch work to one department")
     parser.add_argument("--recover", type=str, metavar="DEPARTMENT", help="Start failure recovery for a department")
     parser.add_argument("--timeline", action="store_true", help="Show master timeline")
     parser.add_argument("--schedule", action="store_true", help="Show today's schedule")
     parser.add_argument("--report", action="store_true", help="Generate CEO report")
+    parser.add_argument("--profit-target", action="store_true",
+                        help="Show daily revenue target, current revenue, and gap")
+    parser.add_argument("--research-validate", action="store_true",
+                        help="Validate Research IDs for all active campaigns")
     parser.add_argument("--event", type=str, nargs="*", metavar="TYPE [DATA]", help="Fire an event")
 
     # Task commands
@@ -1359,7 +2204,17 @@ def main():
         show_health_dashboard(state)
 
     elif args.run:
-        run_full_cycle(state)
+        run_full_cycle(state, schedule_mode=args.mode)
+
+    elif args.schedule_engine:
+        print(f"\n{'='*60}")
+        print(f"  SCHEDULE ENGINE — Timetable Status")
+        print(f"{'='*60}\n")
+        print(ScheduleEngine.get_schedule_summary())
+        next_slot = ScheduleEngine.next_scheduled_slot()
+        if next_slot[0] is not None:
+            print(f"\n  Next scheduled: in ~{next_slot[0]} min ({next_slot[1]})")
+        print()
 
     elif args.dispatch:
         dept_key = args.dispatch
@@ -1430,6 +2285,34 @@ def main():
         print(f"  Health Score: {report['health_score']}/100")
         print(f"  Active Departments: {report['department_summary']['active']}")
         print(f"  Pending Tasks: {report['task_summary']['pending']}")
+
+    elif args.profit_target:
+        print(f"\n{'='*60}")
+        print(f"  PROFIT TARGET — Revenue Gap Analysis (Phase 8)")
+        print(f"{'='*60}\n")
+        profit = ProfitEngine.calculate(state)
+        print(ProfitEngine.get_summary())
+        print()
+
+    elif args.research_validate:
+        print(f"\n{'='*60}")
+        print(f"  RESEARCH TRACEABILITY — Validate Research IDs (Phase 10)")
+        print(f"{'='*60}\n")
+        result = ResearchIdEngine.validate_research_ids()
+        print(f"  Total campaigns:  {result['total']}")
+        print(f"  Passed:           {result['passed']}")
+        print(f"  Failed:           {result['failed']}")
+        print(f"  Unchecked:        {result['unchecked']}")
+        print(f"  Overall status:   {'[OK] PASS' if result['valid'] else '[FAIL] ISSUES FOUND'}")
+        if result['details'].get('failed_campaigns'):
+            print(f"\n  Failed Campaigns:")
+            for camp in result['details']['failed_campaigns']:
+                print(f"    [FAIL] {camp['name']} — {camp.get('reason', 'invalid')}")
+        if result['details'].get('unchecked_campaigns'):
+            print(f"\n  Unchecked Campaigns:")
+            for camp in result['details']['unchecked_campaigns']:
+                print(f"    [WARN] {camp['name']} — {camp.get('reason', 'no ID')}")
+        print()
 
     elif args.event is not None:
         event_type = args.event[0] if args.event else ""
