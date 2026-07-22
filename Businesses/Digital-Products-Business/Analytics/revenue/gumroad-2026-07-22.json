@@ -1,0 +1,50 @@
+{
+  "report_id": "GR-2026-07-22-001",
+  "date": "2026-07-22",
+  "revenue": {
+    "today": null,
+    "yesterday": null,
+    "this_week": 0.0,
+    "this_month": 0.0,
+    "all_time": 0.0,
+    "daily_target": 71,
+    "vs_target_pct": null,
+    "vs_yesterday_pct": null
+  },
+  "products": [
+    {
+      "name": "Professional Wellness Report Canva Template",
+      "price": 10.0,
+      "sales_today": 0,
+      "total_sales": 0,
+      "total_revenue": 0.0
+    },
+    {
+      "name": "The Calm Mind Blueprint Toolkit: A Guided Workbook to Manage Anxiety & Build Lasting Calm",
+      "price": 17.0,
+      "sales_today": 0,
+      "total_sales": 0,
+      "total_revenue": 0.0
+    },
+    {
+      "name": "The Calm Mind Blueprint- 21 Proven Steps to Overcome Chronic Anxiety, Silence the Overthinking, and Reclaim Your Peace",
+      "price": 25.0,
+      "sales_today": 0,
+      "total_sales": 0,
+      "total_revenue": 0.0
+    },
+    {
+      "name": "pic",
+      "price": 15.0,
+      "sales_today": 0,
+      "total_sales": 0,
+      "total_revenue": 0.0
+    }
+  ],
+  "customers": {
+    "new_customers_today": 0,
+    "total_customers": 0,
+    "repeat_customers": 0
+  },
+  "summary": "Gumroad Store: Blueprint Studios\nProducts: 3/4 published | Total Sales: 0 | All-Time Revenue: $0.00\nStatus: Pre-launch / zero sales. Revenue pipelines not yet active.\nDaily target: $71 — not met (no revenue). Focus on publishing pipeline and marketing activation.\n  • Professional Wellness Report Canva Template — $10.00, 0 sales, $0.00 revenue\n  • The Calm Mind Blueprint Toolkit: A Guided Workbook — $17.00, 0 sales, $0.00 revenue\n  • The Calm Mind Blueprint- 21 Proven Steps to Overco — $25.00, 0 sales, $0.00 revenue\n  • pic — $15.00, 0 sales, $0.00 revenue"
+}

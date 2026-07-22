@@ -2,7 +2,7 @@
   "company_status": "IDLE",
   "last_wake": "2026-07-21T00:00:00Z",
   "last_sleep": null,
-  "current_cycle_id": "CYCLE-2026-07-21-78547",
+  "current_cycle_id": "CYCLE-2026-07-22-3196",
   "departments": {
     "analytics": {
       "last_event": "revenue-spike",
@@ -66,8 +66,8 @@
     }
   },
   "metrics": {
-    "total_runs": 14,
-    "total_successes": 58,
+    "total_runs": 15,
+    "total_successes": 71,
     "total_failures": 7,
     "total_recoveries": 7,
     "uptime_percentage": 100.0,
@@ -89,7 +89,7 @@
     "decision-executive": 2,
     "ceo-intelligence": 0
   },
-  "health_score": 146,
-  "last_updated": "2026-07-21T21:55:13Z",
+  "health_score": 159,
+  "last_updated": "2026-07-22T01:03:23Z",
   "last_synced": "2026-07-21T14:07:51Z"
 }

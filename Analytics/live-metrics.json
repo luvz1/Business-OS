@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-07-21 15:07:59",
+  "timestamp": "2026-07-21 20:41:11",
   "date": "2026-07-21",
   "queue": {
     "total": 608,
@@ -15,21 +15,21 @@
     "days": 16
   },
   "posts": {
-    "today": 55,
-    "all_time": 926,
+    "today": 57,
+    "all_time": 937,
     "by_platform": {
       "Pinterest": 174,
       "TikTok": 280,
-      "Instagram Story": 206,
+      "Instagram Story": 212,
       "Instagram": 25,
       "Medium": 41,
-      "Reddit": 136,
-      "Quora": 48,
+      "Reddit": 137,
+      "Quora": 49,
       "Bluesky": 2,
       "System": 4,
       "YouTube": 1,
       "X": 1,
-      "TikTok (PHOTO)": 6,
+      "TikTok (PHOTO)": 9,
       "Instagram (POST)": 2
     }
   },

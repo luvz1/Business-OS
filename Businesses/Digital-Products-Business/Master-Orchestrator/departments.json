@@ -1,6 +1,6 @@
 {
   "description": "Master Department Registry — every department in the company, its status, capabilities, dependencies, and health.",
-  "last_updated": "2026-07-21T21:55:13Z",
+  "last_updated": "2026-07-22T01:03:23Z",
   "departments": {
     "master-orchestrator": {
       "name": "Master Orchestrator",
@@ -52,7 +52,7 @@
         "master-orchestrator"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:49:09Z",
+      "last_run": "2026-07-22T00:53:19Z",
       "next_run": null,
       "average_runtime_s": 60,
       "success_rate": 1.0,
@@ -99,7 +99,7 @@
         "master-orchestrator"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:55:13Z",
+      "last_run": "2026-07-22T01:03:23Z",
       "next_run": null,
       "average_runtime_s": 300,
       "success_rate": 1.0,
@@ -140,7 +140,7 @@
         "research"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:51:23Z",
+      "last_run": "2026-07-22T00:54:52Z",
       "next_run": null,
       "average_runtime_s": 45,
       "success_rate": 1.0,
@@ -179,7 +179,7 @@
         "research"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:49:28Z",
+      "last_run": "2026-07-22T00:54:05Z",
       "next_run": null,
       "average_runtime_s": 600,
       "success_rate": 0.0,
@@ -215,7 +215,7 @@
         "master-orchestrator"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:49:07Z",
+      "last_run": "2026-07-22T00:53:16Z",
       "next_run": null,
       "average_runtime_s": 120,
       "success_rate": 1.0,
@@ -256,7 +256,7 @@
         "brand-design"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:49:43Z",
+      "last_run": "2026-07-22T00:53:51Z",
       "next_run": null,
       "average_runtime_s": 180,
       "success_rate": 0.0,
@@ -295,7 +295,7 @@
         "publishing"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:49:07Z",
+      "last_run": "2026-07-22T00:53:16Z",
       "next_run": null,
       "average_runtime_s": 0,
       "success_rate": 0.0,
@@ -333,7 +333,7 @@
         "marketing"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:49:10Z",
+      "last_run": "2026-07-22T00:53:19Z",
       "next_run": null,
       "average_runtime_s": 0,
       "success_rate": 0.0,
@@ -373,7 +373,7 @@
         "continuous-learning"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:49:08Z",
+      "last_run": "2026-07-22T00:53:17Z",
       "next_run": null,
       "average_runtime_s": 0,
       "success_rate": 0.0,
@@ -410,7 +410,7 @@
         "continuous-learning"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:49:07Z",
+      "last_run": "2026-07-22T00:53:16Z",
       "next_run": null,
       "average_runtime_s": 30,
       "success_rate": 1.0,
@@ -448,7 +448,7 @@
         "product-factory"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:49:07Z",
+      "last_run": "2026-07-22T00:53:17Z",
       "next_run": null,
       "average_runtime_s": 0,
       "success_rate": 0.0,
@@ -482,7 +482,7 @@
         "master-orchestrator"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:49:13Z",
+      "last_run": "2026-07-22T00:53:25Z",
       "next_run": null,
       "average_runtime_s": 0,
       "success_rate": 0.0,
@@ -515,7 +515,7 @@
         "master-orchestrator"
       ],
       "health": "healthy",
-      "last_run": "2026-07-21T21:49:07Z",
+      "last_run": "2026-07-22T00:53:16Z",
       "next_run": null,
       "average_runtime_s": 10,
       "success_rate": 0.0,

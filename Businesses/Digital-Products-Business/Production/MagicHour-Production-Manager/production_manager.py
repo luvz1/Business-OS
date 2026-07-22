@@ -39,7 +39,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent.parent.pare
 from config import OUTPUT_DIR, now_iso, short_id, safe, get_logger
 
 from .account_pool import AccountPool
-from .api_rotation import PLATFORM_ROTATION, SEGMENT_LABELS
+from .api_rotation import PLATFORM_ROTATION, SEGMENT_LABELS, PlatformPoolManager
 
 logger = get_logger("magichour")
 
@@ -67,9 +67,11 @@ class MagicHourProductionManager:
     def __init__(self):
         self.id = short_id()
         self.account_pool = AccountPool()
+        self.platform_pool = PlatformPoolManager(self.account_pool)
         self.render_log: list[dict] = []
         self._current_job: dict = {}  # Current session's single job
         self._last_dispatch_id: Optional[str] = None
+        self._render_mode: str = "magichour"  # "magichour" or "moneyprinter"
 
     @property
     def last_dispatch_id(self) -> Optional[str]:
@@ -108,6 +110,9 @@ class MagicHourProductionManager:
         # Use canonical config from api_rotation.py
         config = PLATFORM_ROTATION.get(platform, PLATFORM_ROTATION["tiktok"])
         total_s = duration_s or config["total_s"]
+        pool_name = config.get("pool_name", platform.replace("_reel", "").replace("_v2", ""))
+        render_mode = config.get("render_mode", "magichour")
+        self._render_mode = render_mode
 
         scenes = scene_plan.get("scenes", [])
         if not scenes:
@@ -117,11 +122,18 @@ class MagicHourProductionManager:
 
         logger.info("Rendering started",
                      extra={"platform": platform, "duration_s": total_s,
-                            "dispatch_id": dispatch_id})
+                            "render_mode": render_mode, "dispatch_id": dispatch_id})
+
+        # Route to V2 renderer for MoneyPrinter Turbo (YouTube V2)
+        if render_mode == "moneyprinter" and platform == "youtube_v2":
+            return self._render_v2(scene_plan, topic, total_s, config, pool_name, dispatch_id, quality_tracker)
 
         # Phase 1: Build single job
         prompt = self._extract_prompt(scenes[0], topic)
-        account_id = config["accounts"][0]
+
+        # Get account from platform pool
+        account = self.platform_pool.get_account(pool_name)
+        account_id = str(account.get("account", "")) if account else str(config["accounts"][0])
 
         self._current_job = {
             "segment_index": 0,
@@ -139,7 +151,7 @@ class MagicHourProductionManager:
         }
 
         # Phase 2: Execute the single job with retry across accounts
-        self._execute_job(self._current_job, platform)
+        self._execute_job(self._current_job, platform, pool_name)
 
         # Phase 3: Collect result
         clip_path = Path(self._current_job.get("downloaded_path", ""))
@@ -196,17 +208,25 @@ class MagicHourProductionManager:
 
     # ── Job Execution ──────────────────────────────────────────────────────
 
-    def _execute_job(self, job: dict, platform: str = "tiktok"):
-        """Execute a single video job with retry across accounts."""
+    def _execute_job(self, job: dict, platform: str = "tiktok", pool_name: str = "tiktok"):
+        """Execute a single video job with retry across accounts.
+
+        Args:
+            job: Job dict with prompt, duration, retry state.
+            platform: Target platform key.
+            pool_name: Platform pool name for rotation tracking.
+        """
         logger.debug("Executing render", extra={"label": job["label"],
-                      "account": job["account_id"]})
+                      "account": job["account_id"], "pool": pool_name})
 
         while job["retries"] < job["max_retries"]:
             # Get account (try preferred first, then rotate)
             exclude = [] if job["retries"] == 0 else [job["account_id"]]
-            account = self.account_pool.next_healthy(
-                preferred_account=job["account_id"],
-                exclude=exclude,
+            account = self.platform_pool.get_account(pool_name) if job["retries"] > 0 else (
+                self.account_pool.next_healthy(
+                    preferred_account=job["account_id"],
+                    exclude=exclude,
+                )
             )
             if not account:
                 logger.error("No healthy accounts",
@@ -223,8 +243,8 @@ class MagicHourProductionManager:
             pid = self._submit_job(token, job["prompt"], job["label"],
                                     job["duration_s"])
             if not pid:
-                self.account_pool.record_usage(
-                    account_id, success=False, status_code=0,
+                self.platform_pool.record_usage(
+                    pool_name, account_id, success=False, status_code=0,
                     error="submission_failed"
                 )
                 job["retries"] += 1
@@ -241,8 +261,8 @@ class MagicHourProductionManager:
                 )
                 job["error"] = str(error_msg)[:200]
                 status_code = result_data.get("http_status", 0) if result_data else 0
-                self.account_pool.record_usage(
-                    account_id, success=False, status_code=status_code,
+                self.platform_pool.record_usage(
+                    pool_name, account_id, success=False, status_code=status_code,
                     error=job["error"]
                 )
                 job["retries"] += 1
@@ -256,16 +276,16 @@ class MagicHourProductionManager:
                 job["result"] = result_data
 
                 credits = job["duration_s"] * 24  # rough estimate
-                self.account_pool.record_usage(
-                    account_id, credits_used=credits, success=True
+                self.platform_pool.record_usage(
+                    pool_name, account_id, credits_used=credits, success=True
                 )
                 logger.debug("Render complete",
                               extra={"label": job["label"], "account": account_id})
                 return
             else:
                 job["error"] = "download_failed"
-                self.account_pool.record_usage(
-                    account_id, success=False, status_code=0,
+                self.platform_pool.record_usage(
+                    pool_name, account_id, success=False, status_code=0,
                     error="download_failed"
                 )
                 job["retries"] += 1
@@ -429,6 +449,190 @@ class MagicHourProductionManager:
         mb = final.stat().st_size / (1024 * 1024)
         logger.info("Upscale complete", extra={"name": final.name, "mb": f"{mb:.1f}"})
         return final
+
+    # ── V2 Renderer: MoneyPrinter Turbo (YouTube V2, 20s, 16:9, 720p native) ──
+
+    def _render_v2(
+        self,
+        scene_plan: dict,
+        topic: str,
+        total_s: int,
+        config: dict,
+        pool_name: str,
+        dispatch_id: str = "",
+        quality_tracker: Any = None,
+    ) -> dict:
+        """Render a YouTube V2 educational video via MoneyPrinter Turbo.
+
+        20s duration, 16:9 landscape, 720p native (no upscale needed).
+        Uses the YouTube pool (accounts 8-11).
+
+        Args:
+            scene_plan: Scene plan from Creative Director.
+            topic: Content topic.
+            total_s: Total duration (20s default).
+            config: Platform rotation config for youtube_v2.
+            pool_name: Platform pool name ("youtube").
+            dispatch_id: Decision Engine dispatch ID for audit.
+            quality_tracker: Optional DecisionQualityTracker.
+
+        Returns:
+            Dict with video_path, success, reports.
+        """
+        if dispatch_id:
+            self._last_dispatch_id = dispatch_id
+
+        scenes = scene_plan.get("scenes", [])
+        prompt = self._extract_prompt(scenes[0], topic) if scenes else topic
+
+        # Get account from YouTube pool
+        account = self.platform_pool.get_account(pool_name)
+        account_id = str(account.get("account", "")) if account else str(config["accounts"][0])
+        token = self.account_pool.get_token(account_id)
+
+        logger.info("V2 render started",
+                     extra={"platform": "youtube_v2", "duration_s": total_s,
+                            "account": account_id, "dispatch_id": dispatch_id})
+
+        # MoneyPrinter Turbo API endpoint (separate from MagicHour V1)
+        aspect_ratio = config.get("aspect_ratio", "16:9")
+        resolution = config.get("resolution", "720p")
+
+        # Build job
+        job = {
+            "segment_index": 0,
+            "label": "Educational Video",
+            "account_id": account_id,
+            "prompt": prompt,
+            "duration_s": total_s,
+            "retries": 0,
+            "max_retries": MAX_RETRIES,
+            "status": "pending",
+            "project_id": "",
+            "downloaded_path": "",
+            "result": {},
+            "error": "",
+        }
+        self._current_job = job
+
+        # Submit to V2 API (MoneyPrinter Turbo)
+        v2_url = "https://api.magichour.ai/v1/video-projects"
+        payload = {
+            "name": f"Educational - {datetime.now(timezone.utc).strftime('%H:%M')}",
+            "end_seconds": total_s,
+            "style": {"prompt": prompt},
+            "aspect_ratio": aspect_ratio,
+            "fps": 24,
+            "resolution": resolution,
+            "model": "moneyprinter-turbo",
+        }
+
+        try:
+            resp = requests.post(
+                v2_url,
+                headers=self._headers(token),
+                json=payload,
+                timeout=30,
+            )
+        except requests.RequestException as e:
+            logger.error("V2 API connection error", extra={"error": str(e)})
+            return self._v2_fail_result(job, topic, total_s, pool_name, account_id,
+                                        f"api_error: {e}", dispatch_id)
+
+        if resp.status_code not in (200, 201):
+            logger.error("V2 API submission failed",
+                          extra={"status": resp.status_code, "text": resp.text[:200]})
+            self.platform_pool.record_usage(
+                pool_name, account_id, success=False,
+                status_code=resp.status_code, error=resp.text[:200],
+            )
+            return self._v2_fail_result(job, topic, total_s, pool_name, account_id,
+                                        f"submission_failed: {resp.status_code}", dispatch_id)
+
+        data = resp.json()
+        pid = data.get("id", "")
+        job["project_id"] = pid
+
+        # Poll for completion
+        result_data = self._poll_job(token, pid, "V2 Educational")
+        if not result_data or result_data.get("status") != "complete":
+            error = (result_data.get("error", {}).get("message", "poll_failed")
+                     if result_data else "poll_failed")
+            logger.error("V2 render poll failed", extra={"error": error})
+            self.platform_pool.record_usage(
+                pool_name, account_id, success=False, error=str(error),
+            )
+            return self._v2_fail_result(job, topic, total_s, pool_name, account_id,
+                                        f"poll_failed: {error}", dispatch_id)
+
+        # Download the result
+        clip = self._download_result(result_data, pid, "V2_Educational")
+        if not clip or not clip.exists():
+            self.platform_pool.record_usage(
+                pool_name, account_id, success=False, error="download_failed",
+            )
+            return self._v2_fail_result(job, topic, total_s, pool_name, account_id,
+                                        "download_failed", dispatch_id)
+
+        # V2 renders at native 720p — no upscale needed, just rename
+        output_name = f"moneyprinter_youtube_{short_id()}.mp4"
+        final_path = OUTPUT_DIR / "magichour" / output_name
+        final_path.parent.mkdir(parents=True, exist_ok=True)
+
+        import shutil
+        shutil.copy2(str(clip), str(final_path))
+
+        credits = total_s * 24
+        self.platform_pool.record_usage(
+            pool_name, account_id, credits_used=credits, success=True,
+        )
+
+        job["status"] = "complete"
+        job["downloaded_path"] = str(clip)
+
+        result = {
+            "video_path": str(final_path) if final_path.exists() else "",
+            "video_download_path": str(clip) if clip.exists() else "",
+            "job": job,
+            "success": final_path.exists(),
+            "platform": "youtube_v2",
+            "duration_s": total_s,
+            "account_used": account_id,
+            "reports": self._generate_reports(),
+            "render_id": self.id,
+            "dispatch_id": dispatch_id,
+            "render_mode": "moneyprinter",
+        }
+
+        self.render_log.append(result)
+        logger.info("V2 render complete OK",
+                     extra={"video": result["video_path"][:60], "dispatch_id": dispatch_id})
+        self._record_quality(result, quality_tracker, dispatch_id)
+        return result
+
+    def _v2_fail_result(
+        self, job: dict, topic: str, total_s: int,
+        pool_name: str, account_id: str, reason: str, dispatch_id: str,
+    ) -> dict:
+        """Build a failure result for V2 renders."""
+        job["status"] = "failed"
+        job["error"] = reason
+        result = {
+            "video_path": "",
+            "video_download_path": "",
+            "job": job,
+            "success": False,
+            "reason": reason,
+            "reports": self._generate_reports(),
+            "dispatch_id": dispatch_id,
+            "platform": "youtube_v2",
+            "account_used": account_id,
+            "render_id": self.id,
+            "render_mode": "moneyprinter",
+        }
+        self.render_log.append(result)
+        logger.error("V2 render failed", extra={"reason": reason, "dispatch_id": dispatch_id})
+        return result
 
     # ── Quality Tracking ────────────────────────────────────────────────────
 

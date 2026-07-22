@@ -11,7 +11,7 @@
         "platform": "gumroad",
         "source": "Business-Intelligence",
         "collected_at": "2026-07-16T14:35:20Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "long-term"
       },
       "product:toolkit": {
@@ -24,7 +24,7 @@
         "platform": "gumroad",
         "source": "Business-Intelligence",
         "collected_at": "2026-07-16T14:35:20Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "long-term"
       },
       "product:the-calm-mind-blueprint": {
@@ -37,7 +37,7 @@
         "platform": "gumroad",
         "source": "Business-Intelligence",
         "collected_at": "2026-07-16T14:35:20Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "long-term"
       },
       "product:pic": {
@@ -50,7 +50,7 @@
         "platform": "gumroad",
         "source": "Business-Intelligence",
         "collected_at": "2026-07-16T14:35:20Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "long-term"
       }
     },
@@ -364,6 +364,136 @@
         "source": "Continuous-Learning",
         "last_updated": "2026-07-21T21:49:08.075096+00:00",
         "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0002": {
+        "id": "pattern:pat:20260722005317:0002",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:03:06Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0003": {
+        "id": "pattern:pat:20260722005317:0003",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:03:06Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0004": {
+        "id": "pattern:pat:20260722005317:0004",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:05:52Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0005": {
+        "id": "pattern:pat:20260722005317:0005",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-16T15:05:52Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0006": {
+        "id": "pattern:pat:20260722005317:0006",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-17T02:27:22Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0007": {
+        "id": "pattern:pat:20260722005317:0007",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-17T02:27:22Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0008": {
+        "id": "pattern:pat:20260722005317:0008",
+        "type": "signal_coverage",
+        "description": "16 departments have available signals",
+        "confidence": "high",
+        "detected_at": "2026-07-17T03:54:02Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0009": {
+        "id": "pattern:pat:20260722005317:0009",
+        "type": "analytics_availability",
+        "description": "Analytics data: KPI=[OK], Content Memory=[OK]",
+        "confidence": "high",
+        "detected_at": "2026-07-17T03:54:02Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0010": {
+        "id": "pattern:pat:20260722005317:0010",
+        "type": "signal_coverage",
+        "description": "17 departments have available signals (0 not found)",
+        "confidence": "high",
+        "detected_at": "2026-07-21T21:49:07Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0011": {
+        "id": "pattern:pat:20260722005317:0011",
+        "type": "cross_dept_correlation",
+        "description": "BI data and CEO Dashboard both available \u2014 ready for executive-level intelligence correlation",
+        "confidence": "medium",
+        "detected_at": "2026-07-21T21:49:07Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0012": {
+        "id": "pattern:pat:20260722005317:0012",
+        "type": "cross_dept_correlation",
+        "description": "BI (external market) and Analytics (internal performance) both available \u2014 can correlate external factors with outcomes",
+        "confidence": "medium",
+        "detected_at": "2026-07-21T21:49:07Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0013": {
+        "id": "pattern:pat:20260722005317:0013",
+        "type": "cross_dept_correlation",
+        "description": "Publishing + Brand data both available \u2014 brand trend: no_data, can correlate content performance with brand health",
+        "confidence": "medium",
+        "detected_at": "2026-07-21T21:49:07Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
+      },
+      "pattern:pat:20260722005317:0014": {
+        "id": "pattern:pat:20260722005317:0014",
+        "type": "decision_flow",
+        "description": "1 recent decisions detected \u2014 can track decision-to-outcome chains",
+        "confidence": "high",
+        "detected_at": "2026-07-21T21:49:07Z",
+        "source": "Continuous-Learning",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "long-term"
       }
     }
   },
@@ -377,8 +507,8 @@
         "status": "completed",
         "date": "2026-07-07",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.056316+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.120870+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "decision:dsp-2026-07-07-48709541": {
@@ -389,8 +519,8 @@
         "status": "completed",
         "date": "2026-07-07",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.056376+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.120903+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "decision:dsp-2026-07-07-4ef304cd": {
@@ -401,8 +531,8 @@
         "status": "completed",
         "date": "2026-07-07",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.056393+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.120921+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "decision:dsp-2026-07-16-57d28372": {
@@ -413,8 +543,8 @@
         "status": "completed",
         "date": "2026-07-16",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.056414+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.120942+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "decision:dsp-2026-07-16-98f97f12": {
@@ -425,8 +555,8 @@
         "status": "completed",
         "date": "2026-07-16",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.056812+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.121005+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "decision:brd-2026-07-16": {
@@ -437,8 +567,8 @@
         "status": "completed",
         "date": "2026-07-16",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.056848+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.121038+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "dispatch:dsp-2026-07-07-2a3e11aa": {
@@ -449,8 +579,8 @@
         "status": "completed",
         "date": "",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.058339+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.122441+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "dispatch:dsp-2026-07-07-48709541": {
@@ -461,8 +591,8 @@
         "status": "completed",
         "date": "",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.058738+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.122836+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "dispatch:dsp-2026-07-07-4ef304cd": {
@@ -473,8 +603,8 @@
         "status": "completed",
         "date": "",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.059047+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.123126+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "dispatch:dsp-2026-07-16-57d28372": {
@@ -485,8 +615,8 @@
         "status": "completed",
         "date": "",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.059536+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.123622+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "dispatch:dsp-2026-07-16-98f97f12": {
@@ -497,8 +627,8 @@
         "status": "completed",
         "date": "",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.060259+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.124261+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "decision:dsp-2026-07-21-1e4dde60": {
@@ -509,8 +639,8 @@
         "status": "completed",
         "date": "2026-07-21",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.056865+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.121056+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "decision:brd-2026-07-21": {
@@ -521,8 +651,8 @@
         "status": "completed",
         "date": "2026-07-21",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.056893+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.121086+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "decision:dsp-2026-07-21-157049a3": {
@@ -533,8 +663,8 @@
         "status": "completed",
         "date": "2026-07-21",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.056914+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.121104+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "decision:dsp-2026-07-21-9031ab35": {
@@ -545,8 +675,8 @@
         "status": "completed",
         "date": "2026-07-21",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.056996+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.121146+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "decision:dsp-2026-07-21-682c82b8": {
@@ -557,8 +687,8 @@
         "status": "completed",
         "date": "2026-07-21",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.057048+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.121193+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "decision:dsp-2026-07-21-475c554b": {
@@ -569,8 +699,8 @@
         "status": "completed",
         "date": "2026-07-21",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.057100+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.121237+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "dispatch:dsp-2026-07-21-157049a3": {
@@ -581,8 +711,8 @@
         "status": "completed",
         "date": "",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.060929+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.124858+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "dispatch:dsp-2026-07-21-1e4dde60": {
@@ -593,8 +723,8 @@
         "status": "completed",
         "date": "",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.061574+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.125447+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "dispatch:dsp-2026-07-21-475c554b": {
@@ -605,8 +735,8 @@
         "status": "completed",
         "date": "",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.062275+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.126074+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "dispatch:dsp-2026-07-21-682c82b8": {
@@ -617,8 +747,8 @@
         "status": "completed",
         "date": "",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.062925+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.126705+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       },
       "dispatch:dsp-2026-07-21-9031ab35": {
@@ -629,8 +759,32 @@
         "status": "completed",
         "date": "",
         "source": "Decision-Executive",
-        "collected_at": "2026-07-21T21:49:08.063607+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.127354+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "decision-history"
+      },
+      "decision:dsp-2026-07-22-2fb75a57": {
+        "id": "decision:dsp-2026-07-22-2fb75a57",
+        "title": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+        "decision_type": "daily_goal",
+        "decision_text": "Standard operating day for Digital-Products-Business. Focus on consistent conten",
+        "status": "completed",
+        "date": "2026-07-22",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-22T00:53:17.121284+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "decision-history"
+      },
+      "decision:brd-2026-07-22": {
+        "id": "decision:brd-2026-07-22",
+        "title": "daily_goal: Daily priorities for 2026-07-22: Execute content production pipeline \u2014 produce p",
+        "decision_type": "daily_goal",
+        "decision_text": "Daily priorities for 2026-07-22: Execute content production pipeline \u2014 produce platform-nativ; Publish and distribute content across social platforms; Monitor today's business metrics and alert on anomalies",
+        "status": "completed",
+        "date": "2026-07-22",
+        "source": "Decision-Executive",
+        "collected_at": "2026-07-22T00:53:17.121309+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "decision-history"
       }
     }
@@ -646,7 +800,7 @@
         "ctr": 0,
         "avg_position": 4,
         "source": "Business-Intelligence",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "performance"
       },
       "content:prf:20260717022524:0001": {
@@ -716,6 +870,23 @@
         "collected_at": "2026-07-21T21:49:08.064524+00:00",
         "last_updated": "2026-07-21T21:49:08.075096+00:00",
         "memory_category": "performance"
+      },
+      "content:prf:20260722005317:0001": {
+        "id": "content:prf:20260722005317:0001",
+        "type": "content",
+        "platform": "tiktok",
+        "content_type": "reel",
+        "hook": "Your brain at 3am has a name",
+        "technique": "NULL",
+        "views": 1000,
+        "saves": 0,
+        "ctr": 0.0,
+        "comments": 0,
+        "clicks": 25,
+        "source": "Analytics",
+        "collected_at": "2026-07-22T00:53:17.127921+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "performance"
       }
     },
     "publishing_performance": {
@@ -742,7 +913,7 @@
         "source": "Business-Intelligence",
         "woopsocial_accounts": 3,
         "woopsocial_recent_posts": 25,
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "performance"
       }
     },
@@ -756,7 +927,7 @@
         "pending_directives": 0,
         "acknowledgments": 89,
         "source": "Business-Intelligence",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "performance"
       },
       "ceo:unknown": {
@@ -766,8 +937,8 @@
         "revenue": 0,
         "publishing_active": false,
         "source": "CEO-Dashboard",
-        "collected_at": "2026-07-21T21:49:08.065477+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.128767+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "performance"
       }
     }
@@ -784,7 +955,7 @@
         "vs_target_pct": 0.0,
         "products_sold": 0,
         "source": "Business-Intelligence",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "customer"
       }
     }
@@ -796,8 +967,8 @@
         "file": "brand-guidelines-consolidated.md",
         "content_snippet": "# Blueprint Studios \u2014 Consolidated Brand Guidelines\n\n> **Purpose:** Single authoritative source of truth for the Blueprint Studios brand identity. Supersedes individual guideline files when conflicts arise.\n> **Version:** 1.0.0 | **Last Updated:** 2026-07-13\n> **Owner:** Brand Guardian Agent\n> **Sou",
         "source": "Brand",
-        "collected_at": "2026-07-21T21:49:08.071533+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.135775+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "evolution"
       },
       "brand:comparison-all-5-repos": {
@@ -805,8 +976,8 @@
         "file": "comparison-all-5-repos.md",
         "content_snippet": "# All 5 Repos \u2014 Detailed Comparison for Brand & Design Department\n\n> **Purpose:** Pick the BEST from each repo. We're not installing entire repos \u2014 we're cherry-picking the best components for each capability our department needs.\n\n---\n\n## How Each Repo's Content Looks\n\n### REPO 1: `open-design/` (4",
         "source": "Brand",
-        "collected_at": "2026-07-21T21:49:08.072228+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.136503+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "evolution"
       },
       "brand:goals": {
@@ -814,8 +985,8 @@
         "file": "goals.md",
         "content_snippet": "# Brand Department Goals\n\n> **Purpose:** Measurable objectives for brand development and consistency.\n> **Owner:** Brand Department\n> **Last Updated:** 2026-07-14\n\n---\n\n## Goals\n\n| # | Objective | Target | Status | Notes |\n|---|-----------|--------|--------|-------|\n| 1 | Complete brand guidelines d",
         "source": "Brand",
-        "collected_at": "2026-07-21T21:49:08.072756+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.137682+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "evolution"
       },
       "brand:memory": {
@@ -823,8 +994,8 @@
         "file": "memory.md",
         "content_snippet": "# Brand Memory\n\n> **Purpose:** Persistent state and decision log for brand operations.\n> **Owner:** Brand Department\n> **Last Updated:** 2026-07-14\n\n---\n\n## Current Brand State\n\n| Area | Status | Notes |\n|------|--------|-------|\n| Brand Style Guide | \u2705 Complete | `Design/brand_style.json` \u2014 compreh",
         "source": "Brand",
-        "collected_at": "2026-07-21T21:49:08.073272+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.138445+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "evolution"
       },
       "brand:repo-comparison-agents": {
@@ -832,8 +1003,8 @@
         "file": "repo-comparison-agents.md",
         "content_snippet": "# AGENTS \u2014 What Each Repo Has for Brand & Design\n\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502       What W",
         "source": "Brand",
-        "collected_at": "2026-07-21T21:49:08.073955+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.139217+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "evolution"
       }
     },
@@ -843,8 +1014,8 @@
         "file": "PRODUCT-ENGINES-ARCHITECTURE.md",
         "content_snippet": "# Brand & Design \u2014 Product Engines Architecture\n\n> **Purpose:** Defines the internal pipeline architecture for the Brand & Design Department.\n> **Owner:** Brand & Design\n> **Version:** 1.0.0\n\n---\n\n## Division of Responsibility\n\n```\nContent Factory                         Brand & Design\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500",
         "source": "Design",
-        "collected_at": "2026-07-21T21:49:08.074904+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "collected_at": "2026-07-22T00:53:17.140425+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "evolution"
       }
     }
@@ -861,7 +1032,7 @@
         "detail": "Both BI and Analytics signals available. Ready for combined analysis.",
         "source": "Continuous-Learning",
         "generated_at": "2026-07-16T15:03:06Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "improvement-history"
       },
       "improvement:CL-IMP-2-2026-07-16": {
@@ -874,7 +1045,7 @@
         "detail": "System is bootstrapping. Each new department connection increases intelligence depth.",
         "source": "Continuous-Learning",
         "generated_at": "2026-07-16T15:03:06Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "improvement-history"
       },
       "improvement:CL-IMP-1-2026-07-17": {
@@ -887,7 +1058,7 @@
         "detail": "Both BI and Analytics signals available. Ready for combined analysis.",
         "source": "Continuous-Learning",
         "generated_at": "2026-07-17T02:27:22Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "improvement-history"
       },
       "improvement:CL-IMP-2-2026-07-17": {
@@ -900,7 +1071,7 @@
         "detail": "System is bootstrapping. Each new department connection increases intelligence depth.",
         "source": "Continuous-Learning",
         "generated_at": "2026-07-17T02:27:22Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "improvement-history"
       },
       "improvement:RECOVERY-ceo-intelligence-2026-07-17": {
@@ -913,7 +1084,7 @@
         "detail": "ceo-intelligence: no dispatch handler (department is PARTIAL -- manual)",
         "source": "Continuous-Learning",
         "generated_at": "2026-07-17T03:54:02Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "improvement-history"
       },
       "improvement:RECOVERY-continuous-learning-2026-07-21": {
@@ -926,7 +1097,7 @@
         "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Continuous-Learning\\learning_loop.py\", line 141, in <module>\n    DPB_ENV = BUSINESS_DIR / \".env\"\n              ^^^^^^^^^^^^\nNameError: name 'BUSINESS_DIR' is not defined\n",
         "source": "Continuous-Learning",
         "generated_at": "2026-07-21T17:47:37Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "improvement-history"
       },
       "improvement:RECOVERY-publishing-2026-07-21": {
@@ -939,7 +1110,7 @@
         "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\scripts\\daily_publish.py\", line 134, in run_script\n    print(f\"  [{label}] \\u2713 Completed successfully\")\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Python314\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnico",
         "source": "Continuous-Learning",
         "generated_at": "2026-07-21T17:47:37Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "improvement-history"
       },
       "improvement:RECOVERY-analytics-2026-07-21": {
@@ -952,7 +1123,7 @@
         "detail": "Traceback (most recent call last):\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 339, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 319, in main\n    result[\"anomaly_scan\"] = stage_anomaly_scan()\n                             ~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\tnduk\\Business-OS\\Scripts\\analytics_pipeline.py\", line 160, in stage_anomaly_scan\n    log(f\"  {icon} [{a['severity']}] {a['type']} \u2014 {a['detail'][:80]}\"",
         "source": "Continuous-Learning",
         "generated_at": "2026-07-21T17:47:37Z",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "improvement-history"
       }
     }
@@ -1055,8 +1226,8 @@
         "description": "Manual dispatch failed",
         "date": "2026-07-17T04:54:50Z",
         "source": "Continuous-Learning",
-        "recorded_at": "2026-07-21T21:49:08.069380+00:00",
-        "last_updated": "2026-07-21T21:49:08.075096+00:00",
+        "recorded_at": "2026-07-22T00:53:17.133411+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
         "memory_category": "working"
       },
       "milestone:BM-2026-07-21-1784670185": {
@@ -1068,6 +1239,56 @@
         "recorded_at": "2026-07-21T21:49:08.069698+00:00",
         "last_updated": "2026-07-21T21:49:08.075096+00:00",
         "memory_category": "working"
+      },
+      "milestone:ms:20260722005317:0032": {
+        "id": "milestone:ms:20260722005317:0032",
+        "title": "Business Memory Update",
+        "description": "{\"timestamp\": \"2026-07-16T15:05:52Z\", \"date\": \"2026-07-16\", \"cycle_type\": \"daily\", \"signals_collected\": [\"department_scan\", \"business_intelligence\", \"analytics\", \"ceo_dashboard\", \"decision_executive\"], \"signal_count\": 5, \"patterns_detected\": 2, \"memory_version\": 2}",
+        "date": "2026-07-16",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-22T00:53:17.132056+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "working"
+      },
+      "milestone:ms:20260722005317:0033": {
+        "id": "milestone:ms:20260722005317:0033",
+        "title": "Business Memory Update",
+        "description": "{\"timestamp\": \"2026-07-17T03:54:02Z\", \"date\": \"2026-07-17\", \"cycle_type\": \"daily\", \"signals_collected\": [\"department_scan\", \"business_intelligence\", \"analytics\", \"ceo_dashboard\", \"decision_executive\"], \"signal_count\": 5, \"patterns_detected\": 2, \"memory_version\": 4}",
+        "date": "2026-07-17",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-22T00:53:17.132371+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "working"
+      },
+      "milestone:ms:20260722005317:0034": {
+        "id": "milestone:ms:20260722005317:0034",
+        "title": "Business Memory Update",
+        "description": "{\"timestamp\": \"2026-07-21T21:49:07Z\", \"date\": \"2026-07-21\", \"cycle_type\": \"daily\", \"signals_collected\": [\"department_scan\", \"business_intelligence\", \"analytics\", \"ceo_dashboard\", \"decision_executive\", \"publishing_learning\", \"brand_learning\"], \"signal_count\": 7, \"patterns_detected\": 6, \"memory_versio",
+        "date": "2026-07-21",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-22T00:53:17.132640+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "working"
+      },
+      "milestone:ms:20260722005317:0035": {
+        "id": "milestone:ms:20260722005317:0035",
+        "title": "Business Memory Update",
+        "description": "{\"timestamp\": \"2026-07-22T00:53:16Z\", \"date\": \"2026-07-22\", \"cycle_type\": \"daily\", \"signals_collected\": [\"department_scan\", \"business_intelligence\", \"analytics\", \"ceo_dashboard\", \"decision_executive\", \"publishing_learning\", \"brand_learning\"], \"signal_count\": 7, \"patterns_detected\": 6, \"memory_versio",
+        "date": "2026-07-22",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-22T00:53:17.132946+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "working"
+      },
+      "milestone:BM-2026-07-21-1784670913": {
+        "id": "milestone:BM-2026-07-21-1784670913",
+        "title": "Business Memory Update",
+        "description": "Full company cycle completed: CYCLE-2026-07-21-78547",
+        "date": "2026-07-21T21:55:13Z",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-22T00:53:17.133843+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "working"
       }
     }
   },
@@ -1077,159 +1298,159 @@
         "id": "entity:department:research",
         "type": "department",
         "name": "Research",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:product-factory",
         "type": "department",
         "name": "Product Factory",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:content-factory",
         "type": "department",
         "name": "Content Factory",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:ai-production",
         "type": "department",
         "name": "AI Production",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:brand-design",
         "type": "department",
         "name": "Brand Design",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:marketing",
         "type": "department",
         "name": "Marketing",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:publishing",
         "type": "department",
         "name": "Publishing",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:sales",
         "type": "department",
         "name": "Sales",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:customer-service",
         "type": "department",
         "name": "Customer Service",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:analytics",
         "type": "department",
         "name": "Analytics",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:business-intelligence",
         "type": "department",
         "name": "Business Intelligence",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:finance",
         "type": "department",
         "name": "Finance",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:operations",
         "type": "department",
         "name": "Operations",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:maintenance",
         "type": "department",
         "name": "Maintenance",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:decision-executive",
         "type": "department",
         "name": "Decision Executive",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:department-communication",
         "type": "department",
         "name": "Department Communication",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:ceo-dashboard",
         "type": "department",
         "name": "CEO Dashboard",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:department:continuous-learning",
         "type": "department",
         "name": "Continuous Learning",
         "description": "The company's brain \u2014 cross-departmental intelligence system",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:decision:BI-INTEL-2026-07-16-75C6B8DF",
         "type": "decision",
         "name": "BI-INTEL-2026-07-16-75C6B8DF",
         "source_file": "BI-INTEL-2026-07-16-75C6B8DF.json",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:signal:department_scan",
         "type": "signal_source",
         "name": "Department Scan",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:signal:business_intelligence",
         "type": "signal_source",
         "name": "Business Intelligence",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:signal:analytics",
         "type": "signal_source",
         "name": "Analytics",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:signal:ceo_dashboard",
         "type": "signal_source",
         "name": "Ceo Dashboard",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:signal:decision_executive",
         "type": "signal_source",
         "name": "Decision Executive",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:signal:publishing_learning",
         "type": "signal_source",
         "name": "Publishing Learning",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "id": "entity:signal:brand_learning",
         "type": "signal_source",
         "name": "Brand Learning",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       }
     ],
     "relationships": [
@@ -1237,73 +1458,89 @@
         "source": "entity:decision:BI-INTEL-2026-07-16-75C6B8DF",
         "target": "entity:department:decision-executive",
         "type": "originates_from",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "source": "entity:department:continuous-learning",
         "target": "entity:decision:BI-INTEL-2026-07-16-75C6B8DF",
         "type": "observed",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "source": "entity:signal:department_scan",
         "target": "entity:department:continuous-learning",
         "type": "collected_by",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "source": "entity:signal:business_intelligence",
         "target": "entity:department:continuous-learning",
         "type": "collected_by",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "source": "entity:signal:analytics",
         "target": "entity:department:continuous-learning",
         "type": "collected_by",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "source": "entity:signal:ceo_dashboard",
         "target": "entity:department:continuous-learning",
         "type": "collected_by",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "source": "entity:signal:decision_executive",
         "target": "entity:department:continuous-learning",
         "type": "collected_by",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "source": "entity:signal:publishing_learning",
         "target": "entity:department:continuous-learning",
         "type": "collected_by",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       },
       {
         "source": "entity:signal:brand_learning",
         "target": "entity:department:continuous-learning",
         "type": "collected_by",
-        "discovered_at": "2026-07-21T21:49:07Z"
+        "discovered_at": "2026-07-22T00:53:16Z"
       }
     ],
-    "last_updated": "2026-07-21T21:49:07Z",
+    "last_updated": "2026-07-22T00:53:16Z",
     "entity_count": 26,
     "relationship_count": 9
   },
   "_meta": {
-    "last_full_update": "2026-07-21T21:49:08.075096+00:00",
+    "last_full_update": "2026-07-22T00:53:17.140770+00:00",
     "last_source": "continuous-learning",
     "entity_category_counts": {
       "long-term": 17,
-      "decision-history": 22,
+      "decision-history": 24,
       "performance": 5,
       "customer": 1,
       "evolution": 6,
+      "lessons-learned": 1,
       "improvement-history": 8,
-      "working": 5
+      "working": 6
     },
-    "total_entities": 64
+    "total_entities": 68
+  },
+  "lessons-learned": {
+    "lessons": {
+      "lesson:les:20260722005317:0031": {
+        "id": "lesson:les:20260722005317:0031",
+        "title": "Lesson",
+        "category": "insight",
+        "what_happened": "",
+        "what_was_learned": "",
+        "source": "Continuous-Learning",
+        "recorded_at": "2026-07-22T00:53:17.131353+00:00",
+        "last_updated": "2026-07-22T00:53:17.140770+00:00",
+        "memory_category": "lessons-learned"
+      }
+    }
   }
 }

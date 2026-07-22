@@ -1,0 +1,16 @@
+{
+  "version": 6,
+  "entity_type": "executive_decisions",
+  "entity_id": "decision:dsp-2026-07-07-4ef304cd",
+  "snapshot": {
+    "id": "decision:dsp-2026-07-07-4ef304cd",
+    "title": "publishing_priority: Create Gumroad listing for Daily Calm Routine ($7.00)",
+    "decision_type": "publishing_priority",
+    "decision_text": "Create Gumroad listing for Daily Calm Routine ($7.00)",
+    "status": "completed",
+    "date": "2026-07-07",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-22T00:53:17.120921+00:00"
+  },
+  "timestamp": "2026-07-22T00:53:17.201541+00:00"
+}

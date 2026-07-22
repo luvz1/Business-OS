@@ -105,7 +105,7 @@ PLATFORM_CONFIG = {
         "allow_stitch": True,
         "is_branded_content": False,
         "is_your_brand": True,
-        "auto_add_music": False,
+        "auto_add_music": True,  # Used by PHOTO posts; ignored by VIDEO per WoopSocial
         "post_mode": "DIRECT_POST",
         "is_ai_generated_content": True,
     },
@@ -113,13 +113,13 @@ PLATFORM_CONFIG = {
         "post_type": "REEL",
     },
     "pinterest": {
-        "board_id": "thecalmmindz/nervous-system-regulation",
+        "board_id": "1095641484287491983",  # Profile board (temp - create branded boards)
     },
     "youtube": {
         "title_prefix": "YouTube Shorts",
         "privacy": "public",
         "category": "22",  # People & Blogs
-        "tags": ["mindfulness", "anxiety relief", "nervous system"],
+        "tags": ["digital products", "productivity tools", "business automation"],
     },
     "bluesky": {
         "max_chars": 300,
@@ -456,6 +456,16 @@ class PublishingBridge:
                 }
             print(f"[PUBLISH] Media uploaded: {media_id}")
 
+        # Determine TikTok post type from file extension
+        #   VIDEO → .mp4/.mov/.avi   PHOTO → .png/.jpg/.jpeg/.webp
+        inferred_post_type = None
+        if platform == "tiktok" and file_path and os.path.isfile(file_path):
+            ext = os.path.splitext(file_path)[1].lower()
+            if ext in (".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"):
+                inferred_post_type = "PHOTO"
+            elif ext in (".mp4", ".mov", ".avi", ".webm", ".mkv"):
+                inferred_post_type = "VIDEO"
+
         # Step 2: Validate post
         post_payload = self._build_post_payload(
             media_id=media_id,
@@ -463,6 +473,7 @@ class PublishingBridge:
             platform=platform,
             social_account_id=social_account_id,
             schedule=schedule,
+            post_type_override=inferred_post_type,
         )
 
         if dry_run:
@@ -570,6 +581,7 @@ class PublishingBridge:
         platform: str,
         social_account_id: str,
         schedule: Optional[str] = None,
+        post_type_override: Optional[str] = None,
     ) -> dict:
         """Build the WoopSocial post creation payload."""
         caption = content.get("formatted_caption", "") or content.get("caption", "")
@@ -578,10 +590,12 @@ class PublishingBridge:
         # Build platform-specific payload
         if platform == "tiktok":
             cfg = PLATFORM_CONFIG["tiktok"]
+            # Dynamic post_type: PHOTO for images, VIDEO for video files
+            resolved_post_type = post_type_override or cfg["post_type"]
             social_account = {
                 "platform": "TIKTOK",
                 "socialAccountId": social_account_id,
-                "postType": cfg["post_type"],
+                "postType": resolved_post_type,
                 "privacyLevel": cfg["privacy_level"],
                 "allowComment": cfg["allow_comment"],
                 "allowDuet": cfg["allow_duet"],

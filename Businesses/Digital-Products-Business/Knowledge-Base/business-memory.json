@@ -1,19 +1,6 @@
 {
   "business_name": "",
   "decisions": [],
-  "learnings": [
-    {
-      "category": "pipeline",
-      "insight": "Research pipeline ran at 2026-07-21T21:55:11Z",
-      "source": "",
-      "timestamp": "2026-07-21T21:55:11Z"
-    }
-  ],
-  "key_metrics": {
-    "observations": 22,
-    "competitors": 5,
-    "last_pipeline_run": "2026-07-21T21:55:11Z",
-    "sources_consulted": 0
-  },
-  "last_updated": "2026-07-21T21:55:12Z"
+  "learnings": [],
+  "key_metrics": {}
 }

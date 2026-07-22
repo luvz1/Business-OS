@@ -1,14 +1,14 @@
 # Health Summary
 
-**Last check:** 2026-07-21 15:07:59
+**Last check:** 2026-07-21 20:41:11
 
 ## Content Engine
 - Queue items: 608
 - Content days: 16
 
 ## Distribution
-- Posted today: 55
-- All-time: 926
+- Posted today: 57
+- All-time: 937
 
 ## Orchestrator
 - Total automated days: 27

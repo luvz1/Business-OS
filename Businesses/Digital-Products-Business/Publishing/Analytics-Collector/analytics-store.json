@@ -9538,7 +9538,117 @@
         "file": "medium/medium-trust-1.md"
       },
       "_source": "posting_consolidated"
+    },
+    {
+      "post_id": "",
+      "platform": "Reddit",
+      "action": "publish_fail",
+      "timestamp": "2026-07-21T22:00:15.651059Z",
+      "details": {
+        "detail": "Login required \u2014 session expired"
+      },
+      "_source": "posting_log:post-log-2026-07-21"
+    },
+    {
+      "post_id": "",
+      "platform": "Quora",
+      "action": "publish_fail",
+      "timestamp": "2026-07-21T22:00:32.554190Z",
+      "details": {
+        "detail": "Could not answer: The Truth About Support Systems: What Nobody Tells"
+      },
+      "_source": "posting_log:post-log-2026-07-21"
+    },
+    {
+      "post_id": "unknown",
+      "platform": "TikTok (PHOTO)",
+      "action": "publish_fail",
+      "timestamp": "2026-07-22T00:00:08.443127Z",
+      "details": {
+        "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"
+      },
+      "_source": "posting_log:post-log-2026-07-21"
+    },
+    {
+      "post_id": "unknown",
+      "platform": "TikTok (PHOTO)",
+      "action": "publish_fail",
+      "timestamp": "2026-07-22T00:00:13.949087Z",
+      "details": {
+        "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"
+      },
+      "_source": "posting_log:post-log-2026-07-21"
+    },
+    {
+      "post_id": "unknown",
+      "platform": "TikTok (PHOTO)",
+      "action": "publish_fail",
+      "timestamp": "2026-07-22T00:00:18.931601Z",
+      "details": {
+        "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"
+      },
+      "_source": "posting_log:post-log-2026-07-21"
+    },
+    {
+      "post_id": "153290157611548672",
+      "platform": "Instagram Story",
+      "action": "publish_success",
+      "timestamp": "2026-07-22T00:00:22.029839Z",
+      "details": {
+        "error": ""
+      },
+      "_source": "posting_log:post-log-2026-07-21"
+    },
+    {
+      "post_id": "153290168839700480",
+      "platform": "Instagram Story",
+      "action": "publish_success",
+      "timestamp": "2026-07-22T00:00:24.575774Z",
+      "details": {
+        "error": ""
+      },
+      "_source": "posting_log:post-log-2026-07-21"
+    },
+    {
+      "post_id": "153290181229674496",
+      "platform": "Instagram Story",
+      "action": "publish_success",
+      "timestamp": "2026-07-22T00:00:27.665387Z",
+      "details": {
+        "error": ""
+      },
+      "_source": "posting_log:post-log-2026-07-21"
+    },
+    {
+      "post_id": "153290192118087680",
+      "platform": "Instagram Story",
+      "action": "publish_success",
+      "timestamp": "2026-07-22T00:00:30.234601Z",
+      "details": {
+        "error": ""
+      },
+      "_source": "posting_log:post-log-2026-07-21"
+    },
+    {
+      "post_id": "153290201119064064",
+      "platform": "Instagram Story",
+      "action": "publish_success",
+      "timestamp": "2026-07-22T00:00:32.414026Z",
+      "details": {
+        "error": ""
+      },
+      "_source": "posting_log:post-log-2026-07-21"
+    },
+    {
+      "post_id": "153290210195537920",
+      "platform": "Instagram Story",
+      "action": "publish_success",
+      "timestamp": "2026-07-22T00:00:34.450869Z",
+      "details": {
+        "error": ""
+      },
+      "_source": "posting_log:post-log-2026-07-21"
     }
   ],
-  "last_updated": "2026-07-21T21:49:07Z"
+  "last_updated": "2026-07-22T00:53:16Z"
 }

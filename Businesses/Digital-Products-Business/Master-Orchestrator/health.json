@@ -1,5 +1,5 @@
 {
-  "overall": 146,
+  "overall": 78,
   "dimensions": {
     "department_health": {
       "score": 100,
@@ -12,21 +12,23 @@
       "target": 1000
     },
     "success_rate_health": {
-      "score": 446,
-      "successes": 58,
-      "total": 13
+      "score": 100,
+      "cycle_successes": 0,
+      "cycle_failures": 0,
+      "cumulative_successes": 71,
+      "cumulative_runs": 15
     },
     "queue_health": {
       "score": 100,
       "pending_tasks": 0
     },
     "task_health": {
-      "score": 81,
-      "completed": 48,
+      "score": 85,
+      "completed": 61,
       "failed": 11
     }
   },
-  "last_updated": "2026-07-21T21:55:13Z",
+  "last_updated": "2026-07-22T02:48:10Z",
   "history": [
     {
       "timestamp": "2026-07-17T03:58:06Z",
@@ -63,6 +65,18 @@
     {
       "timestamp": "2026-07-21T21:55:13Z",
       "overall": 146
+    },
+    {
+      "timestamp": "2026-07-22T01:03:23Z",
+      "overall": 159
+    },
+    {
+      "timestamp": "2026-07-22T02:47:09Z",
+      "overall": 152
+    },
+    {
+      "timestamp": "2026-07-22T02:48:10Z",
+      "overall": 78
     }
   ]
 }

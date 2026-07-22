@@ -1,0 +1,18 @@
+{
+  "platform": "bluesky",
+  "original_platform": "bluesky",
+  "timestamp": "2026-07-22T00-53-51Z",
+  "bridger_id": "de6e1a834483",
+  "dry_run": false,
+  "content": {
+    "text": "",
+    "hashtags": [],
+    "max_chars": 300
+  },
+  "media": {
+    "image_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\videos\\final-1.mp4",
+    "local_path": "C:\\Users\\tnduk\\Business-OS\\Businesses\\Digital-Products-Business\\Production\\Content-Factory\\output\\videos\\final-1.mp4",
+    "needs_upload": true
+  },
+  "reason": "buffer_mcp_unreachable_fallback"
+}

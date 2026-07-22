@@ -1,6 +1,6 @@
 # CEO Dashboard — 2026-07-21
 
-> **Generated:** 2026-07-21T21:49:08
+> **Generated:** 2026-07-22T00:53:17
 > **Status:** 🔴 Issues detected
 
 ---
@@ -9,10 +9,10 @@
 
 | Metric | All-Time | Today |
 |--------|----------|-------|
-| Total Posts | 926 | 55 |
-| Successes | 480 | 31 |
-| Failures | 349 | 24 |
-| Success Rate | 51.8% | 56.4% |
+| Total Posts | 937 | 57 |
+| Successes | 486 | 31 |
+| Failures | 354 | 26 |
+| Success Rate | 51.9% | 54.4% |
 | Unique Platforms | 13 | |
 
 ---
@@ -22,13 +22,13 @@
 | Platform | Total | Success | Fail | Rate |
 |----------|-------|---------|------|------|
 | TikTok | 280 | 114 | 166 | 40.7% |
-| Instagram Story | 206 | 162 | 44 | 78.6% |
+| Instagram Story | 212 | 168 | 44 | 79.2% |
 | Pinterest | 174 | 143 | 31 | 82.2% |
-| Reddit | 136 | 0 | 46 | 0.0% |
-| Quora | 48 | 0 | 46 | 0.0% |
+| Reddit | 137 | 0 | 47 | 0.0% |
+| Quora | 49 | 0 | 47 | 0.0% |
 | Medium | 41 | 32 | 9 | 78.0% |
 | Instagram | 25 | 24 | 1 | 96.0% |
-| TikTok (PHOTO) | 6 | 0 | 6 | 0.0% |
+| TikTok (PHOTO) | 9 | 0 | 9 | 0.0% |
 | System | 4 | 0 | 0 | 0.0% |
 | Bluesky | 2 | 2 | 0 | 100.0% |
 | Instagram (POST) | 2 | 2 | 0 | 100.0% |
@@ -45,16 +45,16 @@
 | First Day | 2026-07-20 |
 | Last Day | 2026-07-21 |
 | Posts Today | 31 |
-| All-Time Posts | 926 |
+| All-Time Posts | 937 |
 | Days Automated | 27 |
 
 ## 4. Active Alerts
 
 | Severity | Count |
 |----------|-------|
-| 🔴 Critical | 11 |
-| ⚠️ Warning | 6 |
-| Total | 17 |
+| 🔴 Critical | 16 |
+| ⚠️ Warning | 10 |
+| Total | 26 |
 
 ## 5. Revenue
 

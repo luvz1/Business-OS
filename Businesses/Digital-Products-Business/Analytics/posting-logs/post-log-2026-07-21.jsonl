@@ -27,3 +27,18 @@
 {"timestamp": "2026-07-21T20:30:43.273925Z", "platform": "Pinterest", "postId": "153237397306343424", "status": "success", "error": ""}
 {"timestamp": "2026-07-21T22:00:15.651059Z", "platform": "reddit", "status": "failed", "detail": "Login required \u2014 session expired"}
 {"timestamp": "2026-07-21T22:00:32.554190Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Support Systems: What Nobody Tells"}
+{"timestamp": "2026-07-22T00:00:08.443127Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}
+{"timestamp": "2026-07-22T00:00:13.949087Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}
+{"timestamp": "2026-07-22T00:00:18.931601Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}
+{"timestamp": "2026-07-22T00:00:22.029839Z", "platform": "Instagram Story", "postId": "153290157611548672", "status": "success", "error": ""}
+{"timestamp": "2026-07-22T00:00:24.575774Z", "platform": "Instagram Story", "postId": "153290168839700480", "status": "success", "error": ""}
+{"timestamp": "2026-07-22T00:00:27.665387Z", "platform": "Instagram Story", "postId": "153290181229674496", "status": "success", "error": ""}
+{"timestamp": "2026-07-22T00:00:30.234601Z", "platform": "Instagram Story", "postId": "153290192118087680", "status": "success", "error": ""}
+{"timestamp": "2026-07-22T00:00:32.414026Z", "platform": "Instagram Story", "postId": "153290201119064064", "status": "success", "error": ""}
+{"timestamp": "2026-07-22T00:00:34.450869Z", "platform": "Instagram Story", "postId": "153290210195537920", "status": "success", "error": ""}
+{"timestamp": "2026-07-22T01:30:20.389706Z", "platform": "reddit", "status": "failed", "detail": "Login required \u2014 session expired"}
+{"timestamp": "2026-07-22T01:30:34.952200Z", "platform": "quora", "status": "failed", "detail": "Could not answer: The Truth About Support Systems: What Nobody Tells"}
+{"timestamp": "2026-07-22T01:30:38.819788Z", "platform": "Pinterest", "postId": "153312877246152704", "status": "success", "error": ""}
+{"timestamp": "2026-07-22T03:00:08.688211Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}
+{"timestamp": "2026-07-22T03:00:14.271282Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}
+{"timestamp": "2026-07-22T03:00:19.350075Z", "platform": "TikTok (PHOTO)", "postId": "unknown", "status": "failed", "error": "{\"code\":\"VALIDATION_FAILED\",\"message\":\"validation failed\",\"validationErrors\":[{\"path\":\"socialAccounts[0]\",\"field\":\"MEDIA\",\"message\":\"TikTok photo posts require at least one image.\"}]}"}

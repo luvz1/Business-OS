@@ -33,3 +33,13 @@
 | 2026-07-21 | 2026-07-21T21:49:28Z | pinterest | error |  |
 | 2026-07-21 | 2026-07-21T21:49:39Z | youtube | saved_for_buffer_outbox |  |
 | 2026-07-21 | 2026-07-21T21:49:43Z | bluesky | saved_for_buffer_outbox |  |
+| 2026-07-22 | 2026-07-22T00:53:16Z | intake | processed | all |
+| 2026-07-22 | 2026-07-22T00:53:17Z | decision-gate | approved | auto |
+| 2026-07-22 | 2026-07-22T00:53:18Z | reddit | published |  |
+| 2026-07-22 | 2026-07-22T00:53:19Z | quora | published |  |
+| 2026-07-22 | 2026-07-22T00:53:19Z | medium | published |  |
+| 2026-07-22 | 2026-07-22T00:53:26Z | tiktok | error |  |
+| 2026-07-22 | 2026-07-22T00:53:32Z | instagram | error |  |
+| 2026-07-22 | 2026-07-22T00:53:37Z | pinterest | error |  |
+| 2026-07-22 | 2026-07-22T00:53:47Z | youtube | saved_for_buffer_outbox |  |
+| 2026-07-22 | 2026-07-22T00:53:51Z | bluesky | saved_for_buffer_outbox |  |

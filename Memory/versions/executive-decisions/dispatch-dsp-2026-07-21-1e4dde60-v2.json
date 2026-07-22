@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "entity_type": "executive_decisions",
+  "entity_id": "dispatch:dsp-2026-07-21-1e4dde60",
+  "snapshot": {
+    "id": "dispatch:dsp-2026-07-21-1e4dde60",
+    "title": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+    "decision_type": "daily_goal",
+    "decision_text": "Standard operating day for Digital-Products-Business. Focus on consistent content production and publishing. All products are in draft \u2014 continue pipeline execution.",
+    "status": "completed",
+    "date": "",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-22T00:53:17.125447+00:00"
+  },
+  "timestamp": "2026-07-22T00:53:17.298526+00:00"
+}

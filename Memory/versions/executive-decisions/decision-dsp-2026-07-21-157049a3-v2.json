@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "entity_type": "executive_decisions",
+  "entity_id": "decision:dsp-2026-07-21-157049a3",
+  "snapshot": {
+    "id": "decision:dsp-2026-07-21-157049a3",
+    "title": "daily_goal: Standard operating day for Digital-Products-Business. Focus on consistent conten",
+    "decision_type": "daily_goal",
+    "decision_text": "Standard operating day for Digital-Products-Business. Focus on consistent conten",
+    "status": "completed",
+    "date": "2026-07-21",
+    "source": "Decision-Executive",
+    "collected_at": "2026-07-22T00:53:17.121104+00:00"
+  },
+  "timestamp": "2026-07-22T00:53:17.230065+00:00"
+}

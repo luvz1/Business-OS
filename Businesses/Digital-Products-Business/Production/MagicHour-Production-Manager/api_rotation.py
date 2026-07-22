@@ -28,35 +28,90 @@ logger = logging.getLogger("factory.api_rotation")
 
 # ── Platform Rotation Configs (SINGLE SOURCE OF TRUTH) ──────────────────────
 #
-# Each platform gets 1 account and 1 straight render (no segment split).
-# When an account exhausts its credits, the fallback chain picks the next
-# healthy account. All 11 accounts (1-11) are available in the pool.
+# Phase 3 — Three explicit API pools, one per platform:
+#   Instagram Pool   → accounts 1-3  (dedicated to Instagram)
+#   TikTok Pool      → accounts 4-7  (dedicated to TikTok)
+#   YouTube Pool     → accounts 8-11 (YouTube V1 + V2)
+#
+# Each pool has its own dedicated accounts. When a pool's primary account
+# exhausts its credits, rotation picks the next healthy account within
+# that pool before falling back to the global pool.
+#
+# Video specifications per platform:
+#   Instagram   → 6s  (410p → upscale to 720p)
+#   TikTok      → 6s  (410p → upscale to 720p)
+#   YouTube V1  → 10s (MagicHour, cinematic, 410p → upscale to 720p)
+#   YouTube V2  → 20s (MoneyPrinter Turbo, educational, 720p native)
 
 PLATFORM_ROTATION = {
     "tiktok": {
         "segments": 1,
-        "accounts": ["1"],
-        "total_s": 7,
-        "segment_s": 7,
+        "accounts": ["4"],
+        "pool_accounts": ["4", "5", "6", "7"],
+        "total_s": 6,
+        "segment_s": 6,
+        "pool_name": "tiktok",
+        "render_mode": "magichour",
+        "upscale_to": "720p",
     },
     "instagram_reel": {
         "segments": 1,
-        "accounts": ["3"],
-        "total_s": 7,
-        "segment_s": 7,
+        "accounts": ["1"],
+        "pool_accounts": ["1", "2", "3"],
+        "total_s": 6,
+        "segment_s": 6,
+        "pool_name": "instagram",
+        "render_mode": "magichour",
+        "upscale_to": "720p",
     },
     "youtube_short": {
         "segments": 1,
-        "accounts": ["5"],
+        "accounts": ["8"],
+        "pool_accounts": ["8", "9"],
         "total_s": 10,
         "segment_s": 10,
+        "pool_name": "youtube",
+        "render_mode": "magichour",
+        "upscale_to": "720p",
+    },
+    "youtube_v2": {
+        "segments": 1,
+        "accounts": ["10"],
+        "pool_accounts": ["10", "11"],
+        "total_s": 20,
+        "segment_s": 20,
+        "pool_name": "youtube",
+        "render_mode": "moneyprinter",
+        "upscale_to": "720p",
+        "aspect_ratio": "16:9",
+        "resolution": "720p",
+        "model": "moneyprinter-turbo",
     },
 }
 
 SEGMENT_LABELS = ["Video"]
 
-# Fallback accounts for when primaries are exhausted — ordered by preference
-FALLBACK_CHAIN = ["11", "10", "9", "8", "7", "6", "5", "4", "3", "2", "1"]
+# Per-pool account assignments for PlatformPoolManager
+PLATFORM_POOLS = {
+    "instagram": {
+        "accounts": ["1", "2", "3"],
+        "primary": "1",
+        "platforms": ["instagram_reel"],
+    },
+    "tiktok": {
+        "accounts": ["4", "5", "6", "7"],
+        "primary": "4",
+        "platforms": ["tiktok"],
+    },
+    "youtube": {
+        "accounts": ["8", "9", "10", "11"],
+        "primary": "8",
+        "platforms": ["youtube_short", "youtube_v2"],
+    },
+}
+
+# Global fallback chain — used only when all accounts in a pool are exhausted
+GLOBAL_FALLBACK_CHAIN = ["11", "10", "9", "8", "7", "6", "5", "4", "3", "2", "1"]
 
 
 class APIRotation:
@@ -199,7 +254,7 @@ class APIRotation:
             List of (account_id, health_score) tuples.
         """
         candidates = []
-        for aid in FALLBACK_CHAIN:
+        for aid in GLOBAL_FALLBACK_CHAIN:
             health = self._get_account_health(aid)
             if health is not None and health > 0:
                 candidates.append((aid, health))
@@ -259,3 +314,174 @@ class APIRotation:
     def get_labels() -> list[str]:
         """Return the canonical segment label list."""
         return SEGMENT_LABELS
+
+
+# ── Platform Pool Manager (Phase 3 — Three Explicit Pools) ─────────────────────
+
+class PlatformPoolManager:
+    """Three explicit API pools, one per platform.
+
+    Instagram Pool  → accounts 1-3
+    TikTok Pool     → accounts 4-7
+    YouTube Pool    → accounts 8-11
+
+    Each pool tracks its own rotation state. When a pool's primary account
+    exhausts its credits, rotation picks the next healthy account within the
+    pool before falling back to the global pool.
+
+    Usage:
+        ppm = PlatformPoolManager()
+        account = ppm.get_account("tiktok")
+        ppm.record_usage("tiktok", "4", success=True, credits_used=144)
+    """
+
+    def __init__(self, account_pool: Optional[AccountPool] = None):
+        self.account_pool = account_pool or AccountPool()
+        self._pool_index: dict[str, int] = {name: 0 for name in PLATFORM_POOLS}
+        self._rotation_log: list[dict] = []
+
+    def get_account(self, pool_name: str) -> Optional[dict]:
+        """Get the next healthy account from a platform pool.
+
+        Args:
+            pool_name: "instagram", "tiktok", or "youtube".
+
+        Returns:
+            Account dict with 'account' and 'api_token' keys, or None.
+        """
+        pool = PLATFORM_POOLS.get(pool_name)
+        if not pool:
+            logger.warning("Unknown pool: %s", pool_name)
+            return None
+
+        pool_accounts = pool["accounts"]
+        start_idx = self._pool_index.get(pool_name, 0)
+
+        # Rotate within the pool
+        for offset in range(len(pool_accounts)):
+            idx = (start_idx + offset) % len(pool_accounts)
+            aid = pool_accounts[idx]
+            acc = self.account_pool._find_account(aid)
+            if acc and self.account_pool._is_healthy(aid):
+                self._pool_index[pool_name] = (idx + 1) % len(pool_accounts)
+                return acc
+
+        # Pool exhausted — try global fallback
+        logger.warning("Pool '%s' fully exhausted — falling back to global chain", pool_name)
+        for aid in GLOBAL_FALLBACK_CHAIN:
+            if aid in pool_accounts:
+                continue  # Already tried within pool
+            acc = self.account_pool._find_account(aid)
+            if acc and self.account_pool._is_healthy(aid):
+                self._rotation_log.append({
+                    "timestamp": self._now(),
+                    "pool": pool_name,
+                    "fallback": aid,
+                    "reason": f"All {len(pool_accounts)} pool accounts exhausted",
+                })
+                return acc
+
+        logger.error("No healthy accounts available — all pools exhausted")
+        return None
+
+    def record_usage(
+        self,
+        pool_name: str,
+        account_id: str,
+        success: bool = True,
+        credits_used: int = 0,
+        status_code: int = 200,
+        error: str = "",
+    ):
+        """Record usage and update pool rotation state.
+
+        Logs a rotation event when an account becomes exhausted.
+        """
+        self.account_pool.record_usage(
+            account_id, credits_used=credits_used,
+            success=success, status_code=status_code, error=error,
+        )
+
+        # Log rotation if account just got exhausted
+        if not success or status_code in (402, 429):
+            pool = PLATFORM_POOLS.get(pool_name, {})
+            pool_accounts = pool.get("accounts", [])
+
+            # Only log pool-internal rotation
+            if account_id in pool_accounts:
+                next_aid = self._next_healthy_in_pool(pool_name)
+                reason = (
+                    "credit_exhaustion" if status_code == 402 else
+                    "rate_limited" if status_code == 429 else
+                    "failure"
+                )
+                self._rotation_log.append({
+                    "timestamp": self._now(),
+                    "pool": pool_name,
+                    "from": account_id,
+                    "to": next_aid or "global_fallback",
+                    "reason": reason,
+                })
+
+    def _next_healthy_in_pool(self, pool_name: str) -> Optional[str]:
+        """Return the next healthy account ID within a pool, or None."""
+        pool = PLATFORM_POOLS.get(pool_name)
+        if not pool:
+            return None
+        for aid in pool["accounts"]:
+            if self.account_pool._is_healthy(aid):
+                return aid
+        return None
+
+    def get_pool_summary(self, pool_name: str) -> dict:
+        """Get health summary for a single platform pool."""
+        pool = PLATFORM_POOLS.get(pool_name)
+        if not pool:
+            return {"pool": pool_name, "status": "unknown"}
+
+        accounts_info = []
+        healthy = 0
+        for aid in pool["accounts"]:
+            state = self.account_pool.state.get(aid, {})
+            is_healthy = self.account_pool._is_healthy(aid)
+            if is_healthy:
+                healthy += 1
+            accounts_info.append({
+                "account": aid,
+                "healthy": is_healthy,
+                "total_calls": state.get("total_calls", 0),
+                "total_credits_used": state.get("total_credits_used", 0),
+                "exhausted": state.get("exhausted", False),
+                "last_error": state.get("last_error", ""),
+            })
+
+        return {
+            "pool": pool_name,
+            "primary": pool["primary"],
+            "total_accounts": len(pool["accounts"]),
+            "healthy_accounts": healthy,
+            "status": "healthy" if healthy > 0 else "exhausted",
+            "rotation_count": len([r for r in self._rotation_log if r["pool"] == pool_name]),
+            "accounts": accounts_info,
+        }
+
+    def get_all_summaries(self) -> dict:
+        """Get health summaries for all three pools."""
+        return {
+            pool_name: self.get_pool_summary(pool_name)
+            for pool_name in PLATFORM_POOLS
+        }
+
+    def get_rotation_report(self) -> dict:
+        """Return structured rotation history for reporting."""
+        return {
+            "total_rotations": len(self._rotation_log),
+            "rotations": self._rotation_log[-50:],  # Last 50 only
+            "pool_states": self.get_all_summaries(),
+            "timestamp": self._now(),
+        }
+
+    @staticmethod
+    def _now() -> str:
+        from datetime import datetime, timezone
+        return datetime.now(timezone.utc).isoformat()

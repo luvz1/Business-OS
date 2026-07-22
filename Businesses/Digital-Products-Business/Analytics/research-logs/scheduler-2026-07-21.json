@@ -143,5 +143,34 @@
       }
     },
     "status": "ok"
+  },
+  {
+    "timestamp": "2026-07-21T18:03:23Z",
+    "date": "2026-07-21",
+    "topic": "nervous system regulation anxiety relief",
+    "total_elapsed_seconds": 607.0,
+    "observations_before": 22,
+    "observations_after": 22,
+    "new_observations": 0,
+    "errors": 1,
+    "error_details": [
+      "pipeline: timeout"
+    ],
+    "results": {
+      "pipeline": {
+        "status": "timeout",
+        "elapsed": 600.0216336250305
+      },
+      "agents": null,
+      "stores": {
+        "status": "ok",
+        "action": "backup"
+      },
+      "web_context": {
+        "status": "ok",
+        "chars": 5389
+      }
+    },
+    "status": "partial"
   }
 ]

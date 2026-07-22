@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-07-21T21:49:08Z",
+  "generated_at": "2026-07-22T00:53:17Z",
   "date": "2026-07-21",
   "overview": {
-    "total_posts": 926,
-    "successes": 480,
-    "failures": 349,
+    "total_posts": 937,
+    "successes": 486,
+    "failures": 354,
     "attempts": 97,
-    "success_rate": 51.8,
+    "success_rate": 51.9,
     "unique_platforms": 13,
     "platforms": [
       "Bluesky",
@@ -25,9 +25,9 @@
     ]
   },
   "today": {
-    "posts": 55,
+    "posts": 57,
     "successes": 31,
-    "failures": 24
+    "failures": 26
   },
   "platforms": {
     "TikTok": {
@@ -37,10 +37,10 @@
       "rate": 40.7
     },
     "Instagram Story": {
-      "total": 206,
-      "success": 162,
+      "total": 212,
+      "success": 168,
       "fail": 44,
-      "rate": 78.6
+      "rate": 79.2
     },
     "Pinterest": {
       "total": 174,
@@ -49,15 +49,15 @@
       "rate": 82.2
     },
     "Reddit": {
-      "total": 136,
+      "total": 137,
       "success": 0,
-      "fail": 46,
+      "fail": 47,
       "rate": 0.0
     },
     "Quora": {
-      "total": 48,
+      "total": 49,
       "success": 0,
-      "fail": 46,
+      "fail": 47,
       "rate": 0.0
     },
     "Medium": {
@@ -73,9 +73,9 @@
       "rate": 96.0
     },
     "TikTok (PHOTO)": {
-      "total": 6,
+      "total": 9,
       "success": 0,
-      "fail": 6,
+      "fail": 9,
       "rate": 0.0
     },
     "System": {
@@ -114,18 +114,18 @@
     "first_day": "2026-07-20",
     "last_day": "2026-07-21",
     "posts_today": 31,
-    "posts_all_time": 926,
+    "posts_all_time": 937,
     "days_automated": 27
   },
   "alerts": {
-    "open_total": 17,
-    "critical": 11,
-    "warnings": 6
+    "open_total": 26,
+    "critical": 16,
+    "warnings": 10
   },
   "revenue": {
     "total": 0,
     "today": 0,
     "source": "revenue/latest-revenue.json"
   },
-  "store_updated": "2026-07-21T21:49:07Z"
+  "store_updated": "2026-07-22T00:53:16Z"
 }
